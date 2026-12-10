@@ -1,0 +1,29 @@
+{
+  "ppt_master": {
+    "version": "6.11.0",
+    "repository": "https://github.com/hugohe3/ppt-master",
+    "archive": "ppt-master-v6.11.0.zip",
+    "sha256": "365710a46c0515d1befeb95ff81d69fa2e9f05dc62d00ec4843b2d887119f6a2",
+    "uploaded_archive_sha256": "298768a8a15fa742a116fe5bee3bb4133f03318facbe8f1bc89247ba3c33f73c",
+    "origin": "user-supplied archive; commit not established",
+    "license": "MIT; original attribution retained"
+  },
+  "codex_ppt": {
+    "repository": "https://github.com/ningzimu/codex-ppt-skill",
+    "commit": "781c3cc1a29fe91bda3392b684d104a13342dace",
+    "license": "MIT",
+    "integration": "Independent implementation informed by inspected upstream workflow; no vendor execution or bundled upstream runtime"
+  },
+  "agent_skills": {
+    "repository": "https://github.com/mblode/agent-skills",
+    "commit": "6e591042c56b80dab013822d4d17f4cb0d143dcc",
+    "license": "MIT",
+    "integration": "Independent editorial contract based on narrative, presentation-creator and ghostwriter; not upstream execution"
+  },
+  "pptagent": {
+    "repository": "https://github.com/icip-cas/PPTAgent",
+    "commit": "9dacac53ac9ef39346461063df729396551d929e",
+    "license": "MIT",
+    "integration": "Independent render and review evidence gates informed by current PPTAgent; not upstream HTML converter or runtime"
+  }
+}
