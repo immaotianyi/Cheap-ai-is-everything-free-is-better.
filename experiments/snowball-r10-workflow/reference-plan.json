@@ -1,0 +1,126 @@
+{
+  "refs": [
+    {
+      "id": "T01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/greetings.yml",
+        "blob": "46774343e35f223325d8cd57d35643ddaa388a6e",
+        "line": 12,
+        "used_ref": "v1"
+      },
+      "expected_repo": "actions/first-interaction",
+      "required_inputs": [
+        "repo-token",
+        "issue-message",
+        "pr-message"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/label.yml",
+        "blob": "4613569074b3e6ed51256a1bacd847788a86cc8d",
+        "line": 20,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/labeler",
+      "required_inputs": [
+        "repo-token"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/stale.yml",
+        "blob": "1322eafd69729f4d12eb6886a36bddb16f6a6d83",
+        "line": 21,
+        "used_ref": "v5"
+      },
+      "expected_repo": "actions/stale",
+      "required_inputs": [
+        "repo-token",
+        "stale-issue-message",
+        "stale-pr-message",
+        "stale-issue-label",
+        "stale-pr-label"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/deno.yml",
+        "blob": "abbf29442995e30ec4474a2fc055112e1f8a2349",
+        "line": 30,
+        "used_ref": "61fe2df320078202e33d7d5ad347e7dcfa0e8f31"
+      },
+      "expected_repo": "denoland/setup-deno",
+      "required_inputs": [
+        "deno-version"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T05",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/ruby.yml",
+        "blob": "1eaba46512ff734fcba80b118bce1f7e3e4f8071",
+        "line": 33,
+        "used_ref": "55283cc23133118229fd3f97f9336ee23a179fcf"
+      },
+      "expected_repo": "ruby/setup-ruby",
+      "required_inputs": [
+        "ruby-version",
+        "bundler-cache"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T06",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/elixir.yml",
+        "blob": "43b32be10206c4de707a47a8654fd39760219991",
+        "line": 26,
+        "used_ref": "61e01a43a562a89bfc54c7f9a378ff67b03e4a21"
+      },
+      "expected_repo": "erlef/setup-beam",
+      "required_inputs": [
+        "elixir-version",
+        "otp-version"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T07",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "code-scanning/anchore.yml",
+        "blob": "8ada351499cdd1a48dcc25ccdf8faee7dcc9edf4",
+        "line": 39,
+        "used_ref": "d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7"
+      },
+      "expected_repo": "anchore/scan-action",
+      "required_inputs": [
+        "image",
+        "fail-build",
+        "severity-cutoff"
+      ],
+      "manifest": "action.yml"
+    }
+  ]
+}

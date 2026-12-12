@@ -1,0 +1,166 @@
+{
+  "id": "R10-SAMPLE-01",
+  "sampling_commit": "24d7bdeb07da7b75f4f4ea1a904b3c1014fb30c1",
+  "template_reads": 12,
+  "tree_reads": 1,
+  "selected": [
+    {
+      "id": "T01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/greetings.yml",
+        "blob": "46774343e35f223325d8cd57d35643ddaa388a6e",
+        "line": 12,
+        "used_ref": "v1"
+      },
+      "expected_repo": "actions/first-interaction",
+      "required_inputs": [
+        "repo-token",
+        "issue-message",
+        "pr-message"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/label.yml",
+        "blob": "4613569074b3e6ed51256a1bacd847788a86cc8d",
+        "line": 20,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/labeler",
+      "required_inputs": [
+        "repo-token"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/stale.yml",
+        "blob": "1322eafd69729f4d12eb6886a36bddb16f6a6d83",
+        "line": 21,
+        "used_ref": "v5"
+      },
+      "expected_repo": "actions/stale",
+      "required_inputs": [
+        "repo-token",
+        "stale-issue-message",
+        "stale-pr-message",
+        "stale-issue-label",
+        "stale-pr-label"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/deno.yml",
+        "blob": "abbf29442995e30ec4474a2fc055112e1f8a2349",
+        "line": 30,
+        "used_ref": "61fe2df320078202e33d7d5ad347e7dcfa0e8f31"
+      },
+      "expected_repo": "denoland/setup-deno",
+      "required_inputs": [
+        "deno-version"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T05",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/ruby.yml",
+        "blob": "1eaba46512ff734fcba80b118bce1f7e3e4f8071",
+        "line": 33,
+        "used_ref": "55283cc23133118229fd3f97f9336ee23a179fcf"
+      },
+      "expected_repo": "ruby/setup-ruby",
+      "required_inputs": [
+        "ruby-version",
+        "bundler-cache"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T06",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/elixir.yml",
+        "blob": "43b32be10206c4de707a47a8654fd39760219991",
+        "line": 26,
+        "used_ref": "61e01a43a562a89bfc54c7f9a378ff67b03e4a21"
+      },
+      "expected_repo": "erlef/setup-beam",
+      "required_inputs": [
+        "elixir-version",
+        "otp-version"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T07",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "code-scanning/anchore.yml",
+        "blob": "8ada351499cdd1a48dcc25ccdf8faee7dcc9edf4",
+        "line": 39,
+        "used_ref": "d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7"
+      },
+      "expected_repo": "anchore/scan-action",
+      "required_inputs": [
+        "image",
+        "fail-build",
+        "severity-cutoff"
+      ],
+      "manifest": "action.yml"
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "ci/dart.yml",
+      "blob": "35c0ee6e34a99802c74942479c6cf2d28805fdcf",
+      "reason": "Both checkout and Dart action steps lack explicit with keys."
+    },
+    {
+      "path": "ci/erlang.yml",
+      "blob": "d8dcb76cc0994fa36d8e473432b86108add907d7",
+      "reason": "Only checkout step, no explicit with keys."
+    },
+    {
+      "path": "ci/elixir.yml",
+      "reason": "actions/cache occurs after first eligible action; one per file."
+    },
+    {
+      "path": "code-scanning/anchore.yml",
+      "reason": "Nested upload-sarif action after first eligible; root only."
+    },
+    {
+      "path": "code-scanning/dependency-review.yml",
+      "blob": "14d335c5e84cc8e52a0e5fccc58caafb2c0860ec",
+      "reason": "After first seven eligible."
+    },
+    {
+      "path": "code-scanning/codacy.yml",
+      "blob": "2f2acc340e15c3c9aa9d8c4b00943ac6abcc53f3",
+      "reason": "After first seven eligible."
+    },
+    {
+      "path": "code-scanning/trivy.yml",
+      "blob": "ca2fe8841e972387580c1c87cfdea0f90725629e",
+      "reason": "After first seven eligible."
+    }
+  ],
+  "limitations": "First seven eligible by precommitted file order, distinct action identities from R09. The author saw exact external reference identities while abstracting tasks, so not independently blinded. Intent terms and purpose groups operationalize surrounding visible step intent; no expected repo names or IDs passed to policy. Automation/security mapped to legacy R09 release context solely for unchanged baseline input validation; no prior credit transfer to those domains. Exact identity is only reconstruction, not semantic usefulness."
+}

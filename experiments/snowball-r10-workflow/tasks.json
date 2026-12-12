@@ -1,0 +1,208 @@
+{
+  "tasks": [
+    {
+      "id": "T01",
+      "split": "evaluation",
+      "context": "release",
+      "domain": "automation",
+      "description": "Greet users on their first issue or pull request with a configurable message",
+      "short_query": "greet first issue action",
+      "intent_terms": [
+        "first",
+        "greet"
+      ],
+      "purpose_groups": [
+        [
+          "first",
+          "initial"
+        ],
+        [
+          "greet",
+          "welcome",
+          "message",
+          "comment"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "repo-token",
+        "issue-message",
+        "pr-message"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    },
+    {
+      "id": "T02",
+      "split": "evaluation",
+      "context": "release",
+      "domain": "automation",
+      "description": "Label pull requests in a workflow using the repository token",
+      "short_query": "label pull request action",
+      "intent_terms": [
+        "label",
+        "pull request"
+      ],
+      "purpose_groups": [
+        [
+          "label",
+          "labeler",
+          "labeling"
+        ],
+        [
+          "pull request",
+          "pr"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "repo-token"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    },
+    {
+      "id": "T03",
+      "split": "evaluation",
+      "context": "release",
+      "domain": "automation",
+      "description": "Mark stale issues and pull requests with configurable stale messages and labels",
+      "short_query": "stale issues pull requests action",
+      "intent_terms": [
+        "stale",
+        "issues"
+      ],
+      "purpose_groups": [
+        [
+          "stale"
+        ],
+        [
+          "issue",
+          "pull request"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "repo-token",
+        "stale-issue-message",
+        "stale-pr-message",
+        "stale-issue-label",
+        "stale-pr-label"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    },
+    {
+      "id": "T04",
+      "split": "evaluation",
+      "context": "environment",
+      "domain": "environment",
+      "description": "Set up a specified Deno runtime version for continuous integration",
+      "short_query": "deno runtime setup action",
+      "intent_terms": [
+        "deno",
+        "setup"
+      ],
+      "purpose_groups": [
+        [
+          "deno"
+        ],
+        [
+          "setup",
+          "set up",
+          "install"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "deno-version"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    },
+    {
+      "id": "T05",
+      "split": "evaluation",
+      "context": "environment",
+      "domain": "environment",
+      "description": "Set up a selected Ruby version and enable Bundler dependency caching",
+      "short_query": "ruby bundler cache action",
+      "intent_terms": [
+        "ruby",
+        "setup"
+      ],
+      "purpose_groups": [
+        [
+          "ruby"
+        ],
+        [
+          "setup",
+          "set up",
+          "install"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "ruby-version",
+        "bundler-cache"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    },
+    {
+      "id": "T06",
+      "split": "evaluation",
+      "context": "environment",
+      "domain": "environment",
+      "description": "Set up Elixir and Erlang OTP versions before installing dependencies and testing",
+      "short_query": "elixir erlang setup action",
+      "intent_terms": [
+        "elixir",
+        "setup"
+      ],
+      "purpose_groups": [
+        [
+          "elixir",
+          "beam",
+          "erlang"
+        ],
+        [
+          "setup",
+          "set up",
+          "install"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "elixir-version",
+        "otp-version"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    },
+    {
+      "id": "T07",
+      "split": "evaluation",
+      "context": "release",
+      "domain": "security",
+      "description": "Run an Anchore Grype scan on a locally built container image with severity cutoff and failure control",
+      "short_query": "anchore grype scan action",
+      "intent_terms": [
+        "anchore",
+        "scan"
+      ],
+      "purpose_groups": [
+        [
+          "anchore",
+          "grype"
+        ],
+        [
+          "scan",
+          "scanning",
+          "vulnerability"
+        ]
+      ],
+      "manifest": "action.yml",
+      "required_inputs": [
+        "image",
+        "fail-build",
+        "severity-cutoff"
+      ],
+      "objective": "Reconstruct the exact component used by the redacted official workflow step, given surrounding task context and explicit input names. A different implementation is not the answer to this reconstruction task."
+    }
+  ]
+}

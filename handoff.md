@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: db32bf72b01ff0d88a89416b66228d42d8981b22. R10 new task sampling and evaluator reflection frozen before reading new workflow files.
+Last verified parent: 24d7bdeb07da7b75f4f4ea1a904b3c1014fb30c1. R10 seven new tasks selected by frozen file order.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -17,3 +17,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## Active R10 setup
 [Sampling contract](experiments/snowball-r10-workflow/sampling-plan.json) freezes 12 previously unexamined official workflow files, first seven eligible new root action identities, explicit reconstruction scope and PASS > UNKNOWN > FAIL. Read files in order, record exclusions and independently pin references before policy execution. Preserve original evaluation results and no unauthorized upstream execution. Current axes unchanged.
+
+## R10 task population
+[Tasks](experiments/snowball-r10-workflow/tasks.json), [selection and exclusions](experiments/snowball-r10-workflow/sample.json), [reference plan](experiments/snowball-r10-workflow/reference-plan.json). Seven new component identities; 3 automation, 3 environment, 1 security; all independent of R09 evaluation identities, same template corpus. No policy calls yet. Next: freeze 7 canonical stable IDs, used ref and exact action.yml bytes; no substitutions. Preserve any failed reference.
