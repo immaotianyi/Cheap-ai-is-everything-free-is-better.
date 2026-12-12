@@ -1,0 +1,11 @@
+{
+  "id": "R09-CODE-CHANNEL-PROBE-01",
+  "parent": "40c5a039f8df9e6c5609033abd179b66ecad4ee3",
+  "query": "filename:action.yml \"go-version\"",
+  "endpoint": "https://api.github.com/search/code",
+  "per_page": 8,
+  "attempt_limit": 1,
+  "scope": "Non-evaluation feasibility probe on already exposed calibration C01. Require structured items with public repository name and path, not a semantic relevance claim; preserve missing/unknown, no retry. No evaluation tasks or labels used.",
+  "success": "Response contains at least one exact root action.yml result with valid owner/name. This only establishes endpoint feasibility.",
+  "on_success": "Freeze R09 complete workflow with repo and code retrieval surfaces, using input-key-based code search and common proof gates. Do not claim two independent providers."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "R08-PROVIDER-BLOCKER-001",
+  "parent": "40c5a039f8df9e6c5609033abd179b66ecad4ee3",
+  "status": "BLOCKED_CHANNEL_UNAVAILABLE",
+  "reference_coverage": "11/11, after preserved setup repairs",
+  "reference_calls": 42,
+  "initial_template_discovery_calls": 12,
+  "actual_calibration": {
+    "id": "C01",
+    "attempts": 10,
+    "selected": null,
+    "web_error": "RATE_LIMITED: Error code: RATE_LIMITED; Error: McpServerError: You've hit the free-tier rate limit for Parallel MCP. Try again later or sign in to Parallel from your app's connector settings for higher limits. For manual setup with OAuth or an API key, see https://docs.parallel.a",
+    "repo_searches": 2,
+    "reviewed": [
+      {
+        "repo": "nektos/act",
+        "reason": "pinned contract unknown"
+      },
+      {
+        "repo": "actions/go-versions",
+        "reason": "pinned contract unknown"
+      }
+    ]
+  },
+  "pending_calibration": [
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "evaluation_executed": 0,
+  "decision": "Retain incumbent. Do not repeat the rate-limited Parallel call or silently replace the channel inside R08. No complete competition or promotion.",
+  "next": "Freeze one capability probe of the supported raw GitHub code-search endpoint using already exposed C01 calibration terms. If available, new R09 same unexecuted evaluation population, two distinct search surfaces (one provider), no claim of independent providers. Otherwise record blocker and use a separately authorized transport path."
+}
