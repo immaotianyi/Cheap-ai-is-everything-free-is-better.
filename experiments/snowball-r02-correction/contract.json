@@ -1,0 +1,126 @@
+{
+  "id": "SNOWBALL-R02-CORRECTION-01",
+  "parent": "a6f21aae0779046af36b0787c957cc49439d12a5",
+  "champion": "DESF 0.3.1-preprod",
+  "scope": "fresh disjoint real repository-identity tasks; actual DESF core functions in common experimental task envelope, not full generic live SIEVE or deployment",
+  "hypothesis": "When all potentially available community metrics are missing, preserve provider search order as provisional retrieval priority rather than invent alphabetical priority. Only apply under all-missing condition, never certify relevance or quality. This is an Inflection from pilot 01.",
+  "reference": "PyPI maintainer source links / publish attestation from official project pages frozen before search; independent of GitHub search response and manifest checks; selectors receive no expected owner or repository. Convenient fixed sample, not representative.",
+  "tasks": [
+    {
+      "id": "T01",
+      "package": "requests",
+      "query": "requests in:name",
+      "reference": {
+        "url": "https://pypi.org/project/requests/",
+        "expected_repo": "psf/requests",
+        "evidence": "PyPI publish attestation, repository and commit 6e83187b8feb273ed4c6cdab5efd8d54901dfab3"
+      }
+    },
+    {
+      "id": "T02",
+      "package": "pytest",
+      "query": "pytest in:name",
+      "reference": {
+        "url": "https://pypi.org/project/pytest/",
+        "expected_repo": "pytest-dev/pytest",
+        "evidence": "PyPI publish attestation, repository and commit ae1d0ff57b8bd4252da9ade7353523ac0ac73281"
+      }
+    },
+    {
+      "id": "T03",
+      "package": "flask",
+      "query": "flask in:name",
+      "reference": {
+        "url": "https://pypi.org/project/flask/",
+        "expected_repo": "pallets/flask",
+        "evidence": "PyPI Source link"
+      }
+    },
+    {
+      "id": "T04",
+      "package": "numpy",
+      "query": "numpy in:name",
+      "reference": {
+        "url": "https://pypi.org/project/numpy/",
+        "expected_repo": "numpy/numpy",
+        "evidence": "PyPI description Source code link"
+      }
+    },
+    {
+      "id": "T05",
+      "package": "pydantic",
+      "query": "pydantic in:name",
+      "reference": {
+        "url": "https://pypi.org/project/pydantic/",
+        "expected_repo": "pydantic/pydantic",
+        "evidence": "PyPI Source link"
+      }
+    },
+    {
+      "id": "T06",
+      "package": "uvicorn",
+      "query": "uvicorn in:name",
+      "reference": {
+        "url": "https://pypi.org/project/uvicorn/",
+        "expected_repo": "Kludex/uvicorn",
+        "evidence": "PyPI description Source Code link (not former encode owner)"
+      }
+    },
+    {
+      "id": "T07",
+      "package": "python-dotenv",
+      "query": "python-dotenv in:name",
+      "reference": {
+        "url": "https://pypi.org/project/python-dotenv/",
+        "expected_repo": "theskumar/python-dotenv",
+        "evidence": "PyPI publish attestation, repository and commit a565c2cc41599c48eabc6b7b7f5b826d43c5a6d7"
+      }
+    },
+    {
+      "id": "T08",
+      "package": "pyyaml",
+      "query": "pyyaml in:name",
+      "reference": {
+        "url": "https://pypi.org/project/pyyaml/",
+        "expected_repo": "yaml/pyyaml",
+        "evidence": "PyPI Source Code link"
+      }
+    }
+  ],
+  "acquisition": {
+    "query": "exact task package name + in:name",
+    "page": 1,
+    "per_page": 10,
+    "connector_attempt_limit": 8,
+    "shared_snapshot": true,
+    "no_retries": true,
+    "precall_reserve": true
+  },
+  "selection": {
+    "baseline": "Use actual DESF priority and review_queue, limit=1, one category, relevance=0, frozen weights and quotas; preserve unknowns.",
+    "challenger": "If every candidate has null stars/forks/subscribers, choose first valid distinct provider result, label RANK_UNKNOWN_PROVIDER_ORDER; otherwise same DESF policy. No use of labels or repository names beyond original ranking. No further alias query or manual override.",
+    "no_candidate": "UNKNOWN"
+  },
+  "verification": {
+    "rule": "Both selected repos get same validation opportunity: default branch HEAD commit via GitHub API, then pinned pyproject.toml via API; check returned path, Git blob SHA from decoded complete bytes, parse TOML with stdlib, accept matching unambiguous [project] or [tool.poetry] name only. No code execution or dependency installation. Missing/conflicting/inaccessible -> UNKNOWN. Wrong explicit distribution -> FAIL. Cache identical request within run, count logical and actual separately.",
+    "request_limit": 32,
+    "timeout_seconds": 10,
+    "max_response_bytes": 500000,
+    "no_retry": true,
+    "shared_cache": true
+  },
+  "outcome": {
+    "task": "PASS only if official upstream identity equals external reference and pinned package name matches; wrong repo or explicit wrong name FAIL, otherwise UNKNOWN. Identity-only reported separately.",
+    "win": "PASS beats FAIL or UNKNOWN; FAIL vs UNKNOWN ties; ties denominator; no cost-based wins",
+    "cost": "connector search attempts (8 shared), logical and actual source HTTP requests including failures, measured elapsed; setup/tokens/money/human effort unknown. No fake savings."
+  },
+  "acceptance": {
+    "strict_win_rate": 0.7,
+    "zero_critical_regression": true,
+    "no_missing_pairs": true,
+    "scope": "limited provisional selector correction eligibility only; any loss, uncertain task, native runner or scope mismatch blocks actual Champion promotion. Full-system independent competition and human pilot remain required."
+  },
+  "critical_gates": "Original claim ledger required statuses all UNKNOWN; package identity is separate from feature capability, licence, security and integration; every adoption BLOCKED. No automatic adoption, no external code execution. Never use source reference as selection input. Preserve failed requests.",
+  "axes": "Report M0-M5; M0 native replay already verified; M1 connector search and actual source requests, M2 pinned manifest only, M3 paired scoped comparison, M4 correction and loss analysis, M5 open.",
+  "stop": "one bounded correction pilot, no retry or replacement tasks; preserve Champion pending complete independent evidence."
+}
