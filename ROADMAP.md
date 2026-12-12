@@ -33,3 +33,6 @@ See [R02 checkpoint](experiments/R02-CHECKPOINT.md). M0 native fixed baseline re
 
 ## R03–R04 checkpoint
 [Evidence](experiments/R03-R04-CHECKPOINT.md) · [absolute gate](PREPRODUCTION.md). M0 verified historical native replay; M1 actual bounded acquisition on curated candidates; M2 pinned source/anchors only; M3 R03 12.5% and R04 50% strict wins, reject both; M4 actual failures retained, no promoted complete correction; M5 NOT_GIVEN. Next: genuinely independent observable real outcomes plus complete workflow and actual human-supervised trial. Absolute NOT_DEMONSTRATED.
+
+## User goal clarification: M1–M4 together
+The user clarified that the current target is **all of M1, M2, M3 and M4 VERIFIED**, not a narrow M4 transport repair. See [GOAL-M1-M4-001](experiments/goal-m1-m4-001.json). Require substantive evidence on the same accepted complete version; no combining isolated pilot scores to declare these axes verified. R07 is scoped provenance/identity evidence only. Original Champion, promotion gates, M0 regression and separate M5/absolute preproduction status remain unchanged.

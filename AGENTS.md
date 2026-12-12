@@ -51,3 +51,6 @@ Read [experiments/R02-CHECKPOINT.md](experiments/R02-CHECKPOINT.md) before conti
 
 ## Resume after R04
 Read [absolute proof checkpoint](PREPRODUCTION.md) and [R03/R04 evidence](experiments/R03-R04-CHECKPOINT.md). Preserve both rejected challengers and all real source/label failures; no post-hoc relabeling or threshold adjustment. Next bounded experiment must use a genuinely different task acceptance basis and compare complete workflow versions, not another CodeSearchNet ranker-only test. Actual human approval and complete independent preproduction evidence remain absent. Do not misrepresent the old offline readiness label or continue unattended beyond authorized scope.
+
+## User goal clarification: M1–M4 together
+The user clarified that the current target is **all of M1, M2, M3 and M4 VERIFIED**, not a narrow M4 transport repair. See [GOAL-M1-M4-001](experiments/goal-m1-m4-001.json). Require substantive evidence on the same accepted complete version; no combining isolated pilot scores to declare these axes verified. R07 is scoped provenance/identity evidence only. Original Champion, promotion gates, M0 regression and separate M5/absolute preproduction status remain unchanged.

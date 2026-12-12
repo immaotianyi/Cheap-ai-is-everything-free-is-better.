@@ -127,3 +127,6 @@ See [Snowball R02 checkpoint](experiments/R02-CHECKPOINT.md). Historical native 
 
 ## Latest Snowball checkpoint: R03–R04
 See [R03/R04 recorded outcomes](experiments/R03-R04-CHECKPOINT.md) and [absolute preproduction proof state](PREPRODUCTION.md). R03 BM25: 1/8 strict wins; R04 actual-agent review: 4/8 strict wins, 2 losses. Both rejected. Original Champion retained, human approval NOT_GIVEN and absolute preproduction NOT_DEMONSTRATED.
+
+## User goal clarification: M1–M4 together
+The user clarified that the current target is **all of M1, M2, M3 and M4 VERIFIED**, not a narrow M4 transport repair. See [GOAL-M1-M4-001](experiments/goal-m1-m4-001.json). Require substantive evidence on the same accepted complete version; no combining isolated pilot scores to declare these axes verified. R07 is scoped provenance/identity evidence only. Original Champion, promotion gates, M0 regression and separate M5/absolute preproduction status remain unchanged.

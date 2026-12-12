@@ -1,0 +1,37 @@
+{
+  "id": "GOAL-M1-M4-001",
+  "based_on": "7e55e6082678c698dc8793d320b0fe28df34444f",
+  "user_intent": "我说的滚到M4变为“已验证”为止的完全意图是：吧M1\\M2\\M3\\M4全部都变成“已验证”",
+  "required_axes": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "completion_rule": "All four must be substantively VERIFIED for the same accepted complete executable version and its declared general research scope. No aggregation of narrow disconnected pilots. Preserve original M0 regression, M5 authorization and separate absolute preproduction gate.",
+  "axes": {
+    "M1": {
+      "required": "Actual bounded prospective acquisition, contextual channel credit from independent reviewed outcomes, allocation and exploration, duplicate/failure/unknown/cost trace, real recovery; not just file GET."
+    },
+    "M2": {
+      "required": "Atomic required claims and counterevidence with exact pinned sources, actual authorized tests appropriate to claim, explicit license/security/integration conclusions or UNKNOWN with gating. Source hash is not semantic or runtime proof."
+    },
+    "M3": {
+      "required": "Complete matched incumbent and challenger, same independent frozen real task acceptance and comparable total budgets, >=70% strict wins plus meaningful gain and no critical regression; no invalid pairs. Independent task evaluation, not ranker-only or shared snapshots."
+    },
+    "M4": {
+      "required": "Observed failures and alternative causal hypotheses, corrected complete version passes competition, executable default policy actually internalized, recurrence on original failures plus fresh independent regression. A scoped transport correction cannot close global M4 alone."
+    }
+  },
+  "status": {
+    "M1": "PARTIAL",
+    "M2": "PARTIAL_E2_ONLY",
+    "M3": "BLOCKED",
+    "M4": "PARTIAL"
+  },
+  "retained_champion": "DESF 0.3.1-preprod",
+  "m5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "current_experiment": "R07-BATCHED-02; batches 1 and 2 persisted, batches 3–5 pending; evaluate and integrate only if scoped frozen gate passes",
+  "next": "Complete R07; then use one whole runnable research workflow with prospective real tasks, at least two genuinely distinct retrieval channels, independent observable acceptance and governed evidence; seek only necessary authorization if required. Record each checkpoint; no unsupported background promise."
+}
