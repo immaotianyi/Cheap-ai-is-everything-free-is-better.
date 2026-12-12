@@ -1,0 +1,1586 @@
+{
+  "id": "T02",
+  "split": "evaluation",
+  "context": "release",
+  "domain": "automation",
+  "policy": "candidate",
+  "stop_reason": "UNIQUE_DECLARED_MATCH",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0,
+    "code": 0
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/labeler",
+          "rank": 1,
+          "search_id": 177139928,
+          "url": "https://github.com/actions/labeler",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "github-changelog-generator/github-changelog-generator",
+          "rank": 2,
+          "search_id": 26018608,
+          "url": "https://github.com/github-changelog-generator/github-changelog-generator",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "intuit/auto",
+          "rank": 3,
+          "search_id": 160233598,
+          "url": "https://github.com/intuit/auto",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "noqcks/pull-request-size",
+          "rank": 4,
+          "search_id": 155721197,
+          "url": "https://github.com/noqcks/pull-request-size",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "CodelyTV/pr-size-labeler",
+          "rank": 5,
+          "search_id": 243538828,
+          "url": "https://github.com/CodelyTV/pr-size-labeler",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "Decathlon/pull-request-labeler-action",
+          "rank": 6,
+          "search_id": 192929672,
+          "url": "https://github.com/Decathlon/pull-request-labeler-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "pascalgn/size-label-action",
+          "rank": 7,
+          "search_id": 167853969,
+          "url": "https://github.com/pascalgn/size-label-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "zooniverse/label-when-approved-action",
+          "rank": 8,
+          "search_id": 169127100,
+          "url": "https://github.com/zooniverse/label-when-approved-action",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 5,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/labeler",
+          "rank": 1,
+          "search_id": 177139928,
+          "url": "https://github.com/actions/labeler/blob/a12924890132b5b4f2332a8ca369c5f4bccc0a19/action.yml",
+          "source_pin": {
+            "commit": "a12924890132b5b4f2332a8ca369c5f4bccc0a19",
+            "blob_sha": "a1ec955a385ffdf35d1dab8830a30d8ef368c9bd",
+            "path": "action.yml"
+          },
+          "description": "An action for automatically labelling pull requests"
+        },
+        {
+          "repo": "koderover/zadig",
+          "rank": 2,
+          "search_id": 366764229,
+          "url": "https://github.com/koderover/zadig/blob/402c2940ca882676c66ab60d2512155725886304/action.yml",
+          "source_pin": {
+            "commit": "402c2940ca882676c66ab60d2512155725886304",
+            "blob_sha": "16e71a8d1dd33264bc7bdfbaea98da014868c339",
+            "path": "action.yml"
+          },
+          "description": "Zadig: An AI-powered, cloud-native, distributed DevOps platform designed for developers"
+        },
+        {
+          "repo": "github/issue-labeler",
+          "rank": 3,
+          "search_id": 233953071,
+          "url": "https://github.com/github/issue-labeler/blob/b878e24e95b2ae2b96b385777946d64c60573588/action.yml",
+          "source_pin": {
+            "commit": "b878e24e95b2ae2b96b385777946d64c60573588",
+            "blob_sha": "b7119c3cfe5090288be209313b9ded20271335e7",
+            "path": "action.yml"
+          },
+          "description": "An action for automatically labelling issues"
+        },
+        {
+          "repo": "actions/stale",
+          "rank": 4,
+          "search_id": 200437066,
+          "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+          "source_pin": {
+            "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+            "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+            "path": "action.yml"
+          },
+          "description": "Marks issues and pull requests that have not had recent interaction"
+        },
+        {
+          "repo": "TimonVS/pr-labeler-action",
+          "rank": 8,
+          "search_id": 179831567,
+          "url": "https://github.com/TimonVS/pr-labeler-action/blob/506f1ec19ca600842057ce5e242cc08de33dd869/action.yml",
+          "source_pin": {
+            "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+            "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+            "path": "action.yml"
+          },
+          "description": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*."
+        }
+      ],
+      "total_count": 356,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/labeler",
+          "rank": 1,
+          "search_id": 177139928,
+          "url": "https://github.com/actions/labeler",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "github/issue-labeler",
+          "rank": 2,
+          "search_id": 233953071,
+          "url": "https://github.com/github/issue-labeler",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "TimonVS/pr-labeler-action",
+          "rank": 3,
+          "search_id": 179831567,
+          "url": "https://github.com/TimonVS/pr-labeler-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "agilepathway/label-checker",
+          "rank": 4,
+          "search_id": 258902402,
+          "url": "https://github.com/agilepathway/label-checker",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "iterative/cml",
+          "rank": 5,
+          "search_id": 243197559,
+          "url": "https://github.com/iterative/cml",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "JulienKode/team-labeler-action",
+          "rank": 6,
+          "search_id": 230768285,
+          "url": "https://github.com/JulienKode/team-labeler-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "actions/stale",
+          "rank": 7,
+          "search_id": 200437066,
+          "url": "https://github.com/actions/stale",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "tachiyomiorg/issue-moderator-action",
+          "rank": 8,
+          "search_id": 369629176,
+          "url": "https://github.com/tachiyomiorg/issue-moderator-action",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "actions/labeler",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/actions/labeler",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/actions/labeler/blob/a12924890132b5b4f2332a8ca369c5f4bccc0a19/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "a12924890132b5b4f2332a8ca369c5f4bccc0a19",
+            "blob_sha": "a1ec955a385ffdf35d1dab8830a30d8ef368c9bd",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/labeler",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        177139928
+      ],
+      "descriptions": [
+        "An action for automatically labelling pull requests"
+      ]
+    },
+    {
+      "repo": "github-changelog-generator/github-changelog-generator",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/github-changelog-generator/github-changelog-generator",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        26018608
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "intuit/auto",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/intuit/auto",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        160233598
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "noqcks/pull-request-size",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/noqcks/pull-request-size",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        155721197
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "CodelyTV/pr-size-labeler",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/CodelyTV/pr-size-labeler",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        243538828
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "Decathlon/pull-request-labeler-action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/Decathlon/pull-request-labeler-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        192929672
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "pascalgn/size-label-action",
+      "first_index": 6,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/pascalgn/size-label-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        167853969
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "zooniverse/label-when-approved-action",
+      "first_index": 7,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/zooniverse/label-when-approved-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        169127100
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "koderover/zadig",
+      "first_index": 8,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/koderover/zadig/blob/402c2940ca882676c66ab60d2512155725886304/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "402c2940ca882676c66ab60d2512155725886304",
+            "blob_sha": "16e71a8d1dd33264bc7bdfbaea98da014868c339",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        366764229
+      ],
+      "descriptions": [
+        "Zadig: An AI-powered, cloud-native, distributed DevOps platform designed for developers"
+      ]
+    },
+    {
+      "repo": "github/issue-labeler",
+      "first_index": 9,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/github/issue-labeler/blob/b878e24e95b2ae2b96b385777946d64c60573588/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "b878e24e95b2ae2b96b385777946d64c60573588",
+            "blob_sha": "b7119c3cfe5090288be209313b9ded20271335e7",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/github/issue-labeler",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        233953071
+      ],
+      "descriptions": [
+        "An action for automatically labelling issues"
+      ]
+    },
+    {
+      "repo": "actions/stale",
+      "first_index": 10,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+            "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 7,
+          "url": "https://github.com/actions/stale",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        200437066
+      ],
+      "descriptions": [
+        "Marks issues and pull requests that have not had recent interaction"
+      ]
+    },
+    {
+      "repo": "TimonVS/pr-labeler-action",
+      "first_index": 11,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/TimonVS/pr-labeler-action/blob/506f1ec19ca600842057ce5e242cc08de33dd869/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+            "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 3,
+          "url": "https://github.com/TimonVS/pr-labeler-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        179831567
+      ],
+      "descriptions": [
+        "Automatically labels your PRs based on branch name patterns like feature/* or fix/*."
+      ]
+    },
+    {
+      "repo": "agilepathway/label-checker",
+      "first_index": 12,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 4,
+          "url": "https://github.com/agilepathway/label-checker",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        258902402
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "iterative/cml",
+      "first_index": 13,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 5,
+          "url": "https://github.com/iterative/cml",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        243197559
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "JulienKode/team-labeler-action",
+      "first_index": 14,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 6,
+          "url": "https://github.com/JulienKode/team-labeler-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        230768285
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "tachiyomiorg/issue-moderator-action",
+      "first_index": 15,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 8,
+          "url": "https://github.com/tachiyomiorg/issue-moderator-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        369629176
+      ],
+      "descriptions": []
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "TimonVS/pr-labeler-action",
+      "first_index": 11,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/TimonVS/pr-labeler-action/blob/506f1ec19ca600842057ce5e242cc08de33dd869/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+            "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 3,
+          "url": "https://github.com/TimonVS/pr-labeler-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        179831567
+      ],
+      "descriptions": [
+        "Automatically labels your PRs based on branch name patterns like feature/* or fix/*."
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 179831567,
+        "name": "TimonVS/pr-labeler-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 257,
+        "forks": 52,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "CodelyTV/pr-size-labeler",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/CodelyTV/pr-size-labeler",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        243538828
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 243538828,
+        "name": "CodelyTV/pr-size-labeler",
+        "branch": "main",
+        "archived": false,
+        "stars": 403,
+        "forks": 78,
+        "subscribers": 3,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "Decathlon/pull-request-labeler-action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/Decathlon/pull-request-labeler-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        192929672
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 192929672,
+        "name": "Decathlon/pull-request-labeler-action",
+        "branch": "master",
+        "archived": true,
+        "stars": 99,
+        "forks": 16,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "TimonVS/pr-labeler-action",
+      "repo_id": 179831567,
+      "priority_interval": [
+        37.5,
+        62.5
+      ]
+    },
+    {
+      "repo": "CodelyTV/pr-size-labeler",
+      "repo_id": 243538828,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "Decathlon/pull-request-labeler-action",
+      "repo_id": 192929672,
+      "priority_interval": [
+        0,
+        25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "TimonVS/pr-labeler-action",
+      "repo_id": 179831567,
+      "canonical_repo": "TimonVS/pr-labeler-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "repo-token",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 5,
+            "key": "repo-token"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+        "size": 497,
+        "inputs": [
+          "repo-token",
+          "configuration-path"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "repo-token": {
+            "line": 5,
+            "key": "repo-token"
+          },
+          "configuration-path": {
+            "line": 8,
+            "key": "configuration-path"
+          }
+        },
+        "using_anchor": {
+          "line": 15,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "PR Labeler",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*.",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+        "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+        "path": "action.yml"
+      },
+      "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+      "provenance": {
+        "id": "T02",
+        "alias": "TimonVS/pr-labeler-action",
+        "path": "action.yml",
+        "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+        "expected_repo_id": 179831567,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 179831567,
+        "full_name": "TimonVS/pr-labeler-action",
+        "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+        "size": 497,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "PR Labeler",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*.",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+    },
+    {
+      "repo": "CodelyTV/pr-size-labeler",
+      "repo_id": 243538828,
+      "canonical_repo": "CodelyTV/pr-size-labeler",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "repo-token",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "9668b48b5621089781b7bb1861d316015ffc01ad",
+        "size": 3172,
+        "inputs": [
+          "GITHUB_TOKEN",
+          "xs_label",
+          "xs_max_size",
+          "s_label",
+          "s_max_size",
+          "m_label",
+          "m_max_size",
+          "l_label",
+          "l_max_size",
+          "xl_label",
+          "fail_if_xl",
+          "message_if_xl",
+          "github_api_url",
+          "files_to_ignore",
+          "ignore_line_deletions",
+          "ignore_file_deletions"
+        ],
+        "using": "docker",
+        "input_anchors": {
+          "GITHUB_TOKEN": {
+            "line": 4,
+            "key": "GITHUB_TOKEN"
+          },
+          "xs_label": {
+            "line": 8,
+            "key": "xs_label"
+          },
+          "xs_max_size": {
+            "line": 12,
+            "key": "xs_max_size"
+          },
+          "s_label": {
+            "line": 16,
+            "key": "s_label"
+          },
+          "s_max_size": {
+            "line": 20,
+            "key": "s_max_size"
+          },
+          "m_label": {
+            "line": 24,
+            "key": "m_label"
+          },
+          "m_max_size": {
+            "line": 28,
+            "key": "m_max_size"
+          },
+          "l_label": {
+            "line": 32,
+            "key": "l_label"
+          },
+          "l_max_size": {
+            "line": 36,
+            "key": "l_max_size"
+          },
+          "xl_label": {
+            "line": 40,
+            "key": "xl_label"
+          },
+          "fail_if_xl": {
+            "line": 44,
+            "key": "fail_if_xl"
+          },
+          "message_if_xl": {
+            "line": 48,
+            "key": "message_if_xl"
+          },
+          "github_api_url": {
+            "line": 55,
+            "key": "github_api_url"
+          },
+          "files_to_ignore": {
+            "line": 59,
+            "key": "files_to_ignore"
+          },
+          "ignore_line_deletions": {
+            "line": 63,
+            "key": "ignore_line_deletions"
+          },
+          "ignore_file_deletions": {
+            "line": 67,
+            "key": "ignore_file_deletions"
+          }
+        },
+        "using_anchor": {
+          "line": 72,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Pull Request size labeler",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Label a PR based on the amount of changes",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "19c335e7695ba922de938806dd129f0a9b992644",
+      "provenance": {
+        "id": "T02",
+        "alias": "CodelyTV/pr-size-labeler",
+        "path": "action.yml",
+        "commit": "19c335e7695ba922de938806dd129f0a9b992644",
+        "expected_repo_id": 243538828,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 243538828,
+        "full_name": "CodelyTV/pr-size-labeler",
+        "blob_sha": "9668b48b5621089781b7bb1861d316015ffc01ad",
+        "size": 3172,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "Pull Request size labeler",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Label a PR based on the amount of changes",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    }
+  ],
+  "selected": 179831567,
+  "selected_dossier": {
+    "repo": "TimonVS/pr-labeler-action",
+    "repo_id": 179831567,
+    "canonical_repo": "TimonVS/pr-labeler-action",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "repo-token",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 5,
+          "key": "repo-token"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+      "size": 497,
+      "inputs": [
+        "repo-token",
+        "configuration-path"
+      ],
+      "using": "node20",
+      "input_anchors": {
+        "repo-token": {
+          "line": 5,
+          "key": "repo-token"
+        },
+        "configuration-path": {
+          "line": 8,
+          "key": "configuration-path"
+        }
+      },
+      "using_anchor": {
+        "line": 15,
+        "key": "using"
+      },
+      "purpose_fields": [
+        {
+          "key": "name",
+          "value": "PR Labeler",
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "key": "description",
+          "value": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*.",
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+      "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+      "path": "action.yml"
+    },
+    "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+    "provenance": {
+      "id": "T02",
+      "alias": "TimonVS/pr-labeler-action",
+      "path": "action.yml",
+      "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+      "expected_repo_id": 179831567,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 179831567,
+      "full_name": "TimonVS/pr-labeler-action",
+      "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+      "size": 497,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "purpose": {
+      "status": "DECLARED_PURPOSE_MATCH",
+      "matches": [
+        true,
+        true
+      ],
+      "fields": [
+        {
+          "key": "name",
+          "value": "PR Labeler",
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "key": "description",
+          "value": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*.",
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "label \"pull request\" in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:23.127Z",
+      "elapsed_ms": 1174,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/labeler",
+            "rank": 1,
+            "search_id": 177139928,
+            "url": "https://github.com/actions/labeler",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "github-changelog-generator/github-changelog-generator",
+            "rank": 2,
+            "search_id": 26018608,
+            "url": "https://github.com/github-changelog-generator/github-changelog-generator",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "intuit/auto",
+            "rank": 3,
+            "search_id": 160233598,
+            "url": "https://github.com/intuit/auto",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "noqcks/pull-request-size",
+            "rank": 4,
+            "search_id": 155721197,
+            "url": "https://github.com/noqcks/pull-request-size",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "CodelyTV/pr-size-labeler",
+            "rank": 5,
+            "search_id": 243538828,
+            "url": "https://github.com/CodelyTV/pr-size-labeler",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "Decathlon/pull-request-labeler-action",
+            "rank": 6,
+            "search_id": 192929672,
+            "url": "https://github.com/Decathlon/pull-request-labeler-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "pascalgn/size-label-action",
+            "rank": 7,
+            "search_id": 167853969,
+            "url": "https://github.com/pascalgn/size-label-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "zooniverse/label-when-approved-action",
+            "rank": 8,
+            "search_id": 169127100,
+            "url": "https://github.com/zooniverse/label-when-approved-action",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"repo-token\" label",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:24.301Z",
+      "elapsed_ms": 1232,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 5,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/labeler",
+            "rank": 1,
+            "search_id": 177139928,
+            "url": "https://github.com/actions/labeler/blob/a12924890132b5b4f2332a8ca369c5f4bccc0a19/action.yml",
+            "source_pin": {
+              "commit": "a12924890132b5b4f2332a8ca369c5f4bccc0a19",
+              "blob_sha": "a1ec955a385ffdf35d1dab8830a30d8ef368c9bd",
+              "path": "action.yml"
+            },
+            "description": "An action for automatically labelling pull requests"
+          },
+          {
+            "repo": "koderover/zadig",
+            "rank": 2,
+            "search_id": 366764229,
+            "url": "https://github.com/koderover/zadig/blob/402c2940ca882676c66ab60d2512155725886304/action.yml",
+            "source_pin": {
+              "commit": "402c2940ca882676c66ab60d2512155725886304",
+              "blob_sha": "16e71a8d1dd33264bc7bdfbaea98da014868c339",
+              "path": "action.yml"
+            },
+            "description": "Zadig: An AI-powered, cloud-native, distributed DevOps platform designed for developers"
+          },
+          {
+            "repo": "github/issue-labeler",
+            "rank": 3,
+            "search_id": 233953071,
+            "url": "https://github.com/github/issue-labeler/blob/b878e24e95b2ae2b96b385777946d64c60573588/action.yml",
+            "source_pin": {
+              "commit": "b878e24e95b2ae2b96b385777946d64c60573588",
+              "blob_sha": "b7119c3cfe5090288be209313b9ded20271335e7",
+              "path": "action.yml"
+            },
+            "description": "An action for automatically labelling issues"
+          },
+          {
+            "repo": "actions/stale",
+            "rank": 4,
+            "search_id": 200437066,
+            "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+            "source_pin": {
+              "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+              "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+              "path": "action.yml"
+            },
+            "description": "Marks issues and pull requests that have not had recent interaction"
+          },
+          {
+            "repo": "TimonVS/pr-labeler-action",
+            "rank": 8,
+            "search_id": 179831567,
+            "url": "https://github.com/TimonVS/pr-labeler-action/blob/506f1ec19ca600842057ce5e242cc08de33dd869/action.yml",
+            "source_pin": {
+              "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+              "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+              "path": "action.yml"
+            },
+            "description": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*."
+          }
+        ],
+        "total_count": 356,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "label \"repo-token\" in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:25.534Z",
+      "elapsed_ms": 926,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/labeler",
+            "rank": 1,
+            "search_id": 177139928,
+            "url": "https://github.com/actions/labeler",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "github/issue-labeler",
+            "rank": 2,
+            "search_id": 233953071,
+            "url": "https://github.com/github/issue-labeler",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "TimonVS/pr-labeler-action",
+            "rank": 3,
+            "search_id": 179831567,
+            "url": "https://github.com/TimonVS/pr-labeler-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "agilepathway/label-checker",
+            "rank": 4,
+            "search_id": 258902402,
+            "url": "https://github.com/agilepathway/label-checker",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "iterative/cml",
+            "rank": 5,
+            "search_id": 243197559,
+            "url": "https://github.com/iterative/cml",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "JulienKode/team-labeler-action",
+            "rank": 6,
+            "search_id": 230768285,
+            "url": "https://github.com/JulienKode/team-labeler-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "actions/stale",
+            "rank": 7,
+            "search_id": 200437066,
+            "url": "https://github.com/actions/stale",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "tachiyomiorg/issue-moderator-action",
+            "rank": 8,
+            "search_id": 369629176,
+            "url": "https://github.com/tachiyomiorg/issue-moderator-action",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "TimonVS/pr-labeler-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:26.462Z",
+      "elapsed_ms": 731,
+      "metadata": {
+        "id": 179831567,
+        "name": "TimonVS/pr-labeler-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 257,
+        "forks": 52,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "CodelyTV/pr-size-labeler"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:27.194Z",
+      "elapsed_ms": 878,
+      "metadata": {
+        "id": 243538828,
+        "name": "CodelyTV/pr-size-labeler",
+        "branch": "main",
+        "archived": false,
+        "stars": 403,
+        "forks": 78,
+        "subscribers": 3,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "Decathlon/pull-request-labeler-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:28.072Z",
+      "elapsed_ms": 824,
+      "metadata": {
+        "id": 192929672,
+        "name": "Decathlon/pull-request-labeler-action",
+        "branch": "master",
+        "archived": true,
+        "stars": 99,
+        "forks": 16,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "TimonVS/pr-labeler-action",
+        "path": "action.yml",
+        "commit": "506f1ec19ca600842057ce5e242cc08de33dd869"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:28.897Z",
+      "elapsed_ms": 653,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+        "size": 497,
+        "inputs": [
+          "repo-token",
+          "configuration-path"
+        ],
+        "using": "node20",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "PR Labeler",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*.",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 8,
+      "kind": "branch",
+      "args": {
+        "repo": "CodelyTV/pr-size-labeler",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:29.553Z",
+      "elapsed_ms": 994,
+      "commit": "19c335e7695ba922de938806dd129f0a9b992644"
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "CodelyTV/pr-size-labeler",
+        "path": "action.yml",
+        "commit": "19c335e7695ba922de938806dd129f0a9b992644"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:02:30.547Z",
+      "elapsed_ms": 528,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "9668b48b5621089781b7bb1861d316015ffc01ad",
+        "size": 3172,
+        "inputs": [
+          "GITHUB_TOKEN",
+          "xs_label",
+          "xs_max_size",
+          "s_label",
+          "s_max_size",
+          "m_label",
+          "m_max_size",
+          "l_label",
+          "l_max_size",
+          "xl_label",
+          "fail_if_xl",
+          "message_if_xl",
+          "github_api_url",
+          "files_to_ignore",
+          "ignore_line_deletions",
+          "ignore_file_deletions"
+        ],
+        "using": "docker",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Pull Request size labeler",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Label a PR based on the amount of changes",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "ee60156cf911dc986ed03fe4dd498b8b2482c430",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
