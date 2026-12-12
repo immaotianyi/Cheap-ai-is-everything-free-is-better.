@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: bda3a4af534edfc4cc48bec8f7ec9446702d2f0e. R09 actual evaluation T06 baseline committed.
+Last verified parent: 38f6ed4407d3082767097490c0f15b093c69b56c. R09 actual evaluation T06 candidate committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -61,3 +61,6 @@ Last verified parent: bda3a4af534edfc4cc48bec8f7ec9446702d2f0e. R09 actual evalu
 
 ## R09 evaluation T06 baseline
 {"id":"T06","policy":"baseline","attempts":9,"third":"repo","selected":null,"reviewed":[{"repo":"stellar/quickstart","reason":"REQUIRED_INPUT_ABSENT"},{"repo":"marcinmajsc/uup-dump-build-and-get-windows-iso","reason":"pinned contract unknown"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["skills/workflow-artifacts","marcinmajsc/uup-dump-build-and-get-windows-iso"]},{"channel":"code","variant":0,"status":"FETCHED","short":["stellar/quickstart","fuxicodex/Fuxi"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["changesets/action","pre-commit/action"]}],"errors":[{"kind":"pinned_file","error":"NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}]}. No grading yet. Next: T06 candidate and T07 pair. Same frozen module and ledger.
+
+## R09 evaluation T06 candidate
+{"id":"T06","policy":"candidate","attempts":8,"third":"code","selected":"dawidd6/action-download-artifact","reviewed":[{"repo":"stellar/quickstart","reason":"REQUIRED_INPUT_ABSENT"},{"repo":"dawidd6/action-download-artifact","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["skills/workflow-artifacts","marcinmajsc/uup-dump-build-and-get-windows-iso"]},{"channel":"code","variant":0,"status":"FETCHED","short":["stellar/quickstart","fuxicodex/Fuxi"]},{"channel":"code","variant":1,"status":"FETCHED","short":["dawidd6/action-download-artifact","sipyourdrink-ltd/bernstein"]}],"errors":[]}. No grading yet. Next: T07 pair. Same frozen module and ledger.

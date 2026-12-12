@@ -1,0 +1,1155 @@
+{
+  "id": "T06",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "candidate",
+  "third_channel": "code",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "skills/workflow-artifacts",
+          "rank": 1,
+          "search_id": 1196015872,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "source_pin": null
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "rank": 2,
+          "search_id": 1017897959,
+          "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "stellar/quickstart",
+          "rank": 1,
+          "search_id": 48247710,
+          "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+          "source_pin": {
+            "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+            "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "fuxicodex/Fuxi",
+          "rank": 2,
+          "search_id": 1322651268,
+          "url": "https://github.com/fuxicodex/Fuxi/blob/2e0dec694010ec49db66dd5b2c181f3922966264/action.yml",
+          "source_pin": {
+            "commit": "2e0dec694010ec49db66dd5b2c181f3922966264",
+            "blob_sha": "d334918cb0424d5f2a9f4a75e45b676bae4b34d4",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 42368,
+      "incomplete": false
+    },
+    {
+      "channel": "code",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "dawidd6/action-download-artifact",
+          "rank": 1,
+          "search_id": 239218448,
+          "url": "https://github.com/dawidd6/action-download-artifact/blob/30b9797461a741ae8a80424f002dcec62bdc1497/action.yml",
+          "source_pin": {
+            "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+            "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "sipyourdrink-ltd/bernstein",
+          "rank": 2,
+          "search_id": 1188762020,
+          "url": "https://github.com/sipyourdrink-ltd/bernstein/blob/f46b525b0732dd1c4bf51462c61a926b563c5c07/action.yml",
+          "source_pin": {
+            "commit": "f46b525b0732dd1c4bf51462c61a926b563c5c07",
+            "blob_sha": "4472cfc718e77ae8a28b0d82675bb1fba24ed252",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 17184,
+      "incomplete": false
+    }
+  ],
+  "pool": [
+    {
+      "repo": "skills/workflow-artifacts",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1196015872
+      ]
+    },
+    {
+      "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1017897959
+      ]
+    },
+    {
+      "repo": "stellar/quickstart",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+            "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        48247710
+      ]
+    },
+    {
+      "repo": "fuxicodex/Fuxi",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/fuxicodex/Fuxi/blob/2e0dec694010ec49db66dd5b2c181f3922966264/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "2e0dec694010ec49db66dd5b2c181f3922966264",
+            "blob_sha": "d334918cb0424d5f2a9f4a75e45b676bae4b34d4",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1322651268
+      ]
+    },
+    {
+      "repo": "dawidd6/action-download-artifact",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/dawidd6/action-download-artifact/blob/30b9797461a741ae8a80424f002dcec62bdc1497/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+            "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        239218448
+      ]
+    },
+    {
+      "repo": "sipyourdrink-ltd/bernstein",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/sipyourdrink-ltd/bernstein/blob/f46b525b0732dd1c4bf51462c61a926b563c5c07/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "f46b525b0732dd1c4bf51462c61a926b563c5c07",
+            "blob_sha": "4472cfc718e77ae8a28b0d82675bb1fba24ed252",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1188762020
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "stellar/quickstart",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+            "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        48247710
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 48247710,
+        "name": "stellar/quickstart",
+        "branch": "main",
+        "archived": false,
+        "stars": 224,
+        "forks": 238,
+        "subscribers": 37,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "dawidd6/action-download-artifact",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/dawidd6/action-download-artifact/blob/30b9797461a741ae8a80424f002dcec62bdc1497/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+            "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        239218448
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 239218448,
+        "name": "dawidd6/action-download-artifact",
+        "branch": "master",
+        "archived": false,
+        "stars": 835,
+        "forks": 239,
+        "subscribers": 9,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "skills/workflow-artifacts",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1196015872
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1196015872,
+        "name": "skills/workflow-artifacts",
+        "branch": "main",
+        "archived": false,
+        "stars": 16,
+        "forks": 108,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "stellar/quickstart",
+      "repo_id": 48247710,
+      "priority_interval": [
+        42.5,
+        67.5
+      ]
+    },
+    {
+      "repo": "dawidd6/action-download-artifact",
+      "repo_id": 239218448,
+      "priority_interval": [
+        70,
+        95
+      ]
+    },
+    {
+      "repo": "skills/workflow-artifacts",
+      "repo_id": 1196015872,
+      "priority_interval": [
+        0,
+        25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "stellar/quickstart",
+      "repo_id": 48247710,
+      "canonical_repo": "stellar/quickstart",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "Apache-2.0",
+      "required": [
+        {
+          "key": "name",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "path",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "size": 5249,
+        "inputs": [
+          "tag",
+          "artifact",
+          "image",
+          "enable",
+          "network",
+          "protocol_version",
+          "core_log_level",
+          "enable_logs",
+          "health_interval",
+          "health_timeout",
+          "health_retries"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "tag": {
+            "line": 4,
+            "key": "tag"
+          },
+          "artifact": {
+            "line": 8,
+            "key": "artifact"
+          },
+          "image": {
+            "line": 11,
+            "key": "image"
+          },
+          "enable": {
+            "line": 14,
+            "key": "enable"
+          },
+          "network": {
+            "line": 17,
+            "key": "network"
+          },
+          "protocol_version": {
+            "line": 20,
+            "key": "protocol_version"
+          },
+          "core_log_level": {
+            "line": 23,
+            "key": "core_log_level"
+          },
+          "enable_logs": {
+            "line": 26,
+            "key": "enable_logs"
+          },
+          "health_interval": {
+            "line": 29,
+            "key": "health_interval"
+          },
+          "health_timeout": {
+            "line": 32,
+            "key": "health_timeout"
+          },
+          "health_retries": {
+            "line": 35,
+            "key": "health_retries"
+          }
+        },
+        "using_anchor": {
+          "line": 39,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "path": "action.yml"
+      },
+      "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+      "provenance": {
+        "id": "T06",
+        "alias": "stellar/quickstart",
+        "path": "action.yml",
+        "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+        "expected_repo_id": 48247710,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 48247710,
+        "full_name": "stellar/quickstart",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "size": 5249,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    },
+    {
+      "repo": "dawidd6/action-download-artifact",
+      "repo_id": 239218448,
+      "canonical_repo": "dawidd6/action-download-artifact",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "name",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 45,
+            "key": "name"
+          }
+        },
+        {
+          "key": "path",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 50,
+            "key": "path"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+        "size": 2905,
+        "inputs": [
+          "github_token",
+          "workflow",
+          "workflow_search",
+          "workflow_conclusion",
+          "repo",
+          "pr",
+          "commit",
+          "branch",
+          "ref",
+          "event",
+          "run_id",
+          "run_number",
+          "name",
+          "name_is_regexp",
+          "path",
+          "allow_forks",
+          "check_artifacts",
+          "search_artifacts",
+          "skip_unpack",
+          "dry_run",
+          "if_no_artifact_found",
+          "use_unzip",
+          "merge_multiple"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "github_token": {
+            "line": 8,
+            "key": "github_token"
+          },
+          "workflow": {
+            "line": 11,
+            "key": "workflow"
+          },
+          "workflow_search": {
+            "line": 16,
+            "key": "workflow_search"
+          },
+          "workflow_conclusion": {
+            "line": 22,
+            "key": "workflow_conclusion"
+          },
+          "repo": {
+            "line": 28,
+            "key": "repo"
+          },
+          "pr": {
+            "line": 31,
+            "key": "pr"
+          },
+          "commit": {
+            "line": 33,
+            "key": "commit"
+          },
+          "branch": {
+            "line": 35,
+            "key": "branch"
+          },
+          "ref": {
+            "line": 37,
+            "key": "ref"
+          },
+          "event": {
+            "line": 39,
+            "key": "event"
+          },
+          "run_id": {
+            "line": 41,
+            "key": "run_id"
+          },
+          "run_number": {
+            "line": 43,
+            "key": "run_number"
+          },
+          "name": {
+            "line": 45,
+            "key": "name"
+          },
+          "name_is_regexp": {
+            "line": 47,
+            "key": "name_is_regexp"
+          },
+          "path": {
+            "line": 50,
+            "key": "path"
+          },
+          "allow_forks": {
+            "line": 53,
+            "key": "allow_forks"
+          },
+          "check_artifacts": {
+            "line": 56,
+            "key": "check_artifacts"
+          },
+          "search_artifacts": {
+            "line": 59,
+            "key": "search_artifacts"
+          },
+          "skip_unpack": {
+            "line": 62,
+            "key": "skip_unpack"
+          },
+          "dry_run": {
+            "line": 65,
+            "key": "dry_run"
+          },
+          "if_no_artifact_found": {
+            "line": 68,
+            "key": "if_no_artifact_found"
+          },
+          "use_unzip": {
+            "line": 74,
+            "key": "use_unzip"
+          },
+          "merge_multiple": {
+            "line": 77,
+            "key": "merge_multiple"
+          }
+        },
+        "using_anchor": {
+          "line": 88,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+        "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+        "path": "action.yml"
+      },
+      "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+      "provenance": {
+        "id": "T06",
+        "alias": "dawidd6/action-download-artifact",
+        "path": "action.yml",
+        "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+        "expected_repo_id": 239218448,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 239218448,
+        "full_name": "dawidd6/action-download-artifact",
+        "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+        "size": 2905,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 239218448,
+  "selected_dossier": {
+    "repo": "dawidd6/action-download-artifact",
+    "repo_id": 239218448,
+    "canonical_repo": "dawidd6/action-download-artifact",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "name",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 45,
+          "key": "name"
+        }
+      },
+      {
+        "key": "path",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 50,
+          "key": "path"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+      "size": 2905,
+      "inputs": [
+        "github_token",
+        "workflow",
+        "workflow_search",
+        "workflow_conclusion",
+        "repo",
+        "pr",
+        "commit",
+        "branch",
+        "ref",
+        "event",
+        "run_id",
+        "run_number",
+        "name",
+        "name_is_regexp",
+        "path",
+        "allow_forks",
+        "check_artifacts",
+        "search_artifacts",
+        "skip_unpack",
+        "dry_run",
+        "if_no_artifact_found",
+        "use_unzip",
+        "merge_multiple"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "github_token": {
+          "line": 8,
+          "key": "github_token"
+        },
+        "workflow": {
+          "line": 11,
+          "key": "workflow"
+        },
+        "workflow_search": {
+          "line": 16,
+          "key": "workflow_search"
+        },
+        "workflow_conclusion": {
+          "line": 22,
+          "key": "workflow_conclusion"
+        },
+        "repo": {
+          "line": 28,
+          "key": "repo"
+        },
+        "pr": {
+          "line": 31,
+          "key": "pr"
+        },
+        "commit": {
+          "line": 33,
+          "key": "commit"
+        },
+        "branch": {
+          "line": 35,
+          "key": "branch"
+        },
+        "ref": {
+          "line": 37,
+          "key": "ref"
+        },
+        "event": {
+          "line": 39,
+          "key": "event"
+        },
+        "run_id": {
+          "line": 41,
+          "key": "run_id"
+        },
+        "run_number": {
+          "line": 43,
+          "key": "run_number"
+        },
+        "name": {
+          "line": 45,
+          "key": "name"
+        },
+        "name_is_regexp": {
+          "line": 47,
+          "key": "name_is_regexp"
+        },
+        "path": {
+          "line": 50,
+          "key": "path"
+        },
+        "allow_forks": {
+          "line": 53,
+          "key": "allow_forks"
+        },
+        "check_artifacts": {
+          "line": 56,
+          "key": "check_artifacts"
+        },
+        "search_artifacts": {
+          "line": 59,
+          "key": "search_artifacts"
+        },
+        "skip_unpack": {
+          "line": 62,
+          "key": "skip_unpack"
+        },
+        "dry_run": {
+          "line": 65,
+          "key": "dry_run"
+        },
+        "if_no_artifact_found": {
+          "line": 68,
+          "key": "if_no_artifact_found"
+        },
+        "use_unzip": {
+          "line": 74,
+          "key": "use_unzip"
+        },
+        "merge_multiple": {
+          "line": 77,
+          "key": "merge_multiple"
+        }
+      },
+      "using_anchor": {
+        "line": 88,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+      "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+      "path": "action.yml"
+    },
+    "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+    "provenance": {
+      "id": "T06",
+      "alias": "dawidd6/action-download-artifact",
+      "path": "action.yml",
+      "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+      "expected_repo_id": 239218448,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 239218448,
+      "full_name": "dawidd6/action-download-artifact",
+      "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+      "size": 2905,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "download workflow artifacts action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:43.103Z",
+      "elapsed_ms": 1369,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "skills/workflow-artifacts",
+            "rank": 1,
+            "search_id": 1196015872,
+            "url": "https://github.com/skills/workflow-artifacts",
+            "source_pin": null
+          },
+          {
+            "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+            "rank": 2,
+            "search_id": 1017897959,
+            "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"name\" \"path\" download",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:44.473Z",
+      "elapsed_ms": 922,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "stellar/quickstart",
+            "rank": 1,
+            "search_id": 48247710,
+            "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+            "source_pin": {
+              "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+              "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "fuxicodex/Fuxi",
+            "rank": 2,
+            "search_id": 1322651268,
+            "url": "https://github.com/fuxicodex/Fuxi/blob/2e0dec694010ec49db66dd5b2c181f3922966264/action.yml",
+            "source_pin": {
+              "commit": "2e0dec694010ec49db66dd5b2c181f3922966264",
+              "blob_sha": "d334918cb0424d5f2a9f4a75e45b676bae4b34d4",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 42368,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"name\" download workflow in:file",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:45.395Z",
+      "elapsed_ms": 1593,
+      "search": {
+        "channel": "code",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "dawidd6/action-download-artifact",
+            "rank": 1,
+            "search_id": 239218448,
+            "url": "https://github.com/dawidd6/action-download-artifact/blob/30b9797461a741ae8a80424f002dcec62bdc1497/action.yml",
+            "source_pin": {
+              "commit": "30b9797461a741ae8a80424f002dcec62bdc1497",
+              "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "sipyourdrink-ltd/bernstein",
+            "rank": 2,
+            "search_id": 1188762020,
+            "url": "https://github.com/sipyourdrink-ltd/bernstein/blob/f46b525b0732dd1c4bf51462c61a926b563c5c07/action.yml",
+            "source_pin": {
+              "commit": "f46b525b0732dd1c4bf51462c61a926b563c5c07",
+              "blob_sha": "4472cfc718e77ae8a28b0d82675bb1fba24ed252",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 17184,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "stellar/quickstart"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:46.989Z",
+      "elapsed_ms": 857,
+      "metadata": {
+        "id": 48247710,
+        "name": "stellar/quickstart",
+        "branch": "main",
+        "archived": false,
+        "stars": 224,
+        "forks": 238,
+        "subscribers": 37,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "dawidd6/action-download-artifact"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:47.847Z",
+      "elapsed_ms": 2237,
+      "metadata": {
+        "id": 239218448,
+        "name": "dawidd6/action-download-artifact",
+        "branch": "master",
+        "archived": false,
+        "stars": 835,
+        "forks": 239,
+        "subscribers": 9,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "skills/workflow-artifacts"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:50.084Z",
+      "elapsed_ms": 1104,
+      "metadata": {
+        "id": 1196015872,
+        "name": "skills/workflow-artifacts",
+        "branch": "main",
+        "archived": false,
+        "stars": 16,
+        "forks": 108,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "stellar/quickstart",
+        "path": "action.yml",
+        "commit": "0b0244199799fa11ed2fb1b052209889bfed4487"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:51.190Z",
+      "elapsed_ms": 607,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "size": 5249,
+        "inputs": [
+          "tag",
+          "artifact",
+          "image",
+          "enable",
+          "network",
+          "protocol_version",
+          "core_log_level",
+          "enable_logs",
+          "health_interval",
+          "health_timeout",
+          "health_retries"
+        ],
+        "using": "composite"
+      }
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "dawidd6/action-download-artifact",
+        "path": "action.yml",
+        "commit": "30b9797461a741ae8a80424f002dcec62bdc1497"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:51.811Z",
+      "elapsed_ms": 714,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "4eaf796fac2018218206494889e024ca628ff044",
+        "size": 2905,
+        "inputs": [
+          "github_token",
+          "workflow",
+          "workflow_search",
+          "workflow_conclusion",
+          "repo",
+          "pr",
+          "commit",
+          "branch",
+          "ref",
+          "event",
+          "run_id",
+          "run_number",
+          "name",
+          "name_is_regexp",
+          "path",
+          "allow_forks",
+          "check_artifacts",
+          "search_artifacts",
+          "skip_unpack",
+          "dry_run",
+          "if_no_artifact_found",
+          "use_unzip",
+          "merge_multiple"
+        ],
+        "using": "node24"
+      }
+    }
+  ],
+  "attempts": 8,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}
