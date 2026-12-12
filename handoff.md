@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: ef0e79798767c75dff1496181280652c904ceabc. R10 independent diagnostic rereads completed and archived.
+Last verified parent: 1c76b1e3036e02adb302d83238b5ab2951e8680f. Outcome-only headroom qualification frozen before native execution.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -20,3 +20,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## R10 diagnosed failure mechanisms
 [Actual diagnostic result](experiments/snowball-r10-workflow/diagnostic-results.json): {"D01":{"status":"VERIFIED_VERSION_CONTRACT_DIFFERENCE","historical_present":["repo-token","issue-message","pr-message"],"reviewed_present":[],"historical_inputs":["repo-token","issue-message","pr-message"],"reviewed_inputs":["issue_message","pr_message","repo_token"],"old_commit":"3c71ce730280171fd1cfb57c00c774f8998586f7","live_commit":"a1db7729b356323c7988c20ed6f0d33fe31297be"},"D03":{"status":"VERIFIED_LEXICAL_DISCRIMINATION","canonical":[true,false],"alternative":[true,true]},"D07":{"status":"VERIFIED_IDENTICAL_MANIFEST_BYTES","same_blob":true,"distinct_repository_ids":true,"observed_fork_relation":"NOT_ESTABLISHED","limit":"Same manifest bytes are not proof of implementation, runtime equivalence, licence or safety. Metadata fork relation is separate."}}. Eight observed requests. R10 original verdict preserved. Next exact action: qualify low-cost outcome-only headroom check, then freeze a new research-to-verification task family, not more exact identity Action trials.
+
+## SEP outcome-gate headroom qualification
+[Contract](evaluation/outcome-headroom/contract.json), [executable guard](sieve_live/outcome_headroom.py), [native tests](evaluation/outcome-headroom/test_headroom.py). Mathematical feasibility check, not quality score. Two existing real native verdicts exact blob pins; exhaustive small populations, no external research calls. Next exact action: retrieve native CI qualification. If successful, internalize preflight in EVALUATION.md/AGENTS.md and actual future evaluator entrypoint; preserve historical results and 70% threshold. Then freeze R11 real research-to-verification tasks.

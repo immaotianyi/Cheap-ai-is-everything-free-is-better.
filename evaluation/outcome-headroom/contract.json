@@ -1,0 +1,36 @@
+{
+  "id": "SEP-OUTCOME-HEADROOM-01",
+  "parent": "1c76b1e3036e02adb302d83238b5ab2951e8680f",
+  "hypothesis": "An outcome-only strict win gate has a mathematically computable ceiling after a complete baseline. Detect unreachable promotion before spending a challenger budget, without changing thresholds or outcomes.",
+  "baseline": "No preflight; actual R09/R10 complete comparisons consumed candidate requests despite mathematical ceiling.",
+  "method": "max possible wins = number of valid baseline outcomes below PASS. Required wins = integer ceil(7*n/10). Exhaustive enumerated possible challenger outcomes for n<=5 plus exact boundary/invalid checks. Retrospective actual R09/R10 native results pinned. No external requests to evaluate. This is a feasibility invariant, not a ranking quality metric.",
+  "qualification": "Require 7 controlled tests, exact historical result binding, both historical cases identified as unreachable, no false reachable/unreachable result in exhaustive finite population. Native execution; no claim of actual saved requests. If qualifies, flag before candidate spending when outcome-only baseline complete; may still choose a bounded diagnostic comparison with explicitly no promotion. For cost-win criteria mark not applicable; do not silently change them.",
+  "historical_cases": [
+    {
+      "id": "R09",
+      "path": "experiments/snowball-r09-workflow/recorded-results.json",
+      "blob": "a7425f181c54b8532e7b503fa12c95c80310135e",
+      "expected": {
+        "state": "BLOCKED_PROMOTION_UNREACHABLE",
+        "n": 7,
+        "required_wins": 5,
+        "max_wins": 3
+      }
+    },
+    {
+      "id": "R10",
+      "path": "experiments/snowball-r10-workflow/recorded-results.json",
+      "blob": "8577ba011dece42e5f5b321f7f04ef664da77cd9",
+      "expected": {
+        "state": "BLOCKED_PROMOTION_UNREACHABLE",
+        "n": 7,
+        "required_wins": 5,
+        "max_wins": 2
+      }
+    }
+  ],
+  "round": 1,
+  "round_limit": 3,
+  "critical": "Original frozen verdicts unchanged, global threshold remains 70%, no gate waived. Not evidence that a new method improves selection.",
+  "cost": "No external retrieval calls; own native Python tests and replay. Historical calls not actual savings."
+}

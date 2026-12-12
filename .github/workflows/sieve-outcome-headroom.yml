@@ -1,0 +1,24 @@
+name: SIEVE outcome-gate headroom qualification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'evaluation/outcome-headroom/contract.json'
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify native preflight and actual historical verdicts
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          PYTHONPATH=. python3 -B -m unittest discover -s evaluation/outcome-headroom -p 'test_*.py' -v
+          PYTHONPATH=. python3 -B evaluation/outcome-headroom/run.py
