@@ -1,0 +1,41 @@
+{
+  "id": "R11-BEHAVIORAL-REFERENCE-FEASIBILITY-01",
+  "parent": "2ef00e8b5f33acfdaa188bc0e1aa2eaef51ede54",
+  "goal": "Move beyond exact repository identity reconstruction: validate a useful research deliverable by independent observable behavior. Pilot only, not another whole-version promotion claim.",
+  "task": "Research safe structured transformations of versioned JSON evidence/claim records in SIEVE; compare candidate mechanisms and verify a self-authored bounded implementation against independent public behavior references. This is a proposed development task, not an existing JSON Patch capability or dependency requirement.",
+  "external_reference": {
+    "repo": "json-patch/json-patch-tests",
+    "repo_id": 6975976,
+    "commit": "2a928f9044aad35c74e2788d498bcf2c6b91adea",
+    "metadata_reads": 5,
+    "licence_declaration": {
+      "spdx": "Apache-2.0",
+      "readme_blob": "fb9e44784b3e1431e9ce6e74f7b73017911744da",
+      "package_blob": "256f9368e277356bb8fc6aead9af7817efed9903",
+      "observed": "README declares Apache-2.0 and 2014 Authors copyright; package.json license Apache-2.0. No separate LICENSE file in observed tree. This is declaration evidence only, not a legal compatibility assessment. Use read-only data in memory, do not vendor fixture or execute upstream code."
+    },
+    "files": [
+      {
+        "path": "spec_tests.json",
+        "blob": "c160535b340f7c21388a463616ef0bfb4db5f9ca",
+        "purpose": "development/reference schema calibration"
+      },
+      {
+        "path": "tests.json",
+        "blob": "ae1f7f02b66f3f924b21efcd3ce42b28296a024e",
+        "purpose": "future held-out independent behavioral tests; this feasibility step emits aggregate schema counts only, no test values or outcomes"
+      }
+    ]
+  },
+  "feasibility": {
+    "budget": 2,
+    "no_retries": true,
+    "rule": "Fetch both exact pinned JSON data files, recompute Git blob bytes, parse JSON as inert data; report only count of records, disabled/comment-only/incomplete records, enabled positive/negative records and operation categories. Do not execute upstream source or copy fixture contents into repo. If data unavailable, schema ambiguous, no independently specified expected/error or integrity mismatch, preserve blocked reference rather than adapt benchmark after seeing results.",
+    "success": "Both exact data pins verified, nonzero enabled positive and negative cases with unambiguous expected/error records; all excluded cases counted with reason. Do not claim every case ready for automated grading until evaluator independently handles schema and error semantics."
+  },
+  "future": {
+    "scope": "Actual research-to-verification workflow with open acceptable alternatives, pinned primary evidence, explicit capabilities and appropriate executed own-code tests. Prefer independent public standards/behavioral data; no upstream code execution without separate approval. Include at least two different research task families for any generalization claim. A conformance suite's individual cases are not independent whole-version tasks.",
+    "evaluation": "Freeze lightweight observable behavior, acceptance, critical noncompensable failures, exact cost units and comparable budgets. Use qualified outcome-only headroom check before challenger spending; if equal-valid-outcome cost wins are needed, preregister meaningful threshold before either policy. Preserve 70% strict win threshold. Separate pilot feasibility, calibration, regression, independent final tasks. No reference answer or hidden tests passed to selection.",
+    "promotion": "No M1/M2/M3/M4 closure on one JSON Patch feasibility or unit test suite. Global Champion remains DESF 0.3.1-preprod; R09 scoped baseline retained."
+  }
+}
