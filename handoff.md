@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: cc88193031584535bed868322d287f17075e9bde. R12 independent source calibration passed and route choice frozen.
+Last verified parent: 20df7b2fd8ca555b804ed431e913c128ad51a270. R12 U01 actual acquisition checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -59,3 +59,6 @@ Last verified parent: cc88193031584535bed868322d287f17075e9bde. R12 independent 
 
 ## R12 frozen independently adjudicated route credit
 [Native calibration result](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49010691079) and [credit ledger](experiments/snowball-r12-runtime/credit-ledger.json). 4/4 for each route, direct 4 calls vs code 8; four pinned independent audit reads; all 63 inherited regression checks passed. Candidate chooses direct-first in this context. Next exact action: execute seven matched policy pairs. Use one task pair per checkpoint to respect actual tool limits; no evaluation behavior data passed to acquisition. Merge all 14 reports once and trigger final native judge. No global promotion.
+
+## R12 actual U01
+[{"id":"U01","policy":"baseline","route":"code","attempts":2,"selected":"URL","source":"doc/api/url.md","errors":[]},{"id":"U01","policy":"candidate","route":"direct","attempts":1,"selected":"URL","source":"doc/api/url.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
