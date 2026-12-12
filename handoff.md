@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: a9efe802b9494b8718a3673f6d2273220abfa640. R12 native recurrence verified; scoped default integration pending.
+Last verified parent: 393bdb6b4529706aa3acb13f746dc866838b38dd. R12 scoped default executable integration submitted for native verification.
 
 ## Governing goal
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on one accepted complete executable version for declared general research scope. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical verified; M1 PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED; M2 PARTIAL_WITH_SCOPED_E4_RUNTIME; M3 PARTIAL_SCOPED_COMPETITION_PASSED; M4 PARTIAL_PENDING_SCOPED_RECURRENCE; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption permission. Keep >=70% strict wins and original critical gates.
@@ -45,3 +45,6 @@ Freeze small R12 recurrence before execution: actual old known-source overhead o
 
 ## R12 actual recurrence verdict
 [Recorded recurrence](experiments/snowball-r12-runtime/recurrence-results.json) · [native CI](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49011734598). R01–R03 all PASS and cost wins, R04 actual wrong-hint recovery PASS with cost LOSS (3 vs 4), 434 records per policy incl 260 fresh, 5/5 controlled fault checks. All 8 independent behavior data reads and 4 source audit reads bound. Actual recurrence cost 8+4=12 baseline, 6+4=10 candidate. Native raw summary retained incorrect hardcoded `data:7`; independently corrected from trace, per-pair totals unaffected. Next exact action: write scoped executable default binding exact official registry and verified ledger, tests and integration audit; prove actual default call and explicit unsupported-context HOLD_UNKNOWN. Global Champion unchanged.
+
+## R12 default integration pending
+[Executable](sieve_live/runtime_default_r12.mjs) binds exact qualified registry, credit, policy and original/recurrence proof. Only known official runtime context; missing locator search-first; unsupported context HOLD_UNKNOWN. [Integration judge](experiments/snowball-r12-runtime/test_default_integration.mjs) checks pinned proof, corrected recurrence accounting, two actual live default calls and five controlled safety/fallback checks. Next exact action: retrieve native CI output and archive before marking scoped default active. No global Champion change.
