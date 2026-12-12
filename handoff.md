@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 38f6ed4407d3082767097490c0f15b093c69b56c. R09 actual evaluation T06 candidate committed.
+Last verified parent: afea1c9814ee1a8024671b5983db9c70c31b0aa2. R09 actual evaluation T07 baseline committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -64,3 +64,6 @@ Last verified parent: 38f6ed4407d3082767097490c0f15b093c69b56c. R09 actual evalu
 
 ## R09 evaluation T06 candidate
 {"id":"T06","policy":"candidate","attempts":8,"third":"code","selected":"dawidd6/action-download-artifact","reviewed":[{"repo":"stellar/quickstart","reason":"REQUIRED_INPUT_ABSENT"},{"repo":"dawidd6/action-download-artifact","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["skills/workflow-artifacts","marcinmajsc/uup-dump-build-and-get-windows-iso"]},{"channel":"code","variant":0,"status":"FETCHED","short":["stellar/quickstart","fuxicodex/Fuxi"]},{"channel":"code","variant":1,"status":"FETCHED","short":["dawidd6/action-download-artifact","sipyourdrink-ltd/bernstein"]}],"errors":[]}. No grading yet. Next: T07 pair. Same frozen module and ledger.
+
+## R09 evaluation T07 baseline
+{"id":"T07","policy":"baseline","attempts":7,"third":"repo","selected":"pypa/gh-action-pypi-publish","reviewed":[{"repo":"pypa/gh-action-pypi-publish","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["tomchen/example_pypi_package","JRubics/poetry-publish"]},{"channel":"code","variant":0,"status":"FETCHED","short":["pypa/gh-action-pypi-publish","aio-libs/create-release"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["Vencord/Vesktop","wp-cli/handbook"]}],"errors":[]}. No grading yet. Next: T07 candidate; retrieve final native judge. Same frozen module and ledger.
