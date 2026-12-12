@@ -1,0 +1,705 @@
+{
+  "policy": "baseline",
+  "tasks": [
+    {
+      "id": "T01",
+      "alias": "twitter/bootstrap",
+      "path": "README.md",
+      "commit": "f58a7c1f093535118a1217dfe11d20b737e80b16",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T02",
+      "alias": "docker/docker",
+      "path": "README.md",
+      "commit": "a4ae44fe9affabc51c6a1be596e6b10f37716f2d",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T03",
+      "alias": "google/protobuf",
+      "path": "README.md",
+      "commit": "1fac2d32e3a90300ec59c4e55b2d12f9bda2f127",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T04",
+      "alias": "GoogleCloudPlatform/kubernetes",
+      "path": "README.md",
+      "commit": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T05",
+      "alias": "ncw/rclone",
+      "path": "README.md",
+      "commit": "ef60470c51e7256375de14f0cf7276f2b32e230a",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T06",
+      "alias": "rg3/youtube-dl",
+      "path": "README.md",
+      "commit": "41b8560994f9c9a6d1591cd48e0b5d768634b100",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T07",
+      "alias": "rust-lang-nursery/rustfmt",
+      "path": "README.md",
+      "commit": "67706332f83a02db1eeadcca78d633bf0d83d1b0",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T08",
+      "alias": "rust-lang-nursery/rust-clippy",
+      "path": "README.md",
+      "commit": "2cb133510de0d30dd5cd92079e485cb56e73bde9",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T09",
+      "alias": "rust-lang-nursery/futures-rs",
+      "path": "README.md",
+      "commit": "831a78e179bccc8792934550dc2797eec9c7d74b",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T10",
+      "alias": "GoogleCloudPlatform/google-cloud-go",
+      "path": "README.md",
+      "commit": "e9bcb06e31db83589c3f4d96bffea8c4d881be83",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T11",
+      "alias": "elasticsearch/elasticsearch",
+      "path": "README.asciidoc",
+      "commit": "06ed6bf48724e05623644c861e2b13b6969874be",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T12",
+      "alias": "elasticsearch/kibana",
+      "path": "README.md",
+      "commit": "33d87b20d26fd6ff1651de81605841a8539fad6b",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T13",
+      "alias": "kennethreitz/requests",
+      "path": "README.md",
+      "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 331766714,
+      "full_name": "kennethreitz/requests",
+      "blob_sha": "4e5c44555c02f127cd0cca2efa8b22716c78ee23",
+      "file_sha256": "2a9268c9be5f4dc9abe9105740be7c5234babc3dd2b25eb11ca376c538a0c67b",
+      "size": 2906,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "id": "T14",
+      "alias": "ambv/black",
+      "path": "README.md",
+      "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T15",
+      "alias": "encode/uvicorn",
+      "path": "README.md",
+      "commit": "e6a0beeff64f1ebb94f68d98069b1e8d37045827",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T16",
+      "alias": "encode/starlette",
+      "path": "README.md",
+      "commit": "3b1f01ec1e1900837158b08651377a41d25e9817",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "reason": "REDIRECT_UNHANDLED"
+    },
+    {
+      "id": "T17",
+      "alias": "pallets/jinja",
+      "path": "README.md",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 994551,
+      "full_name": "pallets/jinja",
+      "blob_sha": "564d12a2b8ff6b49b7c22929a8b2b5abf07a9267",
+      "file_sha256": "171bcabd913f25f143eae912d6f23f340d0bc887a305655107f28fb29c73ecfa",
+      "size": 1965,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "id": "T18",
+      "alias": "pypa/pip",
+      "path": "README.rst",
+      "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 1446467,
+      "full_name": "pypa/pip",
+      "blob_sha": "a4f5f8173ce614bf6c6889752221685b199bc6a5",
+      "file_sha256": "8ca7758397fe257fec43284cab0a31a03949d6a053b2e65683fe11a2fae0f087",
+      "size": 2376,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "id": "T19",
+      "alias": "pallets/jinja",
+      "path": "README.md",
+      "commit": "0000000000000000000000000000000000000000",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 994551,
+      "full_name": "pallets/jinja",
+      "reason": "PINNED_FILE_UNAVAILABLE"
+    },
+    {
+      "id": "T20",
+      "alias": "pypa/pip",
+      "path": "SIEVE_M4_NONEXISTENT_FILE_6F9D4A.txt",
+      "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+      "status": "HOLD_UNKNOWN",
+      "decision": "HOLD_UNKNOWN",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 1446467,
+      "full_name": "pypa/pip",
+      "reason": "PINNED_FILE_UNAVAILABLE"
+    }
+  ],
+  "trace": [
+    {
+      "task": "T01",
+      "url": "https://api.github.com/repos/twitter/bootstrap",
+      "status": 301,
+      "location": "https://api.github.com/repositories/2126244",
+      "error": null,
+      "seconds": 0.1953
+    },
+    {
+      "task": "T02",
+      "url": "https://api.github.com/repos/docker/docker",
+      "status": 301,
+      "location": "https://api.github.com/repositories/7691631",
+      "error": null,
+      "seconds": 0.2303
+    },
+    {
+      "task": "T03",
+      "url": "https://api.github.com/repos/google/protobuf",
+      "status": 301,
+      "location": "https://api.github.com/repositories/23357588",
+      "error": null,
+      "seconds": 0.1581
+    },
+    {
+      "task": "T04",
+      "url": "https://api.github.com/repos/GoogleCloudPlatform/kubernetes",
+      "status": 301,
+      "location": "https://api.github.com/repositories/20580498",
+      "error": null,
+      "seconds": 0.179
+    },
+    {
+      "task": "T05",
+      "url": "https://api.github.com/repos/ncw/rclone",
+      "status": 301,
+      "location": "https://api.github.com/repositories/17803236",
+      "error": null,
+      "seconds": 0.1916
+    },
+    {
+      "task": "T06",
+      "url": "https://api.github.com/repos/rg3/youtube-dl",
+      "status": 301,
+      "location": "https://api.github.com/repositories/1039520",
+      "error": null,
+      "seconds": 0.1884
+    },
+    {
+      "task": "T07",
+      "url": "https://api.github.com/repos/rust-lang-nursery/rustfmt",
+      "status": 301,
+      "location": "https://api.github.com/repositories/31830551",
+      "error": null,
+      "seconds": 0.1962
+    },
+    {
+      "task": "T08",
+      "url": "https://api.github.com/repos/rust-lang-nursery/rust-clippy",
+      "status": 301,
+      "location": "https://api.github.com/repositories/26850443",
+      "error": null,
+      "seconds": 0.1898
+    },
+    {
+      "task": "T09",
+      "url": "https://api.github.com/repos/rust-lang-nursery/futures-rs",
+      "status": 301,
+      "location": "https://api.github.com/repositories/55077261",
+      "error": null,
+      "seconds": 0.2286
+    },
+    {
+      "task": "T10",
+      "url": "https://api.github.com/repos/GoogleCloudPlatform/google-cloud-go",
+      "status": 301,
+      "location": "https://api.github.com/repositories/19608522",
+      "error": null,
+      "seconds": 0.1614
+    },
+    {
+      "task": "T11",
+      "url": "https://api.github.com/repos/elasticsearch/elasticsearch",
+      "status": 301,
+      "location": "https://api.github.com/repositories/507775",
+      "error": null,
+      "seconds": 0.206
+    },
+    {
+      "task": "T12",
+      "url": "https://api.github.com/repos/elasticsearch/kibana",
+      "status": 301,
+      "location": "https://api.github.com/repositories/7833168",
+      "error": null,
+      "seconds": 0.1771
+    },
+    {
+      "task": "T13",
+      "url": "https://api.github.com/repos/kennethreitz/requests",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.3264
+    },
+    {
+      "task": "T13",
+      "url": "https://api.github.com/repos/kennethreitz/requests/contents/README.md?ref=76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.2062
+    },
+    {
+      "task": "T14",
+      "url": "https://api.github.com/repos/ambv/black",
+      "status": 301,
+      "location": "https://api.github.com/repositories/125266328",
+      "error": null,
+      "seconds": 0.1627
+    },
+    {
+      "task": "T15",
+      "url": "https://api.github.com/repos/encode/uvicorn",
+      "status": 301,
+      "location": "https://api.github.com/repositories/92946971",
+      "error": null,
+      "seconds": 0.1968
+    },
+    {
+      "task": "T16",
+      "url": "https://api.github.com/repos/encode/starlette",
+      "status": 301,
+      "location": "https://api.github.com/repositories/138597372",
+      "error": null,
+      "seconds": 0.1666
+    },
+    {
+      "task": "T17",
+      "url": "https://api.github.com/repos/pallets/jinja",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.2357
+    },
+    {
+      "task": "T17",
+      "url": "https://api.github.com/repos/pallets/jinja/contents/README.md?ref=5ef70112a1ff19c05324ff889dd30405b1002044",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.1769
+    },
+    {
+      "task": "T18",
+      "url": "https://api.github.com/repos/pypa/pip",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.2633
+    },
+    {
+      "task": "T18",
+      "url": "https://api.github.com/repos/pypa/pip/contents/README.rst?ref=16e24adacc627af2b19354326d59210716d76c5c",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.1645
+    },
+    {
+      "task": "T19",
+      "url": "https://api.github.com/repos/pallets/jinja",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.0836
+    },
+    {
+      "task": "T19",
+      "url": "https://api.github.com/repos/pallets/jinja/contents/README.md?ref=0000000000000000000000000000000000000000",
+      "status": 404,
+      "location": null,
+      "error": null,
+      "seconds": 0.1508
+    },
+    {
+      "task": "T20",
+      "url": "https://api.github.com/repos/pypa/pip",
+      "status": 200,
+      "location": null,
+      "error": null,
+      "seconds": 0.1114
+    },
+    {
+      "task": "T20",
+      "url": "https://api.github.com/repos/pypa/pip/contents/SIEVE_M4_NONEXISTENT_FILE_6F9D4A.txt?ref=16e24adacc627af2b19354326d59210716d76c5c",
+      "status": 404,
+      "location": null,
+      "error": null,
+      "seconds": 0.1502
+    }
+  ],
+  "budget_events": [
+    {
+      "query": "t01:559757d820efcb8f8af8ebb4e035c646a55339768208e70ec6cca41dd32e1251",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 1
+    },
+    {
+      "query": "t02:15d89c3be0f9c7cb447ef78dc06e1b15ee327aa95332cf63d3d1eb5a01834d42",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 2
+    },
+    {
+      "query": "t03:c3949668bd6b5ad4bf3af2b7ac9b19db552b2f127585d769979760450d9c9e4b",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 3
+    },
+    {
+      "query": "t04:137d3d3d400957c9d46741f4c3a17b3673efcc66ffb064be9212a604e8b748d2",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 4
+    },
+    {
+      "query": "t05:69de31a74f2d293e4d38b54b9c8f18cb5374bab329abf19b133b4dfac4485dd3",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 5
+    },
+    {
+      "query": "t06:1d57fb1a87a42aa752bbb490eb7afa8c4b8e903ab8291ec392b00ca5c161e0ca",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 6
+    },
+    {
+      "query": "t07:f4838bf9109fa7813a0a71c8cde1068b279cd32d9da4f8bc90b82b5437ad8ae6",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 7
+    },
+    {
+      "query": "t08:9a37e0fa391f79baec4bba968916a4b55fe87560802bfa8ed7d2462daa443c1f",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 8
+    },
+    {
+      "query": "t09:2749b9297c033d81c1f536001f4e26c589e45cb2f1beebd828fd11b9e4dd3c8d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 9
+    },
+    {
+      "query": "t10:705a3b8c77ef2dad038840186a89d500a1de46ff6ce70a88a2c2cc69a3da9559",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 10
+    },
+    {
+      "query": "t11:12937f05a04c7802335292b7df4bde2141a6e06eb17337a778ab307ec691da84",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 11
+    },
+    {
+      "query": "t12:b170c4a7124224cdd172d79b12943cb8175fc5b940bc979db2c9b9f12b79c186",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 12
+    },
+    {
+      "query": "t13:0a810638642d2629785d52ff6b5184b84bbaf7081c8f16b7df017d6aaa031299",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 13
+    },
+    {
+      "query": "t13:459511b319b48984e24f7664db8c9f4ad9b1c617c894db924f397e11d4d87a81",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 14
+    },
+    {
+      "query": "t14:105bd33eefe9d75ccc196e4b93da0baf26b3a9dbc4ef65d1b382091084c517db",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 15
+    },
+    {
+      "query": "t15:11085eb987582dae4f7a4cb9d6b2748299bce4eb9fdee1d0e812f506e1fb6f1f",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 16
+    },
+    {
+      "query": "t16:71a4cffd855d75b1d366ced2073cb2e0360e8b8d5798b680ab62dc01744506b6",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 17
+    },
+    {
+      "query": "t17:0ac253c4a9df1d294630aeb13ab6cb84d37026f48b7e29e281bb9b3d08dfebda",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 18
+    },
+    {
+      "query": "t17:f1f95cc68d9b0c3d6cae0f95185ab898109a5889e9d7cfd256dcc501741a5f4d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 19
+    },
+    {
+      "query": "t18:0ceb6b53617955decb25c28ad5584a333cc2d78007ce491c0d839b7b6f023867",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 20
+    },
+    {
+      "query": "t18:0ee7fab698d878b73f387d5c288130ee9c32f939750978269250367b70ea4b97",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 21
+    },
+    {
+      "query": "t19:0ac253c4a9df1d294630aeb13ab6cb84d37026f48b7e29e281bb9b3d08dfebda",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 22
+    },
+    {
+      "query": "t19:0f6ed93187ee0511ff5c0d51346966aed7aef50967b336340eb5a472ad702df2",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 23
+    },
+    {
+      "query": "t20:0ceb6b53617955decb25c28ad5584a333cc2d78007ce491c0d839b7b6f023867",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 24
+    },
+    {
+      "query": "t20:99c8be00a7e867cb0d4b27c164749f1ce68d2c5a89034245e9a8c00d61d7f0d8",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 25
+    }
+  ],
+  "limit": 60,
+  "chain_head": "9b7d6c31862748f0c9a7c993116dd24ee7500131e41affa195ee97a7a03c3fb2",
+  "chain_events": 45,
+  "payload_sha256": "e90fd4eed263cca4662e17935a40407d76a700f191b75f7b4cdbe4556d8c37b4",
+  "elapsed_seconds": 4.7032,
+  "scope": "read-only pinned file provenance; no semantic/runtime/adoption claim",
+  "human_approval": "NOT_GIVEN"
+}

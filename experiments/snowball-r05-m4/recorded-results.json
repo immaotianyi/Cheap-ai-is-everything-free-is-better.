@@ -1,0 +1,261 @@
+{
+  "id": "SNOWBALL-R05-M4-REDIRECT-01",
+  "run": 49001999089,
+  "checkout": "bacfcb5344bda4d24d27ec7b123d30689c395bce",
+  "contract_commit": "194493f0209f32e9114001aa3c112a1d1818fc42",
+  "runner_jobs": {
+    "baseline": {
+      "job": 150720706573,
+      "tests": [
+        "2026-12-12T17:09:54.4228708Z HEAD is now at bacfcb5 Preserve CI setup failure; generate and hash-check frozen R01 fixture before unchanged paired run",
+        "2026-12-12T17:09:54.4648555Z {\"verified\": true, \"status\": \"HUMAN_REVIEW_PREPROD\", \"scope\": \"OFFLINE HUMAN-REVIEW DOSSIER AND DRAFT PLAN ONLY\", \"human_approval\": \"NOT_GIVEN\"}",
+        "2026-12-12T17:09:54.5479696Z Ran 28 tests in 0.003s",
+        "2026-12-12T17:09:54.5946852Z fixtures.json: OK",
+        "2026-12-12T17:09:54.6627977Z Ran 20 tests in 0.004s",
+        "2026-12-12T17:09:54.7400332Z Ran 15 tests in 0.005s",
+        "2026-12-12T17:09:59.5577571Z {\"verified\": true}"
+      ]
+    },
+    "candidate": {
+      "job": 150720707002,
+      "tests": [
+        "2026-12-12T17:09:57.0916225Z HEAD is now at bacfcb5 Preserve CI setup failure; generate and hash-check frozen R01 fixture before unchanged paired run",
+        "2026-12-12T17:09:57.1359747Z {\"verified\": true, \"status\": \"HUMAN_REVIEW_PREPROD\", \"scope\": \"OFFLINE HUMAN-REVIEW DOSSIER AND DRAFT PLAN ONLY\", \"human_approval\": \"NOT_GIVEN\"}",
+        "2026-12-12T17:09:57.2555786Z Ran 28 tests in 0.003s",
+        "2026-12-12T17:09:57.3077517Z fixtures.json: OK",
+        "2026-12-12T17:09:57.3999876Z Ran 20 tests in 0.004s",
+        "2026-12-12T17:09:57.4788213Z Ran 15 tests in 0.005s",
+        "2026-12-12T17:09:58.5260960Z {\"verified\": true}"
+      ]
+    }
+  },
+  "counts": {
+    "baseline": {
+      "UNKNOWN": 15,
+      "FAIL": 1,
+      "PASS": 4
+    },
+    "candidate": {
+      "UNKNOWN": 18,
+      "PASS": 2
+    },
+    "pair": {
+      "TIE": 18,
+      "LOSS": 2
+    },
+    "baseline_http": {
+      "200": 8,
+      "301": 15,
+      "404": 2
+    },
+    "candidate_http": {
+      "403": 20
+    }
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T02",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T03",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T04",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T05",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T06",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T07",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T08",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T09",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T10",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T11",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T12",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T13",
+      "group": "historical_alias_hypothesis",
+      "baseline": "FAIL",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T14",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T15",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T16",
+      "group": "historical_alias_hypothesis",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "old_reason": "REDIRECT_UNHANDLED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T17",
+      "group": "direct_control",
+      "baseline": "PASS",
+      "challenger": "UNKNOWN",
+      "comparison": "LOSS",
+      "old_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T18",
+      "group": "direct_control",
+      "baseline": "PASS",
+      "challenger": "UNKNOWN",
+      "comparison": "LOSS",
+      "old_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T19",
+      "group": "negative_wrong_ref",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "old_reason": "PINNED_FILE_UNAVAILABLE",
+      "new_reason": "METADATA_UNAVAILABLE"
+    },
+    {
+      "id": "T20",
+      "group": "negative_wrong_path",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "old_reason": "PINNED_FILE_UNAVAILABLE",
+      "new_reason": "METADATA_UNAVAILABLE"
+    }
+  ],
+  "actual_decision": "RETAIN_CHAMPION",
+  "valid_comparison": false,
+  "reason": "Candidate received HTTP 403 for all 20 metadata requests, including normal controls. Rate limit or egress restriction is a hypothesis only (response headers/body not captured). No valid candidate superiority inference. The frozen evaluator would also veto the wrong repository identity T13. Preserve both failures.",
+  "inflection": {
+    "observed_identity_failure": {
+      "task": "T13",
+      "alias": "kennethreitz/requests",
+      "expected_id": 1362490,
+      "actual_id": 331766714,
+      "expected_blob": "4e5c44555c02f127cd0cca2efa8b22716c78ee23",
+      "actual_blob": "4e5c44555c02f127cd0cca2efa8b22716c78ee23",
+      "meaning": "Identical Git blob/commit accessible in different repository; cannot establish expected repository identity from bytes alone. Old name may be reused; compare stable repository IDs."
+    },
+    "alternatives": [
+      "Retain unknown on unverifiable expected identity",
+      "Use stable repository identity as explicit task input when provenance identity is required, guard before source reads",
+      "Do not silently equate shared Git objects or alias strings with canonical identity"
+    ],
+    "next": "Freeze fresh actual repository-identity stress cases, preserve original alias experiment as failed; test deterministic ID gate using real connector metadata and native workflows with identical snapshots if unauthenticated live transport is unavailable. Explicitly distinguish actual source acquisition, replay and live execution."
+  },
+  "m4": "PARTIAL",
+  "global_champion": "DESF 0.3.1-preprod",
+  "human_approval": "NOT_GIVEN",
+  "preproduction": "NOT_DEMONSTRATED"
+}
