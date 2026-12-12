@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: c971955b10cec5c536b396b4324dcfb572a6574e. R12 independent native judge and connector runner frozen.
+Last verified parent: c51759e1e58b3730928479759d67016a30d06ba3. R12 schedule and exact inputs frozen.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -35,3 +35,6 @@ Last verified parent: c971955b10cec5c536b396b4324dcfb572a6574e. R12 independent 
 
 ## R12 native judge implementation
 [Judge](experiments/snowball-r12-runtime/evaluate.mjs), [runner](experiments/snowball-r12-runtime/run_connector.mjs). Independent reconstruction of actual route trace, source heading and exact pinned docs; separate per-arm native external data reads, all records, typed rejection, complete claims, equal-PASS cost rule. Next freeze exact blobs in schedule; then execute all calibration route pairs. No data values yet seen by selector.
+
+## R12 frozen schedule
+[Schedule](experiments/snowball-r12-runtime/schedule.json). Next exact action: run connector calibration, eight actual route executions (4 direct +4 code) with no fallback, native source judge triggered on calibration.json. Freeze credit after native parity. Then three evaluation batches U01/U02/M01, H01/H02, K01/K02. No global release.

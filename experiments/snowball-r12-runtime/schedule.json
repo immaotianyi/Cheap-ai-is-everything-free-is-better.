@@ -1,0 +1,49 @@
+{
+  "id": "R12-FROZEN-EXECUTION-01",
+  "policy_commit": "c51759e1e58b3730928479759d67016a30d06ba3",
+  "blobs": {
+    "experiments/snowball-r12-runtime/contract.json": "58610262bc6e40c5176fc4a82b463adb6353004e",
+    "experiments/snowball-r12-runtime/evaluate.mjs": "1801a354b649cc247f1fc39aa15bae51167757bd",
+    "experiments/snowball-r12-runtime/run_connector.mjs": "0707720aa60f55808fb76c314a01bad3ef60d04c",
+    "experiments/snowball-r12-runtime/reference-plan.json": "99d24e2cfb343e861b2b1df14b7d8d7722e4198f",
+    "experiments/snowball-r12-runtime/reference-feasibility.json": "b3aa95f5e6ca577b5ded11a96083e4a757653f0b",
+    "sieve_live/runtime_research_r12.mjs": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "sieve_live/connector_review.mjs": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+    "desf-preprod/desf/core.py": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23"
+  },
+  "calibration": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "calibration_routes": [
+    "direct",
+    "code"
+  ],
+  "evaluation": [
+    "U01",
+    "U02",
+    "M01",
+    "H01",
+    "H02",
+    "K01",
+    "K02"
+  ],
+  "policy_order": [
+    "baseline",
+    "candidate"
+  ],
+  "batches": [
+    "U01,U02,M01",
+    "H01,H02",
+    "K01,K02"
+  ],
+  "budget": {
+    "calibration_max": 16,
+    "per_task_policy": 3,
+    "per_policy_acquisition_max": 21,
+    "per_policy_data_reads": 7
+  },
+  "rule": "Run four independent calibration route pairs. Native judge must verify source trace and compute scoped credit before evaluation. Preserve failed requests, no retry/substitution. Each evaluation batch atomic with handoff; combine exact reports then native independent evaluator. No upstream execution, no global promotion."
+}
