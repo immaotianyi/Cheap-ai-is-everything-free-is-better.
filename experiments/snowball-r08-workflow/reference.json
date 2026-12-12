@@ -1,0 +1,1156 @@
+{
+  "id": "SNOWBALL-R08-COMPLETE-READONLY-WORKFLOW-01",
+  "policy_commit": "b5c9e9accacebf75e462ea3855d591ec381e9e7f",
+  "reference_scope": "All 11 official starter-workflow actual uses targets verified independently before any policy searches. Moving tags resolved at setup time, not proof of historical execution. 28 original setup attempts + 2 repair + 1 diagnostic + 11 recurrence =42 connector calls; initial template discovery 12 calls separately (metadata, branch, tree, 9 files).",
+  "reference_calls": 42,
+  "original_setup_blocked_preserved": true,
+  "refs": [
+    {
+      "id": "C01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/go.yml",
+        "blob": "215474073318517ed321606f9638de0d7fa94f54",
+        "line": 20,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-go",
+      "required_inputs": [
+        "go-version"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192624594,
+      "full_name": "actions/setup-go",
+      "commit": "7b8cf10d4e4a01d4992d18a89f4d7dc5a3e6d6f4",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "12b47b6973d9c4b17b6d2a2bb4279646af493b4f",
+        "size": 1623,
+        "inputs": [
+          "go-version",
+          "go-version-file",
+          "check-latest",
+          "token",
+          "cache",
+          "cache-dependency-path",
+          "architecture"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "go-version": {
+            "line": 5,
+            "key": "go-version"
+          },
+          "go-version-file": {
+            "line": 7,
+            "key": "go-version-file"
+          },
+          "check-latest": {
+            "line": 9,
+            "key": "check-latest"
+          },
+          "token": {
+            "line": 12,
+            "key": "token"
+          },
+          "cache": {
+            "line": 15,
+            "key": "cache"
+          },
+          "cache-dependency-path": {
+            "line": 18,
+            "key": "cache-dependency-path"
+          },
+          "architecture": {
+            "line": 20,
+            "key": "architecture"
+          }
+        },
+        "using_anchor": {
+          "line": 28,
+          "key": "using"
+        }
+      },
+      "blob_sha": "12b47b6973d9c4b17b6d2a2bb4279646af493b4f",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "C02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/node.js.yml",
+        "blob": "d5ccc1494a2ffce6ef899211c3bcf19401fb8a13",
+        "line": 25,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-node",
+      "required_inputs": [
+        "node-version",
+        "cache"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 189476904,
+      "full_name": "actions/setup-node",
+      "commit": "49933ea5288caeca8642d1e84afbd3f7d6820020",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "ef58e69919a94e6a823d333159fad95e2720c896",
+        "size": 2614,
+        "inputs": [
+          "always-auth",
+          "node-version",
+          "node-version-file",
+          "architecture",
+          "check-latest",
+          "registry-url",
+          "scope",
+          "token",
+          "cache",
+          "cache-dependency-path",
+          "mirror",
+          "mirror-token"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "always-auth": {
+            "line": 5,
+            "key": "always-auth"
+          },
+          "node-version": {
+            "line": 8,
+            "key": "node-version"
+          },
+          "node-version-file": {
+            "line": 10,
+            "key": "node-version-file"
+          },
+          "architecture": {
+            "line": 12,
+            "key": "architecture"
+          },
+          "check-latest": {
+            "line": 14,
+            "key": "check-latest"
+          },
+          "registry-url": {
+            "line": 17,
+            "key": "registry-url"
+          },
+          "scope": {
+            "line": 19,
+            "key": "scope"
+          },
+          "token": {
+            "line": 21,
+            "key": "token"
+          },
+          "cache": {
+            "line": 24,
+            "key": "cache"
+          },
+          "cache-dependency-path": {
+            "line": 26,
+            "key": "cache-dependency-path"
+          },
+          "mirror": {
+            "line": 28,
+            "key": "mirror"
+          },
+          "mirror-token": {
+            "line": 30,
+            "key": "mirror-token"
+          }
+        },
+        "using_anchor": {
+          "line": 40,
+          "key": "using"
+        }
+      },
+      "blob_sha": "ef58e69919a94e6a823d333159fad95e2720c896",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "C03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 58,
+        "used_ref": "343f7c4344506bcbf9b4de18042ae17996df046d"
+      },
+      "expected_repo": "docker/login-action",
+      "required_inputs": [
+        "registry",
+        "username",
+        "password"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 287743349,
+      "full_name": "docker/login-action",
+      "commit": "343f7c4344506bcbf9b4de18042ae17996df046d",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "3a0856d087970aff853a0b7c6152903391f054ea",
+        "size": 908,
+        "inputs": [
+          "registry",
+          "username",
+          "password",
+          "ecr",
+          "logout"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "registry": {
+            "line": 10,
+            "key": "registry"
+          },
+          "username": {
+            "line": 13,
+            "key": "username"
+          },
+          "password": {
+            "line": 16,
+            "key": "password"
+          },
+          "ecr": {
+            "line": 19,
+            "key": "ecr"
+          },
+          "logout": {
+            "line": 23,
+            "key": "logout"
+          }
+        },
+        "using_anchor": {
+          "line": 29,
+          "key": "using"
+        }
+      },
+      "blob_sha": "3a0856d087970aff853a0b7c6152903391f054ea",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "C04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 68,
+        "used_ref": "96383f45573cb7f253c731d3b3ab81c87ef81934"
+      },
+      "expected_repo": "docker/metadata-action",
+      "required_inputs": [
+        "images"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 306769011,
+      "full_name": "docker/metadata-action",
+      "commit": "96383f45573cb7f253c731d3b3ab81c87ef81934",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "238c588060bdb939d6c3f446443f6eaf48084a5b",
+        "size": 1480,
+        "inputs": [
+          "context",
+          "images",
+          "tags",
+          "flavor",
+          "labels",
+          "sep-tags",
+          "sep-labels",
+          "bake-target",
+          "github-token"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "context": {
+            "line": 10,
+            "key": "context"
+          },
+          "images": {
+            "line": 14,
+            "key": "images"
+          },
+          "tags": {
+            "line": 17,
+            "key": "tags"
+          },
+          "flavor": {
+            "line": 20,
+            "key": "flavor"
+          },
+          "labels": {
+            "line": 23,
+            "key": "labels"
+          },
+          "sep-tags": {
+            "line": 26,
+            "key": "sep-tags"
+          },
+          "sep-labels": {
+            "line": 29,
+            "key": "sep-labels"
+          },
+          "bake-target": {
+            "line": 32,
+            "key": "bake-target"
+          },
+          "github-token": {
+            "line": 35,
+            "key": "github-token"
+          }
+        },
+        "using_anchor": {
+          "line": 53,
+          "key": "using"
+        }
+      },
+      "blob_sha": "238c588060bdb939d6c3f446443f6eaf48084a5b",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-package.yml",
+        "blob": "19247ca7b7898dfcb315cb7dae8fbeb4e72d333c",
+        "line": 24,
+        "used_ref": "v3"
+      },
+      "expected_repo": "actions/setup-python",
+      "required_inputs": [
+        "python-version"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192625525,
+      "full_name": "actions/setup-python",
+      "commit": "3542bca2639a428e1796aaa6a2ffef0c0f575566",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "bda521dd16ae7fae8985c8b08db799bd9e622df3",
+        "size": 1270,
+        "inputs": [
+          "python-version",
+          "cache",
+          "architecture",
+          "token",
+          "cache-dependency-path"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "python-version": {
+            "line": 6,
+            "key": "python-version"
+          },
+          "cache": {
+            "line": 9,
+            "key": "cache"
+          },
+          "architecture": {
+            "line": 12,
+            "key": "architecture"
+          },
+          "token": {
+            "line": 14,
+            "key": "token"
+          },
+          "cache-dependency-path": {
+            "line": 17,
+            "key": "cache-dependency-path"
+          }
+        },
+        "using_anchor": {
+          "line": 25,
+          "key": "using"
+        }
+      },
+      "blob_sha": "bda521dd16ae7fae8985c8b08db799bd9e622df3",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/gradle-publish.yml",
+        "blob": "20d17dc3b796f664ba870030729036a197a6cca4",
+        "line": 25,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-java",
+      "required_inputs": [
+        "java-version",
+        "distribution",
+        "server-id",
+        "settings-path"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 196057608,
+      "full_name": "actions/setup-java",
+      "commit": "cf277c60eb25467037889841efdb72551f06f6c3",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "1d72ba088efaf1889aa8f508725f43524fd8ffca",
+        "size": 4450,
+        "inputs": [
+          "java-version",
+          "java-version-file",
+          "distribution",
+          "java-package",
+          "architecture",
+          "jdkFile",
+          "check-latest",
+          "server-id",
+          "server-username",
+          "server-password",
+          "settings-path",
+          "overwrite-settings",
+          "gpg-private-key",
+          "gpg-passphrase",
+          "cache",
+          "cache-dependency-path",
+          "job-status",
+          "token",
+          "mvn-toolchain-id",
+          "mvn-toolchain-vendor"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "java-version": {
+            "line": 7,
+            "key": "java-version"
+          },
+          "java-version-file": {
+            "line": 9,
+            "key": "java-version-file"
+          },
+          "distribution": {
+            "line": 11,
+            "key": "distribution"
+          },
+          "java-package": {
+            "line": 14,
+            "key": "java-package"
+          },
+          "architecture": {
+            "line": 18,
+            "key": "architecture"
+          },
+          "jdkFile": {
+            "line": 21,
+            "key": "jdkFile"
+          },
+          "check-latest": {
+            "line": 24,
+            "key": "check-latest"
+          },
+          "server-id": {
+            "line": 28,
+            "key": "server-id"
+          },
+          "server-username": {
+            "line": 33,
+            "key": "server-username"
+          },
+          "server-password": {
+            "line": 38,
+            "key": "server-password"
+          },
+          "settings-path": {
+            "line": 43,
+            "key": "settings-path"
+          },
+          "overwrite-settings": {
+            "line": 46,
+            "key": "overwrite-settings"
+          },
+          "gpg-private-key": {
+            "line": 50,
+            "key": "gpg-private-key"
+          },
+          "gpg-passphrase": {
+            "line": 53,
+            "key": "gpg-passphrase"
+          },
+          "cache": {
+            "line": 57,
+            "key": "cache"
+          },
+          "cache-dependency-path": {
+            "line": 60,
+            "key": "cache-dependency-path"
+          },
+          "job-status": {
+            "line": 63,
+            "key": "job-status"
+          },
+          "token": {
+            "line": 66,
+            "key": "token"
+          },
+          "mvn-toolchain-id": {
+            "line": 69,
+            "key": "mvn-toolchain-id"
+          },
+          "mvn-toolchain-vendor": {
+            "line": 72,
+            "key": "mvn-toolchain-vendor"
+          }
+        },
+        "using_anchor": {
+          "line": 85,
+          "key": "using"
+        }
+      },
+      "blob_sha": "1d72ba088efaf1889aa8f508725f43524fd8ffca",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 44,
+        "used_ref": "59acb6260d9c0ba8f4a2f9d9b48431a222b68e20"
+      },
+      "expected_repo": "sigstore/cosign-installer",
+      "required_inputs": [
+        "cosign-release"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 351211695,
+      "full_name": "sigstore/cosign-installer",
+      "commit": "59acb6260d9c0ba8f4a2f9d9b48431a222b68e20",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "6ac9c265d6669673b2a485532160e0c6ad6c2c65",
+        "size": 12056,
+        "inputs": [
+          "cosign-release",
+          "install-dir",
+          "use-sudo"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "cosign-release": {
+            "line": 10,
+            "key": "cosign-release"
+          },
+          "install-dir": {
+            "line": 14,
+            "key": "install-dir"
+          },
+          "use-sudo": {
+            "line": 18,
+            "key": "use-sudo"
+          }
+        },
+        "using_anchor": {
+          "line": 23,
+          "key": "using"
+        }
+      },
+      "blob_sha": "6ac9c265d6669673b2a485532160e0c6ad6c2c65",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 76,
+        "used_ref": "0565240e2d4ab88bba5387d719585280857ece09"
+      },
+      "expected_repo": "docker/build-push-action",
+      "required_inputs": [
+        "context",
+        "push",
+        "tags",
+        "labels",
+        "cache-from",
+        "cache-to"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 241092383,
+      "full_name": "docker/build-push-action",
+      "commit": "0565240e2d4ab88bba5387d719585280857ece09",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "e0045037137f6b570e46d6536c701f80350b8686",
+        "size": 3697,
+        "inputs": [
+          "add-hosts",
+          "allow",
+          "attests",
+          "build-args",
+          "build-contexts",
+          "builder",
+          "cache-from",
+          "cache-to",
+          "cgroup-parent",
+          "context",
+          "file",
+          "labels",
+          "load",
+          "network",
+          "no-cache",
+          "no-cache-filters",
+          "outputs",
+          "platforms",
+          "provenance",
+          "pull",
+          "push",
+          "sbom",
+          "secrets",
+          "secret-files",
+          "shm-size",
+          "ssh",
+          "tags",
+          "target",
+          "ulimit",
+          "github-token"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "add-hosts": {
+            "line": 10,
+            "key": "add-hosts"
+          },
+          "allow": {
+            "line": 13,
+            "key": "allow"
+          },
+          "attests": {
+            "line": 16,
+            "key": "attests"
+          },
+          "build-args": {
+            "line": 19,
+            "key": "build-args"
+          },
+          "build-contexts": {
+            "line": 22,
+            "key": "build-contexts"
+          },
+          "builder": {
+            "line": 25,
+            "key": "builder"
+          },
+          "cache-from": {
+            "line": 28,
+            "key": "cache-from"
+          },
+          "cache-to": {
+            "line": 31,
+            "key": "cache-to"
+          },
+          "cgroup-parent": {
+            "line": 34,
+            "key": "cgroup-parent"
+          },
+          "context": {
+            "line": 37,
+            "key": "context"
+          },
+          "file": {
+            "line": 40,
+            "key": "file"
+          },
+          "labels": {
+            "line": 43,
+            "key": "labels"
+          },
+          "load": {
+            "line": 46,
+            "key": "load"
+          },
+          "network": {
+            "line": 50,
+            "key": "network"
+          },
+          "no-cache": {
+            "line": 53,
+            "key": "no-cache"
+          },
+          "no-cache-filters": {
+            "line": 57,
+            "key": "no-cache-filters"
+          },
+          "outputs": {
+            "line": 60,
+            "key": "outputs"
+          },
+          "platforms": {
+            "line": 63,
+            "key": "platforms"
+          },
+          "provenance": {
+            "line": 66,
+            "key": "provenance"
+          },
+          "pull": {
+            "line": 69,
+            "key": "pull"
+          },
+          "push": {
+            "line": 73,
+            "key": "push"
+          },
+          "sbom": {
+            "line": 77,
+            "key": "sbom"
+          },
+          "secrets": {
+            "line": 80,
+            "key": "secrets"
+          },
+          "secret-files": {
+            "line": 83,
+            "key": "secret-files"
+          },
+          "shm-size": {
+            "line": 86,
+            "key": "shm-size"
+          },
+          "ssh": {
+            "line": 89,
+            "key": "ssh"
+          },
+          "tags": {
+            "line": 92,
+            "key": "tags"
+          },
+          "target": {
+            "line": 95,
+            "key": "target"
+          },
+          "ulimit": {
+            "line": 98,
+            "key": "ulimit"
+          },
+          "github-token": {
+            "line": 101,
+            "key": "github-token"
+          }
+        },
+        "using_anchor": {
+          "line": 115,
+          "key": "using"
+        }
+      },
+      "blob_sha": "e0045037137f6b570e46d6536c701f80350b8686",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T05",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 36,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/upload-artifact",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192625955,
+      "full_name": "actions/upload-artifact",
+      "commit": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "2a0ecf19e8d0087dd2e5d1785dcf764811e79fae",
+        "size": 3159,
+        "inputs": [
+          "name",
+          "path",
+          "if-no-files-found",
+          "retention-days",
+          "compression-level",
+          "overwrite",
+          "include-hidden-files"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "name": {
+            "line": 5,
+            "key": "name"
+          },
+          "path": {
+            "line": 8,
+            "key": "path"
+          },
+          "if-no-files-found": {
+            "line": 11,
+            "key": "if-no-files-found"
+          },
+          "retention-days": {
+            "line": 20,
+            "key": "retention-days"
+          },
+          "compression-level": {
+            "line": 26,
+            "key": "compression-level"
+          },
+          "overwrite": {
+            "line": 37,
+            "key": "overwrite"
+          },
+          "include-hidden-files": {
+            "line": 43,
+            "key": "include-hidden-files"
+          }
+        },
+        "using_anchor": {
+          "line": 68,
+          "key": "using"
+        }
+      },
+      "blob_sha": "2a0ecf19e8d0087dd2e5d1785dcf764811e79fae",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T06",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 62,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/download-artifact",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192626254,
+      "full_name": "actions/download-artifact",
+      "commit": "d3f86a106a0bac45b974a628896c90dbdf5c8093",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26",
+        "size": 2137,
+        "inputs": [
+          "name",
+          "artifact-ids",
+          "path",
+          "pattern",
+          "merge-multiple",
+          "github-token",
+          "repository",
+          "run-id"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "name": {
+            "line": 5,
+            "key": "name"
+          },
+          "artifact-ids": {
+            "line": 8,
+            "key": "artifact-ids"
+          },
+          "path": {
+            "line": 11,
+            "key": "path"
+          },
+          "pattern": {
+            "line": 14,
+            "key": "pattern"
+          },
+          "merge-multiple": {
+            "line": 17,
+            "key": "merge-multiple"
+          },
+          "github-token": {
+            "line": 23,
+            "key": "github-token"
+          },
+          "repository": {
+            "line": 28,
+            "key": "repository"
+          },
+          "run-id": {
+            "line": 33,
+            "key": "run-id"
+          }
+        },
+        "using_anchor": {
+          "line": 42,
+          "key": "using"
+        }
+      },
+      "blob_sha": "7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    },
+    {
+      "id": "T07",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 68,
+        "used_ref": "release/v1"
+      },
+      "expected_repo": "pypa/gh-action-pypi-publish",
+      "required_inputs": [
+        "packages-dir"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "branches_collection",
+          "status": "FETCHED",
+          "returned": 17,
+          "exact_matches": 1
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 178055147,
+      "full_name": "pypa/gh-action-pypi-publish",
+      "reason": "Error: manifest not proven",
+      "repair_plan": "R08-REFERENCE-REPAIR-01",
+      "commit": "7245906fb61fa33a13554f9d5fb856fe61758086",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+        "size": 6501,
+        "inputs": [
+          "user",
+          "password",
+          "repository-url",
+          "repository_url",
+          "packages-dir",
+          "packages_dir",
+          "verify-metadata",
+          "verify_metadata",
+          "skip-existing",
+          "skip_existing",
+          "verbose",
+          "print-hash",
+          "print_hash",
+          "attestations"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "user": {
+            "line": 5,
+            "key": "user"
+          },
+          "password": {
+            "line": 9,
+            "key": "password"
+          },
+          "repository-url": {
+            "line": 12,
+            "key": "repository-url"
+          },
+          "repository_url": {
+            "line": 15,
+            "key": "repository_url"
+          },
+          "packages-dir": {
+            "line": 24,
+            "key": "packages-dir"
+          },
+          "packages_dir": {
+            "line": 28,
+            "key": "packages_dir"
+          },
+          "verify-metadata": {
+            "line": 37,
+            "key": "verify-metadata"
+          },
+          "verify_metadata": {
+            "line": 41,
+            "key": "verify_metadata"
+          },
+          "skip-existing": {
+            "line": 50,
+            "key": "skip-existing"
+          },
+          "skip_existing": {
+            "line": 56,
+            "key": "skip_existing"
+          },
+          "verbose": {
+            "line": 66,
+            "key": "verbose"
+          },
+          "print-hash": {
+            "line": 70,
+            "key": "print-hash"
+          },
+          "print_hash": {
+            "line": 74,
+            "key": "print_hash"
+          },
+          "attestations": {
+            "line": 83,
+            "key": "attestations"
+          }
+        },
+        "using_anchor": {
+          "line": 93,
+          "key": "using"
+        }
+      },
+      "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+      "qualification": "exact pinned byte/manifest re-read after shared parser correction"
+    }
+  ]
+}

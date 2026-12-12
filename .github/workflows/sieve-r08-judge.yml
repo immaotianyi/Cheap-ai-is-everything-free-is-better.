@@ -1,0 +1,38 @@
+name: SIEVE R08 complete workflow adjudication
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'experiments/snowball-r08-workflow/calibration-C04.json'
+      - 'experiments/snowball-r08-workflow/evaluation-T07-candidate.json'
+permissions:
+  contents: read
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Run inherited tests and frozen R08 independent native judge
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          cd ../..
+          PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v
+          node --input-type=module -e "import {selfTest} from './sieve_live/research_workflow.mjs'; const r=await selfTest(); console.log('R08_TESTS '+JSON.stringify(r)); if(r.some(x=>!x.pass))process.exit(1)"
+          if test -f experiments/snowball-r08-workflow/evaluation-T07-candidate.json; then
+            PYTHONPATH=desf-preprod:. python3 -B experiments/snowball-r08-workflow/evaluate.py
+          else
+            PYTHONPATH=desf-preprod:. python3 -B experiments/snowball-r08-workflow/evaluate.py --calibration-only
+          fi

@@ -1,0 +1,30 @@
+{
+  "id": "R08-LIVE-COMPETITION-01",
+  "policy_commit": "b5c9e9accacebf75e462ea3855d591ec381e9e7f",
+  "module_blob": "f2b96850f15d931ef792d06ed2829296baed2bd4",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "calibration": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "evaluation": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "policy_order": [
+    "baseline",
+    "candidate"
+  ],
+  "per_task_limit": 12,
+  "calibration_limit": 48,
+  "eval_per_policy_limit": 84,
+  "strict_wins_min": 5,
+  "rule": "One task/policy per committed checkpoint due tool limits. Run calibration baseline with empty credit; freeze independent calibration feedback and ledger before either evaluation policy. Each live invocation sees only abstract task and frozen calibration credit, never evaluation reference. No missing pair/retry/substitution. Both policies execute same source gates, own actual searches and source reads."
+}
