@@ -1,0 +1,2082 @@
+{
+  "id": "SNOWBALL-R02-PILOT-01",
+  "contract_commit": "9700fd15c7ee5af90b01465a29f3bd933076d119",
+  "selector_commit": "758140fb52ca539310a2f0187bebdcece4ae8cdb",
+  "selector_blob": "5cd48e6d62401ca1ce8cbee5323df6fb82d8019b",
+  "exact_executed_source_match": true,
+  "selftests": [
+    {
+      "name": "normalization",
+      "pass": true
+    },
+    {
+      "name": "unknown not zero",
+      "pass": true
+    },
+    {
+      "name": "percentile ties",
+      "pass": true
+    },
+    {
+      "name": "baseline star wins",
+      "pass": true
+    },
+    {
+      "name": "exact-name challenger wins",
+      "pass": true
+    },
+    {
+      "name": "unknown retained",
+      "pass": true
+    },
+    {
+      "name": "empty",
+      "pass": true
+    }
+  ],
+  "search_attempts": 8,
+  "request_budget": 8,
+  "requests": [
+    {
+      "id": "T01",
+      "package": "click",
+      "query": "click in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "pallets/click",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "kohler/click",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "databricks/click",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "ClickHouse/ClickHouse",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "ClickHouse/ClickStack",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "farzaa/clicky",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "conaticus/click",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "dev",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "brunozrk/click",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "ClickHouse/ClickBench",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "jinwyp/one_click_script",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          }
+        ],
+        "baseline_order": [
+          "brunozrk/click",
+          "ClickHouse/ClickBench",
+          "ClickHouse/ClickHouse",
+          "ClickHouse/ClickStack",
+          "conaticus/click",
+          "databricks/click",
+          "farzaa/clicky",
+          "jinwyp/one_click_script",
+          "kohler/click",
+          "pallets/click"
+        ],
+        "challenger_order": [
+          "brunozrk/click",
+          "conaticus/click",
+          "databricks/click",
+          "kohler/click",
+          "pallets/click",
+          "ClickHouse/ClickBench",
+          "ClickHouse/ClickHouse",
+          "ClickHouse/ClickStack",
+          "farzaa/clicky",
+          "jinwyp/one_click_script"
+        ],
+        "baseline": {
+          "repo": "brunozrk/click",
+          "source_index": 7,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        },
+        "challenger": {
+          "repo": "brunozrk/click",
+          "source_index": 7,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T02",
+      "package": "rich",
+      "query": "rich in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "Textualize/rich",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "kreativgebiet/rich",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "eposts/Rich",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "zzhoujay/RichText",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "wasabeef/richeditor-android",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "cjwirth/RichEditorView",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "tarek360/RichPath",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "develop",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "psolom/RichFilemanager",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "FXMisc/RichTextFX",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "danielsaidi/RichTextKit",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          }
+        ],
+        "baseline_order": [
+          "cjwirth/RichEditorView",
+          "danielsaidi/RichTextKit",
+          "eposts/Rich",
+          "FXMisc/RichTextFX",
+          "kreativgebiet/rich",
+          "psolom/RichFilemanager",
+          "tarek360/RichPath",
+          "Textualize/rich",
+          "wasabeef/richeditor-android",
+          "zzhoujay/RichText"
+        ],
+        "challenger_order": [
+          "eposts/Rich",
+          "kreativgebiet/rich",
+          "Textualize/rich",
+          "cjwirth/RichEditorView",
+          "danielsaidi/RichTextKit",
+          "FXMisc/RichTextFX",
+          "psolom/RichFilemanager",
+          "tarek360/RichPath",
+          "wasabeef/richeditor-android",
+          "zzhoujay/RichText"
+        ],
+        "baseline": {
+          "repo": "cjwirth/RichEditorView",
+          "source_index": 5,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": true,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": false
+        },
+        "challenger": {
+          "repo": "eposts/Rich",
+          "source_index": 2,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T03",
+      "package": "typer",
+      "query": "typer in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "fastapi/typer",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "maaslalani/typer",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "qodesmith/typer",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "berkerol/typer",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "duiker101/Hacker-Typer",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "httpete-ire/typer",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "phpDocumentor/TypeResolver",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "2.x",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "ScanR/TypeR",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "andyxialm/TyperEditText",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "ninest/typer",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          }
+        ],
+        "baseline_order": [
+          "andyxialm/TyperEditText",
+          "berkerol/typer",
+          "duiker101/Hacker-Typer",
+          "fastapi/typer",
+          "httpete-ire/typer",
+          "maaslalani/typer",
+          "ninest/typer",
+          "phpDocumentor/TypeResolver",
+          "qodesmith/typer",
+          "ScanR/TypeR"
+        ],
+        "challenger_order": [
+          "berkerol/typer",
+          "fastapi/typer",
+          "httpete-ire/typer",
+          "maaslalani/typer",
+          "ninest/typer",
+          "qodesmith/typer",
+          "ScanR/TypeR",
+          "andyxialm/TyperEditText",
+          "duiker101/Hacker-Typer",
+          "phpDocumentor/TypeResolver"
+        ],
+        "baseline": {
+          "repo": "andyxialm/TyperEditText",
+          "source_index": 8,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": false
+        },
+        "challenger": {
+          "repo": "berkerol/typer",
+          "source_index": 3,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T04",
+      "package": "httpx",
+      "query": "httpx in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "encode/httpx",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "projectdiscovery/httpx",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "dev",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "HoneyryderChuck/httpx",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "pydantic/httpx2",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "ossrs/httpx-static",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "develop",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "servicex-sh/httpx",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "JacksonTian/httpx",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "ringabout/httpx",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "bojanz/httpx",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "Colin-b/pytest_httpx",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "develop",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          }
+        ],
+        "baseline_order": [
+          "bojanz/httpx",
+          "Colin-b/pytest_httpx",
+          "encode/httpx",
+          "HoneyryderChuck/httpx",
+          "JacksonTian/httpx",
+          "ossrs/httpx-static",
+          "projectdiscovery/httpx",
+          "pydantic/httpx2",
+          "ringabout/httpx",
+          "servicex-sh/httpx"
+        ],
+        "challenger_order": [
+          "bojanz/httpx",
+          "encode/httpx",
+          "HoneyryderChuck/httpx",
+          "JacksonTian/httpx",
+          "projectdiscovery/httpx",
+          "ringabout/httpx",
+          "servicex-sh/httpx",
+          "Colin-b/pytest_httpx",
+          "ossrs/httpx-static",
+          "pydantic/httpx2"
+        ],
+        "baseline": {
+          "repo": "bojanz/httpx",
+          "source_index": 8,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        },
+        "challenger": {
+          "repo": "bojanz/httpx",
+          "source_index": 8,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T05",
+      "package": "black",
+      "query": "black in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "psf/black",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "sipolan/Black",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "fawadqureshi007/Black",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "MassiveHeights/Black",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "readevalprintlove/black",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "ExistentialAudio/BlackHole",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "ykz200/Black",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "CodingGay/BlackDex",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "friuns2/BlackFriday-GPTs-Prompts",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "ZJONSSON/black",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          }
+        ],
+        "baseline_order": [
+          "CodingGay/BlackDex",
+          "ExistentialAudio/BlackHole",
+          "fawadqureshi007/Black",
+          "friuns2/BlackFriday-GPTs-Prompts",
+          "MassiveHeights/Black",
+          "psf/black",
+          "readevalprintlove/black",
+          "sipolan/Black",
+          "ykz200/Black",
+          "ZJONSSON/black"
+        ],
+        "challenger_order": [
+          "fawadqureshi007/Black",
+          "MassiveHeights/Black",
+          "psf/black",
+          "readevalprintlove/black",
+          "sipolan/Black",
+          "ykz200/Black",
+          "ZJONSSON/black",
+          "CodingGay/BlackDex",
+          "ExistentialAudio/BlackHole",
+          "friuns2/BlackFriday-GPTs-Prompts"
+        ],
+        "baseline": {
+          "repo": "CodingGay/BlackDex",
+          "source_index": 7,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": false
+        },
+        "challenger": {
+          "repo": "fawadqureshi007/Black",
+          "source_index": 2,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T06",
+      "package": "packaging",
+      "query": "packaging in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "pypa/packaging",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "wkhtmltopdf/packaging",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "kata-containers/packaging",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "jenkinsci/packaging",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "puppetlabs/packaging",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "1.0.x",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "hhvm/packaging",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "MythTV/packaging",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "bitcoin-core/packaging",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "docker/packaging",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "cri-o/packaging",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          }
+        ],
+        "baseline_order": [
+          "bitcoin-core/packaging",
+          "cri-o/packaging",
+          "docker/packaging",
+          "hhvm/packaging",
+          "jenkinsci/packaging",
+          "kata-containers/packaging",
+          "MythTV/packaging",
+          "puppetlabs/packaging",
+          "pypa/packaging",
+          "wkhtmltopdf/packaging"
+        ],
+        "challenger_order": [
+          "bitcoin-core/packaging",
+          "cri-o/packaging",
+          "docker/packaging",
+          "hhvm/packaging",
+          "jenkinsci/packaging",
+          "kata-containers/packaging",
+          "MythTV/packaging",
+          "puppetlabs/packaging",
+          "pypa/packaging",
+          "wkhtmltopdf/packaging"
+        ],
+        "baseline": {
+          "repo": "bitcoin-core/packaging",
+          "source_index": 7,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        },
+        "challenger": {
+          "repo": "bitcoin-core/packaging",
+          "source_index": 7,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T07",
+      "package": "pillow",
+      "query": "pillow in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "python-pillow/Pillow",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "shi-yan/Pillow",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "acossette/pillow",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "zzef/pillow",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "clear-code-projects/Pillow",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "Lakr233/mobilePillowTalkLite",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "khellan/Pillow",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "uploadcare/pillow-simd",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "simd/master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "bigcat88/pillow_heif",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "Tippr/Pillow",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          }
+        ],
+        "baseline_order": [
+          "acossette/pillow",
+          "bigcat88/pillow_heif",
+          "clear-code-projects/Pillow",
+          "khellan/Pillow",
+          "Lakr233/mobilePillowTalkLite",
+          "python-pillow/Pillow",
+          "shi-yan/Pillow",
+          "Tippr/Pillow",
+          "uploadcare/pillow-simd",
+          "zzef/pillow"
+        ],
+        "challenger_order": [
+          "acossette/pillow",
+          "clear-code-projects/Pillow",
+          "khellan/Pillow",
+          "python-pillow/Pillow",
+          "shi-yan/Pillow",
+          "Tippr/Pillow",
+          "zzef/pillow",
+          "bigcat88/pillow_heif",
+          "Lakr233/mobilePillowTalkLite",
+          "uploadcare/pillow-simd"
+        ],
+        "baseline": {
+          "repo": "acossette/pillow",
+          "source_index": 2,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        },
+        "challenger": {
+          "repo": "acossette/pillow",
+          "source_index": 2,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "master",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    },
+    {
+      "id": "T08",
+      "package": "python-dateutil",
+      "query": "python-dateutil in:name",
+      "status": "FETCHED",
+      "returned": 10,
+      "invalid": 0,
+      "duplicate": 0,
+      "archive_filter_applied": null,
+      "owner_prefix_applied": null,
+      "selection": {
+        "candidates": [
+          {
+            "repo": "paxan/python-dateutil",
+            "source_index": 0,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "patches-for-1.5",
+            "archived": true,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "jmcantrell/python-dateutils",
+            "source_index": 1,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "conda-forge/python-dateutil-feedstock",
+            "source_index": 2,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "themartiancompany/python2-dateutil-ur",
+            "source_index": 3,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "conda-forge/types-python-dateutil-feedstock",
+            "source_index": 4,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": false
+          },
+          {
+            "repo": "apple-oss-distributions/python_dateutil",
+            "source_index": 5,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "main",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "clones/python-dateutil",
+            "source_index": 6,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "karpitsky/python-dateutil",
+            "source_index": 7,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "deepin-community/python-dateutil",
+            "source_index": 8,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "master",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          },
+          {
+            "repo": "centosupdated/python-dateutil",
+            "source_index": 9,
+            "stars": null,
+            "forks": null,
+            "subscribers": null,
+            "default_branch": "c4",
+            "archived": false,
+            "fork": null,
+            "description": null,
+            "priority_interval": [
+              0,
+              100
+            ],
+            "exact_name": true
+          }
+        ],
+        "baseline_order": [
+          "apple-oss-distributions/python_dateutil",
+          "centosupdated/python-dateutil",
+          "clones/python-dateutil",
+          "conda-forge/python-dateutil-feedstock",
+          "conda-forge/types-python-dateutil-feedstock",
+          "deepin-community/python-dateutil",
+          "jmcantrell/python-dateutils",
+          "karpitsky/python-dateutil",
+          "paxan/python-dateutil",
+          "themartiancompany/python2-dateutil-ur"
+        ],
+        "challenger_order": [
+          "apple-oss-distributions/python_dateutil",
+          "centosupdated/python-dateutil",
+          "clones/python-dateutil",
+          "deepin-community/python-dateutil",
+          "karpitsky/python-dateutil",
+          "paxan/python-dateutil",
+          "conda-forge/python-dateutil-feedstock",
+          "conda-forge/types-python-dateutil-feedstock",
+          "jmcantrell/python-dateutils",
+          "themartiancompany/python2-dateutil-ur"
+        ],
+        "baseline": {
+          "repo": "apple-oss-distributions/python_dateutil",
+          "source_index": 5,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        },
+        "challenger": {
+          "repo": "apple-oss-distributions/python_dateutil",
+          "source_index": 5,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "default_branch": "main",
+          "archived": false,
+          "fork": null,
+          "description": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "exact_name": true
+        }
+      },
+      "example_response_keys": [
+        "id",
+        "name",
+        "owner",
+        "repository_full_name",
+        "permissions",
+        "allow_auto_merge",
+        "allow_merge_commit",
+        "allow_rebase_merge",
+        "allow_squash_merge",
+        "allow_update_branch",
+        "clone_url",
+        "size",
+        "default_branch",
+        "git_commits_url",
+        "git_refs_url",
+        "git_url",
+        "master_branch",
+        "visibility",
+        "archived",
+        "is_code_search_indexed",
+        "display_title",
+        "display_url"
+      ]
+    }
+  ],
+  "scope": "shared prospective acquisition and rank selections; no external reference passed to selector; no source validation yet"
+}
