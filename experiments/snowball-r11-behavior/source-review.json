@@ -1,0 +1,264 @@
+{
+  "id": "R11-SOURCE-ACQUISITION-01",
+  "parent": "dbc6479466421569af7469f12a75018a40297948",
+  "rows": [
+    {
+      "family": "PATCH",
+      "name": "RobinBressan/json-git",
+      "id": 81203400,
+      "path": "src/applyPatch.js",
+      "sha": "3f1633f538599c3caf6888166e80b3dcaf657254",
+      "url": "https://github.com/RobinBressan/json-git/blob/ef4134c76730fbc930f8072cd915ef06598b1493/src/applyPatch.js",
+      "description": "A pure JS local Git to versionize any JSON",
+      "commit": "ef4134c76730fbc930f8072cd915ef06598b1493",
+      "trace": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_source",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "BOUND_SOURCE",
+      "capability": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "metadata": {
+        "id": 81203400,
+        "name": "RobinBressan/json-git",
+        "description": "A pure JS local Git to versionize any JSON",
+        "archived": false,
+        "declared_license": "MIT"
+      },
+      "size": 1363,
+      "line_count": 52,
+      "anchors": [
+        {
+          "line": 8,
+          "text": "export default function applyPatch(patch, data, resolver) {"
+        },
+        {
+          "line": 15,
+          "text": "        case 'add':"
+        },
+        {
+          "line": 28,
+          "text": "        case 'replace':"
+        },
+        {
+          "line": 41,
+          "text": "        case 'remove':"
+        }
+      ],
+      "reason": "Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."
+    },
+    {
+      "family": "PATCH",
+      "name": "steveukx/git-js",
+      "id": 11858025,
+      "path": "simple-git/src/git.mjs",
+      "sha": "f3e9fa387f4f5d6f4130c12614bf53bb9f1c18c6",
+      "url": "https://github.com/steveukx/git-js/blob/c6820e3b130686d792a866cfe925635255129eee/simple-git/src/git.mjs",
+      "description": "A light weight interface for running git commands in any node.js application.",
+      "commit": "c6820e3b130686d792a866cfe925635255129eee",
+      "trace": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_source",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "BOUND_SOURCE",
+      "capability": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "metadata": {
+        "id": 11858025,
+        "name": "steveukx/git-js",
+        "description": "A light weight interface for running git commands in any node.js application.",
+        "archived": false,
+        "declared_license": "MIT"
+      },
+      "size": 15875,
+      "line_count": 574,
+      "anchors": [
+        {
+          "line": 25,
+          "text": "import {applyPatchTask} from \"./lib/tasks/apply-patch\";"
+        },
+        {
+          "line": 507,
+          "text": "Git.prototype.applyPatch = function (patches) {"
+        },
+        {
+          "line": 510,
+          "text": "           `git.applyPatch requires one or more string patches as the first argument`"
+        },
+        {
+          "line": 512,
+          "text": "      : applyPatchTask(asArray(patches), getTrailingOptions([].slice.call(arguments, 1)));"
+        }
+      ],
+      "reason": "Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."
+    },
+    {
+      "family": "JCS",
+      "name": "RubyLouvre/avalon.oniui",
+      "id": 18910239,
+      "path": "mocha/mocha.js",
+      "sha": "a3aedf07c586c435aa1be0cae50980a021b80921",
+      "url": "https://github.com/RubyLouvre/avalon.oniui/blob/a63f173012dde75755b2edb839edd2860e7d8640/mocha/mocha.js",
+      "description": "基于avalon的组件库",
+      "commit": "a63f173012dde75755b2edb839edd2860e7d8640",
+      "trace": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_source",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "BOUND_SOURCE",
+      "capability": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "metadata": {
+        "id": 18910239,
+        "name": "RubyLouvre/avalon.oniui",
+        "description": "基于avalon的组件库",
+        "archived": false,
+        "declared_license": null
+      },
+      "size": 123213,
+      "line_count": 5812,
+      "anchors": [
+        {
+          "line": 816,
+          "text": "  return JSON.stringify(this, function(key, val){"
+        },
+        {
+          "line": 2033,
+          "text": "      err.actual = actual = stringify(canonicalize(actual));"
+        },
+        {
+          "line": 2034,
+          "text": "      err.expected = expected = stringify(canonicalize(expected));"
+        },
+        {
+          "line": 2306,
+          "text": "  return JSON.stringify(obj, null, 2);"
+        },
+        {
+          "line": 2316,
+          "text": " function canonicalize(obj, stack) {"
+        },
+        {
+          "line": 2321,
+          "text": "   var canonicalizedObj;"
+        },
+        {
+          "line": 2325,
+          "text": "     canonicalizedObj = utils.map(obj, function(item) {"
+        },
+        {
+          "line": 2326,
+          "text": "       return canonicalize(item, stack);"
+        },
+        {
+          "line": 2331,
+          "text": "     canonicalizedObj = {};"
+        },
+        {
+          "line": 2332,
+          "text": "     utils.forEach(utils.keys(obj).sort(), function(key) {"
+        },
+        {
+          "line": 2333,
+          "text": "       canonicalizedObj[key] = canonicalize(obj[key], stack);"
+        },
+        {
+          "line": 2337,
+          "text": "     canonicalizedObj = obj;"
+        },
+        {
+          "line": 2340,
+          "text": "   return canonicalizedObj;"
+        },
+        {
+          "line": 2896,
+          "text": "    process.stdout.write(JSON.stringify(result, null, 2 ));"
+        }
+      ],
+      "reason": "Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."
+    },
+    {
+      "family": "JCS",
+      "name": "AGProjects/sylkrtc.js",
+      "id": 41541238,
+      "path": "lib/zrtp.js",
+      "sha": "55f082fe6c70418726726e0cf992add92b007567",
+      "url": "https://github.com/AGProjects/sylkrtc.js/blob/8ef97deca59c5dfb13b5af66de0e087360cc05da/lib/zrtp.js",
+      "description": "JavaScript SylkRTC API library",
+      "commit": "8ef97deca59c5dfb13b5af66de0e087360cc05da",
+      "trace": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_source",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "BOUND_SOURCE",
+      "capability": "UNKNOWN",
+      "adoption": "BLOCKED",
+      "metadata": {
+        "id": 41541238,
+        "name": "AGProjects/sylkrtc.js",
+        "description": "JavaScript SylkRTC API library",
+        "archived": false,
+        "declared_license": "MIT"
+      },
+      "size": 24456,
+      "line_count": 616,
+      "anchors": [
+        {
+          "line": 38,
+          "text": "function canonicalize(value) {"
+        },
+        {
+          "line": 40,
+          "text": "        return '[' + value.map(canonicalize).join(',') + ']';"
+        },
+        {
+          "line": 43,
+          "text": "        const keys = Object.keys(value).sort();"
+        },
+        {
+          "line": 44,
+          "text": "        return '{' + keys.map(k => JSON.stringify(k) + ':' + canonicalize(value[k])).join(',') + '}';"
+        },
+        {
+          "line": 46,
+          "text": "    return JSON.stringify(value);"
+        },
+        {
+          "line": 292,
+          "text": "        const canonical = canonicalize(payload);"
+        },
+        {
+          "line": 324,
+          "text": "        const canonical = canonicalize(unsigned);"
+        }
+      ],
+      "reason": "Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."
+    }
+  ],
+  "attempts": 12,
+  "scope": "Two live channels; top two valid code hits per family; repository channel returned candidates but not source-reviewed under frozen budget. Code hits may be irrelevant. No capability verification or credit promotion from anchors alone."
+}
