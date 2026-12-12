@@ -1,0 +1,753 @@
+{
+  "id": "T05",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "skills/workflow-artifacts",
+          "rank": 1,
+          "search_id": 1196015872,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "source_pin": null
+        },
+        {
+          "repo": "Dicklesworthstone/doodlestein_self_releaser",
+          "rank": 2,
+          "search_id": 1146170115,
+          "url": "https://github.com/Dicklesworthstone/doodlestein_self_releaser",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "sheeki03/tirith",
+          "rank": 1,
+          "search_id": 1147679251,
+          "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+          "source_pin": {
+            "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+            "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "OWASP/OFFAT",
+          "rank": 2,
+          "search_id": 696458479,
+          "url": "https://github.com/OWASP/OFFAT/blob/a43002b828b0162e8306ffc0578cd06cf556e252/action.yml",
+          "source_pin": {
+            "commit": "a43002b828b0162e8306ffc0578cd06cf556e252",
+            "blob_sha": "53638fb4e99df28371e73cc6278bf110a1317e24",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 34688,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "changesets/action",
+          "rank": 1,
+          "search_id": 202093906,
+          "url": "https://github.com/changesets/action",
+          "source_pin": null
+        },
+        {
+          "repo": "pre-commit/action",
+          "rank": 2,
+          "search_id": 204199630,
+          "url": "https://github.com/pre-commit/action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "skills/workflow-artifacts",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1196015872
+      ]
+    },
+    {
+      "repo": "Dicklesworthstone/doodlestein_self_releaser",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Dicklesworthstone/doodlestein_self_releaser",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1146170115
+      ]
+    },
+    {
+      "repo": "sheeki03/tirith",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+            "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1147679251
+      ]
+    },
+    {
+      "repo": "OWASP/OFFAT",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/OWASP/OFFAT/blob/a43002b828b0162e8306ffc0578cd06cf556e252/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "a43002b828b0162e8306ffc0578cd06cf556e252",
+            "blob_sha": "53638fb4e99df28371e73cc6278bf110a1317e24",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        696458479
+      ]
+    },
+    {
+      "repo": "changesets/action",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/changesets/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        202093906
+      ]
+    },
+    {
+      "repo": "pre-commit/action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/pre-commit/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        204199630
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "skills/workflow-artifacts",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1196015872
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1196015872,
+        "name": "skills/workflow-artifacts",
+        "branch": "main",
+        "archived": false,
+        "stars": 16,
+        "forks": 108,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "Dicklesworthstone/doodlestein_self_releaser",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Dicklesworthstone/doodlestein_self_releaser",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1146170115
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1146170115,
+        "name": "Dicklesworthstone/doodlestein_self_releaser",
+        "branch": "main",
+        "archived": false,
+        "stars": 81,
+        "forks": 9,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "NOASSERTION",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "sheeki03/tirith",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+            "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1147679251
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1147679251,
+        "name": "sheeki03/tirith",
+        "branch": "main",
+        "archived": false,
+        "stars": 2792,
+        "forks": 105,
+        "subscribers": 7,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "AGPL-3.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "sheeki03/tirith",
+      "repo_id": 1147679251,
+      "priority_interval": [
+        67.5,
+        92.5
+      ]
+    },
+    {
+      "repo": "Dicklesworthstone/doodlestein_self_releaser",
+      "repo_id": 1146170115,
+      "priority_interval": [
+        25,
+        50
+      ]
+    },
+    {
+      "repo": "skills/workflow-artifacts",
+      "repo_id": 1196015872,
+      "priority_interval": [
+        20,
+        45
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "sheeki03/tirith",
+      "repo_id": 1147679251,
+      "canonical_repo": "sheeki03/tirith",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "AGPL-3.0",
+      "required": [
+        {
+          "key": "name",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "path",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 10,
+            "key": "path"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "size": 4269,
+        "inputs": [
+          "fail_on",
+          "path",
+          "sarif",
+          "ignore",
+          "version"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "fail_on": {
+            "line": 7,
+            "key": "fail_on"
+          },
+          "path": {
+            "line": 10,
+            "key": "path"
+          },
+          "sarif": {
+            "line": 13,
+            "key": "sarif"
+          },
+          "ignore": {
+            "line": 16,
+            "key": "ignore"
+          },
+          "version": {
+            "line": 19,
+            "key": "version"
+          }
+        },
+        "using_anchor": {
+          "line": 23,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "path": "action.yml"
+      },
+      "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+      "provenance": {
+        "id": "T05",
+        "alias": "sheeki03/tirith",
+        "path": "action.yml",
+        "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+        "expected_repo_id": 1147679251,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1147679251,
+        "full_name": "sheeki03/tirith",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "size": 4269,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    },
+    {
+      "repo": "Dicklesworthstone/doodlestein_self_releaser",
+      "repo_id": 1146170115,
+      "canonical_repo": "Dicklesworthstone/doodlestein_self_releaser",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "NOASSERTION",
+      "required": [
+        {
+          "key": "name",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "path",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "7549f292157ff91a5a74a4fc0f0930e8566fa1c9",
+      "provenance": {
+        "id": "T05",
+        "alias": "Dicklesworthstone/doodlestein_self_releaser",
+        "path": "action.yml",
+        "commit": "7549f292157ff91a5a74a4fc0f0930e8566fa1c9",
+        "expected_repo_id": 1146170115,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1146170115,
+        "full_name": "Dicklesworthstone/doodlestein_self_releaser",
+        "reason": "PINNED_FILE_UNAVAILABLE"
+      },
+      "reason": "pinned contract unknown"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "upload workflow artifacts action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:45:58.873Z",
+      "elapsed_ms": 1593,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "skills/workflow-artifacts",
+            "rank": 1,
+            "search_id": 1196015872,
+            "url": "https://github.com/skills/workflow-artifacts",
+            "source_pin": null
+          },
+          {
+            "repo": "Dicklesworthstone/doodlestein_self_releaser",
+            "rank": 2,
+            "search_id": 1146170115,
+            "url": "https://github.com/Dicklesworthstone/doodlestein_self_releaser",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"name\" \"path\" upload",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:00.467Z",
+      "elapsed_ms": 2302,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "sheeki03/tirith",
+            "rank": 1,
+            "search_id": 1147679251,
+            "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+            "source_pin": {
+              "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+              "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "OWASP/OFFAT",
+            "rank": 2,
+            "search_id": 696458479,
+            "url": "https://github.com/OWASP/OFFAT/blob/a43002b828b0162e8306ffc0578cd06cf556e252/action.yml",
+            "source_pin": {
+              "commit": "a43002b828b0162e8306ffc0578cd06cf556e252",
+              "blob_sha": "53638fb4e99df28371e73cc6278bf110a1317e24",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 34688,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "name action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:02.770Z",
+      "elapsed_ms": 1183,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "changesets/action",
+            "rank": 1,
+            "search_id": 202093906,
+            "url": "https://github.com/changesets/action",
+            "source_pin": null
+          },
+          {
+            "repo": "pre-commit/action",
+            "rank": 2,
+            "search_id": 204199630,
+            "url": "https://github.com/pre-commit/action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "skills/workflow-artifacts"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:03.954Z",
+      "elapsed_ms": 971,
+      "metadata": {
+        "id": 1196015872,
+        "name": "skills/workflow-artifacts",
+        "branch": "main",
+        "archived": false,
+        "stars": 16,
+        "forks": 108,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "Dicklesworthstone/doodlestein_self_releaser"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:04.925Z",
+      "elapsed_ms": 1022,
+      "metadata": {
+        "id": 1146170115,
+        "name": "Dicklesworthstone/doodlestein_self_releaser",
+        "branch": "main",
+        "archived": false,
+        "stars": 81,
+        "forks": 9,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "NOASSERTION"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "sheeki03/tirith"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:05.947Z",
+      "elapsed_ms": 817,
+      "metadata": {
+        "id": 1147679251,
+        "name": "sheeki03/tirith",
+        "branch": "main",
+        "archived": false,
+        "stars": 2792,
+        "forks": 105,
+        "subscribers": 7,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "AGPL-3.0"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "sheeki03/tirith",
+        "path": "action.yml",
+        "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:06.765Z",
+      "elapsed_ms": 592,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "size": 4269,
+        "inputs": [
+          "fail_on",
+          "path",
+          "sarif",
+          "ignore",
+          "version"
+        ],
+        "using": "composite"
+      }
+    },
+    {
+      "ordinal": 8,
+      "kind": "branch",
+      "args": {
+        "repo": "Dicklesworthstone/doodlestein_self_releaser",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:46:07.372Z",
+      "elapsed_ms": 821,
+      "commit": "7549f292157ff91a5a74a4fc0f0930e8566fa1c9"
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "Dicklesworthstone/doodlestein_self_releaser",
+        "path": "action.yml",
+        "commit": "7549f292157ff91a5a74a4fc0f0930e8566fa1c9"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:46:08.193Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "elapsed_ms": 556,
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}
