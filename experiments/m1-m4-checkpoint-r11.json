@@ -1,0 +1,27 @@
+{
+  "id": "M1-M4-CHECKPOINT-R11",
+  "based_on": "e0f4a650d481b1399b38584688acd4c093e2b61f",
+  "goal": "GOAL-M1-M4-001",
+  "global_champion": "DESF 0.3.1-preprod",
+  "M0": "VERIFIED_HISTORICAL_NATIVE",
+  "M1": "PARTIAL",
+  "M2": "PARTIAL_WITH_SCOPED_E4_OWN_CODE",
+  "M3": "BLOCKED",
+  "M4": "PARTIAL",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "r11": {
+    "native_run": 49009095193,
+    "qualification": "QUALIFIED_SCOPED_BEHAVIOR",
+    "patch_passed": 108,
+    "jcs_passed": 6,
+    "controls_passed": 27,
+    "old_desf_jcs_exact": 4
+  },
+  "remaining": [
+    "validated actual contextual channel credit in a common complete accepted version",
+    "task-specific evidence including non-JSON research and claims required by scope",
+    "new independent complete matched version competition at frozen gate",
+    "integrated verified correction, actual recurrence, and release evidence"
+  ]
+}

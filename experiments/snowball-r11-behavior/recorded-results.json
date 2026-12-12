@@ -1,0 +1,1399 @@
+{
+  "id": "R11-TWO-FAMILY-BEHAVIOR-PILOT-01",
+  "controls": [
+    {
+      "id": "pointer_escape_order",
+      "pass": true
+    },
+    {
+      "id": "bad_pointer_escape",
+      "pass": true
+    },
+    {
+      "id": "missing_parent",
+      "pass": true
+    },
+    {
+      "id": "test_strict_type",
+      "pass": true
+    },
+    {
+      "id": "test_key_order",
+      "pass": true
+    },
+    {
+      "id": "move_descendant",
+      "pass": true
+    },
+    {
+      "id": "leading_zero",
+      "pass": true
+    },
+    {
+      "id": "array_replace_not_insert",
+      "pass": true
+    },
+    {
+      "id": "copy_no_alias",
+      "pass": true
+    },
+    {
+      "id": "failed_patch_atomic",
+      "pass": true
+    },
+    {
+      "id": "prototype_safe_own_data",
+      "pass": true
+    },
+    {
+      "id": "inherited_path_rejected",
+      "pass": true
+    },
+    {
+      "id": "root_remove_rejected",
+      "pass": true
+    },
+    {
+      "id": "root_replace",
+      "pass": true
+    },
+    {
+      "id": "patch_invalid_op",
+      "pass": true
+    },
+    {
+      "id": "resource_limit",
+      "pass": true
+    },
+    {
+      "id": "jcs_key_order",
+      "pass": true
+    },
+    {
+      "id": "jcs_permutation",
+      "pass": true
+    },
+    {
+      "id": "jcs_array_order",
+      "pass": true
+    },
+    {
+      "id": "jcs_surrogate_value",
+      "pass": true
+    },
+    {
+      "id": "jcs_surrogate_key",
+      "pass": true
+    },
+    {
+      "id": "jcs_nonfinite",
+      "pass": true
+    },
+    {
+      "id": "jcs_no_accessors",
+      "pass": true
+    },
+    {
+      "id": "grader_rejects_crash",
+      "pass": true
+    },
+    {
+      "id": "grader_rejects_wrong_success",
+      "pass": true
+    },
+    {
+      "id": "grader_rejects_mutation",
+      "pass": true
+    },
+    {
+      "id": "grader_rejects_negative_success",
+      "pass": true
+    }
+  ],
+  "patch": [
+    {
+      "path": "spec_tests.json",
+      "role": "development",
+      "status": "PASS",
+      "total": 17,
+      "disabled": 1,
+      "invalid": 0,
+      "enabled": 16,
+      "positive": 12,
+      "negative": 4,
+      "passed": 16,
+      "failed": [],
+      "records": [
+        {
+          "index": 0,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 1,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 2,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 3,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 4,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 5,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 6,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 7,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 8,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 9,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "TEST_FAILED",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 10,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 11,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 12,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 14,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 15,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "TEST_FAILED",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 16,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "path": "tests.json",
+      "role": "evaluation",
+      "status": "PASS",
+      "total": 95,
+      "disabled": 3,
+      "invalid": 0,
+      "enabled": 92,
+      "positive": 62,
+      "negative": 30,
+      "passed": 92,
+      "failed": [],
+      "records": [
+        {
+          "index": 0,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 1,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 2,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 3,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 4,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 5,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 6,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 7,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 8,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 9,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 11,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 12,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 13,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 14,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 15,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 16,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 17,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 18,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 19,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 20,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 21,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 22,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 23,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 24,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 25,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 26,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 27,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 28,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 29,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 30,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 31,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 32,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 33,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 34,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 35,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 36,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 37,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 38,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 39,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 40,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 41,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 42,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 43,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 44,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 45,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 46,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 47,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 48,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 49,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 50,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 51,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 52,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 53,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 54,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 55,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "TEST_FAILED",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 57,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 58,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 59,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 60,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 61,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 62,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 63,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 64,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 65,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 66,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 67,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 68,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 69,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 70,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 71,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 72,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 73,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 74,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 75,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "POINTER_SYNTAX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 76,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "POINTER_SYNTAX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 77,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 78,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 79,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 80,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 81,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 82,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 83,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 84,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 86,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "PATCH_SCHEMA",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 87,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 88,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 89,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 90,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "MISSING_TARGET",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 91,
+          "pass": true,
+          "immutable": true,
+          "negative": true,
+          "error_code": "ARRAY_INDEX",
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 92,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 93,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        },
+        {
+          "index": 94,
+          "pass": true,
+          "immutable": true,
+          "negative": false,
+          "error_code": null,
+          "unexpected_error": null,
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "jcs": {
+    "status": "PASS",
+    "count": 6,
+    "passed": 6,
+    "old_desf_exact": 4,
+    "results": [
+      {
+        "name": "arrays",
+        "status": "PASS",
+        "expected_sha256": "099601b171cafed97c333f8878d68e7f8c8f795412adb34b2fdcf0e7c7beac42",
+        "actual_sha256": "099601b171cafed97c333f8878d68e7f8c8f795412adb34b2fdcf0e7c7beac42",
+        "exact_bytes": true,
+        "idempotent": true,
+        "immutable": true,
+        "old_desf": {
+          "status": "EXECUTED",
+          "exact_bytes": true,
+          "sha256": "099601b171cafed97c333f8878d68e7f8c8f795412adb34b2fdcf0e7c7beac42"
+        }
+      },
+      {
+        "name": "french",
+        "status": "PASS",
+        "expected_sha256": "d99d0ebdcb0033cb858cfa830ae46bc0fb3309413b271f1da828c89901a27ed5",
+        "actual_sha256": "d99d0ebdcb0033cb858cfa830ae46bc0fb3309413b271f1da828c89901a27ed5",
+        "exact_bytes": true,
+        "idempotent": true,
+        "immutable": true,
+        "old_desf": {
+          "status": "EXECUTED",
+          "exact_bytes": true,
+          "sha256": "d99d0ebdcb0033cb858cfa830ae46bc0fb3309413b271f1da828c89901a27ed5"
+        }
+      },
+      {
+        "name": "structures",
+        "status": "PASS",
+        "expected_sha256": "605f65004ec2db7692522a0852c22f1c989e036d547e88963d1a3143cf3195d5",
+        "actual_sha256": "605f65004ec2db7692522a0852c22f1c989e036d547e88963d1a3143cf3195d5",
+        "exact_bytes": true,
+        "idempotent": true,
+        "immutable": true,
+        "old_desf": {
+          "status": "EXECUTED",
+          "exact_bytes": false,
+          "sha256": "88c62a549feedb12808bd0ee599cd12fd1923cc3c34f9d716a8e4ea5dfd0d5ba"
+        }
+      },
+      {
+        "name": "unicode",
+        "status": "PASS",
+        "expected_sha256": "0d99aad92a125196ff887876643fd3206786a84ddce2cee52ba4ad256d2381d3",
+        "actual_sha256": "0d99aad92a125196ff887876643fd3206786a84ddce2cee52ba4ad256d2381d3",
+        "exact_bytes": true,
+        "idempotent": true,
+        "immutable": true,
+        "old_desf": {
+          "status": "EXECUTED",
+          "exact_bytes": true,
+          "sha256": "0d99aad92a125196ff887876643fd3206786a84ddce2cee52ba4ad256d2381d3"
+        }
+      },
+      {
+        "name": "values",
+        "status": "PASS",
+        "expected_sha256": "2d5e01a318d0f0879ab568c4be289c8b1f64ef8921a53c6277d5e069978baacb",
+        "actual_sha256": "2d5e01a318d0f0879ab568c4be289c8b1f64ef8921a53c6277d5e069978baacb",
+        "exact_bytes": true,
+        "idempotent": true,
+        "immutable": true,
+        "old_desf": {
+          "status": "EXECUTED",
+          "exact_bytes": true,
+          "sha256": "2d5e01a318d0f0879ab568c4be289c8b1f64ef8921a53c6277d5e069978baacb"
+        }
+      },
+      {
+        "name": "weird",
+        "status": "PASS",
+        "expected_sha256": "6af595a9aa80110b964b4de3f82a05fa6ae7423005019bacfa2620dddc4e94d1",
+        "actual_sha256": "6af595a9aa80110b964b4de3f82a05fa6ae7423005019bacfa2620dddc4e94d1",
+        "exact_bytes": true,
+        "idempotent": true,
+        "immutable": true,
+        "old_desf": {
+          "status": "EXECUTED",
+          "exact_bytes": false,
+          "sha256": "d7970caf3b20f267e7c37768bfddde5de29162d21cbd3a7482464faa1fc28326"
+        }
+      }
+    ]
+  },
+  "data_attempts": 14,
+  "data_trace": [
+    {
+      "repo": "json-patch/json-patch-tests",
+      "commit": "2a928f9044aad35c74e2788d498bcf2c6b91adea",
+      "path": "spec_tests.json",
+      "expected_blob": "c160535b340f7c21388a463616ef0bfb4db5f9ca",
+      "ordinal": 1,
+      "status": "BOUND",
+      "actual_blob": "c160535b340f7c21388a463616ef0bfb4db5f9ca",
+      "size": 4031
+    },
+    {
+      "repo": "json-patch/json-patch-tests",
+      "commit": "2a928f9044aad35c74e2788d498bcf2c6b91adea",
+      "path": "tests.json",
+      "expected_blob": "ae1f7f02b66f3f924b21efcd3ce42b28296a024e",
+      "ordinal": 2,
+      "status": "BOUND",
+      "actual_blob": "ae1f7f02b66f3f924b21efcd3ce42b28296a024e",
+      "size": 18707
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/input/arrays.json",
+      "expected_blob": "20e62263c430a205944284778973c7633d5879b1",
+      "ordinal": 3,
+      "status": "BOUND",
+      "actual_blob": "20e62263c430a205944284778973c7633d5879b1",
+      "size": 62
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/output/arrays.json",
+      "expected_blob": "5efb93db77cb8aaeffcda0c9bf7c474d5183360b",
+      "ordinal": 4,
+      "status": "BOUND",
+      "actual_blob": "5efb93db77cb8aaeffcda0c9bf7c474d5183360b",
+      "size": 32
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/input/french.json",
+      "expected_blob": "4ff6d3de24ce8a488a205ac97f04c480cbc38ab8",
+      "ordinal": 5,
+      "status": "BOUND",
+      "actual_blob": "4ff6d3de24ce8a488a205ac97f04c480cbc38ab8",
+      "size": 150
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/output/french.json",
+      "expected_blob": "2e15cd1b22fe2723596e4ba513e0e269a56939c6",
+      "ordinal": 6,
+      "status": "BOUND",
+      "actual_blob": "2e15cd1b22fe2723596e4ba513e0e269a56939c6",
+      "size": 130
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/input/structures.json",
+      "expected_blob": "eb71efb84cf0bb9a022d0c3cbe1e286f0000f824",
+      "ordinal": 7,
+      "status": "BOUND",
+      "actual_blob": "eb71efb84cf0bb9a022d0c3cbe1e286f0000f824",
+      "size": 138
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/output/structures.json",
+      "expected_blob": "dc21e2424e9cc4c84e4cc1114826f3d146bd6156",
+      "ordinal": 8,
+      "status": "BOUND",
+      "actual_blob": "dc21e2424e9cc4c84e4cc1114826f3d146bd6156",
+      "size": 98
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/input/unicode.json",
+      "expected_blob": "4b5bc7699670c930aab223a46114c2c5c3e612cd",
+      "ordinal": 9,
+      "status": "BOUND",
+      "actual_blob": "4b5bc7699670c930aab223a46114c2c5c3e612cd",
+      "size": 39
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/output/unicode.json",
+      "expected_blob": "ee60fd121be2f97943e77eb16294c211a915faa7",
+      "ordinal": 10,
+      "status": "BOUND",
+      "actual_blob": "ee60fd121be2f97943e77eb16294c211a915faa7",
+      "size": 30
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/input/values.json",
+      "expected_blob": "f7712c2fbb73d7afd30e14a15d8c5a2791ce1cd9",
+      "ordinal": 11,
+      "status": "BOUND",
+      "actual_blob": "f7712c2fbb73d7afd30e14a15d8c5a2791ce1cd9",
+      "size": 182
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/output/values.json",
+      "expected_blob": "29b720b6e754a0dd9c4dbddac69bdc5cd3ab8792",
+      "ordinal": 12,
+      "status": "BOUND",
+      "actual_blob": "29b720b6e754a0dd9c4dbddac69bdc5cd3ab8792",
+      "size": 118
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/input/weird.json",
+      "expected_blob": "53fabe67bc60bb1897a91c9387caf4b8abb5ef29",
+      "ordinal": 13,
+      "status": "BOUND",
+      "actual_blob": "53fabe67bc60bb1897a91c9387caf4b8abb5ef29",
+      "size": 283
+    },
+    {
+      "repo": "cyberphone/json-canonicalization",
+      "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+      "path": "testdata/output/weird.json",
+      "expected_blob": "62c83a333e3141f9e16767a7829debbd34bfa913",
+      "ordinal": 14,
+      "status": "BOUND",
+      "actual_blob": "62c83a333e3141f9e16767a7829debbd34bfa913",
+      "size": 214
+    }
+  ],
+  "qualification": "QUALIFIED_SCOPED_BEHAVIOR",
+  "global_promotion": "BLOCKED",
+  "upstream_execution": 0,
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "provenance": {
+    "checkout": "e0f4a650d481b1399b38584688acd4c093e2b61f",
+    "run_id": 49009095193,
+    "job_id": 150743631515,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49009095193",
+    "schedule_blob": "13f4f5009b3dbb1e40011e5ff5c61abc60b4bb84",
+    "contract_blob": "ea8946421b37cfcd261bddfe1f7bf0761f569ecf",
+    "source_blob": "8f356882266e5a4a6886d95876150ca1bff2da88",
+    "discovery_blob": "01830b104e058f34b5f15a781dcbbe093d58b244",
+    "native_inherited": {
+      "desf": 28,
+      "snowball": 20,
+      "python_transport": 15
+    },
+    "scope": "Actual native run of self-authored modules on external pinned inert data; no upstream code execution. Controlled tests authored alongside implementation, not independent whole tasks."
+  },
+  "known_cost": {
+    "research": 12,
+    "native_data": 14,
+    "prior_patch_reference_feasibility": 7,
+    "jcs_reference_metadata_and_docs": 6,
+    "redundant_patch_metadata_tree_check": 3,
+    "original_desf_read": 1,
+    "official_rfc_page_open_calls": 7,
+    "note": "Research and data attempts counted separately. Extra setup reads disclosed; not complete connector overhead, underlying HTTP, token, money or human effort."
+  },
+  "limitations": [
+    "All 108 enabled Patch cases passed; 4 disabled explicitly excluded before execution. Negative tests establish explicit typed rejection and no mutation, not exact upstream error-text or reason equivalence for every case. 16 development cases separate from 92 evaluation cases.",
+    "Six JCS vectors cover exact canonical bytes, idempotence and immutability; four match actual old DESF canonical() and two differ. This is an interoperability diagnostic, not an old Champion failure against its own historical contract.",
+    "Raw duplicate-key detection, full 100m numeric corpus, comprehensive safety/security/license/integration and migration not verified.",
+    "Only two related JSON behavior families; implementation and research decisions authored by current agent. No autonomous generic policy competition, new channel credit validation or accepted complete-version promotion."
+  ],
+  "decision": "QUALIFIED_SCOPED_ONLY",
+  "global_axes": {
+    "M0": "VERIFIED_HISTORICAL_NATIVE",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL_WITH_SCOPED_E4_OWN_CODE",
+    "M3": "BLOCKED",
+    "M4": "PARTIAL",
+    "M5": "NOT_GIVEN",
+    "absolute_preproduction": "NOT_DEMONSTRATED"
+  }
+}

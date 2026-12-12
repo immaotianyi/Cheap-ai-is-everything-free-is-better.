@@ -1,0 +1,32 @@
+{
+  "id": "INFLECTION-R11-BEHAVIOR-001",
+  "state": "SCOPED_BEHAVIOR_VERIFIED_NOT_GLOBAL_INTERNALIZED",
+  "observations": {
+    "discovery": "Four bound source hits; none warranted adoption. Pinned source review demonstrated Git text patch and diagnostic canonicalizer false relevance; use standards, independent behavior, not anchor matching.",
+    "external_behavior": {
+      "patch_enabled": 108,
+      "patch_passed": 108,
+      "jcs_passed": 6,
+      "control_passed": 27
+    },
+    "actual_old_desf_mismatch": [
+      {
+        "name": "structures",
+        "expected_sha256": "605f65004ec2db7692522a0852c22f1c989e036d547e88963d1a3143cf3195d5",
+        "old_sha256": "88c62a549feedb12808bd0ee599cd12fd1923cc3c34f9d716a8e4ea5dfd0d5ba"
+      },
+      {
+        "name": "weird",
+        "expected_sha256": "6af595a9aa80110b964b4de3f82a05fa6ae7423005019bacfa2620dddc4e94d1",
+        "old_sha256": "d7970caf3b20f267e7c37768bfddde5de29162d21cbd3a7482464faa1fc28326"
+      }
+    ]
+  },
+  "hypotheses": [
+    "Interoperability mismatches result from differences in Python and ECMAScript serialization and property ordering; do not infer exact causes until actual fixed vector diagnosis.",
+    "A task-specific external behavior oracle can distinguish actual capability where identity or declaration alone cannot; this pilot qualifies the bounded oracle, not universal utility.",
+    "A general research workflow should select verification plans and behavior-bearing evidence before implementation, rather than count source hits as useful. Need prospective matched complete-version test."
+  ],
+  "decision": "Retain existing historical canonical(), digest and chain. Own behavior_r11.mjs is isolated, not a default module or adopted external dependency. Preserve old evidence and all original promotion gates.",
+  "next": "Build a common complete research/verification envelope with explicit task-specific independent acceptance, usable on more than one actual task family; compare a credible fixed retrieval/evidence policy and a bounded challenger on new task artifacts and matched costs, with predeclared cost wins on equal valid outcome. Use R11 as development/regression, not holdout. M4 requires accepted correction and fresh recurrence in same executable workflow."
+}
