@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 994fa36635da384f46c19b981f53399bf736e866. R12 recurrence schema-only reads completed.
+Last verified parent: bb6b9dda7aaf253ff7c4e4b66e66e7f3f8085906. R12 recurrence-specific independent evaluator frozen.
 
 ## Governing goal
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on one accepted complete executable version for declared general research scope. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical verified; M1 PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED; M2 PARTIAL_WITH_SCOPED_E4_RUNTIME; M3 PARTIAL_SCOPED_COMPETITION_PASSED; M4 PARTIAL_PENDING_SCOPED_RECURRENCE; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption permission. Keep >=70% strict wins and original critical gates.
@@ -21,3 +21,6 @@ Freeze small R12 recurrence before execution: actual old known-source overhead o
 
 ## R12 recurrence reference feasibility
 [{"id":"R02","status":"BOUND_DATA","count":3},{"id":"R03","status":"BOUND_DATA","count":174},{"id":"R04","status":"BOUND_DATA","count":83}]. Only aggregate schema emitted. Next: freeze recurrence judge, schedule and same-module execution before acquisition. FEASIBLE.
+
+## R12 recurrence execution freeze
+[Contract](experiments/snowball-r12-runtime/recurrence-contract.json), [judge](experiments/snowball-r12-runtime/evaluate_recurrence.mjs), [runner](experiments/snowball-r12-runtime/run_recurrence_connector.mjs). R01 174, R02 3, R03 174, R04 83 records. Same frozen policy module and calibration credit. Live mislocated recovery tested separately from positive cost recurrence; controlled alternate-source recovery and same-path no-retry abstention both required. Next: bind exact schedule and execute each actual pair. No default change before native recurrence proof.
