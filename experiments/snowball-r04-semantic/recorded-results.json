@@ -1,0 +1,1300 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "selftests": 6,
+  "task_count": 8,
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "encode url",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T01-C2",
+        "repo": "openshift/origin",
+        "source": {
+          "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/oauthserver/oauth/external/handler.go#L339-L341",
+          "commit": "00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+          "path": "pkg/oauthserver/oauth/external/handler.go",
+          "lines": [
+            339,
+            341
+          ],
+          "connector_blob": "53659a3e674d931ef2f616fb4a5522c079270faa",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "53659a3e674d931ef2f616fb4a5522c079270faa",
+          "file_sha256": "4de1d066ddac2afe5b6c7a1d15a8610983f3670630b13fef65f5c2303b054c43",
+          "excerpt_sha256": "c5d938b43e352286a9fccd7c185b606316ef4d5f100019159662ec124967fc00",
+          "file_lines": 349
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T01-C1",
+        "repo": "hoisie/web",
+        "source": {
+          "url": "https://github.com/hoisie/web/blob/a498c022b2c0babab2bf9c0400754190b24c8c39/helpers.go#L47-L57",
+          "commit": "a498c022b2c0babab2bf9c0400754190b24c8c39",
+          "path": "helpers.go",
+          "lines": [
+            47,
+            57
+          ],
+          "connector_blob": "a87e93f4673c9b0b655a19a89165ac7ed5b2d516",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "a87e93f4673c9b0b655a19a89165ac7ed5b2d516",
+          "file_sha256": "8849af4b6d93551e6810610b9e9acfd0dbc4e8fe86ea4359452d1682dcb95855",
+          "excerpt_sha256": "4a580738d82bd44c56e8f3e7aeb8d16abb5e20b0c36f14ba4efa2218d183683a",
+          "file_lines": 114
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          37.5,
+          62.5
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Explicitly escapes both query keys and values and joins them into URL query parameters; directly demonstrates query encoding. Empty input behavior is not verified.",
+          "alternatives": {
+            "T01-C2": "Encodes OAuth state using Base64 URL alphabet, not general query-parameter encoding.",
+            "T01-C3": "Serializes url.URL via String, not explicit URL escaping."
+          },
+          "anchors": [
+            {
+              "line": 50,
+              "text": "url.QueryEscape(k)"
+            },
+            {
+              "line": 52,
+              "text": "url.QueryEscape(v)"
+            }
+          ]
+        },
+        "outcome": "FAIL"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T01-C1",
+          "repo": "hoisie/web",
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T01-C2",
+          "repo": "openshift/origin",
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T01-C3",
+          "repo": "segmentio/objconv",
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": false,
+        "semantic_alternative_for_native": "Encodes OAuth state using Base64 URL alphabet, not general query-parameter encoding.",
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T01-C1": 1,
+        "T01-C2": 2,
+        "T01-C3": 2
+      },
+      "comparison": "LOSS"
+    },
+    {
+      "id": "T02",
+      "language": "Java",
+      "query": "confusion matrix",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T02-C3",
+        "repo": "jdmp/java-data-mining-package",
+        "source": {
+          "url": "https://github.com/jdmp/java-data-mining-package/blob/74e4516b0b7ba8931b71d54d44332e120f675ca9/jdmp-core/src/main/java/org/jdmp/core/algorithm/classification/mlp/MultiLayerNetwork.java#L250-L266",
+          "commit": "74e4516b0b7ba8931b71d54d44332e120f675ca9",
+          "path": "jdmp-core/src/main/java/org/jdmp/core/algorithm/classification/mlp/MultiLayerNetwork.java",
+          "lines": [
+            250,
+            266
+          ],
+          "connector_blob": "dc1101a11420216b882378be359a7236a0b7099f",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "dc1101a11420216b882378be359a7236a0b7099f",
+          "file_sha256": "d1e36f00fac5990402cc9371ff3fdff264e58a7d60a7e9cb0895b9b9ffba9dc4",
+          "excerpt_sha256": "e2432c62deb08ebccfdf0f545faa75e3aeef077c6a5da3f814b451615c557bf3",
+          "file_lines": 367
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T02-C1",
+        "repo": "qsardb/qsardb-common",
+        "source": {
+          "url": "https://github.com/qsardb/qsardb-common/blob/6c5e8e79294bf2b634fb9c1debd5c0b081cc83e1/statistics/src/main/java/org/qsardb/statistics/ClassificationStatistics.java#L68-L81",
+          "commit": "6c5e8e79294bf2b634fb9c1debd5c0b081cc83e1",
+          "path": "statistics/src/main/java/org/qsardb/statistics/ClassificationStatistics.java",
+          "lines": [
+            68,
+            81
+          ],
+          "connector_blob": "bcb30b47097d7b4ffa6f3297632183700d05574a",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "bcb30b47097d7b4ffa6f3297632183700d05574a",
+          "file_sha256": "187a8c70bd10149caa07cec464960bcb3090ba52a4a720c80f58b7a27b03b075",
+          "excerpt_sha256": "d284c7c3d4693860a4f358ca87fd1182939df0d3d2ca6b552c07dd12f1bf77a0",
+          "file_lines": 125
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          0,
+          25
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Constructs a square count matrix by comparing actual and predicted labels; direct confusion matrix computation.",
+          "alternatives": {
+            "T02-C2": "Formats and prints an already-computed confusion matrix; does not show counting.",
+            "T02-C3": "Runs network forward prediction; no actual-versus-predicted count matrix."
+          },
+          "anchors": [
+            {
+              "line": 75,
+              "text": "ci.equals(actual.get(k))"
+            },
+            {
+              "line": 76,
+              "text": "confusion[i][j]++"
+            }
+          ]
+        },
+        "outcome": "PASS"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T02-C1",
+          "repo": "qsardb/qsardb-common",
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T02-C2",
+          "repo": "ixa-ehu/ixa-pipe-ml",
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T02-C3",
+          "repo": "jdmp/java-data-mining-package",
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": false,
+        "semantic_alternative_for_native": "Runs network forward prediction; no actual-versus-predicted count matrix.",
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T02-C1": 2,
+        "T02-C2": 1,
+        "T02-C3": 0
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T03",
+      "language": "JavaScript",
+      "query": "all permutations of a list",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T03-C2",
+        "repo": "observing/square",
+        "source": {
+          "url": "https://github.com/observing/square/blob/0a801de3815526d0d5231976f666e97674312de2/plugins/minify.js#L266-L312",
+          "commit": "0a801de3815526d0d5231976f666e97674312de2",
+          "path": "plugins/minify.js",
+          "lines": [
+            266,
+            312
+          ],
+          "connector_blob": "a3a462233774abba0b16233d71f4c48cad36e8d5",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "a3a462233774abba0b16233d71f4c48cad36e8d5",
+          "file_sha256": "3cf40ad1993ac2e75fa0550ff27da88213056f7d9f419300a28cbd63b36b3b3e",
+          "excerpt_sha256": "46a50a8957e2d265c98b32bafe19fa61bbfab07d584b69c320772decbf3d5487",
+          "file_lines": 317
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          70,
+          95
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T03-C2",
+        "repo": "observing/square",
+        "source": {
+          "url": "https://github.com/observing/square/blob/0a801de3815526d0d5231976f666e97674312de2/plugins/minify.js#L266-L312",
+          "commit": "0a801de3815526d0d5231976f666e97674312de2",
+          "path": "plugins/minify.js",
+          "lines": [
+            266,
+            312
+          ],
+          "connector_blob": "a3a462233774abba0b16233d71f4c48cad36e8d5",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "a3a462233774abba0b16233d71f4c48cad36e8d5",
+          "file_sha256": "3cf40ad1993ac2e75fa0550ff27da88213056f7d9f419300a28cbd63b36b3b3e",
+          "excerpt_sha256": "46a50a8957e2d265c98b32bafe19fa61bbfab07d584b69c320772decbf3d5487",
+          "file_lines": 317
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          70,
+          95
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "The full iterator recursively removes and restores each list element and emits completed arrangements. The public wrapper also includes partial combinations, so only the shown full iterator is relevant, not a claim of exact wrapper behavior.",
+          "alternatives": {
+            "T03-C1": "Generates fixed-length strings over character positions, potentially with repetitions; generator bodies absent.",
+            "T03-C3": "Combines permission bitmasks, unrelated to permutations."
+          },
+          "anchors": [
+            {
+              "line": 283,
+              "text": "permutations.push(seen.slice())"
+            },
+            {
+              "line": 286,
+              "text": "source.splice(i, 0, item)"
+            }
+          ]
+        },
+        "outcome": "PASS"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T03-C1",
+          "repo": "cosmn/node-permutater",
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T03-C2",
+          "repo": "observing/square",
+          "priority_interval": [
+            70,
+            95
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T03-C3",
+          "repo": "veritone/veritone-sdk",
+          "priority_interval": [
+            42.5,
+            67.5
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": true,
+        "semantic_alternative_for_native": null,
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T03-C1": 2,
+        "T03-C2": 3,
+        "T03-C3": 0
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T04",
+      "language": "PHP",
+      "query": "convert decimal to hex",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T04-C2",
+        "repo": "brick/math",
+        "source": {
+          "url": "https://github.com/brick/math/blob/5f1fff59b3413c9dafa67b9c4571c1df1898fac2/src/Internal/Calculator.php#L649-L670",
+          "commit": "5f1fff59b3413c9dafa67b9c4571c1df1898fac2",
+          "path": "src/Internal/Calculator.php",
+          "lines": [
+            649,
+            670
+          ],
+          "connector_blob": "80220e5dd08701b7b2527fc984d92af42fcb7275",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "80220e5dd08701b7b2527fc984d92af42fcb7275",
+          "file_sha256": "1d4f0ee4203b9554808ef20775b838ef2ce9e291356dabb5cfc43e3f39c7a148",
+          "excerpt_sha256": "e674c73a093ed46951ac3f1991d78669f4964f56072459f889512275e28782ad",
+          "file_lines": 671
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T04-C1",
+        "repo": "titledk/silverstripe-calendar",
+        "source": {
+          "url": "https://github.com/titledk/silverstripe-calendar/blob/afba392d26f28d6e5c9a44765eab5a3a171cc850/code/libs/colorpool/Color.php#L93-L99",
+          "commit": "afba392d26f28d6e5c9a44765eab5a3a171cc850",
+          "path": "code/libs/colorpool/Color.php",
+          "lines": [
+            93,
+            99
+          ],
+          "connector_blob": "7f1ec758a5ec31c5686b6ca7be5c2e4110196605",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "7f1ec758a5ec31c5686b6ca7be5c2e4110196605",
+          "file_sha256": "5370ceee2d0d73c76f92d6ed286774a03bd3195da6f1c9153cf32053b5fa3286",
+          "excerpt_sha256": "195afac90b77309cfa86c58766d9dcb92f4e31be33da1ad6bc0cbeeebb5acb9f",
+          "file_lines": 497
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          7.5,
+          32.5
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Direct decimal-to-hex operation with rounding and padding. It is a scoped conversion example, not a claim of arbitrary precision.",
+          "alternatives": {
+            "T04-C2": "Converts bytes to decimal rather than decimal to hexadecimal.",
+            "T04-C3": "Also relevant: recursive BC math conversion; more complex and untested, while C1 directly demonstrates the basic operation."
+          },
+          "anchors": [
+            {
+              "line": 95,
+              "text": "dechex(round($d))"
+            },
+            {
+              "line": 96,
+              "text": "str_pad($h, 2"
+            }
+          ]
+        },
+        "outcome": "PASS"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T04-C1",
+          "repo": "titledk/silverstripe-calendar",
+          "priority_interval": [
+            7.5,
+            32.5
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T04-C2",
+          "repo": "brick/math",
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T04-C3",
+          "repo": "ionux/phactor",
+          "priority_interval": [
+            30,
+            55
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": false,
+        "semantic_alternative_for_native": "Converts bytes to decimal rather than decimal to hexadecimal.",
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T04-C1": 3,
+        "T04-C2": 1,
+        "T04-C3": 2
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T05",
+      "language": "Python",
+      "query": "buffered file reader read text",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T05-C2",
+        "repo": "internetarchive/warc",
+        "source": {
+          "url": "https://github.com/internetarchive/warc/blob/8f05a000a23bbd6501217e37cfd862ffdf19da7f/warc/warc.py#L260-L263",
+          "commit": "8f05a000a23bbd6501217e37cfd862ffdf19da7f",
+          "path": "warc/warc.py",
+          "lines": [
+            260,
+            263
+          ],
+          "connector_blob": "0c762a6ff676af7a8f2f2bc9736b15e8da11d3ac",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "0c762a6ff676af7a8f2f2bc9736b15e8da11d3ac",
+          "file_sha256": "63c8254506218ac2fc88bc0f35bc46b0139aacec3a7d3c30aed957385a7331ec",
+          "excerpt_sha256": "6e02f4f79aaaa6f99c73e7d5ba8407950dc91d5d808d73f96861b15db2d0cf1e",
+          "file_lines": 393
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T05-C1",
+        "repo": "saghul/evergreen",
+        "source": {
+          "url": "https://github.com/saghul/evergreen/blob/22f22f45892f397c23c3e09e6ea1ad4c00b3add8/evergreen/io/stream.py#L96-L102",
+          "commit": "22f22f45892f397c23c3e09e6ea1ad4c00b3add8",
+          "path": "evergreen/io/stream.py",
+          "lines": [
+            96,
+            102
+          ],
+          "connector_blob": "27f1329f32fde7de3bca45741f3848d72fd21f14",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "27f1329f32fde7de3bca45741f3848d72fd21f14",
+          "file_sha256": "9fe915a806acf1384174781f8418126cfbbc6bc37e66f07e2ed6b441fdfbd85e",
+          "excerpt_sha256": "1205c6cfcf428b3275d62eb9522fc73cffe8715e1d03498a601f5dc74854e502",
+          "file_lines": 260
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          37.5,
+          62.5
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Reads data from a buffer by byte count or delimiter, closest to buffered reading. The selected span does not establish file opening or text decoding.",
+          "alternatives": {
+            "T05-C2": "Lazily constructs a WARCReader, but shows no actual buffered read operation.",
+            "T05-C3": "Consumes a specified literal in a parser stream; not general buffered reading."
+          },
+          "anchors": [
+            {
+              "line": 98,
+              "text": "self._read_buffer.read(nbytes)"
+            },
+            {
+              "line": 100,
+              "text": "self._read_buffer.read_until(delimiter)"
+            }
+          ]
+        },
+        "outcome": "FAIL"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T05-C1",
+          "repo": "saghul/evergreen",
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T05-C2",
+          "repo": "internetarchive/warc",
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T05-C3",
+          "repo": "LionelAuroux/pyrser",
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": false,
+        "semantic_alternative_for_native": "Lazily constructs a WARCReader, but shows no actual buffered read operation.",
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T05-C1": 1,
+        "T05-C2": 2,
+        "T05-C3": 1
+      },
+      "comparison": "LOSS"
+    },
+    {
+      "id": "T06",
+      "language": "Ruby",
+      "query": "convert string to number",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T06-C1",
+        "repo": "uken/fluent-plugin-elasticsearch",
+        "source": {
+          "url": "https://github.com/uken/fluent-plugin-elasticsearch/blob/9f9e51ddd012acb36c7f9d7a16e00970004098bc/lib/fluent/plugin/out_elasticsearch.rb#L384-L387",
+          "commit": "9f9e51ddd012acb36c7f9d7a16e00970004098bc",
+          "path": "lib/fluent/plugin/out_elasticsearch.rb",
+          "lines": [
+            384,
+            387
+          ],
+          "connector_blob": "bbbb3f819c02a911fa49d145324ce3c3c026e141",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "bbbb3f819c02a911fa49d145324ce3c3c026e141",
+          "file_sha256": "99b1dbbb3c1bb6dbd46234b97afe22884792aaeefa2e34fca87ab6f832e52284",
+          "excerpt_sha256": "6a8160320b947afa3237a974c24980af0e51648ecd10c26dec484567fb659459",
+          "file_lines": 753
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T06-C3",
+        "repo": "khiemns54/takenoko",
+        "source": {
+          "url": "https://github.com/khiemns54/takenoko/blob/5105f32fcf6b39c0e63e61935d372851de665b54/lib/takenoko/google_client.rb#L129-L132",
+          "commit": "5105f32fcf6b39c0e63e61935d372851de665b54",
+          "path": "lib/takenoko/google_client.rb",
+          "lines": [
+            129,
+            132
+          ],
+          "connector_blob": "595222e7b898dcd56765ca7ee8966185ca4afc68",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "595222e7b898dcd56765ca7ee8966185ca4afc68",
+          "file_sha256": "a019ec7089e9f32885aa5c3d36fb9d6e73a47c691e703b4def957015de92df80",
+          "excerpt_sha256": "c94f52e5da3190230c11675317e3e1162f15092aabbb63c7b9372fdef31e76ac",
+          "file_lines": 134
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "HOLD_UNKNOWN",
+        "priority_interval": [
+          0,
+          25
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Parses numeric input to Float and converts integral values to integer, rescuing conversion errors. No claim that all strings convert.",
+          "alternatives": {
+            "T06-C1": "Converts numeric time into formatted string, the reverse direction.",
+            "T06-C2": "Source retrieval failed; UNKNOWN, not an inferred negative."
+          },
+          "anchors": [
+            {
+              "line": 131,
+              "text": "Float(v)"
+            },
+            {
+              "line": 131,
+              "text": "float.to_i"
+            }
+          ]
+        },
+        "outcome": "PASS"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T06-C1",
+          "repo": "uken/fluent-plugin-elasticsearch",
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T06-C2",
+          "repo": "rubycoco/record",
+          "priority_interval": [
+            0,
+            100
+          ],
+          "source_status": "UNKNOWN"
+        },
+        {
+          "id": "T06-C3",
+          "repo": "khiemns54/takenoko",
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": false,
+        "semantic_alternative_for_native": "Converts numeric time into formatted string, the reverse direction.",
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T06-C1": 0,
+        "T06-C2": 2,
+        "T06-C3": 3
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T07",
+      "language": "Go",
+      "query": "filter array",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T07-C2",
+        "repo": "asaskevich/govalidator",
+        "source": {
+          "url": "https://github.com/asaskevich/govalidator/blob/f61b66f89f4a311bef65f13e575bcf1a2ffadda6/arrays.go#L39-L47",
+          "commit": "f61b66f89f4a311bef65f13e575bcf1a2ffadda6",
+          "path": "arrays.go",
+          "lines": [
+            39,
+            47
+          ],
+          "connector_blob": "5bace2654d3bc561584ae68269de882778b208f2",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "5bace2654d3bc561584ae68269de882778b208f2",
+          "file_sha256": "2fd6d85f216b848b56af59e5aba797acc868ae1c7ae3e46ba740bc780bfe3abf",
+          "excerpt_sha256": "cf07dd68f17f98c7d66b3b2b35bca87665bf56874c13452dcc6251a03804113b",
+          "file_lines": 58
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T07-C2",
+        "repo": "asaskevich/govalidator",
+        "source": {
+          "url": "https://github.com/asaskevich/govalidator/blob/f61b66f89f4a311bef65f13e575bcf1a2ffadda6/arrays.go#L39-L47",
+          "commit": "f61b66f89f4a311bef65f13e575bcf1a2ffadda6",
+          "path": "arrays.go",
+          "lines": [
+            39,
+            47
+          ],
+          "connector_blob": "5bace2654d3bc561584ae68269de882778b208f2",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "5bace2654d3bc561584ae68269de882778b208f2",
+          "file_sha256": "2fd6d85f216b848b56af59e5aba797acc868ae1c7ae3e46ba740bc780bfe3abf",
+          "excerpt_sha256": "cf07dd68f17f98c7d66b3b2b35bca87665bf56874c13452dcc6251a03804113b",
+          "file_lines": 58
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Iterates over array elements, tests a predicate, and appends only matching items to a new result.",
+          "alternatives": {
+            "T07-C1": "Type-checks and converts array elements, fails on mismatch rather than filters.",
+            "T07-C3": "Applies PDF decoding filters to a stream; unrelated to array predicate filtering."
+          },
+          "anchors": [
+            {
+              "line": 42,
+              "text": "iterator(data, index)"
+            },
+            {
+              "line": 43,
+              "text": "append(result, data)"
+            }
+          ]
+        },
+        "outcome": "PASS"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T07-C1",
+          "repo": "koron/go-dproxy",
+          "priority_interval": [
+            5,
+            30
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T07-C2",
+          "repo": "asaskevich/govalidator",
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T07-C3",
+          "repo": "rsc/pdf",
+          "priority_interval": [
+            32.5,
+            57.5
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": true,
+        "semantic_alternative_for_native": null,
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T07-C1": 1,
+        "T07-C2": 2,
+        "T07-C3": 1
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T08",
+      "language": "Java",
+      "query": "convert html to pdf",
+      "baseline": {
+        "mode": "NATIVE_COMMUNITY",
+        "selection": "T08-C3",
+        "repo": "nguyenq/tess4j",
+        "source": {
+          "url": "https://github.com/nguyenq/tess4j/blob/cfcd4a8a44042f150b4aaf7bdf5ffc485a2236e1/src/main/java/net/sourceforge/tess4j/util/PdfUtilities.java#L39-L50",
+          "commit": "cfcd4a8a44042f150b4aaf7bdf5ffc485a2236e1",
+          "path": "src/main/java/net/sourceforge/tess4j/util/PdfUtilities.java",
+          "lines": [
+            39,
+            50
+          ],
+          "connector_blob": "a5635cf04bd436aad0b6e77da74e76cbeaf80f01",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": false,
+          "blob_sha": "a5635cf04bd436aad0b6e77da74e76cbeaf80f01",
+          "file_sha256": "4e13ec6cedced2fb14a1e759a7895f6895a9b25b4fc23f8752ac2b1afa3e90fc",
+          "excerpt_sha256": "e058c20966a7e81f76091ed4ae2f38b037c3b11a2a650fd86bd7ed81ce6d4735",
+          "file_lines": 163
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          62.5,
+          87.5
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "mode": "ACTUAL_AGENT_SEMANTIC_REVIEW",
+        "selection": "T08-C1",
+        "repo": "ukase/ukase",
+        "source": {
+          "url": "https://github.com/ukase/ukase/blob/30f69cd2f950e15308b19a0ba788eb309933a4f4/core/src/main/java/com/github/ukase/service/PdfRenderer.java#L43-L59",
+          "commit": "30f69cd2f950e15308b19a0ba788eb309933a4f4",
+          "path": "core/src/main/java/com/github/ukase/service/PdfRenderer.java",
+          "lines": [
+            43,
+            59
+          ],
+          "connector_blob": "dfa435f7de69539c3f01e243a7ca82d434ec7c64",
+          "status": "SOURCE_BOUND",
+          "anchors_verified": true,
+          "blob_sha": "dfa435f7de69539c3f01e243a7ca82d434ec7c64",
+          "file_sha256": "b20303fb53ac9968f254716262e49ae543f24a5faf3655c8ce5137c268256cb1",
+          "excerpt_sha256": "51f622d73caf948ae6d53bbc3d6d18efab95f7a0af1a82cce1f6805f89739dec",
+          "file_lines": 60
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "priority_interval": [
+          0,
+          25
+        ],
+        "draft": "Review source relevance; obtain license, security, integration evidence and separate human authorization before any execution or adoption.",
+        "semantic_review": {
+          "reason": "Obtains renderer for HTML, creates PDF in byte output stream, returns bytes. Does not verify PDF fidelity or dependency behavior.",
+          "alternatives": {
+            "T08-C2": "Configures search indexing for document types, not conversion.",
+            "T08-C3": "Converts PDF into TIFF, different input/output."
+          },
+          "anchors": [
+            {
+              "line": 47,
+              "text": "provider.getRenderer(html)"
+            },
+            {
+              "line": 51,
+              "text": "renderer.createPDF(baos)"
+            }
+          ]
+        },
+        "outcome": "PASS"
+      },
+      "candidate_metadata": [
+        {
+          "id": "T08-C1",
+          "repo": "ukase/ukase",
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T08-C2",
+          "repo": "alkacon/opencms-core",
+          "priority_interval": [
+            50,
+            75
+          ],
+          "source_status": "SOURCE_READ"
+        },
+        {
+          "id": "T08-C3",
+          "repo": "nguyenq/tess4j",
+          "priority_interval": [
+            62.5,
+            87.5
+          ],
+          "source_status": "SOURCE_READ"
+        }
+      ],
+      "cross_audit": {
+        "native_agrees": false,
+        "semantic_alternative_for_native": "Converts PDF into TIFF, different input/output.",
+        "native_source_status": "SOURCE_BOUND",
+        "semantic_source_status": "SOURCE_BOUND"
+      },
+      "reference": {
+        "T08-C1": 3,
+        "T08-C2": 0,
+        "T08-C3": 0
+      },
+      "comparison": "WIN"
+    }
+  ],
+  "wins": 4,
+  "losses": 2,
+  "ties": 2,
+  "win_rate": 0.5,
+  "baseline_pass": 4,
+  "challenger_pass": 6,
+  "challenger_unknown": 0,
+  "critical": false,
+  "connector_attempts": 48,
+  "connector_source_reads": 23,
+  "native_source_attempts": 14,
+  "request_trace": [
+    {
+      "url": "https://api.github.com/repos/openshift/origin/contents/pkg/oauthserver/oauth/external/handler.go?ref=00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+      "status": "FETCHED",
+      "seconds": 0.2934
+    },
+    {
+      "url": "https://api.github.com/repos/hoisie/web/contents/helpers.go?ref=a498c022b2c0babab2bf9c0400754190b24c8c39",
+      "status": "FETCHED",
+      "seconds": 0.2678
+    },
+    {
+      "url": "https://api.github.com/repos/jdmp/java-data-mining-package/contents/jdmp-core/src/main/java/org/jdmp/core/algorithm/classification/mlp/MultiLayerNetwork.java?ref=74e4516b0b7ba8931b71d54d44332e120f675ca9",
+      "status": "FETCHED",
+      "seconds": 0.2823
+    },
+    {
+      "url": "https://api.github.com/repos/qsardb/qsardb-common/contents/statistics/src/main/java/org/qsardb/statistics/ClassificationStatistics.java?ref=6c5e8e79294bf2b634fb9c1debd5c0b081cc83e1",
+      "status": "FETCHED",
+      "seconds": 0.2289
+    },
+    {
+      "url": "https://api.github.com/repos/observing/square/contents/plugins/minify.js?ref=0a801de3815526d0d5231976f666e97674312de2",
+      "status": "FETCHED",
+      "seconds": 0.2934
+    },
+    {
+      "url": "https://api.github.com/repos/brick/math/contents/src/Internal/Calculator.php?ref=5f1fff59b3413c9dafa67b9c4571c1df1898fac2",
+      "status": "FETCHED",
+      "seconds": 0.2867
+    },
+    {
+      "url": "https://api.github.com/repos/titledk/silverstripe-calendar/contents/code/libs/colorpool/Color.php?ref=afba392d26f28d6e5c9a44765eab5a3a171cc850",
+      "status": "FETCHED",
+      "seconds": 0.3154
+    },
+    {
+      "url": "https://api.github.com/repos/internetarchive/warc/contents/warc/warc.py?ref=8f05a000a23bbd6501217e37cfd862ffdf19da7f",
+      "status": "FETCHED",
+      "seconds": 0.2783
+    },
+    {
+      "url": "https://api.github.com/repos/saghul/evergreen/contents/evergreen/io/stream.py?ref=22f22f45892f397c23c3e09e6ea1ad4c00b3add8",
+      "status": "FETCHED",
+      "seconds": 0.2364
+    },
+    {
+      "url": "https://api.github.com/repos/uken/fluent-plugin-elasticsearch/contents/lib/fluent/plugin/out_elasticsearch.rb?ref=9f9e51ddd012acb36c7f9d7a16e00970004098bc",
+      "status": "FETCHED",
+      "seconds": 0.3302
+    },
+    {
+      "url": "https://api.github.com/repos/khiemns54/takenoko/contents/lib/takenoko/google_client.rb?ref=5105f32fcf6b39c0e63e61935d372851de665b54",
+      "status": "FETCHED",
+      "seconds": 0.2498
+    },
+    {
+      "url": "https://api.github.com/repos/asaskevich/govalidator/contents/arrays.go?ref=f61b66f89f4a311bef65f13e575bcf1a2ffadda6",
+      "status": "FETCHED",
+      "seconds": 0.2301
+    },
+    {
+      "url": "https://api.github.com/repos/nguyenq/tess4j/contents/src/main/java/net/sourceforge/tess4j/util/PdfUtilities.java?ref=cfcd4a8a44042f150b4aaf7bdf5ffc485a2236e1",
+      "status": "FETCHED",
+      "seconds": 0.2319
+    },
+    {
+      "url": "https://api.github.com/repos/ukase/ukase/contents/core/src/main/java/com/github/ukase/service/PdfRenderer.java?ref=30f69cd2f950e15308b19a0ba788eb309933a4f4",
+      "status": "FETCHED",
+      "seconds": 0.2783
+    }
+  ],
+  "budget_events": [
+    {
+      "query": "public_get_sha256:8d3669131261cd563587cd953805be9d02982198d0d8476a75e1655e0a44ca06",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 1
+    },
+    {
+      "query": "public_get_sha256:e542f0005989e0715f8ac13fd0bc199498dc032430b92e798954f6586f788a83",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 2
+    },
+    {
+      "query": "public_get_sha256:b509f71f8d3cd0ff412320e6f67934baaf9703f9db012901461af38506119761",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 3
+    },
+    {
+      "query": "public_get_sha256:ade734eadf22bafb354019abe6ce2bcd458bbccce68f7a30a625b30dec44290d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 4
+    },
+    {
+      "query": "public_get_sha256:202befa0f2fb81841bc0ae3f34da640b7c94e14939655837f8750a8b7b7a6dba",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 5
+    },
+    {
+      "query": "public_get_sha256:a05882731196a4ff032f354cc5b1a5ad34bba0c3911730d82c3d46302523fc7a",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 6
+    },
+    {
+      "query": "public_get_sha256:8f9300f02851670bfad87e4c3fcc7337d2bacbaced43ee804f696c469483ae9b",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 7
+    },
+    {
+      "query": "public_get_sha256:3f08f4c1a635e6fcc3d0cc8a8d1d4547054a9cd8b661d950b9349c2d1482e531",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 8
+    },
+    {
+      "query": "public_get_sha256:4a33a04de72144655dbc54851eab7a364a2b204f3e67776e350f7b17d4d7dfc9",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 9
+    },
+    {
+      "query": "public_get_sha256:1dbdad646ea7f5a0b3a2f48c74fe3f61a7c63a5ee8bc2adb2e67b49dc3c01323",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 10
+    },
+    {
+      "query": "public_get_sha256:6972ac5f3721841cae06fac42846b0c85dddda5b64c174adb8b45f9bb4c7019c",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 11
+    },
+    {
+      "query": "public_get_sha256:bff0fa0e81132df65540d92ef0808798fdc9fcd339d5a1d621ea17d193f47b38",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 12
+    },
+    {
+      "query": "public_get_sha256:99dbbb97a1715f7d6933eae36a6641b7a670d32ac00ed4dd0030c23c202ae822",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 13
+    },
+    {
+      "query": "public_get_sha256:e6933f135ca63ea4cb04af0e15110e906020ed79bc12d4431b6ced5965ad37ce",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 14
+    }
+  ],
+  "chain_verified": true,
+  "chain_head": "4f04a1281132f5838d24643c44b2a3ca9ff91367ff4d69434ec1ac71b016d0dd",
+  "chain_events": 27,
+  "native_elapsed_seconds": 3.8145,
+  "decision": "RETAIN_CHAMPION",
+  "actual_promotion": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "preproduction": "NOT_DEMONSTRATED",
+  "provenance": {
+    "run_id": 49001044713,
+    "job_id": 150717623887,
+    "run_url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49001044713",
+    "checkout": "aa0a9fc98fe962afca935d6bd3344d43d0686334",
+    "contract_commit": "6d55fa7ec1a7177bca4fdb4a09157b54171f37aa",
+    "sample_commit": "9871e28faff96b3c6f568f46b9e21eb9b8a7da22",
+    "agent_decision_commit": "3efb737cdacb487c51e50064ca0ccafd0aeb2280",
+    "runner": "Python 3.14.4",
+    "native_regression": 28,
+    "original_run1_verified": true,
+    "log_report": "SIEVE_R04_REPORT JSON parsed verbatim"
+  },
+  "recomputed": {
+    "pairs": {
+      "LOSS": 2,
+      "WIN": 4,
+      "TIE": 2
+    },
+    "baseline": {
+      "PASS": 4,
+      "FAIL": 4
+    },
+    "challenger": {
+      "FAIL": 2,
+      "PASS": 6
+    },
+    "source": {
+      "SOURCE_BOUND": 16
+    },
+    "native_requests": {
+      "FETCHED": 14
+    }
+  },
+  "limitations": [
+    "Agent choices were committed before label output; the public data could be known to model training; not an independently blinded assessor.",
+    "Separate live source acquisition and native verification, shared candidate pool; no matched independent costs or open-ended discovery.",
+    "Semantic reasons are agent judgments; exact anchors establish provenance only, not semantic validity or runtime behavior.",
+    "Same historic annotation corpus, disjoint queries/URLs, stratified mixed labels; no broad generalization.",
+    "No third-party code execution, no capability/licence/security/integration verification for adoption, no actual human approval.",
+    "Model reasoning time/tokens and complete wall time are unmeasured; native elapsed is not total research cost."
+  ],
+  "inflection": {
+    "observations": [
+      "Agent source interpretation improved 4/8 to 6/8, but 4 wins/2 losses/2 ties means 50%, below frozen 70%; reject.",
+      "T01 agent interpreted encode URL narrowly as query-parameter encoding; external human ratings favor the state-encoding and URL-serialization alternatives. Ambiguous intent and labels disagree with the chosen interpretation; this does not prove labels wrong.",
+      "T05 agent selected buffer reading without explicit file/text decoding; external label favored WARCReader creation. The agent already noted missing file/text behavior, but still forced a choice; hypothesis: clearer acceptance criteria and justified abstention may reduce false confidence.",
+      "8/8 chosen anchors verified, 16/16 selected source occurrences bound across both sides (14 distinct source calls); this proves binding, not truth.",
+      "R03 lexical method and R04 agent method are different, but both evaluated only on scoped retrieval relevance, not a complete autonomous workflow."
+    ],
+    "decision": "RETAIN_CHAMPION. Do not re-label T01/T05, tune these tasks or lower threshold. Distinguish proof of task success from relevance labels; use new independent observable acceptance for full-version trials. Integrate only supported engineering gates in a separately frozen full challenger, not promote this semantic policy by assertion."
+  }
+}
