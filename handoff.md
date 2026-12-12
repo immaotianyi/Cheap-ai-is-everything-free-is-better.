@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 4d27cb3466287b9fc331596a01af42f3214920d7. R09 actual evaluation T02 candidate committed.
+Last verified parent: 2956ae5011e5f9a42fdac2f650d22610501229bf. R09 actual evaluation T03 baseline committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -40,3 +40,6 @@ Last verified parent: 4d27cb3466287b9fc331596a01af42f3214920d7. R09 actual evalu
 
 ## R09 evaluation T02 candidate
 {"id":"T02","policy":"candidate","attempts":7,"third":"code","selected":"actions/setup-java","reviewed":[{"repo":"actions/setup-java","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["evryfs/composite-java-action","LuisMiguelMedina/GithubActionsPractice"]},{"channel":"code","variant":0,"status":"FETCHED","short":["actions/setup-java","s4u/setup-maven-action"]},{"channel":"code","variant":1,"status":"FETCHED","short":["tyron12233/CodeAssist","actions/setup-java"]}],"errors":[]}. No grading yet. Next: T03–T07 pairs. Same frozen module and ledger.
+
+## R09 evaluation T03 baseline
+{"id":"T03","policy":"baseline","attempts":8,"third":"repo","selected":"sigstore/cosign-installer","reviewed":[{"repo":"sheeki03/tirith","reason":"REQUIRED_INPUT_ABSENT"},{"repo":"sigstore/cosign-installer","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":[]},{"channel":"code","variant":0,"status":"FETCHED","short":["sheeki03/tirith","sigstore/cosign-installer"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["sigstore/cosign-installer","chizkiyahu/delete-untagged-ghcr-action"]}],"errors":[]}. No grading yet. Next: T03 candidate, remaining T04–T07 pairs. Same frozen module and ledger.

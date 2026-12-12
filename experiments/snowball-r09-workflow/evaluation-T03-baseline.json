@@ -1,0 +1,801 @@
+{
+  "id": "T03",
+  "split": "evaluation",
+  "context": "environment",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 0,
+      "valid": 0,
+      "within_duplicates": 0,
+      "short": [],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 4,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "sheeki03/tirith",
+          "rank": 2,
+          "search_id": 1147679251,
+          "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+          "source_pin": {
+            "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+            "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "sigstore/cosign-installer",
+          "rank": 3,
+          "search_id": 351211695,
+          "url": "https://github.com/sigstore/cosign-installer/blob/881c63bd87e38389154debd8331404ce7ca8a3ab/action.yml",
+          "source_pin": {
+            "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+            "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 389,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "sigstore/cosign-installer",
+          "rank": 1,
+          "search_id": 351211695,
+          "url": "https://github.com/sigstore/cosign-installer",
+          "source_pin": null
+        },
+        {
+          "repo": "chizkiyahu/delete-untagged-ghcr-action",
+          "rank": 2,
+          "search_id": 511860395,
+          "url": "https://github.com/chizkiyahu/delete-untagged-ghcr-action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "sheeki03/tirith",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+            "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1147679251
+      ]
+    },
+    {
+      "repo": "sigstore/cosign-installer",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/sigstore/cosign-installer/blob/881c63bd87e38389154debd8331404ce7ca8a3ab/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+            "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/sigstore/cosign-installer",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        351211695
+      ]
+    },
+    {
+      "repo": "chizkiyahu/delete-untagged-ghcr-action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/chizkiyahu/delete-untagged-ghcr-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        511860395
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "sheeki03/tirith",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+            "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1147679251
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1147679251,
+        "name": "sheeki03/tirith",
+        "branch": "main",
+        "archived": false,
+        "stars": 2792,
+        "forks": 105,
+        "subscribers": 7,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "AGPL-3.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "sigstore/cosign-installer",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/sigstore/cosign-installer/blob/881c63bd87e38389154debd8331404ce7ca8a3ab/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+            "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/sigstore/cosign-installer",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        351211695
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 351211695,
+        "name": "sigstore/cosign-installer",
+        "branch": "main",
+        "archived": false,
+        "stars": 216,
+        "forks": 65,
+        "subscribers": 5,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "chizkiyahu/delete-untagged-ghcr-action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/chizkiyahu/delete-untagged-ghcr-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        511860395
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 511860395,
+        "name": "chizkiyahu/delete-untagged-ghcr-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 32,
+        "forks": 21,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "sheeki03/tirith",
+      "repo_id": 1147679251,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "sigstore/cosign-installer",
+      "repo_id": 351211695,
+      "priority_interval": [
+        37.5,
+        62.5
+      ]
+    },
+    {
+      "repo": "chizkiyahu/delete-untagged-ghcr-action",
+      "repo_id": 511860395,
+      "priority_interval": [
+        0,
+        25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "sheeki03/tirith",
+      "repo_id": 1147679251,
+      "canonical_repo": "sheeki03/tirith",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "AGPL-3.0",
+      "required": [
+        {
+          "key": "cosign-release",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "size": 4269,
+        "inputs": [
+          "fail_on",
+          "path",
+          "sarif",
+          "ignore",
+          "version"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "fail_on": {
+            "line": 7,
+            "key": "fail_on"
+          },
+          "path": {
+            "line": 10,
+            "key": "path"
+          },
+          "sarif": {
+            "line": 13,
+            "key": "sarif"
+          },
+          "ignore": {
+            "line": 16,
+            "key": "ignore"
+          },
+          "version": {
+            "line": 19,
+            "key": "version"
+          }
+        },
+        "using_anchor": {
+          "line": 23,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "path": "action.yml"
+      },
+      "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+      "provenance": {
+        "id": "T03",
+        "alias": "sheeki03/tirith",
+        "path": "action.yml",
+        "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+        "expected_repo_id": 1147679251,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1147679251,
+        "full_name": "sheeki03/tirith",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "size": 4269,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    },
+    {
+      "repo": "sigstore/cosign-installer",
+      "repo_id": 351211695,
+      "canonical_repo": "sigstore/cosign-installer",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "Apache-2.0",
+      "required": [
+        {
+          "key": "cosign-release",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 10,
+            "key": "cosign-release"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+        "size": 14331,
+        "inputs": [
+          "cosign-release",
+          "install-dir",
+          "use-sudo",
+          "curl-retries"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "cosign-release": {
+            "line": 10,
+            "key": "cosign-release"
+          },
+          "install-dir": {
+            "line": 14,
+            "key": "install-dir"
+          },
+          "use-sudo": {
+            "line": 18,
+            "key": "use-sudo"
+          },
+          "curl-retries": {
+            "line": 22,
+            "key": "curl-retries"
+          }
+        },
+        "using_anchor": {
+          "line": 27,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+        "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+        "path": "action.yml"
+      },
+      "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+      "provenance": {
+        "id": "T03",
+        "alias": "sigstore/cosign-installer",
+        "path": "action.yml",
+        "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+        "expected_repo_id": 351211695,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 351211695,
+        "full_name": "sigstore/cosign-installer",
+        "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+        "size": 14331,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 351211695,
+  "selected_dossier": {
+    "repo": "sigstore/cosign-installer",
+    "repo_id": 351211695,
+    "canonical_repo": "sigstore/cosign-installer",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "Apache-2.0",
+    "required": [
+      {
+        "key": "cosign-release",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 10,
+          "key": "cosign-release"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+      "size": 14331,
+      "inputs": [
+        "cosign-release",
+        "install-dir",
+        "use-sudo",
+        "curl-retries"
+      ],
+      "using": "composite",
+      "input_anchors": {
+        "cosign-release": {
+          "line": 10,
+          "key": "cosign-release"
+        },
+        "install-dir": {
+          "line": 14,
+          "key": "install-dir"
+        },
+        "use-sudo": {
+          "line": 18,
+          "key": "use-sudo"
+        },
+        "curl-retries": {
+          "line": 22,
+          "key": "curl-retries"
+        }
+      },
+      "using_anchor": {
+        "line": 27,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+      "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+      "path": "action.yml"
+    },
+    "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+    "provenance": {
+      "id": "T03",
+      "alias": "sigstore/cosign-installer",
+      "path": "action.yml",
+      "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+      "expected_repo_id": 351211695,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 351211695,
+      "full_name": "sigstore/cosign-installer",
+      "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+      "size": 14331,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "cosign binary installer action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:52.447Z",
+      "elapsed_ms": 823,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 0,
+        "valid": 0,
+        "within_duplicates": 0,
+        "short": [],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"cosign-release\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:53.271Z",
+      "elapsed_ms": 1796,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 4,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "sheeki03/tirith",
+            "rank": 2,
+            "search_id": 1147679251,
+            "url": "https://github.com/sheeki03/tirith/blob/d4920d8dfea3e48abef03a62d6f5ffef7079010b/action.yml",
+            "source_pin": {
+              "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b",
+              "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "sigstore/cosign-installer",
+            "rank": 3,
+            "search_id": 351211695,
+            "url": "https://github.com/sigstore/cosign-installer/blob/881c63bd87e38389154debd8331404ce7ca8a3ab/action.yml",
+            "source_pin": {
+              "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+              "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 389,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "cosign-release action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:55.067Z",
+      "elapsed_ms": 1122,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "sigstore/cosign-installer",
+            "rank": 1,
+            "search_id": 351211695,
+            "url": "https://github.com/sigstore/cosign-installer",
+            "source_pin": null
+          },
+          {
+            "repo": "chizkiyahu/delete-untagged-ghcr-action",
+            "rank": 2,
+            "search_id": 511860395,
+            "url": "https://github.com/chizkiyahu/delete-untagged-ghcr-action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "sheeki03/tirith"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:56.190Z",
+      "elapsed_ms": 1338,
+      "metadata": {
+        "id": 1147679251,
+        "name": "sheeki03/tirith",
+        "branch": "main",
+        "archived": false,
+        "stars": 2792,
+        "forks": 105,
+        "subscribers": 7,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "AGPL-3.0"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "sigstore/cosign-installer"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:57.528Z",
+      "elapsed_ms": 800,
+      "metadata": {
+        "id": 351211695,
+        "name": "sigstore/cosign-installer",
+        "branch": "main",
+        "archived": false,
+        "stars": 216,
+        "forks": 65,
+        "subscribers": 5,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "chizkiyahu/delete-untagged-ghcr-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:58.328Z",
+      "elapsed_ms": 874,
+      "metadata": {
+        "id": 511860395,
+        "name": "chizkiyahu/delete-untagged-ghcr-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 32,
+        "forks": 21,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "sheeki03/tirith",
+        "path": "action.yml",
+        "commit": "d4920d8dfea3e48abef03a62d6f5ffef7079010b"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:59.204Z",
+      "elapsed_ms": 689,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6754c13997882620758ad2f1e67aa2aea8d4ebe5",
+        "size": 4269,
+        "inputs": [
+          "fail_on",
+          "path",
+          "sarif",
+          "ignore",
+          "version"
+        ],
+        "using": "composite"
+      }
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "sigstore/cosign-installer",
+        "path": "action.yml",
+        "commit": "881c63bd87e38389154debd8331404ce7ca8a3ab"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:43:59.908Z",
+      "elapsed_ms": 717,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "d2ed783c7620eae7c69d5ccf1abb8657a15ee776",
+        "size": 14331,
+        "inputs": [
+          "cosign-release",
+          "install-dir",
+          "use-sudo",
+          "curl-retries"
+        ],
+        "using": "composite"
+      }
+    }
+  ],
+  "attempts": 8,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}
