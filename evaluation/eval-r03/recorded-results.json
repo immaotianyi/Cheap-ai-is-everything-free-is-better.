@@ -1,0 +1,691 @@
+{
+  "id": "EVAL-R03",
+  "contract_commit": "20beac213fdb44fa037f927907304f531f0ce1f2",
+  "sample_commit": "9b7897c0c844d552ff45dbaf02896cbc87a1b7a3",
+  "evaluator_commit": "f6337475f49bdef50ea6062ec8bc0b8055c39777",
+  "evaluator_blob": "636a65f029966621d2a8c5c4d876b3259866c1da",
+  "exact_executed_source_match": true,
+  "selftests": [
+    {
+      "name": "valid locator",
+      "pass": true
+    },
+    {
+      "name": "invalid reversed span",
+      "pass": true
+    },
+    {
+      "name": "traversal",
+      "pass": true
+    },
+    {
+      "name": "empty file",
+      "pass": true
+    },
+    {
+      "name": "trailing newline",
+      "pass": true
+    },
+    {
+      "name": "CRLF",
+      "pass": true
+    },
+    {
+      "name": "resolved",
+      "pass": true
+    },
+    {
+      "name": "out of bounds",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "pass": true
+    },
+    {
+      "name": "wrong identity",
+      "pass": true
+    },
+    {
+      "name": "missing rating",
+      "pass": true
+    },
+    {
+      "name": "rating bounds",
+      "pass": true
+    },
+    {
+      "name": "threshold",
+      "pass": true
+    },
+    {
+      "name": "token overlap",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Java",
+      "query": "create cookie",
+      "candidates": [
+        {
+          "url": "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java#L281-L296",
+          "first_record_index": 168,
+          "ratings": [
+            {
+              "record_index": 168,
+              "rating": 2
+            }
+          ],
+          "reference_median": 2,
+          "overlap": 0,
+          "outcome": "PASS"
+        },
+        {
+          "url": "https://github.com/undertow-io/undertow/blob/87de0b856a7a4ba8faf5b659537b9af07b763263/core/src/main/java/io/undertow/util/Cookies.java#L326-L344",
+          "first_record_index": 309,
+          "ratings": [
+            {
+              "record_index": 309,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/streamsets/datacollector/blob/ea63245ea14d59d5229248387f0628f46131eae5/sso/src/main/java/com/streamsets/lib/security/http/AuthenticationResourceHandler.java#L45-L61",
+          "first_record_index": 683,
+          "ratings": [
+            {
+              "record_index": 683,
+              "rating": 3
+            }
+          ],
+          "reference_median": 3,
+          "overlap": 0,
+          "outcome": "PASS"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java#L281-L296",
+        "rating": 2,
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "url": "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java#L281-L296",
+        "rating": 2,
+        "outcome": "PASS"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    },
+    {
+      "id": "T02",
+      "language": "JavaScript",
+      "query": "read text file line by line",
+      "candidates": [
+        {
+          "url": "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js#L209-L222",
+          "first_record_index": 980,
+          "ratings": [
+            {
+              "record_index": 980,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/pwhelan/node-X11-desktop-entry/blob/f793baed231717a340fcb324696ca1197c5a7551/lib/desktop-entry.js#L73-L125",
+          "first_record_index": 1073,
+          "ratings": [
+            {
+              "record_index": 1073,
+              "rating": 3
+            }
+          ],
+          "reference_median": 3,
+          "overlap": 0,
+          "outcome": "PASS"
+        },
+        {
+          "url": "https://github.com/samsonjs/batteries/blob/48ca583338a89a9ec344cda7011da92dfc2f6d03/lib/fs/index.js#L106-L111",
+          "first_record_index": 1081,
+          "ratings": [
+            {
+              "record_index": 1081,
+              "rating": 2
+            }
+          ],
+          "reference_median": 2,
+          "overlap": 0,
+          "outcome": "PASS"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js#L209-L222",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "url": "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js#L209-L222",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    },
+    {
+      "id": "T03",
+      "language": "PHP",
+      "query": "string to date",
+      "candidates": [
+        {
+          "url": "https://github.com/ruxon/framework/blob/d6c9a48df41c8564ee1b0455cd09fbe789e6b086/src/Helpers/DateHelper.class.php#L12-L16",
+          "first_record_index": 1304,
+          "ratings": [
+            {
+              "record_index": 1304,
+              "rating": 2
+            }
+          ],
+          "reference_median": 2,
+          "overlap": 0,
+          "outcome": "PASS"
+        },
+        {
+          "url": "https://github.com/agentmedia/phine-framework/blob/0b5e24515897bf8e5124ab21b61823987e944959/src/Database/Mysql/Date.php#L43-L49",
+          "first_record_index": 1400,
+          "ratings": [
+            {
+              "record_index": 1400,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 1,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/alexdebril/feed-io/blob/e805f342879bcf63daa7b1e0b338f8bc69740aaf/src/FeedIo/Rule/DateTimeBuilder.php#L146-L157",
+          "first_record_index": 1495,
+          "ratings": [
+            {
+              "record_index": 1495,
+              "rating": 3
+            }
+          ],
+          "reference_median": 3,
+          "overlap": 0,
+          "outcome": "PASS"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/ruxon/framework/blob/d6c9a48df41c8564ee1b0455cd09fbe789e6b086/src/Helpers/DateHelper.class.php#L12-L16",
+        "rating": 2,
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "url": "https://github.com/agentmedia/phine-framework/blob/0b5e24515897bf8e5124ab21b61823987e944959/src/Database/Mysql/Date.php#L43-L49",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "ordinal_comparison": "LOSS",
+      "binary_comparison": "LOSS"
+    },
+    {
+      "id": "T04",
+      "language": "Python",
+      "query": "sorting multiple arrays based on another arrays sorted order",
+      "candidates": [
+        {
+          "url": "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py#L8-L33",
+          "first_record_index": 1613,
+          "ratings": [
+            {
+              "record_index": 1613,
+              "rating": 2
+            },
+            {
+              "record_index": 2045,
+              "rating": 2
+            },
+            {
+              "record_index": 2880,
+              "rating": 3
+            }
+          ],
+          "reference_median": 2,
+          "overlap": 0,
+          "outcome": "PASS"
+        },
+        {
+          "url": "https://github.com/google/prettytensor/blob/75daa0b11252590f548da5647addc0ea610c4c45/prettytensor/tutorial/data_utils.py#L82-L89",
+          "first_record_index": 1706,
+          "ratings": [
+            {
+              "record_index": 1706,
+              "rating": 1
+            },
+            {
+              "record_index": 3590,
+              "rating": 2
+            }
+          ],
+          "reference_median": 1.5,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/pandas-dev/pandas/blob/9feb3ad92cc0397a04b665803a49299ee7aa1037/pandas/core/indexes/multi.py#L292-L350",
+          "first_record_index": 1794,
+          "ratings": [
+            {
+              "record_index": 1794,
+              "rating": 0
+            },
+            {
+              "record_index": 3424,
+              "rating": 1
+            }
+          ],
+          "reference_median": 0.5,
+          "overlap": 0,
+          "outcome": "FAIL"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py#L8-L33",
+        "rating": 2,
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "url": "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py#L8-L33",
+        "rating": 2,
+        "outcome": "PASS"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    }
+  ],
+  "locator_audit": [
+    {
+      "task": "T01",
+      "url": "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java#L281-L296",
+      "rating": 2,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "apache/spark",
+        "commit": "25ee0474f47d9c30d6f553a7892d9549f91071cf",
+        "path": "sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java",
+        "start": 281,
+        "end": 296
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "apache/spark",
+        "path": "sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java",
+        "commit": "25ee0474f47d9c30d6f553a7892d9549f91071cf",
+        "line_count": 545,
+        "reported_blob": "e15d2d0566d2b94c734b9500a54adcdaf1335de6",
+        "reported_url": "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T01",
+      "url": "https://github.com/undertow-io/undertow/blob/87de0b856a7a4ba8faf5b659537b9af07b763263/core/src/main/java/io/undertow/util/Cookies.java#L326-L344",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "undertow-io/undertow",
+        "commit": "87de0b856a7a4ba8faf5b659537b9af07b763263",
+        "path": "core/src/main/java/io/undertow/util/Cookies.java",
+        "start": 326,
+        "end": 344
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "undertow-io/undertow",
+        "path": "core/src/main/java/io/undertow/util/Cookies.java",
+        "commit": "87de0b856a7a4ba8faf5b659537b9af07b763263",
+        "line_count": 367,
+        "reported_blob": "f07a7f13bf21699b66141ea746ce67f1f0e78b35",
+        "reported_url": "https://github.com/undertow-io/undertow/blob/87de0b856a7a4ba8faf5b659537b9af07b763263/core/src/main/java/io/undertow/util/Cookies.java"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T01",
+      "url": "https://github.com/streamsets/datacollector/blob/ea63245ea14d59d5229248387f0628f46131eae5/sso/src/main/java/com/streamsets/lib/security/http/AuthenticationResourceHandler.java#L45-L61",
+      "rating": 3,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "streamsets/datacollector",
+        "commit": "ea63245ea14d59d5229248387f0628f46131eae5",
+        "path": "sso/src/main/java/com/streamsets/lib/security/http/AuthenticationResourceHandler.java",
+        "start": 45,
+        "end": 61
+      },
+      "snapshot": {
+        "status": "UNKNOWN",
+        "repository": "streamsets/datacollector",
+        "path": "sso/src/main/java/com/streamsets/lib/security/http/AuthenticationResourceHandler.java",
+        "commit": "ea63245ea14d59d5229248387f0628f46131eae5",
+        "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      },
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "reason": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "T02",
+      "url": "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js#L209-L222",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "ota-meshi/eslint-plugin-lodash-template",
+        "commit": "9ff820d58da1eea47f12a87939e62a23cc07561d",
+        "path": "lib/rules/script-indent.js",
+        "start": 209,
+        "end": 222
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "ota-meshi/eslint-plugin-lodash-template",
+        "path": "lib/rules/script-indent.js",
+        "commit": "9ff820d58da1eea47f12a87939e62a23cc07561d",
+        "line_count": 1680,
+        "reported_blob": "2b37138e5e9a553509223d4882d2c9ea9258ba66",
+        "reported_url": "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T02",
+      "url": "https://github.com/pwhelan/node-X11-desktop-entry/blob/f793baed231717a340fcb324696ca1197c5a7551/lib/desktop-entry.js#L73-L125",
+      "rating": 3,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "pwhelan/node-X11-desktop-entry",
+        "commit": "f793baed231717a340fcb324696ca1197c5a7551",
+        "path": "lib/desktop-entry.js",
+        "start": 73,
+        "end": 125
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "pwhelan/node-X11-desktop-entry",
+        "path": "lib/desktop-entry.js",
+        "commit": "f793baed231717a340fcb324696ca1197c5a7551",
+        "line_count": 134,
+        "reported_blob": "7fc8d744e0bbb31b757a3f1502ff5bc228425563",
+        "reported_url": "https://github.com/pwhelan/node-X11-desktop-entry/blob/f793baed231717a340fcb324696ca1197c5a7551/lib/desktop-entry.js"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T02",
+      "url": "https://github.com/samsonjs/batteries/blob/48ca583338a89a9ec344cda7011da92dfc2f6d03/lib/fs/index.js#L106-L111",
+      "rating": 2,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "samsonjs/batteries",
+        "commit": "48ca583338a89a9ec344cda7011da92dfc2f6d03",
+        "path": "lib/fs/index.js",
+        "start": 106,
+        "end": 111
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "samsonjs/batteries",
+        "path": "lib/fs/index.js",
+        "commit": "48ca583338a89a9ec344cda7011da92dfc2f6d03",
+        "line_count": 111,
+        "reported_blob": "72582ff08712358161e8040f0e91e37caf5ea436",
+        "reported_url": "https://github.com/samsonjs/batteries/blob/48ca583338a89a9ec344cda7011da92dfc2f6d03/lib/fs/index.js"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T03",
+      "url": "https://github.com/ruxon/framework/blob/d6c9a48df41c8564ee1b0455cd09fbe789e6b086/src/Helpers/DateHelper.class.php#L12-L16",
+      "rating": 2,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "ruxon/framework",
+        "commit": "d6c9a48df41c8564ee1b0455cd09fbe789e6b086",
+        "path": "src/Helpers/DateHelper.class.php",
+        "start": 12,
+        "end": 16
+      },
+      "snapshot": {
+        "status": "UNKNOWN",
+        "repository": "ruxon/framework",
+        "path": "src/Helpers/DateHelper.class.php",
+        "commit": "d6c9a48df41c8564ee1b0455cd09fbe789e6b086",
+        "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      },
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "reason": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "task": "T03",
+      "url": "https://github.com/agentmedia/phine-framework/blob/0b5e24515897bf8e5124ab21b61823987e944959/src/Database/Mysql/Date.php#L43-L49",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "agentmedia/phine-framework",
+        "commit": "0b5e24515897bf8e5124ab21b61823987e944959",
+        "path": "src/Database/Mysql/Date.php",
+        "start": 43,
+        "end": 49
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "agentmedia/phine-framework",
+        "path": "src/Database/Mysql/Date.php",
+        "commit": "0b5e24515897bf8e5124ab21b61823987e944959",
+        "line_count": 60,
+        "reported_blob": "5c027025f916a1ad713fd1eabc806d8672c99458",
+        "reported_url": "https://github.com/agentmedia/phine-framework/blob/0b5e24515897bf8e5124ab21b61823987e944959/src/Database/Mysql/Date.php"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T03",
+      "url": "https://github.com/alexdebril/feed-io/blob/e805f342879bcf63daa7b1e0b338f8bc69740aaf/src/FeedIo/Rule/DateTimeBuilder.php#L146-L157",
+      "rating": 3,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "alexdebril/feed-io",
+        "commit": "e805f342879bcf63daa7b1e0b338f8bc69740aaf",
+        "path": "src/FeedIo/Rule/DateTimeBuilder.php",
+        "start": 146,
+        "end": 157
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "alexdebril/feed-io",
+        "path": "src/FeedIo/Rule/DateTimeBuilder.php",
+        "commit": "e805f342879bcf63daa7b1e0b338f8bc69740aaf",
+        "line_count": 230,
+        "reported_blob": "8d8d1505f7780586ea019febc9fd912797ddb88c",
+        "reported_url": "https://github.com/alexdebril/feed-io/blob/e805f342879bcf63daa7b1e0b338f8bc69740aaf/src/FeedIo/Rule/DateTimeBuilder.php"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T04",
+      "url": "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py#L8-L33",
+      "rating": 2,
+      "outcome": "PASS",
+      "locator": {
+        "repository": "JoseAntFer/pyny3d",
+        "commit": "fb81684935a24f7e50c975cb4383c81a63ab56df",
+        "path": "pyny3d/utils.py",
+        "start": 8,
+        "end": 33
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "JoseAntFer/pyny3d",
+        "path": "pyny3d/utils.py",
+        "commit": "fb81684935a24f7e50c975cb4383c81a63ab56df",
+        "line_count": 82,
+        "reported_blob": "4be5eeeb2c169ddddb5f608c731cd511b02eeb27",
+        "reported_url": "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T04",
+      "url": "https://github.com/google/prettytensor/blob/75daa0b11252590f548da5647addc0ea610c4c45/prettytensor/tutorial/data_utils.py#L82-L89",
+      "rating": 1.5,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "google/prettytensor",
+        "commit": "75daa0b11252590f548da5647addc0ea610c4c45",
+        "path": "prettytensor/tutorial/data_utils.py",
+        "start": 82,
+        "end": 89
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "google/prettytensor",
+        "path": "prettytensor/tutorial/data_utils.py",
+        "commit": "75daa0b11252590f548da5647addc0ea610c4c45",
+        "line_count": 199,
+        "reported_blob": "f8714ba4d58b7865923664ab2ae88e142aaeb628",
+        "reported_url": "https://github.com/google/prettytensor/blob/75daa0b11252590f548da5647addc0ea610c4c45/prettytensor/tutorial/data_utils.py"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T04",
+      "url": "https://github.com/pandas-dev/pandas/blob/9feb3ad92cc0397a04b665803a49299ee7aa1037/pandas/core/indexes/multi.py#L292-L350",
+      "rating": 0.5,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "pandas-dev/pandas",
+        "commit": "9feb3ad92cc0397a04b665803a49299ee7aa1037",
+        "path": "pandas/core/indexes/multi.py",
+        "start": 292,
+        "end": 350
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "pandas-dev/pandas",
+        "path": "pandas/core/indexes/multi.py",
+        "commit": "9feb3ad92cc0397a04b665803a49299ee7aa1037",
+        "line_count": 3175,
+        "reported_blob": "d15c931190f3054edab8f17432d61ab512c22eff",
+        "reported_url": "https://github.com/pandas-dev/pandas/blob/9feb3ad92cc0397a04b665803a49299ee7aa1037/pandas/core/indexes/multi.py"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    }
+  ],
+  "counts": {
+    "candidates": 12,
+    "reference_outcomes": {
+      "PASS": 7,
+      "FAIL": 5
+    },
+    "baseline_locator": {
+      "BOUND": 12
+    },
+    "candidate_locator": {
+      "LOCATOR_RESOLVED": 10,
+      "UNKNOWN": 2
+    },
+    "resolved_but_irrelevant": 5,
+    "natural_out_of_range": 0,
+    "ordinal_comparison": {
+      "TIE": 3,
+      "LOSS": 1
+    },
+    "binary_comparison": {
+      "TIE": 3,
+      "LOSS": 1
+    },
+    "baseline_task_outcomes": {
+      "PASS": 3,
+      "FAIL": 1
+    },
+    "challenger_task_outcomes": {
+      "PASS": 2,
+      "FAIL": 2
+    }
+  },
+  "selective_counterfactual": {
+    "all_candidate_reads": 12,
+    "selected_candidate_reads": 4,
+    "unselected_records": 8,
+    "selected_dispositions": {
+      "LOCATOR_RESOLVED": 4
+    },
+    "unselected_faults": 0,
+    "selected_urls": [
+      "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java#L281-L296",
+      "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js#L209-L222",
+      "https://github.com/agentmedia/phine-framework/blob/0b5e24515897bf8e5124ab21b61823987e944959/src/Database/Mysql/Date.php#L43-L49",
+      "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py#L8-L33"
+    ],
+    "note": "Same snapshots, not separately executed live policies. Cannot infer general safety of skipping verification."
+  },
+  "cost": {
+    "dataset_read_attempts": 1,
+    "upstream_file_read_attempts": 12,
+    "upstream_success": 10,
+    "grader_llm_calls": 0,
+    "external_code_execution": 0,
+    "new_dependencies": 0,
+    "retries": 0,
+    "underlying_http_requests": "UNKNOWN",
+    "money": "UNKNOWN",
+    "tokens": "UNKNOWN",
+    "time": "UNKNOWN",
+    "human_effort": "UNKNOWN"
+  },
+  "decision": {
+    "source_locator": "RETIRE_OPTIONAL_UNIVERSAL_METRIC",
+    "provenance_gate": "RETAIN_FOR_CLAIMS_USED_IN_CONCLUSIONS",
+    "relevance": "EXTERNAL_LABEL_DIAGNOSTIC_ONLY",
+    "actual_champion": "0.3.1-preprod",
+    "promotion": "BLOCKED",
+    "preproduction": "NOT_DEMONSTRATED",
+    "stop": "THIRD_ATTEMPT_FINAL"
+  },
+  "limitations": [
+    "Mixed-label sample deliberately stratified, not representative prevalence; historical relevance judgments, not actual contemporary task success.",
+    "Source snapshots and hashes reported by GitHub connector, not locally recomputed; no expected excerpt/blob supplied.",
+    "Baseline and challenger are trivial proxies, not complete SIEVE systems.",
+    "Only metadata persisted; no third-party execution."
+  ]
+}
