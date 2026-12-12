@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 85576151d49a2aac600d451b2fbf22222c999ca4. R12 common acquisition and competitive contract frozen.
+Last verified parent: c971955b10cec5c536b396b4324dcfb572a6574e. R12 independent native judge and connector runner frozen.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -32,3 +32,6 @@ Last verified parent: 85576151d49a2aac600d451b2fbf22222c999ca4. R12 common acqui
 
 ## R12 executable research contract
 [Contract](experiments/snowball-r12-runtime/contract.json), [acquisition module](sieve_live/runtime_research_r12.mjs). Seven behavior artifacts, four separate calibration tasks. Both arms know official hints, fixed search-first vs independently credited direct-first. Equal PASS cost win >=1 and >=25%, candidate all PASS, >=5/7 strict wins, no losses. Initial uncommitted code construction syntax error corrected; three controlled checks passed. Next freeze independent native judge and schedule, then run calibration and freeze credit before eval. Scope known runtime only.
+
+## R12 native judge implementation
+[Judge](experiments/snowball-r12-runtime/evaluate.mjs), [runner](experiments/snowball-r12-runtime/run_connector.mjs). Independent reconstruction of actual route trace, source heading and exact pinned docs; separate per-arm native external data reads, all records, typed rejection, complete claims, equal-PASS cost rule. Next freeze exact blobs in schedule; then execute all calibration route pairs. No data values yet seen by selector.
