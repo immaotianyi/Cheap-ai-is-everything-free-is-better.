@@ -1,0 +1,1101 @@
+{
+  "id": "T01",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "JJ/issue-greeting-action",
+          "rank": 1,
+          "search_id": 216794606,
+          "url": "https://github.com/JJ/issue-greeting-action",
+          "source_pin": null
+        },
+        {
+          "repo": "fastai/.github",
+          "rank": 2,
+          "search_id": 285620193,
+          "url": "https://github.com/fastai/.github",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 5,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/stale",
+          "rank": 1,
+          "search_id": 200437066,
+          "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+          "source_pin": {
+            "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+            "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "gutku10/Vaccination-Portal",
+          "rank": 2,
+          "search_id": 205013412,
+          "url": "https://github.com/gutku10/Vaccination-Portal/blob/8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea/action.yml",
+          "source_pin": {
+            "commit": "8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea",
+            "blob_sha": "28ee6b2f11c73f3f3ef1e646618f768acdf7b788",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 162,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "svenstaro/upload-release-action",
+          "rank": 1,
+          "search_id": 203697873,
+          "url": "https://github.com/svenstaro/upload-release-action",
+          "source_pin": null
+        },
+        {
+          "repo": "marvinpinto/action-automatic-releases",
+          "rank": 2,
+          "search_id": 216207542,
+          "url": "https://github.com/marvinpinto/action-automatic-releases",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "JJ/issue-greeting-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/JJ/issue-greeting-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        216794606
+      ]
+    },
+    {
+      "repo": "fastai/.github",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/fastai/.github",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        285620193
+      ]
+    },
+    {
+      "repo": "actions/stale",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+            "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        200437066
+      ]
+    },
+    {
+      "repo": "gutku10/Vaccination-Portal",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/gutku10/Vaccination-Portal/blob/8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea",
+            "blob_sha": "28ee6b2f11c73f3f3ef1e646618f768acdf7b788",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        205013412
+      ]
+    },
+    {
+      "repo": "svenstaro/upload-release-action",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/svenstaro/upload-release-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        203697873
+      ]
+    },
+    {
+      "repo": "marvinpinto/action-automatic-releases",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/marvinpinto/action-automatic-releases",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        216207542
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "JJ/issue-greeting-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/JJ/issue-greeting-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        216794606
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 216794606,
+        "name": "JJ/issue-greeting-action",
+        "branch": "master",
+        "archived": false,
+        "stars": 6,
+        "forks": 1,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "fastai/.github",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/fastai/.github",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        285620193
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 285620193,
+        "name": "fastai/.github",
+        "branch": "master",
+        "archived": false,
+        "stars": 1,
+        "forks": 3,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "actions/stale",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+            "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        200437066
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 200437066,
+        "name": "actions/stale",
+        "branch": "main",
+        "archived": false,
+        "stars": 1742,
+        "forks": 444,
+        "subscribers": 48,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "actions/stale",
+      "repo_id": 200437066,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "JJ/issue-greeting-action",
+      "repo_id": 216794606,
+      "priority_interval": [
+        27.5,
+        52.5
+      ]
+    },
+    {
+      "repo": "fastai/.github",
+      "repo_id": 285620193,
+      "priority_interval": [
+        10,
+        35
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "actions/stale",
+      "repo_id": 200437066,
+      "canonical_repo": "actions/stale",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "repo-token",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 5,
+            "key": "repo-token"
+          }
+        },
+        {
+          "key": "issue-message",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "pr-message",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+        "size": 11764,
+        "inputs": [
+          "repo-token",
+          "stale-issue-message",
+          "stale-pr-message",
+          "close-issue-message",
+          "close-pr-message",
+          "days-before-stale",
+          "days-before-issue-stale",
+          "days-before-pr-stale",
+          "days-before-close",
+          "days-before-issue-close",
+          "days-before-pr-close",
+          "stale-issue-label",
+          "close-issue-label",
+          "exempt-issue-labels",
+          "close-issue-reason",
+          "stale-pr-label",
+          "close-pr-label",
+          "exempt-pr-labels",
+          "exempt-milestones",
+          "exempt-issue-milestones",
+          "exempt-pr-milestones",
+          "exempt-all-milestones",
+          "exempt-all-issue-milestones",
+          "exempt-all-pr-milestones",
+          "only-labels",
+          "any-of-labels",
+          "any-of-issue-labels",
+          "any-of-pr-labels",
+          "only-issue-labels",
+          "only-pr-labels",
+          "operations-per-run",
+          "remove-stale-when-updated",
+          "remove-issue-stale-when-updated",
+          "remove-pr-stale-when-updated",
+          "debug-only",
+          "ascending",
+          "sort-by",
+          "delete-branch",
+          "start-date",
+          "exempt-assignees",
+          "exempt-issue-assignees",
+          "exempt-pr-assignees",
+          "exempt-all-assignees",
+          "exempt-all-issue-assignees",
+          "exempt-all-pr-assignees",
+          "exempt-draft-pr",
+          "enable-statistics",
+          "labels-to-add-when-unstale",
+          "labels-to-remove-when-stale",
+          "labels-to-remove-when-unstale",
+          "ignore-updates",
+          "ignore-issue-updates",
+          "ignore-pr-updates",
+          "include-only-assigned",
+          "exempt-issue-types",
+          "only-issue-types"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "repo-token": {
+            "line": 5,
+            "key": "repo-token"
+          },
+          "stale-issue-message": {
+            "line": 9,
+            "key": "stale-issue-message"
+          },
+          "stale-pr-message": {
+            "line": 12,
+            "key": "stale-pr-message"
+          },
+          "close-issue-message": {
+            "line": 15,
+            "key": "close-issue-message"
+          },
+          "close-pr-message": {
+            "line": 18,
+            "key": "close-pr-message"
+          },
+          "days-before-stale": {
+            "line": 21,
+            "key": "days-before-stale"
+          },
+          "days-before-issue-stale": {
+            "line": 25,
+            "key": "days-before-issue-stale"
+          },
+          "days-before-pr-stale": {
+            "line": 28,
+            "key": "days-before-pr-stale"
+          },
+          "days-before-close": {
+            "line": 31,
+            "key": "days-before-close"
+          },
+          "days-before-issue-close": {
+            "line": 35,
+            "key": "days-before-issue-close"
+          },
+          "days-before-pr-close": {
+            "line": 38,
+            "key": "days-before-pr-close"
+          },
+          "stale-issue-label": {
+            "line": 41,
+            "key": "stale-issue-label"
+          },
+          "close-issue-label": {
+            "line": 45,
+            "key": "close-issue-label"
+          },
+          "exempt-issue-labels": {
+            "line": 48,
+            "key": "exempt-issue-labels"
+          },
+          "close-issue-reason": {
+            "line": 52,
+            "key": "close-issue-reason"
+          },
+          "stale-pr-label": {
+            "line": 56,
+            "key": "stale-pr-label"
+          },
+          "close-pr-label": {
+            "line": 60,
+            "key": "close-pr-label"
+          },
+          "exempt-pr-labels": {
+            "line": 63,
+            "key": "exempt-pr-labels"
+          },
+          "exempt-milestones": {
+            "line": 67,
+            "key": "exempt-milestones"
+          },
+          "exempt-issue-milestones": {
+            "line": 71,
+            "key": "exempt-issue-milestones"
+          },
+          "exempt-pr-milestones": {
+            "line": 75,
+            "key": "exempt-pr-milestones"
+          },
+          "exempt-all-milestones": {
+            "line": 79,
+            "key": "exempt-all-milestones"
+          },
+          "exempt-all-issue-milestones": {
+            "line": 83,
+            "key": "exempt-all-issue-milestones"
+          },
+          "exempt-all-pr-milestones": {
+            "line": 87,
+            "key": "exempt-all-pr-milestones"
+          },
+          "only-labels": {
+            "line": 91,
+            "key": "only-labels"
+          },
+          "any-of-labels": {
+            "line": 95,
+            "key": "any-of-labels"
+          },
+          "any-of-issue-labels": {
+            "line": 99,
+            "key": "any-of-issue-labels"
+          },
+          "any-of-pr-labels": {
+            "line": 103,
+            "key": "any-of-pr-labels"
+          },
+          "only-issue-labels": {
+            "line": 107,
+            "key": "only-issue-labels"
+          },
+          "only-pr-labels": {
+            "line": 111,
+            "key": "only-pr-labels"
+          },
+          "operations-per-run": {
+            "line": 115,
+            "key": "operations-per-run"
+          },
+          "remove-stale-when-updated": {
+            "line": 119,
+            "key": "remove-stale-when-updated"
+          },
+          "remove-issue-stale-when-updated": {
+            "line": 123,
+            "key": "remove-issue-stale-when-updated"
+          },
+          "remove-pr-stale-when-updated": {
+            "line": 127,
+            "key": "remove-pr-stale-when-updated"
+          },
+          "debug-only": {
+            "line": 131,
+            "key": "debug-only"
+          },
+          "ascending": {
+            "line": 135,
+            "key": "ascending"
+          },
+          "sort-by": {
+            "line": 139,
+            "key": "sort-by"
+          },
+          "delete-branch": {
+            "line": 143,
+            "key": "delete-branch"
+          },
+          "start-date": {
+            "line": 147,
+            "key": "start-date"
+          },
+          "exempt-assignees": {
+            "line": 151,
+            "key": "exempt-assignees"
+          },
+          "exempt-issue-assignees": {
+            "line": 155,
+            "key": "exempt-issue-assignees"
+          },
+          "exempt-pr-assignees": {
+            "line": 159,
+            "key": "exempt-pr-assignees"
+          },
+          "exempt-all-assignees": {
+            "line": 163,
+            "key": "exempt-all-assignees"
+          },
+          "exempt-all-issue-assignees": {
+            "line": 167,
+            "key": "exempt-all-issue-assignees"
+          },
+          "exempt-all-pr-assignees": {
+            "line": 171,
+            "key": "exempt-all-pr-assignees"
+          },
+          "exempt-draft-pr": {
+            "line": 175,
+            "key": "exempt-draft-pr"
+          },
+          "enable-statistics": {
+            "line": 179,
+            "key": "enable-statistics"
+          },
+          "labels-to-add-when-unstale": {
+            "line": 183,
+            "key": "labels-to-add-when-unstale"
+          },
+          "labels-to-remove-when-stale": {
+            "line": 187,
+            "key": "labels-to-remove-when-stale"
+          },
+          "labels-to-remove-when-unstale": {
+            "line": 191,
+            "key": "labels-to-remove-when-unstale"
+          },
+          "ignore-updates": {
+            "line": 195,
+            "key": "ignore-updates"
+          },
+          "ignore-issue-updates": {
+            "line": 199,
+            "key": "ignore-issue-updates"
+          },
+          "ignore-pr-updates": {
+            "line": 203,
+            "key": "ignore-pr-updates"
+          },
+          "include-only-assigned": {
+            "line": 207,
+            "key": "include-only-assigned"
+          },
+          "exempt-issue-types": {
+            "line": 211,
+            "key": "exempt-issue-types"
+          },
+          "only-issue-types": {
+            "line": 215,
+            "key": "only-issue-types"
+          }
+        },
+        "using_anchor": {
+          "line": 225,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+        "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+        "path": "action.yml"
+      },
+      "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+      "provenance": {
+        "id": "T01",
+        "alias": "actions/stale",
+        "path": "action.yml",
+        "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+        "expected_repo_id": 200437066,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 200437066,
+        "full_name": "actions/stale",
+        "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+        "size": 11764,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    },
+    {
+      "repo": "JJ/issue-greeting-action",
+      "repo_id": 216794606,
+      "canonical_repo": "JJ/issue-greeting-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "repo-token",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 8,
+            "key": "repo-token"
+          }
+        },
+        {
+          "key": "issue-message",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "pr-message",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "512cf7204c99df84444bcd62202afe827cab4c89",
+        "size": 404,
+        "inputs": [
+          "repo-token",
+          "greeting"
+        ],
+        "using": "node12",
+        "input_anchors": {
+          "repo-token": {
+            "line": 8,
+            "key": "repo-token"
+          },
+          "greeting": {
+            "line": 11,
+            "key": "greeting"
+          }
+        },
+        "using_anchor": {
+          "line": 14,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "8905edea6889c8aa1d4d331aaafa036d8b4426d9",
+      "provenance": {
+        "id": "T01",
+        "alias": "JJ/issue-greeting-action",
+        "path": "action.yml",
+        "commit": "8905edea6889c8aa1d4d331aaafa036d8b4426d9",
+        "expected_repo_id": 216794606,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 216794606,
+        "full_name": "JJ/issue-greeting-action",
+        "blob_sha": "512cf7204c99df84444bcd62202afe827cab4c89",
+        "size": 404,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "greet first issue action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:13.650Z",
+      "elapsed_ms": 1833,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "JJ/issue-greeting-action",
+            "rank": 1,
+            "search_id": 216794606,
+            "url": "https://github.com/JJ/issue-greeting-action",
+            "source_pin": null
+          },
+          {
+            "repo": "fastai/.github",
+            "rank": 2,
+            "search_id": 285620193,
+            "url": "https://github.com/fastai/.github",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"repo-token\" \"issue-message\" \"pr-message\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:15.484Z",
+      "elapsed_ms": 1698,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 5,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/stale",
+            "rank": 1,
+            "search_id": 200437066,
+            "url": "https://github.com/actions/stale/blob/6238f13463b150810b59a13e67ef5ebee7d09418/action.yml",
+            "source_pin": {
+              "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+              "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "gutku10/Vaccination-Portal",
+            "rank": 2,
+            "search_id": 205013412,
+            "url": "https://github.com/gutku10/Vaccination-Portal/blob/8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea/action.yml",
+            "source_pin": {
+              "commit": "8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea",
+              "blob_sha": "28ee6b2f11c73f3f3ef1e646618f768acdf7b788",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 162,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "repo-token action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:17.183Z",
+      "elapsed_ms": 1064,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "svenstaro/upload-release-action",
+            "rank": 1,
+            "search_id": 203697873,
+            "url": "https://github.com/svenstaro/upload-release-action",
+            "source_pin": null
+          },
+          {
+            "repo": "marvinpinto/action-automatic-releases",
+            "rank": 2,
+            "search_id": 216207542,
+            "url": "https://github.com/marvinpinto/action-automatic-releases",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "JJ/issue-greeting-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:18.248Z",
+      "elapsed_ms": 926,
+      "metadata": {
+        "id": 216794606,
+        "name": "JJ/issue-greeting-action",
+        "branch": "master",
+        "archived": false,
+        "stars": 6,
+        "forks": 1,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "fastai/.github"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:19.174Z",
+      "elapsed_ms": 671,
+      "metadata": {
+        "id": 285620193,
+        "name": "fastai/.github",
+        "branch": "master",
+        "archived": false,
+        "stars": 1,
+        "forks": 3,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "actions/stale"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:19.845Z",
+      "elapsed_ms": 880,
+      "metadata": {
+        "id": 200437066,
+        "name": "actions/stale",
+        "branch": "main",
+        "archived": false,
+        "stars": 1742,
+        "forks": 444,
+        "subscribers": 48,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "actions/stale",
+        "path": "action.yml",
+        "commit": "6238f13463b150810b59a13e67ef5ebee7d09418"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:20.727Z",
+      "elapsed_ms": 863,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+        "size": 11764,
+        "inputs": [
+          "repo-token",
+          "stale-issue-message",
+          "stale-pr-message",
+          "close-issue-message",
+          "close-pr-message",
+          "days-before-stale",
+          "days-before-issue-stale",
+          "days-before-pr-stale",
+          "days-before-close",
+          "days-before-issue-close",
+          "days-before-pr-close",
+          "stale-issue-label",
+          "close-issue-label",
+          "exempt-issue-labels",
+          "close-issue-reason",
+          "stale-pr-label",
+          "close-pr-label",
+          "exempt-pr-labels",
+          "exempt-milestones",
+          "exempt-issue-milestones",
+          "exempt-pr-milestones",
+          "exempt-all-milestones",
+          "exempt-all-issue-milestones",
+          "exempt-all-pr-milestones",
+          "only-labels",
+          "any-of-labels",
+          "any-of-issue-labels",
+          "any-of-pr-labels",
+          "only-issue-labels",
+          "only-pr-labels",
+          "operations-per-run",
+          "remove-stale-when-updated",
+          "remove-issue-stale-when-updated",
+          "remove-pr-stale-when-updated",
+          "debug-only",
+          "ascending",
+          "sort-by",
+          "delete-branch",
+          "start-date",
+          "exempt-assignees",
+          "exempt-issue-assignees",
+          "exempt-pr-assignees",
+          "exempt-all-assignees",
+          "exempt-all-issue-assignees",
+          "exempt-all-pr-assignees",
+          "exempt-draft-pr",
+          "enable-statistics",
+          "labels-to-add-when-unstale",
+          "labels-to-remove-when-stale",
+          "labels-to-remove-when-unstale",
+          "ignore-updates",
+          "ignore-issue-updates",
+          "ignore-pr-updates",
+          "include-only-assigned",
+          "exempt-issue-types",
+          "only-issue-types"
+        ],
+        "using": "node24"
+      }
+    },
+    {
+      "ordinal": 8,
+      "kind": "branch",
+      "args": {
+        "repo": "JJ/issue-greeting-action",
+        "branch": "master"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:21.617Z",
+      "elapsed_ms": 759,
+      "commit": "8905edea6889c8aa1d4d331aaafa036d8b4426d9"
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "JJ/issue-greeting-action",
+        "path": "action.yml",
+        "commit": "8905edea6889c8aa1d4d331aaafa036d8b4426d9"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:22.376Z",
+      "elapsed_ms": 505,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "512cf7204c99df84444bcd62202afe827cab4c89",
+        "size": 404,
+        "inputs": [
+          "repo-token",
+          "greeting"
+        ],
+        "using": "node12"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}

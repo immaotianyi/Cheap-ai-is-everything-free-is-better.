@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 25443c35f516aa1e7cf81123087a1276fbd7f23d. R10 execution contract, independent native judge and connector runner frozen.
+Last verified parent: be8421f8349db482b9802192efe96846930cb00e. R10 actual T01 baseline checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -32,3 +32,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 execution freeze
 [Schedule](experiments/snowball-r10-workflow/schedule.json), [independent native judge](experiments/snowball-r10-workflow/evaluate.py), [connector runner](experiments/snowball-r10-workflow/run_connector.mjs). Exact immutable R09 baseline, R10 candidate, task/reference/credit/contract blobs. Seven pairs, <=12 requests each, no label leakage into selector. Next exact action: execute T01 baseline, then T01 candidate, sequentially all pairs; each checkpoint atomic. Any scoped eligibility requires exact selected-source re-read audit and recurrence. No global promotion.
+
+## R10 T01 baseline
+{"id":"T01","policy":"baseline","attempts":9,"third":"repo","selected":null,"stop":null,"reviewed":[{"repo":"actions/stale","reason":"REQUIRED_INPUT_ABSENT","purpose":null},{"repo":"JJ/issue-greeting-action","reason":"REQUIRED_INPUT_ABSENT","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"valid":8,"short":["JJ/issue-greeting-action","fastai/.github"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":5,"short":["actions/stale","gutku10/Vaccination-Portal"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"valid":8,"short":["svenstaro/upload-release-action","marvinpinto/action-automatic-releases"]}],"errors":[]}. Next exact action: T01 candidate. Same frozen contract, no reference labels in policy, no promotion before judge.
