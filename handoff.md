@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 1c76b1e3036e02adb302d83238b5ab2951e8680f. Outcome-only headroom qualification frozen before native execution.
+Last verified parent: 6b1f82110fc9bffbbffc8058b47949da9f49f2a1. Qualified headroom check archived and executable preflight adopted for future outcome-only comparisons.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -23,3 +23,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## SEP outcome-gate headroom qualification
 [Contract](evaluation/outcome-headroom/contract.json), [executable guard](sieve_live/outcome_headroom.py), [native tests](evaluation/outcome-headroom/test_headroom.py). Mathematical feasibility check, not quality score. Two existing real native verdicts exact blob pins; exhaustive small populations, no external research calls. Next exact action: retrieve native CI qualification. If successful, internalize preflight in EVALUATION.md/AGENTS.md and actual future evaluator entrypoint; preserve historical results and 70% threshold. Then freeze R11 real research-to-verification tasks.
+
+## Qualified SEP preflight
+[Native result](evaluation/outcome-headroom/recorded-results.json), [CI](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49008198938), [guard](sieve_live/outcome_headroom.py), [CLI](sieve_live/preflight.py). 7/7 tests; R09 max 3/7, R10 max 2/7, both <5 required. 107 past challenger requests are only a counterfactual ceiling, not savings. New outcome-only comparisons must freeze baseline vector and run CLI before challenger; no retrospective changes. Scope is mathematical feasibility only, global axes unchanged. Next exact action: R11 design independent executable outcome tasks (not exact identity Action lookup), freeze scope and authority. Retain original global Champion and R09 scoped incumbent.

@@ -1,0 +1,62 @@
+{
+  "id": "SEP-OUTCOME-HEADROOM-01",
+  "records": [
+    {
+      "id": "R09",
+      "baseline": [
+        "FAIL",
+        "PASS",
+        "PASS",
+        "PASS",
+        "UNKNOWN",
+        "UNKNOWN",
+        "PASS"
+      ],
+      "headroom": {
+        "state": "BLOCKED_PROMOTION_UNREACHABLE",
+        "n": 7,
+        "required_wins": 5,
+        "max_wins": 3
+      },
+      "historical_candidate_calls": 50,
+      "historical_verdict": "RETAIN_CHAMPION"
+    },
+    {
+      "id": "R10",
+      "baseline": [
+        "UNKNOWN",
+        "FAIL",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "headroom": {
+        "state": "BLOCKED_PROMOTION_UNREACHABLE",
+        "n": 7,
+        "required_wins": 5,
+        "max_wins": 2
+      },
+      "historical_candidate_calls": 57,
+      "historical_verdict": "RETAIN_CHAMPION"
+    }
+  ],
+  "external_requests": 0,
+  "status": "QUALIFIED_SCOPED_MATHEMATICAL_PREFLIGHT",
+  "counterfactual_only": true,
+  "no_old_result_changed": true,
+  "provenance": {
+    "checkout": "6b1f82110fc9bffbbffc8058b47949da9f49f2a1",
+    "run_id": 49008198938,
+    "job_id": 150740720314,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49008198938",
+    "tests_passed": 7
+  },
+  "decision": "QUALIFIED_SCOPED",
+  "internalization": "Mandatory pre-challenger feasibility guard for newly frozen outcome-only comparisons; no selection metric or global promotion. If unreachable, stop promotion attempt, or explicitly authorize a diagnostic run with no promotion. If predeclared equal-PASS cost-based wins are allowed, guard returns NOT_APPLICABLE; use appropriate preregistered feasibility analysis. Missing baseline blocks. Reachable is not verified.",
+  "limits": [
+    "Historical counterfactual candidate requests 50+57=107, not actual savings.",
+    "Mathematical result only; no claim of improved selection quality, no general M4 closure, no changed historical outcomes."
+  ]
+}
