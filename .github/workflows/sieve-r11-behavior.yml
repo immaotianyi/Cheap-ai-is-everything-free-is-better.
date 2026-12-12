@@ -1,0 +1,32 @@
+name: SIEVE R11 native two-family behavior qualification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'experiments/snowball-r11-behavior/schedule.json'
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - name: Verify inherited champion and execute frozen own-code behavioral oracle
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          cd ../..
+          PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v
+          node experiments/snowball-r11-behavior/evaluate.mjs

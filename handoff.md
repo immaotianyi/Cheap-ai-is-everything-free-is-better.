@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: ce88c0cca23e1c672953cda4369e4715ed76f03c. R11 independent standards-based own implementations and behavior judge frozen.
+Last verified parent: 222f727a16075382f09775d2b99b7a224c9a73f8. Exact R11 execution inputs and native test workflow frozen.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -44,3 +44,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## R11 implementation freeze
 [Own isolated implementations](sieve_live/behavior_r11.mjs), [design decisions](experiments/snowball-r11-behavior/mechanism-decision.json), [independent behavior judge](experiments/snowball-r11-behavior/evaluate.mjs). Four actual source reviews did not justify dependency adoption; primary RFC semantics drive own code. Code/criteria frozen before external suite values. Next exact action: bind exact blobs in schedule and CI, execute 27 controlled tests and 14 data-only reads, preserve native outcome. No whole-version promotion or historical hash migration.
+
+## R11 native execution
+[Schedule](experiments/snowball-r11-behavior/schedule.json) binds own implementation, judge, task contract, decision, source record and old DESF core. Native CI triggered. Next exact action: retrieve workflow run for this commit and actual result JSON; distinguish CI execution from behavior qualification, persist full outcome and failures. If blocked data or evaluation invalid, preserve and bound next repair. Global Champion unchanged.

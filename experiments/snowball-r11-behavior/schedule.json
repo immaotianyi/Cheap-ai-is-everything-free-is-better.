@@ -1,0 +1,21 @@
+{
+  "id": "R11-NATIVE-BEHAVIOR-SCHEDULE-01",
+  "policy_commit": "222f727a16075382f09775d2b99b7a224c9a73f8",
+  "blobs": {
+    "sieve_live/behavior_r11.mjs": "5ceaf7473aca1a380eb94c9a0ba191b8b846595a",
+    "experiments/snowball-r11-behavior/evaluate.mjs": "e0cb56641b9d7a3f10e94e1def2b2276f49af441",
+    "experiments/snowball-r11-behavior/pilot-contract.json": "ea8946421b37cfcd261bddfe1f7bf0761f569ecf",
+    "experiments/snowball-r11-behavior/mechanism-decision.json": "c9e5d341f2ad0dd78c7f8b359bc806475670f991",
+    "experiments/snowball-r11-behavior/source-review.json": "8f356882266e5a4a6886d95876150ca1bff2da88",
+    "desf-preprod/desf/core.py": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23"
+  },
+  "control_count": 27,
+  "external_data_attempt_limit": 14,
+  "expected_patch": {
+    "development": 16,
+    "evaluation": 92,
+    "disabled": 4
+  },
+  "expected_jcs": 6,
+  "rule": "No retry, no substitute, no disabled-case reclassification, no upstream code execution. Native judge records even behavior failure, CI success is execution only; qualification from result gates. All source and test data pins checked. Inherited original DESF tests/replay and Snowball tests remain required. No migration, no default adoption, no global promotion."
+}
