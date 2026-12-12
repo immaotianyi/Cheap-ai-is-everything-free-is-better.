@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 2025d311b6fdb700bac1551ed5cf550d978311af. This commit records actual default recurrence batch 1. Read this file first; update atomically.
+Last verified parent: 8296ddb55abe4d1b97c601ed74324ccb9d63f959. This commit records actual default recurrence batch 2. Read this file first; update atomically.
 
 ## Goal and status
 User goal: M1/M2/M3/M4 all VERIFIED on the same accepted complete runnable version. [Goal](experiments/goal-m1-m4-001.json) · [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute proof](PREPRODUCTION.md). Original full Champion DESF 0.3.1-preprod; tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; global M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution or adoption authorized. Preserve frozen artifacts. >=70% strict wins and mandatory gates remain.
@@ -24,3 +24,6 @@ Next whole-version round must exercise live prospective multi-channel discovery 
 
 ## Recurrence batch 1
 [Actual default run](experiments/snowball-r07-m4/recurrence-batch-1.json): {"attempts":6,"tasks":[{"id":"REC01","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":33063053,"blob":"aacf28202f5444703446d735f50e398f64f76b18"},{"id":"REC02","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":30695025,"blob":"8f8b5c9de59c0685d40784ff35ae38abcf08024f"}]}. Remaining exact action: execute recurrence batch 2 REC04/05/06, persist handoff, retrieve native judge. REC03 still blocked. Do not promote global axes.
+
+## Recurrence batch 2
+[Actual default run](experiments/snowball-r07-m4/recurrence-batch-2.json): {"attempts":5,"tasks":[{"id":"REC04","status":"HOLD_UNKNOWN","reason":"EXPECTED_ID_MISMATCH","repo_id":331766714},{"id":"REC05","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":37489525,"blob":"ae990f45ccb4d011407fdd5424719b6a70099fcc"},{"id":"REC06","status":"HOLD_UNKNOWN","reason":"PINNED_FILE_UNAVAILABLE","repo_id":37489525}]}. All five eligible recurrence tasks executed; REC03 still blocked. Next: retrieve native recurrence judge for this commit and preserve exact results. Do not promote global axes.
