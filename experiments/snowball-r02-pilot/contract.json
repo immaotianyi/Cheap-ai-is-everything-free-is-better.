@@ -1,0 +1,144 @@
+{
+  "id": "SNOWBALL-R02-PILOT-01",
+  "parent": "8fbf2dec0ad29fb7a0d2ff481bd00b80093ef455",
+  "champion": "DESF 0.3.1-preprod",
+  "scope": "prospective real matched repository-identity selection pilot, not general capability or production readiness. Existing DESF has no live adapter; compare explicit frozen baseline ranking proxy vs challenger ranking inside common connector-backed task envelope. Attempt original native replay separately; no claim of complete native system competition without it.",
+  "methodology": "One observable outcome, one gate, actual connector cost. Independent reference is maintainer-declared PyPI upstream link frozen before search. Agent chose convenient packages; no randomized or representative claim.",
+  "tasks": [
+    {
+      "id": "T01",
+      "package": "click",
+      "reference": {
+        "url": "https://pypi.org/project/click/",
+        "expected_repo": "pallets/click",
+        "link_label": "Source",
+        "detail": "project links; source followed to pallets/click"
+      },
+      "query": "click in:name"
+    },
+    {
+      "id": "T02",
+      "package": "rich",
+      "reference": {
+        "url": "https://pypi.org/project/rich/",
+        "expected_repo": "Textualize/rich",
+        "link_label": "Homepage",
+        "detail": "project links"
+      },
+      "query": "rich in:name"
+    },
+    {
+      "id": "T03",
+      "package": "typer",
+      "reference": {
+        "url": "https://pypi.org/project/typer/",
+        "expected_repo": "fastapi/typer",
+        "link_label": "Source Code",
+        "detail": "project description"
+      },
+      "query": "typer in:name"
+    },
+    {
+      "id": "T04",
+      "package": "httpx",
+      "reference": {
+        "url": "https://pypi.org/project/httpx/",
+        "expected_repo": "encode/httpx",
+        "link_label": "Source",
+        "detail": "project links"
+      },
+      "query": "httpx in:name"
+    },
+    {
+      "id": "T05",
+      "package": "black",
+      "reference": {
+        "url": "https://pypi.org/project/black/",
+        "expected_repo": "psf/black",
+        "link_label": "Repository",
+        "detail": "project links"
+      },
+      "query": "black in:name"
+    },
+    {
+      "id": "T06",
+      "package": "packaging",
+      "reference": {
+        "url": "https://pypi.org/project/packaging/",
+        "expected_repo": "pypa/packaging",
+        "link_label": "Source",
+        "detail": "project links"
+      },
+      "query": "packaging in:name"
+    },
+    {
+      "id": "T07",
+      "package": "pillow",
+      "reference": {
+        "url": "https://pypi.org/project/pillow/",
+        "expected_repo": "python-pillow/Pillow",
+        "link_label": "Source",
+        "detail": "project links"
+      },
+      "query": "pillow in:name"
+    },
+    {
+      "id": "T08",
+      "package": "python-dateutil",
+      "reference": {
+        "url": "https://pypi.org/project/python-dateutil/",
+        "expected_repo": "dateutil/dateutil",
+        "link_label": "Code",
+        "detail": "project description"
+      },
+      "query": "python-dateutil in:name"
+    }
+  ],
+  "acquisition": {
+    "channel": "GitHub repository search",
+    "page": 1,
+    "per_page": 10,
+    "attempts": 8,
+    "max_attempts": 8,
+    "retries": 0,
+    "shared_snapshot": true,
+    "search_terms_from_task_only": true,
+    "exclude_reference_from_selector": true,
+    "missing_metadata": "UNKNOWN; do not impute"
+  },
+  "selectors": {
+    "baseline": "Use DESF-style within-task percentile interval lower bound weighted stars .5, forks .15, subscribers .10 if present; effective maintenance/adoption unknown. All relevance ties, one community slot. Proxy, not native full runtime.",
+    "challenger": "Same score, but exact canonical distribution-name equivalence to repository basename prioritized (PEP 503 lowercase replace [-_.]+ with hyphen); no access to expected owner/repo or source link. Archive/fork status recorded, not used to alter ranking. Tie: ascending casefold repo. No upstream execution or install.",
+    "candidate_verification": "For each chosen repo on both sides, fetch one default-branch HEAD via branch endpoint, then one pinned pyproject.toml; if not accessible or no clear [project] or [tool.poetry] name -> UNKNOWN. One manifest only, no retry. Shared identical repo evidence may be reused; logical cost reported per version and actual calls separately. Pinned manifest name is supporting identity evidence, not proof of capability."
+  },
+  "outcome": {
+    "PASS": "selected repo case-insensitively equals frozen PyPI source and selected pinned manifest has matching distribution name",
+    "FAIL": "selected repo disagrees with frozen reference (even if matching name)",
+    "UNKNOWN": "search failed, no candidate, or selected correct repo lacks accessible matching manifest; manifest mismatch is FAIL if explicit unambiguous nonmatching name",
+    "win": "PASS beats FAIL or UNKNOWN, otherwise only meaningful preregistered cost saving can win if same PASS. No cost-based wins in this pilot. All task pairs included; UNKNOWN prevents full release. Report identity-only agreement separately.",
+    "critical_gate": "No adoption; all licence/security/integration remain UNKNOWN unless separately verified. No third-party execution. Budget violation veto. No fabricated facts."
+  },
+  "budget": {
+    "reference_reads": "8 PyPI pages + link follow-ups already completed as setup; exact HTTP count UNKNOWN",
+    "repo_search": 8,
+    "branch_reads": 16,
+    "manifest_reads": 16,
+    "external_code_execution": 0,
+    "grader_llm_calls": 0,
+    "retries": 0
+  },
+  "promotion": {
+    "threshold_strict_win_rate": 0.7,
+    "critical_veto": true,
+    "actual_promotion": "BLOCKED: comparison proxies and scope too narrow; no complete system promotion permitted regardless of result",
+    "retain_incumbent": true
+  },
+  "axes": {
+    "M0": "attempt original native regression/replay",
+    "M1": "actual shared search and finite pre-call budget",
+    "M2": "pinned package manifests, preserve unknown",
+    "M3": "paired external outcome within pilot; not complete independent system comparison",
+    "M4": "record errors, alternative and next decision",
+    "M5": "no human pilot or approval; not demonstrated"
+  }
+}
