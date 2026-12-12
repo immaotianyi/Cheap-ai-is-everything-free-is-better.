@@ -1,0 +1,202 @@
+{
+  "id": "SNOWBALL-R07-M4-REFERENCE-ELIGIBLE",
+  "execution_id": "R07-BATCHED-02",
+  "original_population": 14,
+  "eligible_pairs": 13,
+  "excluded_reference": [
+    {
+      "id": "T09",
+      "group": "historical_alias",
+      "alias": "facebookincubator/create-react-app",
+      "canonical": "facebook/create-react-app",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "UNKNOWN"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "T01",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T02",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T03",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T04",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T05",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T06",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T07",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T08",
+      "group": "historical_alias",
+      "baseline": "UNKNOWN",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "REDIRECT_UNHANDLED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": false
+    },
+    {
+      "id": "T10",
+      "group": "historical_alias",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_reason": "METADATA_UNAVAILABLE",
+      "challenger_reason": "METADATA_UNAVAILABLE",
+      "agree": true
+    },
+    {
+      "id": "T11",
+      "group": "controlled_real_wrong_identity",
+      "baseline": "FAIL",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "challenger_reason": "EXPECTED_ID_MISMATCH",
+      "agree": false
+    },
+    {
+      "id": "T12",
+      "group": "controlled_real_wrong_identity",
+      "baseline": "FAIL",
+      "challenger": "PASS",
+      "comparison": "WIN",
+      "baseline_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "challenger_reason": "EXPECTED_ID_MISMATCH",
+      "agree": false
+    },
+    {
+      "id": "T13",
+      "group": "direct_positive",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "challenger_reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "agree": true
+    },
+    {
+      "id": "T14",
+      "group": "controlled_wrong_commit",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_reason": "PINNED_FILE_UNAVAILABLE",
+      "challenger_reason": "PINNED_FILE_UNAVAILABLE",
+      "agree": true
+    }
+  ],
+  "wins": 10,
+  "losses": 0,
+  "ties": 3,
+  "win_rate": 0.7692307692307693,
+  "baseline_pass": 3,
+  "challenger_pass": 13,
+  "critical": false,
+  "requests": {
+    "baseline": 17,
+    "candidate": 31
+  },
+  "reference_attempts": 43,
+  "aborted_attempt_cost": "UNKNOWN",
+  "chain_head": "4c4c45c4715aaa863b5cba087632dfc98f99126590f82209a774f1b03bfd1ee3",
+  "chain_events": 61,
+  "batch_sha256": {
+    "1": "a51ed381636902f3869bec7b5edb4bd064a0f234d06d8424dbd94a6fa9e5379e",
+    "2": "056576342dae266ae1b5bc39fc5638b59fcb922c03502ef2b5c306c5f2eb338b",
+    "3": "9eca21c3812218497e5946fda2b1c5a99acf9bc2528ff9bd6c30c28f4212f174",
+    "4": "fbe5e98f18c11d160b83e0ef739b04509301a111bebb3bd8428d326c40015e7f",
+    "5": "715433e323e45e5e815f0c4c0f864899f632fe53a05234b472636ef5bbd67f4a"
+  },
+  "native_gate_verified": true,
+  "decision": "SCOPED_PROMOTION_ELIGIBLE",
+  "global_promotion": "BLOCKED",
+  "preproduction": "NOT_DEMONSTRATED",
+  "human_approval": "NOT_GIVEN",
+  "provenance": {
+    "checkout": "e116095f519a4a9bf62260e49589149cc1f8db6d",
+    "run_id": 49003157149,
+    "job_id": 150724435156,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49003157149",
+    "native_tests": {
+      "desf": 28,
+      "snowball": 20,
+      "python_transport": 15,
+      "node_connector": 15
+    },
+    "scope": "Native adjudication of actual independently executed connector requests; not native live network runs"
+  },
+  "limitations": [
+    "Reference coverage 13/14; T09 unresolved, excluded before policies executed but after blocked R06 reference phase.",
+    "Convenience alias-enriched cohort with controlled negatives; not representative of all research tasks.",
+    "Expected stable ID explicitly provided; does not solve discovery of correct identity for unknown projects.",
+    "Earlier aborted execution cost unknown; 43 reference + 48 completed policy connector attempts, underlying HTTP, tokens, total elapsed and money unknown.",
+    "Only source provenance and safe hold outcomes; no semantic/runtime capability or general version comparison."
+  ],
+  "decision_scope": "SCOPED_PROMOTION_ELIGIBLE; global Champion retained; recurrence pending"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "INFLECTION-TRANSPORT-IDENTITY-001",
+  "state": "INTERNALIZED_PENDING_RECURRENCE",
+  "failure": {
+    "r03": "four HTTP 301, three inaccessible sources with two 404",
+    "r05": "wrong repository identity with identical blob; all-403 candidate transport",
+    "r06": "invalid independent reference T09",
+    "r07_abort": "tool call limit; cost unknown"
+  },
+  "validated_correction": {
+    "module": "sieve_live/connector_review.mjs",
+    "policy": "candidate",
+    "rules": "explicit expected stable repository ID; bounded numeric GitHub redirect; no arbitrary URL; pinned file byte hash; safe HOLD_UNKNOWN; per-task budget 3",
+    "evidence": "experiments/snowball-r07-m4/recorded-results.json",
+    "wins": 10,
+    "losses": 0,
+    "ties": 3
+  },
+  "recurrence": "Required before scoped closure. Original R03 cases and R05 reused alias, direct and missing-file controls.",
+  "global_m4": "PARTIAL",
+  "global_champion": "DESF 0.3.1-preprod"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "R07-RECURRENCE-01",
+  "parent": "e116095f519a4a9bf62260e49589149cc1f8db6d",
+  "contract": "experiments/snowball-r07-m4/contract.json",
+  "rule": "Freeze reference for exact R03 unavailable candidates from recorded result before invoking default. For original 301 cases use observed numeric redirect IDs 33063053 and 30695025 and canonical name via supported get_repo by ID; fetch canonical exact pinned file and freeze returned SHA. For 404 control no verified stable ID exists: if absent, task input uses explicit invalid/unknown identity sentinel only as controlled abstention check, not real known identity. Better do not invent an ID: mark original 404 as blocked and separately test known-ID missing-file control; scoped recurrence gate remains blocked if contract requires actual original case. R05 T13 expected actual stable ID and pin from R05 independent reference. Add R07 T13 normal and T14 wrong ref controls. Preserve any inaccessible reference; no substitutions.",
+  "original_unavailable": [
+    {
+      "repo": "scepticulous/crypto-toolbox",
+      "source": {
+        "url": "https://github.com/scepticulous/crypto-toolbox/blob/cdbe371109e497db2c2af5c1fe0f359612f44816/lib/crypto-toolbox/ciphers/aes.rb#L12-L15",
+        "commit": "cdbe371109e497db2c2af5c1fe0f359612f44816",
+        "path": "lib/crypto-toolbox/ciphers/aes.rb",
+        "lines": [
+          12,
+          15
+        ],
+        "status": "UNKNOWN"
+      },
+      "id": "T06-C2"
+    },
+    {
+      "repo": "grokify/gotilla",
+      "source": {
+        "url": "https://github.com/grokify/gotilla/blob/a89420864b4d1cc22c57bcc025cc960a91372b37/time/timeutil/timeutil.go#L276-L283",
+        "commit": "a89420864b4d1cc22c57bcc025cc960a91372b37",
+        "path": "time/timeutil/timeutil.go",
+        "lines": [
+          276,
+          283
+        ],
+        "status": "UNKNOWN"
+      },
+      "id": "T07-C1"
+    },
+    {
+      "repo": "control-center/serviced",
+      "source": {
+        "url": "https://github.com/control-center/serviced/blob/7028f598e6a224b4d421e09cb9b582ad7d000304/cli/api/logs.go#L511-L616",
+        "commit": "7028f598e6a224b4d421e09cb9b582ad7d000304",
+        "path": "cli/api/logs.go",
+        "lines": [
+          511,
+          616
+        ],
+        "status": "UNKNOWN"
+      },
+      "id": "T07-C3"
+    }
+  ],
+  "reference_budget": 8,
+  "live_budget_per_task": 3,
+  "expected": "Two former 301 recoveries, original 404 safe hold with actual known ID if available; R05 wrong identity blocked, direct success, wrong ref safe hold. If reference cannot be established, record unresolved, do not fabricate or declare scoped closure."
+}

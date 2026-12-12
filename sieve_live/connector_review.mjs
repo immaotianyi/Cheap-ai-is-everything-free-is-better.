@@ -1,4 +1,4 @@
-const DEFAULT_POLICY="baseline";
+const DEFAULT_POLICY="candidate";
 
 function repoOK(s){return typeof s==="string"&&/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(s)&&s.split("/").every(x=>x!=="."&&x!=="..")}
 
