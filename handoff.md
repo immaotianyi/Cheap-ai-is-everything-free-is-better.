@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: c99e8017f2757c3948e051415c0e1ccfb8be27ca. R10 actual reference batch 1 archived.
+Last verified parent: 51f4a1080f2ba51cdbaf1bce1d1dfccf0e0b2378. R10 actual reference batch 2 archived.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -23,3 +23,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 reference batch 1
 [{"id":"T01","status":"FROZEN","repo":"actions/first-interaction","commit":"3c71ce730280171fd1cfb57c00c774f8998586f7","blob":"a500057efc94907242783e5734b5bea9fc76b892","errors":[]},{"id":"T02","status":"FROZEN","repo":"actions/labeler","commit":"ac9175f8a1f3625fd0d4fb234536d26811351594","blob":"3a944394a7f50cdb24614ba114730557d147aec0","errors":[]},{"id":"T03","status":"FROZEN","repo":"actions/stale","commit":"f7176fd3007623b69d27091f9b9d4ab7995f0a06","blob":"ded635269df73a75595fd439a9af421306b5353a","errors":[]},{"id":"T04","status":"FROZEN","repo":"denoland/setup-deno","commit":"61fe2df320078202e33d7d5ad347e7dcfa0e8f31","blob":"aec3c992a3d0bd08151d228c3a30525ee67268a0","errors":[]}]. Next: pin T05–T07; preserve any failed reference. No policy runs.
+
+## R10 reference batch 2
+[{"id":"T05","status":"FROZEN","repo":"ruby/setup-ruby","commit":"55283cc23133118229fd3f97f9336ee23a179fcf","blob":"55dbb3e1f8664a813f9214023bb5ce86f3290a15","errors":[]},{"id":"T06","status":"FROZEN","repo":"erlef/setup-beam","commit":"61e01a43a562a89bfc54c7f9a378ff67b03e4a21","blob":"d44d7adbb476954458893d830ba39331fb2c09d7","errors":[]},{"id":"T07","status":"FROZEN","repo":"anchore/scan-action","commit":"d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7","blob":"81d34a62e69674dbf5422c513b55e8cd82fabc1f","errors":[]}]. Next: freeze combined reference, candidate code, evaluation and budgets if all seven references valid. No policy runs.

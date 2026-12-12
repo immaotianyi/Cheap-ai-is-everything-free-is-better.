@@ -1,0 +1,264 @@
+{
+  "rows": [
+    {
+      "id": "T05",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/ruby.yml",
+        "blob": "1eaba46512ff734fcba80b118bce1f7e3e4f8071",
+        "line": 33,
+        "used_ref": "55283cc23133118229fd3f97f9336ee23a179fcf"
+      },
+      "expected_repo": "ruby/setup-ruby",
+      "required_inputs": [
+        "ruby-version",
+        "bundler-cache"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 231208785,
+      "full_name": "ruby/setup-ruby",
+      "commit": "55283cc23133118229fd3f97f9336ee23a179fcf",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "55dbb3e1f8664a813f9214023bb5ce86f3290a15",
+        "size": 2478,
+        "inputs": [
+          "ruby-version",
+          "rubygems",
+          "bundler",
+          "bundler-cache",
+          "working-directory",
+          "cache-version",
+          "self-hosted"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "ruby-version": {
+            "line": 8,
+            "key": "ruby-version"
+          },
+          "rubygems": {
+            "line": 11,
+            "key": "rubygems"
+          },
+          "bundler": {
+            "line": 17,
+            "key": "bundler"
+          },
+          "bundler-cache": {
+            "line": 24,
+            "key": "bundler-cache"
+          },
+          "working-directory": {
+            "line": 27,
+            "key": "working-directory"
+          },
+          "cache-version": {
+            "line": 29,
+            "key": "cache-version"
+          },
+          "self-hosted": {
+            "line": 33,
+            "key": "self-hosted"
+          }
+        },
+        "using_anchor": {
+          "line": 42,
+          "key": "using"
+        }
+      },
+      "blob_sha": "55dbb3e1f8664a813f9214023bb5ce86f3290a15"
+    },
+    {
+      "id": "T06",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/elixir.yml",
+        "blob": "43b32be10206c4de707a47a8654fd39760219991",
+        "line": 26,
+        "used_ref": "61e01a43a562a89bfc54c7f9a378ff67b03e4a21"
+      },
+      "expected_repo": "erlef/setup-beam",
+      "required_inputs": [
+        "elixir-version",
+        "otp-version"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 331103973,
+      "full_name": "erlef/setup-beam",
+      "commit": "61e01a43a562a89bfc54c7f9a378ff67b03e4a21",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "d44d7adbb476954458893d830ba39331fb2c09d7",
+        "size": 2570,
+        "inputs": [
+          "github-token",
+          "otp-version",
+          "elixir-version",
+          "gleam-version",
+          "install-hex",
+          "install-rebar",
+          "rebar3-version",
+          "version-type",
+          "disable_problem_matchers",
+          "version-file",
+          "hexpm-mirrors"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "github-token": {
+            "line": 11,
+            "key": "github-token"
+          },
+          "otp-version": {
+            "line": 20,
+            "key": "otp-version"
+          },
+          "elixir-version": {
+            "line": 23,
+            "key": "elixir-version"
+          },
+          "gleam-version": {
+            "line": 25,
+            "key": "gleam-version"
+          },
+          "install-hex": {
+            "line": 27,
+            "key": "install-hex"
+          },
+          "install-rebar": {
+            "line": 31,
+            "key": "install-rebar"
+          },
+          "rebar3-version": {
+            "line": 35,
+            "key": "rebar3-version"
+          },
+          "version-type": {
+            "line": 37,
+            "key": "version-type"
+          },
+          "disable_problem_matchers": {
+            "line": 41,
+            "key": "disable_problem_matchers"
+          },
+          "version-file": {
+            "line": 45,
+            "key": "version-file"
+          },
+          "hexpm-mirrors": {
+            "line": 48,
+            "key": "hexpm-mirrors"
+          }
+        },
+        "using_anchor": {
+          "line": 62,
+          "key": "using"
+        }
+      },
+      "blob_sha": "d44d7adbb476954458893d830ba39331fb2c09d7"
+    },
+    {
+      "id": "T07",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "code-scanning/anchore.yml",
+        "blob": "8ada351499cdd1a48dcc25ccdf8faee7dcc9edf4",
+        "line": 39,
+        "used_ref": "d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7"
+      },
+      "expected_repo": "anchore/scan-action",
+      "required_inputs": [
+        "image",
+        "fail-build",
+        "severity-cutoff"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 212692077,
+      "full_name": "anchore/scan-action",
+      "commit": "d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "81d34a62e69674dbf5422c513b55e8cd82fabc1f",
+        "size": 1465,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "severity-cutoff"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "image": {
+            "line": 7,
+            "key": "image"
+          },
+          "path": {
+            "line": 10,
+            "key": "path"
+          },
+          "sbom": {
+            "line": 13,
+            "key": "sbom"
+          },
+          "fail-build": {
+            "line": 16,
+            "key": "fail-build"
+          },
+          "output-format": {
+            "line": 20,
+            "key": "output-format"
+          },
+          "severity-cutoff": {
+            "line": 24,
+            "key": "severity-cutoff"
+          }
+        },
+        "using_anchor": {
+          "line": 34,
+          "key": "using"
+        }
+      },
+      "blob_sha": "81d34a62e69674dbf5422c513b55e8cd82fabc1f"
+    }
+  ],
+  "attempts": 6
+}
