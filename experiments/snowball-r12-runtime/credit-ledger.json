@@ -1,0 +1,126 @@
+{
+  "id": "R12-COMPLETE-RUNTIME-REVIEW-01",
+  "calibration": [
+    {
+      "id": "C01",
+      "route": "direct",
+      "status": "PASS",
+      "attempts": 1,
+      "selected": "URLSearchParams"
+    },
+    {
+      "id": "C01",
+      "route": "code",
+      "status": "PASS",
+      "attempts": 2,
+      "selected": "URLSearchParams"
+    },
+    {
+      "id": "C02",
+      "route": "direct",
+      "status": "PASS",
+      "attempts": 1,
+      "selected": "TextDecoder"
+    },
+    {
+      "id": "C02",
+      "route": "code",
+      "status": "PASS",
+      "attempts": 2,
+      "selected": "TextDecoder"
+    },
+    {
+      "id": "C03",
+      "route": "direct",
+      "status": "PASS",
+      "attempts": 1,
+      "selected": "createHash"
+    },
+    {
+      "id": "C03",
+      "route": "code",
+      "status": "PASS",
+      "attempts": 2,
+      "selected": "createHash"
+    },
+    {
+      "id": "C04",
+      "route": "direct",
+      "status": "PASS",
+      "attempts": 1,
+      "selected": "subtle.digest"
+    },
+    {
+      "id": "C04",
+      "route": "code",
+      "status": "PASS",
+      "attempts": 2,
+      "selected": "subtle.digest"
+    }
+  ],
+  "ledger": {
+    "direct": {
+      "good": 4,
+      "unknown": 0,
+      "attempts": 4
+    },
+    "code": {
+      "good": 4,
+      "unknown": 0,
+      "attempts": 8
+    }
+  },
+  "choice": "direct",
+  "source_audit_reads": [
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/url.md",
+      "expected_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+      "status": "BOUND",
+      "actual_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+      "size": 57474
+    },
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/util.md",
+      "expected_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+      "status": "BOUND",
+      "actual_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+      "size": 103258
+    },
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/crypto.md",
+      "expected_blob": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+      "status": "BOUND",
+      "actual_blob": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+      "size": 197047
+    },
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/webcrypto.md",
+      "expected_blob": "18d17aab78a084dc3191576fbec059db8bb7f026",
+      "status": "BOUND",
+      "actual_blob": "18d17aab78a084dc3191576fbec059db8bb7f026",
+      "size": 47279
+    }
+  ],
+  "independent": true,
+  "scope": "Only known official Node document route with exact version pins. Both routes selected all four declarations; direct route yields 1 per request, code route .5 per request. No global ranking/blacklisting or independent provider claim. Interrupted initial setup cost remains unknown.",
+  "ledger_blob": "44f245dc15164f816ced8e6564dedb657a41d8a8",
+  "provenance": {
+    "checkout": "cc88193031584535bed868322d287f17075e9bde",
+    "run_id": 49010691079,
+    "job_id": 150748896210,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49010691079",
+    "inherited_tests": 63
+  }
+}
