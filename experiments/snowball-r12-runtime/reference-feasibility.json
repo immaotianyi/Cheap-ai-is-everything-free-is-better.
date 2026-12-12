@@ -1,0 +1,161 @@
+{
+  "id": "R12-RUNTIME-RESEARCH-REFERENCE-01",
+  "plan_commit": "1f281f32a2f7255b8cc30722add1843e7e5d99df",
+  "attempts": 7,
+  "rows": [
+    {
+      "id": "U01",
+      "path": "url/resources/urltestdata.json",
+      "expected_blob": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+      "size": 252360,
+      "schema": {
+        "kind": "array",
+        "total": 1133,
+        "counts": {
+          "comment": 146,
+          "keys:base,hash,host,hostname,href,input,origin,password,pathname,port,protocol,search,username": 459,
+          "keys:base,hash,host,hostname,href,input,password,pathname,port,protocol,search,username": 207,
+          "keys:base,failure,input": 286,
+          "failure:true": 305,
+          "keys:base,failure,input,relativeTo": 18,
+          "keys:base,hash,host,hostname,href,input,origin,password,pathname,port,protocol,search,searchParams,username": 9,
+          "keys:base,comment,failure,input": 1,
+          "keys:base,comment,hash,host,hostname,href,input,password,pathname,port,protocol,search,username": 7
+        }
+      }
+    },
+    {
+      "id": "U02",
+      "path": "url/resources/toascii.json",
+      "expected_blob": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+      "size": 9101,
+      "schema": {
+        "kind": "array",
+        "total": 93,
+        "counts": {
+          "comment": 6,
+          "keys:comment,input,output": 19,
+          "output_type:string": 68,
+          "keys:input,output": 65,
+          "output_type:object:null": 19,
+          "keys:input,output,urlStandardOnly": 3
+        }
+      }
+    },
+    {
+      "id": "M01",
+      "path": "mimesniff/mime-types/resources/mime-types.json",
+      "expected_blob": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+      "size": 14133,
+      "schema": {
+        "kind": "array",
+        "total": 98,
+        "counts": {
+          "comment": 21,
+          "keys:encoding,input,minimizedMIMEType,navigable,output": 41,
+          "output_type:string": 57,
+          "keys:input,minimizedMIMEType,output": 36,
+          "output_type:object:null": 20
+        }
+      }
+    },
+    {
+      "id": "H01",
+      "path": "testvectors_v1/hmac_sha256_test.json",
+      "expected_blob": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+      "size": 69111,
+      "schema": {
+        "kind": "testGroups",
+        "groups": 6,
+        "numberOfTests": 174,
+        "counts": {
+          "group_keys:keySize,source,tagSize,tests,type": 6,
+          "test_keys:comment,flags,key,msg,result,tag,tcId": 174,
+          "result:valid": 66,
+          "result:invalid": 108
+        },
+        "algorithm": "HMACSHA256",
+        "schema": "mac_test_schema_v1.json"
+      }
+    },
+    {
+      "id": "H02",
+      "path": "testvectors_v1/hmac_sha512_test.json",
+      "expected_blob": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+      "size": 88023,
+      "schema": {
+        "kind": "testGroups",
+        "groups": 6,
+        "numberOfTests": 174,
+        "counts": {
+          "group_keys:keySize,source,tagSize,tests,type": 6,
+          "test_keys:comment,flags,key,msg,result,tag,tcId": 174,
+          "result:valid": 66,
+          "result:invalid": 108
+        },
+        "algorithm": "HMACSHA512",
+        "schema": "mac_test_schema_v1.json"
+      }
+    },
+    {
+      "id": "K01",
+      "path": "testvectors_v1/hkdf_sha256_test.json",
+      "expected_blob": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+      "size": 92505,
+      "schema": {
+        "kind": "testGroups",
+        "groups": 5,
+        "numberOfTests": 86,
+        "counts": {
+          "group_keys:keySize,source,tests,type": 5,
+          "test_keys:comment,flags,ikm,info,okm,result,salt,size,tcId": 86,
+          "result:valid": 83,
+          "result:invalid": 3
+        },
+        "algorithm": "HKDF-SHA-256",
+        "schema": "hkdf_test_schema_v1.json"
+      }
+    },
+    {
+      "id": "K02",
+      "path": "testvectors_v1/hkdf_sha512_test.json",
+      "expected_blob": "5af15a6bab856552e766c70b085629d66ab8b27a",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "actual_blob": "5af15a6bab856552e766c70b085629d66ab8b27a",
+      "size": 141660,
+      "schema": {
+        "kind": "testGroups",
+        "groups": 4,
+        "numberOfTests": 83,
+        "counts": {
+          "group_keys:keySize,source,tests,type": 4,
+          "test_keys:comment,flags,ikm,info,okm,result,salt,size,tcId": 83,
+          "result:valid": 80,
+          "result:invalid": 3
+        },
+        "algorithm": "HKDF-SHA-512",
+        "schema": "hkdf_test_schema_v1.json"
+      }
+    }
+  ],
+  "status": "FEASIBLE_DATA_REFERENCE"
+}
