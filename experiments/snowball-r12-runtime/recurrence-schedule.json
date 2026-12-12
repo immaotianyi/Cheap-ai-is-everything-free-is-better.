@@ -1,0 +1,30 @@
+{
+  "id": "R12-RECURRENCE-EXECUTION-01",
+  "policy_commit": "c51759e1e58b3730928479759d67016a30d06ba3",
+  "blobs": {
+    "experiments/snowball-r12-runtime/recurrence-contract.json": "22920d3f4f622b452e3d4d9b78258bd963608852",
+    "experiments/snowball-r12-runtime/recurrence-plan.json": "dce9cba08c52e6519a4a7d4b1541c97a8401e98e",
+    "experiments/snowball-r12-runtime/recurrence-reference-feasibility.json": "9b841133f305578014683f79a3cc292cb8daf8f1",
+    "experiments/snowball-r12-runtime/evaluate_recurrence.mjs": "65c4bfba7ab90e16d2f15d3f3b90b04ac98b1d08",
+    "experiments/snowball-r12-runtime/run_recurrence_connector.mjs": "796815bc1486a19ce74dca3cbd16839310f158e1",
+    "experiments/snowball-r12-runtime/calibration.json": "44f245dc15164f816ced8e6564dedb657a41d8a8",
+    "experiments/snowball-r12-runtime/credit-ledger.json": "86ec0af9786cb2123be5b564a934810d05868dc4",
+    "experiments/snowball-r12-runtime/recorded-results.json": "803820f101c30ffab9af591186a7ea000118c8e2",
+    "sieve_live/runtime_research_r12.mjs": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "sieve_live/connector_review.mjs": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+    "desf-preprod/desf/core.py": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23"
+  },
+  "evaluation": [
+    "R01",
+    "R02",
+    "R03",
+    "R04"
+  ],
+  "policy_order": [
+    "baseline",
+    "candidate"
+  ],
+  "per_task_source_limit": 3,
+  "per_task_data_reads": 1,
+  "rule": "Four actual pairs, one atomic checkpoint per pair. Reuse exact original policy and independently frozen credit, not evaluation outcomes. Three positive recurrence pairs and one intentionally mislocated recovery pair. Native judge and five controlled cases frozen before runs. No global release or upstream execution."
+}
