@@ -1,0 +1,44 @@
+{
+  "id": "R11-JCS-INTEROP-DIAGNOSTIC-01",
+  "plan_commit": "ee265952d8dc092a6c054cb8341b9227d3de9b3c",
+  "status": "VERIFIED_DIAGNOSTIC_REPLAY",
+  "results": [
+    {
+      "name": "structures",
+      "input_blob": "eb71efb84cf0bb9a022d0c3cbe1e286f0000f824",
+      "output_blob": "dc21e2424e9cc4c84e4cc1114826f3d146bd6156",
+      "input_bytes": 138,
+      "output_bytes": 98,
+      "old_sha256": "88c62a549feedb12808bd0ee599cd12fd1923cc3c34f9d716a8e4ea5dfd0d5ba",
+      "expected_sha256": "605f65004ec2db7692522a0852c22f1c989e036d547e88963d1a3143cf3195d5",
+      "first_diff_byte": 24,
+      "old_excerpt": "56.0",
+      "expected_excerpt": "56",
+      "cause": "Python json.dumps preserves float lexical .0 for parsed 56.0; JCS ECMAScript number serialization emits 56.",
+      "own_new_exact": true,
+      "pin_recomputed_in_connector": true,
+      "pin_recomputed_in_native_python": true,
+      "old_exact": false
+    },
+    {
+      "name": "weird",
+      "input_blob": "53fabe67bc60bb1897a91c9387caf4b8abb5ef29",
+      "output_blob": "62c83a333e3141f9e16767a7829debbd34bfa913",
+      "input_bytes": 283,
+      "output_bytes": 214,
+      "old_sha256": "d7970caf3b20f267e7c37768bfddde5de29162d21cbd3a7482464faa1fc28326",
+      "expected_sha256": "6af595a9aa80110b964b4de3f82a05fa6ae7423005019bacfa2620dddc4e94d1",
+      "first_diff_byte": 159,
+      "old_excerpt": "U+FB33 before U+1F602",
+      "expected_excerpt": "U+1F602 before U+FB33",
+      "cause": "Python sort_keys uses Unicode code point order, while RFC8785 uses UTF-16 code units, so leading D83D of U+1F602 precedes FB33.",
+      "own_new_exact": true,
+      "pin_recomputed_in_connector": true,
+      "pin_recomputed_in_native_python": true,
+      "old_exact": false
+    }
+  ],
+  "external_data_attempts": 4,
+  "method": "Connector reread exact four pinned inert JSON blobs and recomputed git SHA-1; self-authored JS canonicalize executed against raw expected text, both exact. Separate local native Python execution of literal original canonical() function extracted from pinned core.py with exact input/output byte pins independently recomputed. Both old SHA-256 results reproduced original CI. First failed Python runtime attempt yielded no output; successful independent container Python run used instead. No upstream code execution or fixture vendoring.",
+  "decision": "Old DESF behavior is correct within frozen original contract; for newly scoped cross-language canonical bytes, use separately versioned JCS-compatible mechanism only after integration and regression. No historical migration. Not new evaluation or global M4 proof."
+}
