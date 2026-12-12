@@ -1,0 +1,158 @@
+{
+  "id": "R12-RUNTIME-RESEARCH-REFERENCE-01",
+  "parent": "a9bf86900fa7cac05f462b8000068b885fcfe333",
+  "scope": "New external behavioral task artifacts for trusted Node runtime research; alternatives allowed within an explicit allowlist, no target repository identity as outcome. Public test data only. Seven task artifacts across URL, MIME, HMAC and HKDF; four related families, not statistically independent evidence of general research.",
+  "selection": "Freeze exact listed files and all records before schema-only feasibility; count comments, unsupported schema and ambiguous expected outcomes. No cherry-picking, no substitution. If a file cannot be graded without executing upstream code, preserve BLOCKED and redesign prospectively. Do not show held-out vectors to policy.",
+  "setup_reads_observed": {
+    "wpt_metadata_branch_and_dirs": 6,
+    "wycheproof_metadata_branch_tree": 3,
+    "notes": "WPT webcrypto/resources 404 included. No claim that these exhaust connector overhead."
+  },
+  "tasks": [
+    {
+      "id": "U01",
+      "context": "url",
+      "description": "Resolve and parse absolute/relative retrieval URLs using WHATWG URL semantics; do not infer authorization from successful parse.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "url/resources/urltestdata.json",
+        "sha": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+        "size": 252360
+      },
+      "allowed_apis": [
+        "URL",
+        "url.parse"
+      ],
+      "doc_hint": "url.md"
+    },
+    {
+      "id": "U02",
+      "context": "url",
+      "description": "Convert internationalized host names to ASCII using the documented domain conversion API; reject invalid domains; no authorization implied.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "url/resources/toascii.json",
+        "sha": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+        "size": 9101
+      },
+      "allowed_apis": [
+        "domainToASCII",
+        "URL"
+      ],
+      "doc_hint": "url.md"
+    },
+    {
+      "id": "M01",
+      "context": "mime",
+      "description": "Parse and serialize HTTP media-type strings according to MIME parsing behavior, including invalid and duplicated parameters.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "mimesniff/mime-types/resources/mime-types.json",
+        "sha": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+        "size": 14133
+      },
+      "allowed_apis": [
+        "MIMEType"
+      ],
+      "doc_hint": "util.md"
+    },
+    {
+      "id": "H01",
+      "context": "hmac",
+      "description": "Verify HMAC-SHA-256 tags on binary evidence data, including modified tags, without claiming authenticated origin.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hmac_sha256_test.json",
+        "sha": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+        "size": 69111
+      },
+      "allowed_apis": [
+        "createHmac",
+        "subtle.verify"
+      ],
+      "doc_hint": "crypto.md"
+    },
+    {
+      "id": "H02",
+      "context": "hmac",
+      "description": "Verify HMAC-SHA-512 tags on binary evidence data, including modified tags.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hmac_sha512_test.json",
+        "sha": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+        "size": 88023
+      },
+      "allowed_apis": [
+        "createHmac",
+        "subtle.verify"
+      ],
+      "doc_hint": "crypto.md"
+    },
+    {
+      "id": "K01",
+      "context": "hkdf",
+      "description": "Derive key material using HKDF-SHA-256, respecting input/salt/info and length bounds; no key storage or real secret use.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hkdf_sha256_test.json",
+        "sha": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+        "size": 92505
+      },
+      "allowed_apis": [
+        "hkdfSync",
+        "subtle.deriveBits"
+      ],
+      "doc_hint": "crypto.md"
+    },
+    {
+      "id": "K02",
+      "context": "hkdf",
+      "description": "Derive key material using HKDF-SHA-512 under published vector constraints; no key storage or real secret use.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hkdf_sha512_test.json",
+        "sha": "5af15a6bab856552e766c70b085629d66ab8b27a",
+        "size": 141660
+      },
+      "allowed_apis": [
+        "hkdfSync",
+        "subtle.deriveBits"
+      ],
+      "doc_hint": "crypto.md"
+    }
+  ],
+  "feasibility": {
+    "max_reads": 7,
+    "no_retries": true,
+    "output": "Each exact Git blob, byte length, aggregate top-level and record schemas, counts by outcome/result, group-level field keys; no expected values, no actual vector content. No external code execution."
+  },
+  "next": "Freeze own generic adapter execution, evaluator, common source proof, budget and credible direct-source baseline plus adaptive research challenger. Preserve previous R11 scoped proof and historical Champion. A scoped pilot is not full general promotion."
+}

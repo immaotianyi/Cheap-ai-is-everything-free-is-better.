@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: ee265952d8dc092a6c054cb8341b9227d3de9b3c. R11 two-vector independent interoperability diagnosis completed.
+Last verified parent: a9bf86900fa7cac05f462b8000068b885fcfe333. R12 new runtime behavior reference population frozen before schema read.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -23,3 +23,6 @@ Last verified parent: ee265952d8dc092a6c054cb8341b9227d3de9b3c. R11 two-vector i
 
 ## R11 verified interoperability diagnosis
 [Result](experiments/snowball-r11-behavior/interop-diagnostic-result.json): 4 exact data re-reads; connector JS and independent local native Python both reproduce original CI. `structures`: 56.0 vs 56; `weird`: Python Unicode codepoint sorting vs UTF-16 ordering for supplementary character. No historical hash contract defect inferred; preserve old digest and new separately scoped mode. Next exact action: R12 complete research-to-verification workflow, new task contracts, fixed baseline and bounded challenger; no more isolated utility optimization. Global axes unchanged.
+
+## Active R12 common runtime research workflow
+[Reference plan](experiments/snowball-r12-runtime/reference-plan.json): seven new pinned WPT/Wycheproof artifacts across four task families, no target repo identity, trusted Node API alternatives only; no upstream execution. Next exact action: read seven inert data files, verify bytes and report aggregate schema, preserve all blocked data. Then freeze common executable workflow and independent adjudication before policy runs.
