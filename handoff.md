@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: c51759e1e58b3730928479759d67016a30d06ba3. R12 schedule and exact inputs frozen.
+Last verified parent: e78c6d7db7b64209bf1c15f6fec4b3bc6618ea8a. R12 initial batch calibration interrupted, no report committed.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -38,3 +38,6 @@ Last verified parent: c51759e1e58b3730928479759d67016a30d06ba3. R12 schedule and
 
 ## R12 frozen schedule
 [Schedule](experiments/snowball-r12-runtime/schedule.json). Next exact action: run connector calibration, eight actual route executions (4 direct +4 code) with no fallback, native source judge triggered on calibration.json. Freeze credit after native parity. Then three evaluation batches U01/U02/M01, H01/H02, K01/K02. No global release.
+
+## R12 orchestration recovery
+[Interruption](experiments/snowball-r12-runtime/calibration-interruption.json). Actual first batch exceeded tool call limit; attempt count UNKNOWN, no successful trace, no evaluation. Split into four independent atomic calibration checkpoints via new runner. Same policy and evaluator frozen, no criteria changes. Next: C01 direct/code, then C02, C03, C04. Aggregate exactly once and trigger native judge. Preserve failed setup overhead.

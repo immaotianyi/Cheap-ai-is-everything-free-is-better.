@@ -1,0 +1,11 @@
+{
+  "id": "R12-CALIBRATION-ORCHESTRATION-BLOCKER-01",
+  "parent": "e78c6d7db7b64209bf1c15f6fec4b3bc6618ea8a",
+  "attempted_phase": "calibration",
+  "observed_error": "Code Mode exceeded the maximum number of tool calls.",
+  "main_after_failure": "e78c6d7db7b64209bf1c15f6fec4b3bc6618ea8a",
+  "complete_result_committed": false,
+  "actual_attempts": "UNKNOWN; execution aborted without observable complete trace. Do not count as successful or claim zero attempted requests.",
+  "scope": "Infrastructure-only split before any persisted calibration results or evaluation. Keep exact tasks, policy module, frozen judge, all thresholds and reference population; preserve setup overhead as unknown.",
+  "new_schedule": "Four calibration checkpoints C01..C04, each two route executions. Combine verified complete batch reports into calibration.json; native judge unchanged. If any batch interrupted, do not silently rerun; record blocker."
+}
