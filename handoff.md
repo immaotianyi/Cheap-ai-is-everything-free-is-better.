@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 08e010db67fa09cd577204ce45b80fa88925ff88. R12 U02 actual acquisition checkpoint.
+Last verified parent: c4b5d5e4335b2541c4bd7f3199c4e30f32949306. R12 M01 actual acquisition checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -65,3 +65,6 @@ Last verified parent: 08e010db67fa09cd577204ce45b80fa88925ff88. R12 U02 actual a
 
 ## R12 actual U02
 [{"id":"U02","policy":"baseline","route":"code","attempts":2,"selected":"domainToASCII","source":"doc/api/url.md","errors":[]},{"id":"U02","policy":"candidate","route":"direct","attempts":1,"selected":"domainToASCII","source":"doc/api/url.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
+
+## R12 actual M01
+[{"id":"M01","policy":"baseline","route":"code","attempts":2,"selected":"MIMEType","source":"doc/api/util.md","errors":[]},{"id":"M01","policy":"candidate","route":"direct","attempts":1,"selected":"MIMEType","source":"doc/api/util.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
