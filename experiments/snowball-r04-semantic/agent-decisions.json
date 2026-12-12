@@ -1,0 +1,161 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "sample_commit": "9871e28faff96b3c6f568f46b9e21eb9b8a7da22",
+  "acquisition_head": "8f9d9522088888fb050d1b7bc5d334b84d95cf51",
+  "role": "Actual current research agent, no evaluation ratings read or output in selection context; public benchmark may be known from prior training; no formal blinded assessor claim.",
+  "scope": "source review only, no execution or adoption",
+  "decisions": [
+    {
+      "id": "T01",
+      "selected": "T01-C1",
+      "anchors": [
+        {
+          "line": 50,
+          "text": "url.QueryEscape(k)"
+        },
+        {
+          "line": 52,
+          "text": "url.QueryEscape(v)"
+        }
+      ],
+      "reason": "Explicitly escapes both query keys and values and joins them into URL query parameters; directly demonstrates query encoding. Empty input behavior is not verified.",
+      "alternatives": {
+        "T01-C2": "Encodes OAuth state using Base64 URL alphabet, not general query-parameter encoding.",
+        "T01-C3": "Serializes url.URL via String, not explicit URL escaping."
+      }
+    },
+    {
+      "id": "T02",
+      "selected": "T02-C1",
+      "anchors": [
+        {
+          "line": 75,
+          "text": "ci.equals(actual.get(k))"
+        },
+        {
+          "line": 76,
+          "text": "confusion[i][j]++"
+        }
+      ],
+      "reason": "Constructs a square count matrix by comparing actual and predicted labels; direct confusion matrix computation.",
+      "alternatives": {
+        "T02-C2": "Formats and prints an already-computed confusion matrix; does not show counting.",
+        "T02-C3": "Runs network forward prediction; no actual-versus-predicted count matrix."
+      }
+    },
+    {
+      "id": "T03",
+      "selected": "T03-C2",
+      "anchors": [
+        {
+          "line": 283,
+          "text": "permutations.push(seen.slice())"
+        },
+        {
+          "line": 286,
+          "text": "source.splice(i, 0, item)"
+        }
+      ],
+      "reason": "The full iterator recursively removes and restores each list element and emits completed arrangements. The public wrapper also includes partial combinations, so only the shown full iterator is relevant, not a claim of exact wrapper behavior.",
+      "alternatives": {
+        "T03-C1": "Generates fixed-length strings over character positions, potentially with repetitions; generator bodies absent.",
+        "T03-C3": "Combines permission bitmasks, unrelated to permutations."
+      }
+    },
+    {
+      "id": "T04",
+      "selected": "T04-C1",
+      "anchors": [
+        {
+          "line": 95,
+          "text": "dechex(round($d))"
+        },
+        {
+          "line": 96,
+          "text": "str_pad($h, 2"
+        }
+      ],
+      "reason": "Direct decimal-to-hex operation with rounding and padding. It is a scoped conversion example, not a claim of arbitrary precision.",
+      "alternatives": {
+        "T04-C2": "Converts bytes to decimal rather than decimal to hexadecimal.",
+        "T04-C3": "Also relevant: recursive BC math conversion; more complex and untested, while C1 directly demonstrates the basic operation."
+      }
+    },
+    {
+      "id": "T05",
+      "selected": "T05-C1",
+      "anchors": [
+        {
+          "line": 98,
+          "text": "self._read_buffer.read(nbytes)"
+        },
+        {
+          "line": 100,
+          "text": "self._read_buffer.read_until(delimiter)"
+        }
+      ],
+      "reason": "Reads data from a buffer by byte count or delimiter, closest to buffered reading. The selected span does not establish file opening or text decoding.",
+      "alternatives": {
+        "T05-C2": "Lazily constructs a WARCReader, but shows no actual buffered read operation.",
+        "T05-C3": "Consumes a specified literal in a parser stream; not general buffered reading."
+      }
+    },
+    {
+      "id": "T06",
+      "selected": "T06-C3",
+      "anchors": [
+        {
+          "line": 131,
+          "text": "Float(v)"
+        },
+        {
+          "line": 131,
+          "text": "float.to_i"
+        }
+      ],
+      "reason": "Parses numeric input to Float and converts integral values to integer, rescuing conversion errors. No claim that all strings convert.",
+      "alternatives": {
+        "T06-C1": "Converts numeric time into formatted string, the reverse direction.",
+        "T06-C2": "Source retrieval failed; UNKNOWN, not an inferred negative."
+      }
+    },
+    {
+      "id": "T07",
+      "selected": "T07-C2",
+      "anchors": [
+        {
+          "line": 42,
+          "text": "iterator(data, index)"
+        },
+        {
+          "line": 43,
+          "text": "append(result, data)"
+        }
+      ],
+      "reason": "Iterates over array elements, tests a predicate, and appends only matching items to a new result.",
+      "alternatives": {
+        "T07-C1": "Type-checks and converts array elements, fails on mismatch rather than filters.",
+        "T07-C3": "Applies PDF decoding filters to a stream; unrelated to array predicate filtering."
+      }
+    },
+    {
+      "id": "T08",
+      "selected": "T08-C1",
+      "anchors": [
+        {
+          "line": 47,
+          "text": "provider.getRenderer(html)"
+        },
+        {
+          "line": 51,
+          "text": "renderer.createPDF(baos)"
+        }
+      ],
+      "reason": "Obtains renderer for HTML, creates PDF in byte output stream, returns bytes. Does not verify PDF fidelity or dependency behavior.",
+      "alternatives": {
+        "T08-C2": "Configures search indexing for document types, not conversion.",
+        "T08-C3": "Converts PDF into TIFF, different input/output."
+      }
+    }
+  ]
+}
