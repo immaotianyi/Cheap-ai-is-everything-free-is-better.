@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'experiments/snowball-r05-m4/tasks.json'
+      - '.github/workflows/sieve-r05-m4.yml'
 permissions:
   contents: read
 jobs:
@@ -31,6 +32,8 @@ jobs:
           python3 -B -m desf verify --run results/run1
           python3 -B -m unittest discover -s tests -v
           cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
           PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
           cd ../..
           PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v

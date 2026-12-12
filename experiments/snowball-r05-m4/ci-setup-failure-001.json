@@ -1,0 +1,15 @@
+{
+  "id": "R05-CI-SETUP-FAILURE-001",
+  "head": "136d58900dcee4fc90b6d75aa810ff677df863ab",
+  "run": 49001908903,
+  "jobs": [
+    150720410516,
+    150720410795
+  ],
+  "outcome": "FAILED_BEFORE_LIVE_TASKS",
+  "observed": "Both 28 DESF tests passed; R01 unittest import failed FileNotFoundError fixtures.json; generated fixture is not tracked.",
+  "live_task_requests": 0,
+  "reason": "workflow omitted generate.py and frozen.sha256 verification; no experiment outcome",
+  "correction": "generate fixture and verify hash before unchanged R01 suite; trigger on workflow file change; frozen input, policies, evaluator and thresholds unchanged.",
+  "next": "Re-execute first paired experiment only after all tests pass."
+}
