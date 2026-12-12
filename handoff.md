@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 2e67ebf02d319938a730d0b157c6701e1f623905. R08 parser failure diagnosed and shared parser correction frozen before live search.
+Last verified parent: b5c9e9accacebf75e462ea3855d591ec381e9e7f. R08 third reference setup regression batch 1 completed.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -36,3 +36,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## R08 third reference setup qualification
 [Failure and frozen regression](experiments/snowball-r08-workflow/reference-parser-failure-002.json). Source actually contains valid indentless composite runs.steps sequence. 14 controlled self-tests pass, including four new checks. Both policies use same shared parser correction, no task or outcome change. Next exact action: reread all 11 exact pinned references (max 11 calls, no retry); old 10 must reproduce exact fields/anchors, T07 must bind same Blob and required declaration. If any failure, stop reference setup. No policies yet.
+
+## R08 reference regression batch 1
+[{"id":"C01","pass":true,"blob":"12b47b6973d9c4b17b6d2a2bb4279646af493b4f"},{"id":"C02","pass":true,"blob":"ef58e69919a94e6a823d333159fad95e2720c896"},{"id":"C03","pass":true,"blob":"3a0856d087970aff853a0b7c6152903391f054ea"},{"id":"C04","pass":true,"blob":"238c588060bdb939d6c3f446443f6eaf48084a5b"},{"id":"T01","pass":true,"blob":"bda521dd16ae7fae8985c8b08db799bd9e622df3"},{"id":"T02","pass":true,"blob":"1d72ba088efaf1889aa8f508725f43524fd8ffca"}]. Next exact action: remaining T03–T07 pinned files, no retry. If any regression fails, no scored promotion.
