@@ -54,3 +54,6 @@ Read [absolute proof checkpoint](PREPRODUCTION.md) and [R03/R04 evidence](experi
 
 ## User goal clarification: M1–M4 together
 The user clarified that the current target is **all of M1, M2, M3 and M4 VERIFIED**, not a narrow M4 transport repair. See [GOAL-M1-M4-001](experiments/goal-m1-m4-001.json). Require substantive evidence on the same accepted complete version; no combining isolated pilot scores to declare these axes verified. R07 is scoped provenance/identity evidence only. Original Champion, promotion gates, M0 regression and separate M5/absolute preproduction status remain unchanged.
+
+## Mandatory live handoff
+Read [handoff.md](handoff.md) first. Update root handoff.md in the same commit as every material execution, frozen contract, decision, blocker or partial batch checkpoint. State exact evidence, scope, current axes, current champion and next executable action. Never claim a task complete from an incomplete batch.

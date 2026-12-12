@@ -130,3 +130,6 @@ See [R03/R04 recorded outcomes](experiments/R03-R04-CHECKPOINT.md) and [absolute
 
 ## User goal clarification: M1–M4 together
 The user clarified that the current target is **all of M1, M2, M3 and M4 VERIFIED**, not a narrow M4 transport repair. See [GOAL-M1-M4-001](experiments/goal-m1-m4-001.json). Require substantive evidence on the same accepted complete version; no combining isolated pilot scores to declare these axes verified. R07 is scoped provenance/identity evidence only. Original Champion, promotion gates, M0 regression and separate M5/absolute preproduction status remain unchanged.
+
+## Live handoff
+[handoff.md](handoff.md) is the current resumable entry point. It must stay synchronized with material checkpoints.
