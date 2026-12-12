@@ -1,0 +1,193 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "sample_commit": "9871e28faff96b3c6f568f46b9e21eb9b8a7da22",
+  "part": 1,
+  "connector_attempts": 12,
+  "calls": [
+    {
+      "candidate": "T01-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T01-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T01-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T02-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T02-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T02-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "encode url",
+      "candidates": [
+        {
+          "id": "T01-C1",
+          "url": "https://github.com/hoisie/web/blob/a498c022b2c0babab2bf9c0400754190b24c8c39/helpers.go#L47-L57",
+          "repo": "hoisie/web",
+          "commit": "a498c022b2c0babab2bf9c0400754190b24c8c39",
+          "path": "helpers.go",
+          "lines": [
+            47,
+            57
+          ],
+          "stars": 3677,
+          "forks": 703,
+          "subscribers": 204,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "a87e93f4673c9b0b655a19a89165ac7ed5b2d516",
+          "line_count": 114
+        },
+        {
+          "id": "T01-C2",
+          "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/oauthserver/oauth/external/handler.go#L339-L341",
+          "repo": "openshift/origin",
+          "commit": "00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+          "path": "pkg/oauthserver/oauth/external/handler.go",
+          "lines": [
+            339,
+            341
+          ],
+          "stars": 8694,
+          "forks": 4809,
+          "subscribers": 443,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "53659a3e674d931ef2f616fb4a5522c079270faa",
+          "line_count": 349
+        },
+        {
+          "id": "T01-C3",
+          "url": "https://github.com/segmentio/objconv/blob/7a1d7b8e6f3551b30751e6b2ea6bae500883870e/adapters/net/url/encode.go#L10-L13",
+          "repo": "segmentio/objconv",
+          "commit": "7a1d7b8e6f3551b30751e6b2ea6bae500883870e",
+          "path": "adapters/net/url/encode.go",
+          "lines": [
+            10,
+            13
+          ],
+          "stars": 50,
+          "forks": 7,
+          "subscribers": 1,
+          "maintained": null,
+          "adoption": null,
+          "archived": true,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "29017d601e08c9fbbdc76553ec68f291f63614b2",
+          "line_count": 18
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "language": "Java",
+      "query": "confusion matrix",
+      "candidates": [
+        {
+          "id": "T02-C1",
+          "url": "https://github.com/qsardb/qsardb-common/blob/6c5e8e79294bf2b634fb9c1debd5c0b081cc83e1/statistics/src/main/java/org/qsardb/statistics/ClassificationStatistics.java#L68-L81",
+          "repo": "qsardb/qsardb-common",
+          "commit": "6c5e8e79294bf2b634fb9c1debd5c0b081cc83e1",
+          "path": "statistics/src/main/java/org/qsardb/statistics/ClassificationStatistics.java",
+          "lines": [
+            68,
+            81
+          ],
+          "stars": 0,
+          "forks": 1,
+          "subscribers": 1,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "bcb30b47097d7b4ffa6f3297632183700d05574a",
+          "line_count": 125
+        },
+        {
+          "id": "T02-C2",
+          "url": "https://github.com/ixa-ehu/ixa-pipe-ml/blob/c817fa1e40e96ed15fc79d22c3a7c25f1a40d172/src/main/java/eus/ixa/ixa/pipe/ml/eval/DetailedEvaluationListener.java#L379-L402",
+          "repo": "ixa-ehu/ixa-pipe-ml",
+          "commit": "c817fa1e40e96ed15fc79d22c3a7c25f1a40d172",
+          "path": "src/main/java/eus/ixa/ixa/pipe/ml/eval/DetailedEvaluationListener.java",
+          "lines": [
+            379,
+            402
+          ],
+          "stars": 4,
+          "forks": 9,
+          "subscribers": 4,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "d64928fafa7bcdcf5b0e7ea6ff931a8c634115f0",
+          "line_count": 1041
+        },
+        {
+          "id": "T02-C3",
+          "url": "https://github.com/jdmp/java-data-mining-package/blob/74e4516b0b7ba8931b71d54d44332e120f675ca9/jdmp-core/src/main/java/org/jdmp/core/algorithm/classification/mlp/MultiLayerNetwork.java#L250-L266",
+          "repo": "jdmp/java-data-mining-package",
+          "commit": "74e4516b0b7ba8931b71d54d44332e120f675ca9",
+          "path": "jdmp-core/src/main/java/org/jdmp/core/algorithm/classification/mlp/MultiLayerNetwork.java",
+          "lines": [
+            250,
+            266
+          ],
+          "stars": 51,
+          "forks": 21,
+          "subscribers": 13,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "dc1101a11420216b882378be359a7236a0b7099f",
+          "line_count": 367
+        }
+      ]
+    }
+  ],
+  "scope": "Source contents presented ephemerally to label-blind reviewing agent; only metadata persisted. No labels read."
+}
