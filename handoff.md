@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 6cc4511c309dbc28e5d1db496a731f0928f9b522. This atomic checkpoint freezes independently verified R09 calibration ledger.
+Last verified parent: 79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e. R09 actual evaluation T01 baseline committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -28,3 +28,6 @@ Last verified parent: 6cc4511c309dbc28e5d1db496a731f0928f9b522. This atomic chec
 
 ## R09 calibration completed
 [Credit ledger](experiments/snowball-r09-workflow/credit-ledger.json) frozen before evaluation; [native calibration judge](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49005213870) passed with 28+20+15 Python tests and 16 Node tests. 36 actual requests; 2 FAIL + 2 UNKNOWN selected task outcomes. One correct code candidate in environment, no qualified release candidates. Scores {"environment":{"repo":0.16666666666666666,"code":0.5},"release":{"repo":0.16666666666666666,"code":0.25}}. Candidate allocates third call to code in both contexts under frozen formula; release preference reflects prior, not empirical superiority. Next exact action: execute all seven eval tasks, baseline then candidate separately, passing only abstract task and this frozen ledger. Save each report+handoff. No evaluation feedback or labels until final independent judge.
+
+## R09 evaluation T01 baseline
+{"id":"T01","policy":"baseline","attempts":7,"third":"repo","selected":"openonion/connectonion","reviewed":[{"repo":"openonion/connectonion","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["ansible/tox-ansible","Andersson007/tox-ansible"]},{"channel":"code","variant":0,"status":"FETCHED","short":["openonion/connectonion","AutoCodeRoverSG/auto-code-rover"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["actions/python-versions","deadsnakes/action"]}],"errors":[]}. No grading yet. Next exact action: T01 candidate, then T02–T07 paired baseline/candidate, same frozen module and ledger; final CI judge. No global promotion.
