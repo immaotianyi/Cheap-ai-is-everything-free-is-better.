@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: bee3d5e6f77c18c50016432ab8d346e83fe4c1b3. This atomic checkpoint freezes R08 complete read-only research workflow scope and tasks.
+Last verified parent: bc1a10c0e53586e4feaf5b6c9b51f99fc8562c99. This atomic checkpoint commits the actual R08 executable research envelope before reference preparation.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -15,3 +15,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## Active R08
 [Contract](experiments/snowball-r08-workflow/contract.json), [abstract tasks](experiments/snowball-r08-workflow/tasks.json), [reference plan](experiments/snowball-r08-workflow/reference-plan.json). Actual starter-workflow source pin e3c451d60f119b71caebf13c98ac45da6e15b4b7. 4 calibration, 7 independent-from-calibration evaluation tasks; distinct component repos; real repo and web search channels. No policy execution yet. Next exact action: freeze all 11 independent references using raw canonical metadata, exact used ref resolution and pinned action manifest bytes/keys; preserve any blocker. Then commit runnable envelope/independent judge before calibration, freeze credit before evaluation. Global M1-M4 unchanged.
+
+## R08 implementation checkpoint
+[Executable workflow](sieve_live/research_workflow.mjs), [pre-run clarification](experiments/snowball-r08-workflow/implementation-clarification.json). Reuses R07 provenance default; exact read-only source bytes, strict YAML subset, budget, search channels, calibration ledger and both complete workflow policies. Next: execute self-tests, then freeze independent 11 references; do not search evaluation tasks until calibration and credit frozen. Global axes unchanged.

@@ -1,0 +1,7 @@
+{
+  "id": "R08-IMPLEMENTATION-CLARIFICATION",
+  "contract_commit": "bc1a10c0e53586e4feaf5b6c9b51f99fc8562c99",
+  "scope": "Before any independent references or policy search. Exact query and retrieval implementation, no threshold or sample change.",
+  "query": "Repo variant 0: first three task short-query words + action in:name,description; variant 1: first required input + action in:name,description,readme. Web variant 0/1 use abstract task phrase/input and site:github.com. Repo readme variant is a distinct query strategy in same channel; web session maintained only within a task. Three search requests; top two unique repo hits per call.",
+  "budget": "Metadata up to three candidates; total pre-call max 12; if insufficient budget for another source check, preserve unknown/no selection. Cache duplicate exact requests (no new call); R07 verified identity workflow is invoked for each inspected source. Both policies use same gates and source budget. No third-party code execution. Credit is descriptive, no blacklist."
+}
