@@ -1,0 +1,2081 @@
+{
+  "id": "SNOWBALL-R03-CAPABILITY-01",
+  "selftests": 8,
+  "task_count": 8,
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "binomial distribution",
+      "candidates": [
+        {
+          "id": "T01-C1",
+          "repo": "qorio/maestro",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 0,
+          "forks": 0,
+          "subscribers": 3,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source": {
+            "url": "https://github.com/qorio/maestro/blob/b3594982be16e2aeff0215d8d4a4d03fd563bdfb/pkg/yaml/yaml.go#L563-L585",
+            "commit": "b3594982be16e2aeff0215d8d4a4d03fd563bdfb",
+            "path": "pkg/yaml/yaml.go",
+            "lines": [
+              563,
+              585
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "d89be44cbb3d38e7b9d79365c41a8da6ea747394",
+            "file_sha256": "8cf4f638f7764be3211f28a9d85499515fa47301ff4e63ff36fa5795ceb78e47",
+            "file_lines": 585,
+            "excerpt_sha256": "09a92914b947ab44fae62d6dd5a6ff0370bb01ef9d224ea4c2c63043744106b3"
+          },
+          "content_score": 0
+        },
+        {
+          "id": "T01-C2",
+          "repo": "leesper/go_rng",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 114,
+          "forks": 17,
+          "subscribers": 5,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source": {
+            "url": "https://github.com/leesper/go_rng/blob/5344a9259b21627d94279721ab1f27eb029194e7/binomial.go#L51-L65",
+            "commit": "5344a9259b21627d94279721ab1f27eb029194e7",
+            "path": "binomial.go",
+            "lines": [
+              51,
+              65
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "146678fa3b44a9b8011b9812307345ef3bffc0a8",
+            "file_sha256": "8528359ad5b3f919b63ba7e8a31b82ed0a8f10063e0901ef4b0cf76ed691b335",
+            "file_lines": 65,
+            "excerpt_sha256": "17c6f9ed72b3ae208f722769e2532503b096b0ecfc7a2a6b0b49fb3ec3f086ca"
+          },
+          "content_score": 0.6481944
+        },
+        {
+          "id": "T01-C3",
+          "repo": "openshift/origin",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 8694,
+          "forks": 4809,
+          "subscribers": 443,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/security/mcs/label.go#L202-L204",
+            "commit": "00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+            "path": "pkg/security/mcs/label.go",
+            "lines": [
+              202,
+              204
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "1893841887bfb210e275c47c823028ba653f3800",
+            "file_sha256": "d9dbea52c7f920d7aec9724c2fba8ce4e24ce92c0887b9fc7b9640a6521f40ce",
+            "file_lines": 238,
+            "excerpt_sha256": "2d323f17a73083a0edcd3d49aeb9d50b9b0d85d482e2a0960b1f2342382ab1ca"
+          },
+          "content_score": 0.68885011
+        }
+      ],
+      "baseline": {
+        "selection": "T01-C3",
+        "repo": "openshift/origin",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/security/mcs/label.go#L202-L204",
+          "commit": "00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+          "path": "pkg/security/mcs/label.go",
+          "lines": [
+            202,
+            204
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "1893841887bfb210e275c47c823028ba653f3800",
+          "file_sha256": "d9dbea52c7f920d7aec9724c2fba8ce4e24ce92c0887b9fc7b9640a6521f40ce",
+          "file_lines": 238,
+          "excerpt_sha256": "2d323f17a73083a0edcd3d49aeb9d50b9b0d85d482e2a0960b1f2342382ab1ca"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "selection": "T01-C3",
+        "repo": "openshift/origin",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/security/mcs/label.go#L202-L204",
+          "commit": "00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+          "path": "pkg/security/mcs/label.go",
+          "lines": [
+            202,
+            204
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "1893841887bfb210e275c47c823028ba653f3800",
+          "file_sha256": "d9dbea52c7f920d7aec9724c2fba8ce4e24ce92c0887b9fc7b9640a6521f40ce",
+          "file_lines": 238,
+          "excerpt_sha256": "2d323f17a73083a0edcd3d49aeb9d50b9b0d85d482e2a0960b1f2342382ab1ca"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": true,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": true,
+          "baseline_score": 0.68885011,
+          "preferred_score": 0.68885011
+        }
+      },
+      "reference": {
+        "T01-C1": 0,
+        "T01-C2": 2,
+        "T01-C3": 0
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T02",
+      "language": "Java",
+      "query": "binomial distribution",
+      "candidates": [
+        {
+          "id": "T02-C1",
+          "repo": "GerdHolz/TOVAL",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 0,
+          "forks": 2,
+          "subscribers": 2,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source": {
+            "url": "https://github.com/GerdHolz/TOVAL/blob/036922cdfd710fa53b18e5dbe1e07f226f731fde/src/de/invation/code/toval/math/MathUtils.java#L30-L42",
+            "commit": "036922cdfd710fa53b18e5dbe1e07f226f731fde",
+            "path": "src/de/invation/code/toval/math/MathUtils.java",
+            "lines": [
+              30,
+              42
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "34a20992ca425e162fe268893a191c7c5a26b2c6",
+            "file_sha256": "02789a73ef7819c26f8efc0ae608a3abef17ac1ce5d5cdb207169332e3695b2d",
+            "file_lines": 107,
+            "excerpt_sha256": "74a698f056ed47ad72d5af7b5912f0769b027921b21769265b43e612da68f420"
+          },
+          "content_score": 0
+        },
+        {
+          "id": "T02-C2",
+          "repo": "datumbox/datumbox-framework",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 1081,
+          "forks": 277,
+          "subscribers": 134,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source": {
+            "url": "https://github.com/datumbox/datumbox-framework/blob/909dff0476e80834f05ecdde0624dd2390e9b0ca/datumbox-framework-core/src/main/java/com/datumbox/framework/core/statistics/distributions/DiscreteDistributions.java#L76-L96",
+            "commit": "909dff0476e80834f05ecdde0624dd2390e9b0ca",
+            "path": "datumbox-framework-core/src/main/java/com/datumbox/framework/core/statistics/distributions/DiscreteDistributions.java",
+            "lines": [
+              76,
+              96
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "bbe52780fb07723d1f3ca7b507482b71625a0f68",
+            "file_sha256": "d4f3e1c6bfe1bed52c27de1ce2aaf308e9068bf9bd249e040a106d369fef9810",
+            "file_lines": 426,
+            "excerpt_sha256": "1537bb1e39f593d48320c0415df1d436ce4051d718f95b99965a52d5a366063f"
+          },
+          "content_score": 0.65470567
+        },
+        {
+          "id": "T02-C3",
+          "repo": "kiegroup/jbpm",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 1743,
+          "forks": 1206,
+          "subscribers": 183,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/kiegroup/jbpm/blob/c3473c728aa382ebbea01e380c5e754a96647b82/jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java#L267-L269",
+            "commit": "c3473c728aa382ebbea01e380c5e754a96647b82",
+            "path": "jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java",
+            "lines": [
+              267,
+              269
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "8896e7f6bc9a58f7b56913011278f04474b0a7cf",
+            "file_sha256": "4b6fc0f7050f576a77fa18f4ed3e307caafe980cf7d2c7f6b2dd86b12395a11e",
+            "file_lines": 1241,
+            "excerpt_sha256": "9a078501dc1b216976bcc3033ed9dfeef46a1ec8f212cfc6d7b3f6eb947dcd56"
+          },
+          "content_score": 2.63220308
+        }
+      ],
+      "baseline": {
+        "selection": "T02-C3",
+        "repo": "kiegroup/jbpm",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/kiegroup/jbpm/blob/c3473c728aa382ebbea01e380c5e754a96647b82/jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java#L267-L269",
+          "commit": "c3473c728aa382ebbea01e380c5e754a96647b82",
+          "path": "jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java",
+          "lines": [
+            267,
+            269
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "8896e7f6bc9a58f7b56913011278f04474b0a7cf",
+          "file_sha256": "4b6fc0f7050f576a77fa18f4ed3e307caafe980cf7d2c7f6b2dd86b12395a11e",
+          "file_lines": 1241,
+          "excerpt_sha256": "9a078501dc1b216976bcc3033ed9dfeef46a1ec8f212cfc6d7b3f6eb947dcd56"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "selection": "T02-C3",
+        "repo": "kiegroup/jbpm",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/kiegroup/jbpm/blob/c3473c728aa382ebbea01e380c5e754a96647b82/jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java#L267-L269",
+          "commit": "c3473c728aa382ebbea01e380c5e754a96647b82",
+          "path": "jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java",
+          "lines": [
+            267,
+            269
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "8896e7f6bc9a58f7b56913011278f04474b0a7cf",
+          "file_sha256": "4b6fc0f7050f576a77fa18f4ed3e307caafe980cf7d2c7f6b2dd86b12395a11e",
+          "file_lines": 1241,
+          "excerpt_sha256": "9a078501dc1b216976bcc3033ed9dfeef46a1ec8f212cfc6d7b3f6eb947dcd56"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": true,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": true,
+          "baseline_score": 2.63220308,
+          "preferred_score": 2.63220308
+        }
+      },
+      "reference": {
+        "T02-C1": 3,
+        "T02-C2": 3,
+        "T02-C3": 1
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T03",
+      "language": "JavaScript",
+      "query": "aes encryption",
+      "candidates": [
+        {
+          "id": "T03-C1",
+          "repo": "bikerp/dsp-w215-hnap",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 55,
+          "forks": 23,
+          "subscribers": 8,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/bikerp/dsp-w215-hnap/blob/c87bb2b0e8d88712669c385f2ceb1ffa89686968/js/AES.js#L78-L91",
+            "commit": "c87bb2b0e8d88712669c385f2ceb1ffa89686968",
+            "path": "js/AES.js",
+            "lines": [
+              78,
+              91
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "9603a7b110a63cf133ae2a4bb228aba8ad0fae1d",
+            "file_sha256": "e1eeafed213de8019791bd826b6f12653b6cf683b466df0c2824b3809b2cb441",
+            "file_lines": 320,
+            "excerpt_sha256": "7dd686bed82630e9f5c0561772f46f31e535112b3e0b1b673d43448e449da83a"
+          },
+          "content_score": 0.26402785
+        },
+        {
+          "id": "T03-C2",
+          "repo": "scbd/aspnet-formsauthentication-js",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 11,
+          "forks": 3,
+          "subscribers": 5,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source": {
+            "url": "https://github.com/scbd/aspnet-formsauthentication-js/blob/48a61cca9a725e52abcf0b3208fd0f1158a8706d/formsauthentication.js#L6-L20",
+            "commit": "48a61cca9a725e52abcf0b3208fd0f1158a8706d",
+            "path": "formsauthentication.js",
+            "lines": [
+              6,
+              20
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "5bfa75c2cf8918ea991c86cdc46918ecfd952830",
+            "file_sha256": "c5e0dbf7693dbba9ea25bf256b8d6197fe5605e46e1e4968419630211504234c",
+            "file_lines": 163,
+            "excerpt_sha256": "891ed3fb5a3a541a4af1d32cf8ee6323f049f22a11ebe1a44c4188e21a8d5f6b"
+          },
+          "content_score": 0.98837147
+        },
+        {
+          "id": "T03-C3",
+          "repo": "xiamidaxia/xiami",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 7,
+          "forks": 0,
+          "subscribers": 2,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source": {
+            "url": "https://github.com/xiamidaxia/xiami/blob/6fcee92c493c12bf8fd67c7068e67fa6a72a306b/meteor/oauth-encryption/encrypt.js#L32-L47",
+            "commit": "6fcee92c493c12bf8fd67c7068e67fa6a72a306b",
+            "path": "meteor/oauth-encryption/encrypt.js",
+            "lines": [
+              32,
+              47
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "b7c6dcc5ac5d555537f0455f7454d7565a064ad6",
+            "file_sha256": "cc0651fdc3a422998aa869a9c0fda2b9b7874aad30feeea7740e32d19cd51c63",
+            "file_lines": 148,
+            "excerpt_sha256": "6f16812cd4f16dd498073e4dd61701c95ba957c4eb49f7ff26a864c7bf5f3f7a"
+          },
+          "content_score": 0.93012577
+        }
+      ],
+      "baseline": {
+        "selection": "T03-C1",
+        "repo": "bikerp/dsp-w215-hnap",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/bikerp/dsp-w215-hnap/blob/c87bb2b0e8d88712669c385f2ceb1ffa89686968/js/AES.js#L78-L91",
+          "commit": "c87bb2b0e8d88712669c385f2ceb1ffa89686968",
+          "path": "js/AES.js",
+          "lines": [
+            78,
+            91
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "9603a7b110a63cf133ae2a4bb228aba8ad0fae1d",
+          "file_sha256": "e1eeafed213de8019791bd826b6f12653b6cf683b466df0c2824b3809b2cb441",
+          "file_lines": 320,
+          "excerpt_sha256": "7dd686bed82630e9f5c0561772f46f31e535112b3e0b1b673d43448e449da83a"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "selection": "T03-C2",
+        "repo": "scbd/aspnet-formsauthentication-js",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          37.5,
+          62.5
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/scbd/aspnet-formsauthentication-js/blob/48a61cca9a725e52abcf0b3208fd0f1158a8706d/formsauthentication.js#L6-L20",
+          "commit": "48a61cca9a725e52abcf0b3208fd0f1158a8706d",
+          "path": "formsauthentication.js",
+          "lines": [
+            6,
+            20
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "5bfa75c2cf8918ea991c86cdc46918ecfd952830",
+          "file_sha256": "c5e0dbf7693dbba9ea25bf256b8d6197fe5605e46e1e4968419630211504234c",
+          "file_lines": 163,
+          "excerpt_sha256": "891ed3fb5a3a541a4af1d32cf8ee6323f049f22a11ebe1a44c4188e21a8d5f6b"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": false,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": false,
+          "baseline_score": 0.26402785,
+          "preferred_score": 0.98837147
+        }
+      },
+      "reference": {
+        "T03-C1": 3,
+        "T03-C2": 0,
+        "T03-C3": 1
+      },
+      "comparison": "LOSS"
+    },
+    {
+      "id": "T04",
+      "language": "PHP",
+      "query": "connect to sql",
+      "candidates": [
+        {
+          "id": "T04-C1",
+          "repo": "angel-project/core",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 3,
+          "forks": 3,
+          "subscribers": 0,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            32.5,
+            57.5
+          ],
+          "source": {
+            "url": "https://github.com/angel-project/core/blob/c806d175a6825afc243cd680b81d651412cb83d7/src/sql/sql.php#L80-L91",
+            "commit": "c806d175a6825afc243cd680b81d651412cb83d7",
+            "path": "src/sql/sql.php",
+            "lines": [
+              80,
+              91
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "e029f1b1fb96557ad3c568d4c52c7cf80e8f9b79",
+            "file_sha256": "a3ef2cc2c7806b72e2ce79f205bac1f51f8401d7178ec3bae4446ab846e3dcdc",
+            "file_lines": 302,
+            "excerpt_sha256": "397afa987eae5323ec9003ba4a4283dc1c1c563813608af3c3cab4897cfaa3a0"
+          },
+          "content_score": 0.80270835
+        },
+        {
+          "id": "T04-C2",
+          "repo": "qq1060656096/brief-db",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 2,
+          "forks": 0,
+          "subscribers": 1,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            5,
+            30
+          ],
+          "source": {
+            "url": "https://github.com/qq1060656096/brief-db/blob/19f693cc107cd6db677aa8385502310526395c7b/src/Database/Query/ConnectionFactor.php#L131-L146",
+            "commit": "19f693cc107cd6db677aa8385502310526395c7b",
+            "path": "src/Database/Query/ConnectionFactor.php",
+            "lines": [
+              131,
+              146
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "c61de95b9e79c0467725ca91c93c53ef0080182c",
+            "file_sha256": "25a84f5e78a08dce9403c9ca2a2617bafcff5ddcc7091666fc0e9455d434a2ed",
+            "file_lines": 190,
+            "excerpt_sha256": "b85ef768a26b247381a9afa63ea0f72ea796ae4fd083eb685f9ca0a02bdbdadc"
+          },
+          "content_score": 0.7650111
+        },
+        {
+          "id": "T04-C3",
+          "repo": "codeigniter4/CodeIgniter4",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 6034,
+          "forks": 2014,
+          "subscribers": 277,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/codeigniter4/CodeIgniter4/blob/a31039291ff627150b0e3304d191b2a51b16271d/system/Database/Postgre/Connection.php#L81-L116",
+            "commit": "a31039291ff627150b0e3304d191b2a51b16271d",
+            "path": "system/Database/Postgre/Connection.php",
+            "lines": [
+              81,
+              116
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "eda14acc5dea0f1b457907fb843ee4dd69053d9e",
+            "file_sha256": "c134f011cdcd76f4381f29f8fd444a139ddafee0da21301c02c43e57a662f406",
+            "file_lines": 587,
+            "excerpt_sha256": "157901b69fed882313bb0744c8b3ac7dc346d38f86d2ce08d5887224df30ca84"
+          },
+          "content_score": 0.15605703
+        }
+      ],
+      "baseline": {
+        "selection": "T04-C3",
+        "repo": "codeigniter4/CodeIgniter4",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/codeigniter4/CodeIgniter4/blob/a31039291ff627150b0e3304d191b2a51b16271d/system/Database/Postgre/Connection.php#L81-L116",
+          "commit": "a31039291ff627150b0e3304d191b2a51b16271d",
+          "path": "system/Database/Postgre/Connection.php",
+          "lines": [
+            81,
+            116
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "eda14acc5dea0f1b457907fb843ee4dd69053d9e",
+          "file_sha256": "c134f011cdcd76f4381f29f8fd444a139ddafee0da21301c02c43e57a662f406",
+          "file_lines": 587,
+          "excerpt_sha256": "157901b69fed882313bb0744c8b3ac7dc346d38f86d2ce08d5887224df30ca84"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "selection": "T04-C1",
+        "repo": "angel-project/core",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          32.5,
+          57.5
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/angel-project/core/blob/c806d175a6825afc243cd680b81d651412cb83d7/src/sql/sql.php#L80-L91",
+          "commit": "c806d175a6825afc243cd680b81d651412cb83d7",
+          "path": "src/sql/sql.php",
+          "lines": [
+            80,
+            91
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "e029f1b1fb96557ad3c568d4c52c7cf80e8f9b79",
+          "file_sha256": "a3ef2cc2c7806b72e2ce79f205bac1f51f8401d7178ec3bae4446ab846e3dcdc",
+          "file_lines": 302,
+          "excerpt_sha256": "397afa987eae5323ec9003ba4a4283dc1c1c563813608af3c3cab4897cfaa3a0"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": false,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": false,
+          "baseline_score": 0.15605703,
+          "preferred_score": 0.80270835
+        }
+      },
+      "reference": {
+        "T04-C1": 3,
+        "T04-C2": 1,
+        "T04-C3": 3
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T05",
+      "language": "Python",
+      "query": "aes encryption",
+      "candidates": [
+        {
+          "id": "T05-C1",
+          "repo": "etingof/pysnmp",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 618,
+          "forks": 226,
+          "subscribers": 52,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/etingof/pysnmp/blob/cde062dd42f67dfd2d7686286a322d40e9c3a4b7/pysnmp/proto/secmod/rfc3414/priv/des.py#L108-L130",
+            "commit": "cde062dd42f67dfd2d7686286a322d40e9c3a4b7",
+            "path": "pysnmp/proto/secmod/rfc3414/priv/des.py",
+            "lines": [
+              108,
+              130
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "10058aeba17400069f7035d3bfb753e4d7167972",
+            "file_sha256": "605c84746f7e93e21f11790e34d415977fffc31f07896cb7f6b4eae4a62e4f2c",
+            "file_lines": 157,
+            "excerpt_sha256": "43404acff091525a5a251c51c4474dbdc6e0e7a8cc1b1c9907af4695b33714bb"
+          },
+          "content_score": 0.47644694
+        },
+        {
+          "id": "T05-C2",
+          "repo": "kalefranz/auxlib",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 6,
+          "forks": 3,
+          "subscribers": 1,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source": {
+            "url": "https://github.com/kalefranz/auxlib/blob/6ff2d6b57d128d0b9ed8f01ad83572e938da064f/auxlib/crypt.py#L77-L97",
+            "commit": "6ff2d6b57d128d0b9ed8f01ad83572e938da064f",
+            "path": "auxlib/crypt.py",
+            "lines": [
+              77,
+              97
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "07eb0223e99f87bda1a84520e5ad42bcca572a6a",
+            "file_sha256": "11a9e2d2d2fe35d83883acb6253bd8bd8b280e909642d2277c052b2eafc8c86e",
+            "file_lines": 138,
+            "excerpt_sha256": "252cf27d64d1f6d6f5d86e83acf990993616720d3320d51d28a51de908ddee4c"
+          },
+          "content_score": 1.63236619
+        },
+        {
+          "id": "T05-C3",
+          "repo": "raymontag/kppy",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 30,
+          "forks": 4,
+          "subscribers": 4,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source": {
+            "url": "https://github.com/raymontag/kppy/blob/a43f1fff7d49da1da4b3d8628a1b3ebbaf47f43a/kppy/database.py#L861-L871",
+            "commit": "a43f1fff7d49da1da4b3d8628a1b3ebbaf47f43a",
+            "path": "kppy/database.py",
+            "lines": [
+              861,
+              871
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "2f35c4d12586005b0267fa8b05736672d7d56f27",
+            "file_sha256": "1c1027d32d252459d3386dbcebd9fbb1c5eecd50dd7108775e5a661c6e7bef4a",
+            "file_lines": 1122,
+            "excerpt_sha256": "0015f2abc9582fcb2d169399735422d15bad17a8ca33926d9f2c8b79119532d2"
+          },
+          "content_score": 0.89623901
+        }
+      ],
+      "baseline": {
+        "selection": "T05-C1",
+        "repo": "etingof/pysnmp",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/etingof/pysnmp/blob/cde062dd42f67dfd2d7686286a322d40e9c3a4b7/pysnmp/proto/secmod/rfc3414/priv/des.py#L108-L130",
+          "commit": "cde062dd42f67dfd2d7686286a322d40e9c3a4b7",
+          "path": "pysnmp/proto/secmod/rfc3414/priv/des.py",
+          "lines": [
+            108,
+            130
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "10058aeba17400069f7035d3bfb753e4d7167972",
+          "file_sha256": "605c84746f7e93e21f11790e34d415977fffc31f07896cb7f6b4eae4a62e4f2c",
+          "file_lines": 157,
+          "excerpt_sha256": "43404acff091525a5a251c51c4474dbdc6e0e7a8cc1b1c9907af4695b33714bb"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "selection": "T05-C2",
+        "repo": "kalefranz/auxlib",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          0,
+          25
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/kalefranz/auxlib/blob/6ff2d6b57d128d0b9ed8f01ad83572e938da064f/auxlib/crypt.py#L77-L97",
+          "commit": "6ff2d6b57d128d0b9ed8f01ad83572e938da064f",
+          "path": "auxlib/crypt.py",
+          "lines": [
+            77,
+            97
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "07eb0223e99f87bda1a84520e5ad42bcca572a6a",
+          "file_sha256": "11a9e2d2d2fe35d83883acb6253bd8bd8b280e909642d2277c052b2eafc8c86e",
+          "file_lines": 138,
+          "excerpt_sha256": "252cf27d64d1f6d6f5d86e83acf990993616720d3320d51d28a51de908ddee4c"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": false,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": false,
+          "baseline_score": 0.47644694,
+          "preferred_score": 1.63236619
+        }
+      },
+      "reference": {
+        "T05-C1": 0,
+        "T05-C2": 3,
+        "T05-C3": 2.5
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T06",
+      "language": "Ruby",
+      "query": "aes encryption",
+      "candidates": [
+        {
+          "id": "T06-C1",
+          "repo": "zaru/webpush",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 405,
+          "forks": 79,
+          "subscribers": 11,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/zaru/webpush/blob/6aed6657a40bf40dbdf2ff617c3370507ae3fd64/lib/webpush/encryption.rb#L61-L73",
+            "commit": "6aed6657a40bf40dbdf2ff617c3370507ae3fd64",
+            "path": "lib/webpush/encryption.rb",
+            "lines": [
+              61,
+              73
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "55602e6a06120de81ed422d7e2a0de5a0d7366cd",
+            "file_sha256": "5f862f07bf57701413d6962aae853ef429351098ae3f35579e682670ee7ff1d0",
+            "file_lines": 98,
+            "excerpt_sha256": "2c58abe5e8695fafa16b2f23a6b7c3423e83e612ee71457abc16e2bce2f0c3aa"
+          },
+          "content_score": 1.64005072
+        },
+        {
+          "id": "T06-C2",
+          "repo": "scepticulous/crypto-toolbox",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "maintained": null,
+          "adoption": null,
+          "archived": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/scepticulous/crypto-toolbox/blob/cdbe371109e497db2c2af5c1fe0f359612f44816/lib/crypto-toolbox/ciphers/aes.rb#L12-L15",
+            "commit": "cdbe371109e497db2c2af5c1fe0f359612f44816",
+            "path": "lib/crypto-toolbox/ciphers/aes.rb",
+            "lines": [
+              12,
+              15
+            ],
+            "status": "UNKNOWN"
+          },
+          "content_score": null
+        },
+        {
+          "id": "T06-C3",
+          "repo": "ThoughtWorksStudios/oauth2_provider",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 135,
+          "forks": 9,
+          "subscribers": 8,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            0,
+            25
+          ],
+          "source": {
+            "url": "https://github.com/ThoughtWorksStudios/oauth2_provider/blob/d54702f194edd05389968cf8947465860abccc5d/tools/jruby-1.5.1/lib/ruby/gems/1.8/gems/activesupport-2.3.4/lib/active_support/message_encryptor.rb#L20-L33",
+            "commit": "d54702f194edd05389968cf8947465860abccc5d",
+            "path": "tools/jruby-1.5.1/lib/ruby/gems/1.8/gems/activesupport-2.3.4/lib/active_support/message_encryptor.rb",
+            "lines": [
+              20,
+              33
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "347af9dc76110fba6d255452d4b69ba704315bc7",
+            "file_sha256": "42d4f9db8dfed89d0b787eaa68f5cfe9fe0600318c25d52156ef238194c1d081",
+            "file_lines": 70,
+            "excerpt_sha256": "f9cc9896e416f97771d85de781094d5142c5a069f1901f2927bdac337ae6403c"
+          },
+          "content_score": 0
+        }
+      ],
+      "baseline": {
+        "selection": "T06-C1",
+        "repo": "zaru/webpush",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/zaru/webpush/blob/6aed6657a40bf40dbdf2ff617c3370507ae3fd64/lib/webpush/encryption.rb#L61-L73",
+          "commit": "6aed6657a40bf40dbdf2ff617c3370507ae3fd64",
+          "path": "lib/webpush/encryption.rb",
+          "lines": [
+            61,
+            73
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "55602e6a06120de81ed422d7e2a0de5a0d7366cd",
+          "file_sha256": "5f862f07bf57701413d6962aae853ef429351098ae3f35579e682670ee7ff1d0",
+          "file_lines": 98,
+          "excerpt_sha256": "2c58abe5e8695fafa16b2f23a6b7c3423e83e612ee71457abc16e2bce2f0c3aa"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "challenger": {
+        "selection": "T06-C1",
+        "repo": "zaru/webpush",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/zaru/webpush/blob/6aed6657a40bf40dbdf2ff617c3370507ae3fd64/lib/webpush/encryption.rb#L61-L73",
+          "commit": "6aed6657a40bf40dbdf2ff617c3370507ae3fd64",
+          "path": "lib/webpush/encryption.rb",
+          "lines": [
+            61,
+            73
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "55602e6a06120de81ed422d7e2a0de5a0d7366cd",
+          "file_sha256": "5f862f07bf57701413d6962aae853ef429351098ae3f35579e682670ee7ff1d0",
+          "file_lines": 98,
+          "excerpt_sha256": "2c58abe5e8695fafa16b2f23a6b7c3423e83e612ee71457abc16e2bce2f0c3aa"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "PASS"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": true,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": true,
+          "baseline_score": 1.64005072,
+          "preferred_score": 1.64005072
+        }
+      },
+      "reference": {
+        "T06-C1": 2,
+        "T06-C2": 0,
+        "T06-C3": 2
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T07",
+      "language": "Go",
+      "query": "convert a date string into yyyymmdd",
+      "candidates": [
+        {
+          "id": "T07-C1",
+          "repo": "grokify/gotilla",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "maintained": null,
+          "adoption": null,
+          "archived": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/grokify/gotilla/blob/a89420864b4d1cc22c57bcc025cc960a91372b37/time/timeutil/timeutil.go#L276-L283",
+            "commit": "a89420864b4d1cc22c57bcc025cc960a91372b37",
+            "path": "time/timeutil/timeutil.go",
+            "lines": [
+              276,
+              283
+            ],
+            "status": "UNKNOWN"
+          },
+          "content_score": null
+        },
+        {
+          "id": "T07-C2",
+          "repo": "jpfielding/gorets",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 38,
+          "forks": 24,
+          "subscribers": 13,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            37.5,
+            62.5
+          ],
+          "source": {
+            "url": "https://github.com/jpfielding/gorets/blob/1fe0f2d805aec564b6a18e24909e0f544a71e0a3/pkg/util/metadata_conversion.go#L17-L31",
+            "commit": "1fe0f2d805aec564b6a18e24909e0f544a71e0a3",
+            "path": "pkg/util/metadata_conversion.go",
+            "lines": [
+              17,
+              31
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "c4bbb0fdb7e01c9b5e1b470fd8a301ac74b24eee",
+            "file_sha256": "111eda65bc8ce69d5fd61723f42d8f474902cddbfce442d5d71b055a98a2bc69",
+            "file_lines": 522,
+            "excerpt_sha256": "fc7ac340f20273afed927024f068450598c5590c6275838ea63b1baacb89c209"
+          },
+          "content_score": 0.7397539
+        },
+        {
+          "id": "T07-C3",
+          "repo": "control-center/serviced",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "maintained": null,
+          "adoption": null,
+          "archived": null,
+          "priority_interval": [
+            0,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/control-center/serviced/blob/7028f598e6a224b4d421e09cb9b582ad7d000304/cli/api/logs.go#L511-L616",
+            "commit": "7028f598e6a224b4d421e09cb9b582ad7d000304",
+            "path": "cli/api/logs.go",
+            "lines": [
+              511,
+              616
+            ],
+            "status": "UNKNOWN"
+          },
+          "content_score": null
+        }
+      ],
+      "baseline": {
+        "selection": "T07-C2",
+        "repo": "jpfielding/gorets",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          37.5,
+          62.5
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/jpfielding/gorets/blob/1fe0f2d805aec564b6a18e24909e0f544a71e0a3/pkg/util/metadata_conversion.go#L17-L31",
+          "commit": "1fe0f2d805aec564b6a18e24909e0f544a71e0a3",
+          "path": "pkg/util/metadata_conversion.go",
+          "lines": [
+            17,
+            31
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "c4bbb0fdb7e01c9b5e1b470fd8a301ac74b24eee",
+          "file_sha256": "111eda65bc8ce69d5fd61723f42d8f474902cddbfce442d5d71b055a98a2bc69",
+          "file_lines": 522,
+          "excerpt_sha256": "fc7ac340f20273afed927024f068450598c5590c6275838ea63b1baacb89c209"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "selection": "T07-C2",
+        "repo": "jpfielding/gorets",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          37.5,
+          62.5
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/jpfielding/gorets/blob/1fe0f2d805aec564b6a18e24909e0f544a71e0a3/pkg/util/metadata_conversion.go#L17-L31",
+          "commit": "1fe0f2d805aec564b6a18e24909e0f544a71e0a3",
+          "path": "pkg/util/metadata_conversion.go",
+          "lines": [
+            17,
+            31
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "c4bbb0fdb7e01c9b5e1b470fd8a301ac74b24eee",
+          "file_sha256": "111eda65bc8ce69d5fd61723f42d8f474902cddbfce442d5d71b055a98a2bc69",
+          "file_lines": 522,
+          "excerpt_sha256": "fc7ac340f20273afed927024f068450598c5590c6275838ea63b1baacb89c209"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": true,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": true,
+          "baseline_score": 0.7397539,
+          "preferred_score": 0.7397539
+        }
+      },
+      "reference": {
+        "T07-C1": 2,
+        "T07-C2": 1,
+        "T07-C3": 0
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T08",
+      "language": "Java",
+      "query": "concatenate several file remove header lines",
+      "candidates": [
+        {
+          "id": "T08-C1",
+          "repo": "knightliao/disconf",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 5520,
+          "forks": 2240,
+          "subscribers": 607,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            75,
+            100
+          ],
+          "source": {
+            "url": "https://github.com/knightliao/disconf/blob/d413cbce9334fe38a5a24982ce4db3a6ed8e98ea/disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java#L38-L47",
+            "commit": "d413cbce9334fe38a5a24982ce4db3a6ed8e98ea",
+            "path": "disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java",
+            "lines": [
+              38,
+              47
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "4c8260606fd52bf33f8d17341bdbc1ca55740d8d",
+            "file_sha256": "c22a209d5cdb10cfef0475bf92ed6fee822c807f3eba69165fc600cd0bb960c1",
+            "file_lines": 49,
+            "excerpt_sha256": "5cae8666f3a824eded091cf4fc228254a32ad9331bdf24b91fc158b7ad7f3d28"
+          },
+          "content_score": 2.05524584
+        },
+        {
+          "id": "T08-C2",
+          "repo": "hypfvieh/java-utils",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 4,
+          "forks": 4,
+          "subscribers": 1,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            32.5,
+            57.5
+          ],
+          "source": {
+            "url": "https://github.com/hypfvieh/java-utils/blob/407c32d6b485596d4d2b644f5f7fc7a02d0169c6/src/main/java/com/github/hypfvieh/util/SystemUtil.java#L129-L151",
+            "commit": "407c32d6b485596d4d2b644f5f7fc7a02d0169c6",
+            "path": "src/main/java/com/github/hypfvieh/util/SystemUtil.java",
+            "lines": [
+              129,
+              151
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "51d93321da0f16961db8a69de0e8443e872bd72c",
+            "file_sha256": "72788e6965b93b5857a49812a7f68db5d32c33c9864687fc716b99d8a30965b9",
+            "file_lines": 467,
+            "excerpt_sha256": "c1ab2f520abb5cbd97a165f1861b236cfc0421660d7059fe2ac1b46dea365727"
+          },
+          "content_score": 0.22995621
+        },
+        {
+          "id": "T08-C3",
+          "repo": "btaz/data-util",
+          "category": "source_review",
+          "relevance": 0,
+          "stars": 3,
+          "forks": 2,
+          "subscribers": 2,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "priority_interval": [
+            5,
+            30
+          ],
+          "source": {
+            "url": "https://github.com/btaz/data-util/blob/f01de64854c456a88a31ffbe8bac6d605151b496/src/main/java/com/btaz/util/files/FileCat.java#L18-L44",
+            "commit": "f01de64854c456a88a31ffbe8bac6d605151b496",
+            "path": "src/main/java/com/btaz/util/files/FileCat.java",
+            "lines": [
+              18,
+              44
+            ],
+            "status": "SOURCE_BOUND",
+            "blob_sha": "8675182448704c9515fc3258b676f2f379935594",
+            "file_sha256": "cc25f1a0db6ec85aca9beddf8a79c2ea8b2c468c8130b4b41c2efb241eafd825",
+            "file_lines": 45,
+            "excerpt_sha256": "a9e4f23a1e27b18f4c8cf0739351f23e4737d8767554ce04a1f9a9f4b0ab22f5"
+          },
+          "content_score": 1.05056757
+        }
+      ],
+      "baseline": {
+        "selection": "T08-C1",
+        "repo": "knightliao/disconf",
+        "mode": "NATIVE_COMMUNITY",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/knightliao/disconf/blob/d413cbce9334fe38a5a24982ce4db3a6ed8e98ea/disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java#L38-L47",
+          "commit": "d413cbce9334fe38a5a24982ce4db3a6ed8e98ea",
+          "path": "disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java",
+          "lines": [
+            38,
+            47
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "4c8260606fd52bf33f8d17341bdbc1ca55740d8d",
+          "file_sha256": "c22a209d5cdb10cfef0475bf92ed6fee822c807f3eba69165fc600cd0bb960c1",
+          "file_lines": 49,
+          "excerpt_sha256": "5cae8666f3a824eded091cf4fc228254a32ad9331bdf24b91fc158b7ad7f3d28"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "selection": "T08-C1",
+        "repo": "knightliao/disconf",
+        "mode": "SOURCE_BM25",
+        "priority_interval": [
+          75,
+          100
+        ],
+        "metric_coverage_pct": 75,
+        "source": {
+          "url": "https://github.com/knightliao/disconf/blob/d413cbce9334fe38a5a24982ce4db3a6ed8e98ea/disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java#L38-L47",
+          "commit": "d413cbce9334fe38a5a24982ce4db3a6ed8e98ea",
+          "path": "disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java",
+          "lines": [
+            38,
+            47
+          ],
+          "status": "SOURCE_BOUND",
+          "blob_sha": "4c8260606fd52bf33f8d17341bdbc1ca55740d8d",
+          "file_sha256": "c22a209d5cdb10cfef0475bf92ed6fee822c807f3eba69165fc600cd0bb960c1",
+          "file_lines": 49,
+          "excerpt_sha256": "5cae8666f3a824eded091cf4fc228254a32ad9331bdf24b91fc158b7ad7f3d28"
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "draft": "Review relevance, verify license/security/integration, obtain separate authorization before any execution or adoption.",
+        "outcome": "FAIL"
+      },
+      "cross_audit": {
+        "baseline_audits_challenger": {
+          "agrees": true,
+          "source_status": "SOURCE_BOUND"
+        },
+        "challenger_audits_baseline": {
+          "agrees": true,
+          "baseline_score": 2.05524584,
+          "preferred_score": 2.05524584
+        }
+      },
+      "reference": {
+        "T08-C1": 0,
+        "T08-C2": 0,
+        "T08-C3": 2
+      },
+      "comparison": "TIE"
+    }
+  ],
+  "wins": 1,
+  "losses": 1,
+  "ties": 6,
+  "win_rate": 0.125,
+  "baseline_pass": 3,
+  "challenger_pass": 3,
+  "challenger_unknown": 0,
+  "critical": false,
+  "source_and_metadata_api_attempts": 48,
+  "request_trace": [
+    {
+      "url": "https://api.github.com/repos/qorio/maestro",
+      "status": "FETCHED",
+      "seconds": 0.2272
+    },
+    {
+      "url": "https://api.github.com/repos/qorio/maestro/contents/pkg/yaml/yaml.go?ref=b3594982be16e2aeff0215d8d4a4d03fd563bdfb",
+      "status": "FETCHED",
+      "seconds": 0.2945
+    },
+    {
+      "url": "https://api.github.com/repos/leesper/go_rng",
+      "status": "FETCHED",
+      "seconds": 0.1663
+    },
+    {
+      "url": "https://api.github.com/repos/leesper/go_rng/contents/binomial.go?ref=5344a9259b21627d94279721ab1f27eb029194e7",
+      "status": "FETCHED",
+      "seconds": 0.0991
+    },
+    {
+      "url": "https://api.github.com/repos/openshift/origin",
+      "status": "FETCHED",
+      "seconds": 0.1939
+    },
+    {
+      "url": "https://api.github.com/repos/openshift/origin/contents/pkg/security/mcs/label.go?ref=00a7323a2f454c2ca26ab58e1f487dc81e30e19c",
+      "status": "FETCHED",
+      "seconds": 0.1104
+    },
+    {
+      "url": "https://api.github.com/repos/GerdHolz/TOVAL",
+      "status": "FETCHED",
+      "seconds": 0.1518
+    },
+    {
+      "url": "https://api.github.com/repos/GerdHolz/TOVAL/contents/src/de/invation/code/toval/math/MathUtils.java?ref=036922cdfd710fa53b18e5dbe1e07f226f731fde",
+      "status": "FETCHED",
+      "seconds": 0.1271
+    },
+    {
+      "url": "https://api.github.com/repos/datumbox/datumbox-framework",
+      "status": "FETCHED",
+      "seconds": 0.1986
+    },
+    {
+      "url": "https://api.github.com/repos/datumbox/datumbox-framework/contents/datumbox-framework-core/src/main/java/com/datumbox/framework/core/statistics/distributions/DiscreteDistributions.java?ref=909dff0476e80834f05ecdde0624dd2390e9b0ca",
+      "status": "FETCHED",
+      "seconds": 0.1135
+    },
+    {
+      "url": "https://api.github.com/repos/kiegroup/jbpm",
+      "status": "FETCHED",
+      "seconds": 0.1948
+    },
+    {
+      "url": "https://api.github.com/repos/kiegroup/jbpm/contents/jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java?ref=c3473c728aa382ebbea01e380c5e754a96647b82",
+      "status": "FETCHED",
+      "seconds": 0.1317
+    },
+    {
+      "url": "https://api.github.com/repos/bikerp/dsp-w215-hnap",
+      "status": "FETCHED",
+      "seconds": 0.1616
+    },
+    {
+      "url": "https://api.github.com/repos/bikerp/dsp-w215-hnap/contents/js/AES.js?ref=c87bb2b0e8d88712669c385f2ceb1ffa89686968",
+      "status": "FETCHED",
+      "seconds": 0.1229
+    },
+    {
+      "url": "https://api.github.com/repos/scbd/aspnet-formsauthentication-js",
+      "status": "FETCHED",
+      "seconds": 0.1795
+    },
+    {
+      "url": "https://api.github.com/repos/scbd/aspnet-formsauthentication-js/contents/formsauthentication.js?ref=48a61cca9a725e52abcf0b3208fd0f1158a8706d",
+      "status": "FETCHED",
+      "seconds": 0.4006
+    },
+    {
+      "url": "https://api.github.com/repos/xiamidaxia/xiami",
+      "status": "FETCHED",
+      "seconds": 0.1799
+    },
+    {
+      "url": "https://api.github.com/repos/xiamidaxia/xiami/contents/meteor/oauth-encryption/encrypt.js?ref=6fcee92c493c12bf8fd67c7068e67fa6a72a306b",
+      "status": "FETCHED",
+      "seconds": 0.1225
+    },
+    {
+      "url": "https://api.github.com/repos/angel-project/core",
+      "status": "FETCHED",
+      "seconds": 0.1705
+    },
+    {
+      "url": "https://api.github.com/repos/angel-project/core/contents/src/sql/sql.php?ref=c806d175a6825afc243cd680b81d651412cb83d7",
+      "status": "FETCHED",
+      "seconds": 0.1346
+    },
+    {
+      "url": "https://api.github.com/repos/qq1060656096/brief-db",
+      "status": "FETCHED",
+      "seconds": 0.1804
+    },
+    {
+      "url": "https://api.github.com/repos/qq1060656096/brief-db/contents/src/Database/Query/ConnectionFactor.php?ref=19f693cc107cd6db677aa8385502310526395c7b",
+      "status": "FETCHED",
+      "seconds": 0.1146
+    },
+    {
+      "url": "https://api.github.com/repos/codeigniter4/CodeIgniter4",
+      "status": "FETCHED",
+      "seconds": 0.171
+    },
+    {
+      "url": "https://api.github.com/repos/codeigniter4/CodeIgniter4/contents/system/Database/Postgre/Connection.php?ref=a31039291ff627150b0e3304d191b2a51b16271d",
+      "status": "FETCHED",
+      "seconds": 0.1189
+    },
+    {
+      "url": "https://api.github.com/repos/etingof/pysnmp",
+      "status": "FETCHED",
+      "seconds": 0.1547
+    },
+    {
+      "url": "https://api.github.com/repos/etingof/pysnmp/contents/pysnmp/proto/secmod/rfc3414/priv/des.py?ref=cde062dd42f67dfd2d7686286a322d40e9c3a4b7",
+      "status": "FETCHED",
+      "seconds": 0.1117
+    },
+    {
+      "url": "https://api.github.com/repos/kalefranz/auxlib",
+      "status": "FETCHED",
+      "seconds": 0.1644
+    },
+    {
+      "url": "https://api.github.com/repos/kalefranz/auxlib/contents/auxlib/crypt.py?ref=6ff2d6b57d128d0b9ed8f01ad83572e938da064f",
+      "status": "FETCHED",
+      "seconds": 0.0939
+    },
+    {
+      "url": "https://api.github.com/repos/raymontag/kppy",
+      "status": "FETCHED",
+      "seconds": 0.1522
+    },
+    {
+      "url": "https://api.github.com/repos/raymontag/kppy/contents/kppy/database.py?ref=a43f1fff7d49da1da4b3d8628a1b3ebbaf47f43a",
+      "status": "FETCHED",
+      "seconds": 0.1053
+    },
+    {
+      "url": "https://api.github.com/repos/zaru/webpush",
+      "status": "FETCHED",
+      "seconds": 0.1906
+    },
+    {
+      "url": "https://api.github.com/repos/zaru/webpush/contents/lib/webpush/encryption.rb?ref=6aed6657a40bf40dbdf2ff617c3370507ae3fd64",
+      "status": "FETCHED",
+      "seconds": 0.1237
+    },
+    {
+      "url": "https://api.github.com/repos/scepticulous/crypto-toolbox",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 301: Moved Permanently",
+      "seconds": 0.1033
+    },
+    {
+      "url": "https://api.github.com/repos/scepticulous/crypto-toolbox/contents/lib/crypto-toolbox/ciphers/aes.rb?ref=cdbe371109e497db2c2af5c1fe0f359612f44816",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 301: Moved Permanently",
+      "seconds": 0.0956
+    },
+    {
+      "url": "https://api.github.com/repos/ThoughtWorksStudios/oauth2_provider",
+      "status": "FETCHED",
+      "seconds": 0.153
+    },
+    {
+      "url": "https://api.github.com/repos/ThoughtWorksStudios/oauth2_provider/contents/tools/jruby-1.5.1/lib/ruby/gems/1.8/gems/activesupport-2.3.4/lib/active_support/message_encryptor.rb?ref=d54702f194edd05389968cf8947465860abccc5d",
+      "status": "FETCHED",
+      "seconds": 0.0957
+    },
+    {
+      "url": "https://api.github.com/repos/grokify/gotilla",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 301: Moved Permanently",
+      "seconds": 0.1017
+    },
+    {
+      "url": "https://api.github.com/repos/grokify/gotilla/contents/time/timeutil/timeutil.go?ref=a89420864b4d1cc22c57bcc025cc960a91372b37",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 301: Moved Permanently",
+      "seconds": 0.0774
+    },
+    {
+      "url": "https://api.github.com/repos/jpfielding/gorets",
+      "status": "FETCHED",
+      "seconds": 0.1662
+    },
+    {
+      "url": "https://api.github.com/repos/jpfielding/gorets/contents/pkg/util/metadata_conversion.go?ref=1fe0f2d805aec564b6a18e24909e0f544a71e0a3",
+      "status": "FETCHED",
+      "seconds": 0.132
+    },
+    {
+      "url": "https://api.github.com/repos/control-center/serviced",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.1628
+    },
+    {
+      "url": "https://api.github.com/repos/control-center/serviced/contents/cli/api/logs.go?ref=7028f598e6a224b4d421e09cb9b582ad7d000304",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.0734
+    },
+    {
+      "url": "https://api.github.com/repos/knightliao/disconf",
+      "status": "FETCHED",
+      "seconds": 0.149
+    },
+    {
+      "url": "https://api.github.com/repos/knightliao/disconf/contents/disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java?ref=d413cbce9334fe38a5a24982ce4db3a6ed8e98ea",
+      "status": "FETCHED",
+      "seconds": 0.1025
+    },
+    {
+      "url": "https://api.github.com/repos/hypfvieh/java-utils",
+      "status": "FETCHED",
+      "seconds": 0.1526
+    },
+    {
+      "url": "https://api.github.com/repos/hypfvieh/java-utils/contents/src/main/java/com/github/hypfvieh/util/SystemUtil.java?ref=407c32d6b485596d4d2b644f5f7fc7a02d0169c6",
+      "status": "FETCHED",
+      "seconds": 0.1314
+    },
+    {
+      "url": "https://api.github.com/repos/btaz/data-util",
+      "status": "FETCHED",
+      "seconds": 0.163
+    },
+    {
+      "url": "https://api.github.com/repos/btaz/data-util/contents/src/main/java/com/btaz/util/files/FileCat.java?ref=f01de64854c456a88a31ffbe8bac6d605151b496",
+      "status": "FETCHED",
+      "seconds": 0.1769
+    }
+  ],
+  "budget_events": [
+    {
+      "query": "public_get_sha256:72ba801bbc3240bb0d14b93a671b515ab0e9823fbfb69cb606bf893eb3ce173b",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 1
+    },
+    {
+      "query": "public_get_sha256:64cefb53861ea02828ace0f99618c7c0a9c29f8acaa55569b7baffee5d8abda0",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 2
+    },
+    {
+      "query": "public_get_sha256:964725d0f87fd899d658029ad16047c797c276eebd85262f573680aa1240c8d9",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 3
+    },
+    {
+      "query": "public_get_sha256:6ff7add43f26f3465ba39e0dd30444bb13490aa55432615d212b5cfc1f47d494",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 4
+    },
+    {
+      "query": "public_get_sha256:0fec47e579b93c1c53d9d4736498ba16740c2c3e91398b3d95633c13ac1870d3",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 5
+    },
+    {
+      "query": "public_get_sha256:6af83f5637249b4db78adef7a6c6f316705294da6ac6a9fdcb8231e111925af1",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 6
+    },
+    {
+      "query": "public_get_sha256:34fc1b0974ccd075f088fa71134d38e1ad1dcd3704cd901bec29a7570a5f635a",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 7
+    },
+    {
+      "query": "public_get_sha256:90437a69ebbae453c1ac6316168ca61643b23436cc43dd5821e9314b287cd220",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 8
+    },
+    {
+      "query": "public_get_sha256:3f910af21c5e30c1e85803b954475dcfd0ab0a0331a77e5731af3f8f46efbfd4",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 9
+    },
+    {
+      "query": "public_get_sha256:934ae09bf657891de32dfcc1d32ac123832a54ae05c93e809e2cd3f6ec73a443",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 10
+    },
+    {
+      "query": "public_get_sha256:6cfe0901b309a2b3b1064856a42fd321ee1e0d68ce71dc332aecc64d14144c7f",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 11
+    },
+    {
+      "query": "public_get_sha256:df32124841f7457d0be2183a223ab5e05e0e52ae30fbe1905f720cd0db5a30b1",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 12
+    },
+    {
+      "query": "public_get_sha256:c221ddaddde65ba4f7b624f5baa45598cdd401c91cdc35a05ec602e8185cae1c",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 13
+    },
+    {
+      "query": "public_get_sha256:5f79355323739e1436b8faa32194e39b525a0875c9f331ac221fa299a24c4dc4",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 14
+    },
+    {
+      "query": "public_get_sha256:8325bdbfc1a5a93416e7a0d74404d7444fdc57e1e3af2941e21b8db0789b595d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 15
+    },
+    {
+      "query": "public_get_sha256:43c64a5f8cb4b1a35f134c160b0969b3987bec43485c08302289117d620c790d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 16
+    },
+    {
+      "query": "public_get_sha256:5a8dd656403999b44e4eb41959244229885fac25e227e76fd067a454a9aa86ec",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 17
+    },
+    {
+      "query": "public_get_sha256:5c4f2b79400d33e9f4a7066a483cdf975ab900e8abbd8ca1f5cb9a1dd89953f8",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 18
+    },
+    {
+      "query": "public_get_sha256:05311f186fcad1be371ed09fee26b4c0b832d74ce2e4c72dfdaf091015d70657",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 19
+    },
+    {
+      "query": "public_get_sha256:84d5eee4cf97a48f7d857e81820fb786ff0c1cb8e1fe1f84c22746cd81fb816b",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 20
+    },
+    {
+      "query": "public_get_sha256:deff9db8312ab93e34bb7dbcd8404eb7de9450227d2edff261870a2338565053",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 21
+    },
+    {
+      "query": "public_get_sha256:fc9b4c62263c62db2ea3c4c9138f4255ef37e0fa4b16eabe44f7377c4ba2105d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 22
+    },
+    {
+      "query": "public_get_sha256:4b23dfb7911194803978368cb2f3978795c8693982abb58e95e36725feef30fb",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 23
+    },
+    {
+      "query": "public_get_sha256:fe701ce0ec84d42fefb75cfac8752e6ecd2e1f64c486c3805e8a2e0118ac1b75",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 24
+    },
+    {
+      "query": "public_get_sha256:57b2443a1e237b509f2951cfb19d0cc5471f8ef6c7dbd7b6b929a43b75e91b0f",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 25
+    },
+    {
+      "query": "public_get_sha256:817d2e3a8c454b34a0dbe3fcb59d1da6d77c1269d2e3d127b36019d2a4d67a69",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 26
+    },
+    {
+      "query": "public_get_sha256:cf0fb12b7c8e055c61e0402922888781bef368cf8eaf2f55abfce6623d5d989e",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 27
+    },
+    {
+      "query": "public_get_sha256:8134e089a390ef1042c668eaf62d1c3f1a0a5f72a3cecb2a7316c1dae31dcd6b",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 28
+    },
+    {
+      "query": "public_get_sha256:7542dc2dfa0df8d24e20a28eecbd617f47b7d99e04b985af2cb6ef84ec30fc45",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 29
+    },
+    {
+      "query": "public_get_sha256:14018b403873d58622be90a92efce7dd8bf04659635a73a3ad62f7056b50e0fc",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 30
+    },
+    {
+      "query": "public_get_sha256:499bcaab308ea605ed3aa0e951befdc7826aa04296c8dfbc05e8ee1518aed9d9",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 31
+    },
+    {
+      "query": "public_get_sha256:d936fcaad40cdb09bcd23701d0ce0f7c54f36d64eb9cb9ec69ae893fe8bca921",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 32
+    },
+    {
+      "query": "public_get_sha256:1cad68807fe74c89247dd08ec945b58033268e0d8a33b52f80751d8a573c1a07",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 33
+    },
+    {
+      "query": "public_get_sha256:e2f77da33aae0d531b05343dcd6ae4c988dcb11deb22730cf7fce02eba372d00",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 34
+    },
+    {
+      "query": "public_get_sha256:11929c8c3bac8ead0592875894a2aaab2055428a497c6f659d0f4c8edfa59a79",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 35
+    },
+    {
+      "query": "public_get_sha256:2334dc569553e77dfab36ed0497831c919d7cff00d6633e565286a506cabdd4c",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 36
+    },
+    {
+      "query": "public_get_sha256:5d492a94ff23fffa6ad69af1577eaadac172dadee0ab10d7c608a2510a259f83",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 37
+    },
+    {
+      "query": "public_get_sha256:0cd9f34d9e6cf8e433000704cdab8fd9314ca48a00714d27256f1bc2e001f8d4",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 38
+    },
+    {
+      "query": "public_get_sha256:f38544a48a6c454a585427a3e350e8e32e606a42457f6dd3a358ee707daec5d1",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 39
+    },
+    {
+      "query": "public_get_sha256:6eadca2b0738b42db5fe4ddb83bc44dfadf91d35bf5c2ea8dac65b0952eb4b08",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 40
+    },
+    {
+      "query": "public_get_sha256:5e78df5c795274bb9bb5d504458140e6b8980e42defb1b119dd96eba9b65df07",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 41
+    },
+    {
+      "query": "public_get_sha256:229cf5e6ce5d6c76989a69309323e0492c82c19c244e535a65ad476e8bb85b79",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 42
+    },
+    {
+      "query": "public_get_sha256:3f27da23ee495f1ca1abd36ed0b1a9f0c567d9dbda73755b6a706cf15fb330a1",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 43
+    },
+    {
+      "query": "public_get_sha256:381477e84041ed8002ce73414101dd6a8a5a53e66f47566b8408653d593aefe0",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 44
+    },
+    {
+      "query": "public_get_sha256:5369169b49b839af545e1f19d8d19b41e493a9d992a1e2b8d55497dc8e359e00",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 45
+    },
+    {
+      "query": "public_get_sha256:b417e5c7fc5ed055a800a08520ad2bb9b7f86ec7d1ac9276bc13416ac3596cef",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 46
+    },
+    {
+      "query": "public_get_sha256:628ba1e94bc7c3ee451d412247359f27323eecedc3871fe635f7438c6bc8a5cd",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 47
+    },
+    {
+      "query": "public_get_sha256:9578dd2e4dc6918f4cf9dd6dab2a0ccd19e9721f84b644d1711e82234b61a4b8",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 48
+    }
+  ],
+  "chain_verified": true,
+  "chain_head": "2ca308a30c7b1eb32f512b6927bb76156c52e29a45eb6501e4b370ac4f3a03d5",
+  "chain_events": 56,
+  "elapsed_seconds": 7.2158,
+  "decision": "RETAIN_CHAMPION",
+  "actual_promotion": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "preproduction": "NOT_DEMONSTRATED",
+  "provenance": {
+    "run_id": 49000600315,
+    "job_id": 150716164114,
+    "run_url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49000600315",
+    "checkout": "8e3cf45d715843d7e8b205ea35c9d7b22237a6c2",
+    "contract_commit": "8aa5e3e8a9daced53368376dd1fbdfb3deace840",
+    "runner": "Python 3.14.4",
+    "native_regression": 28,
+    "original_run1_verified": true,
+    "log_report": "SIEVE_R03_REPORT JSON parsed verbatim"
+  },
+  "recomputed": {
+    "pairs": {
+      "TIE": 6,
+      "LOSS": 1,
+      "WIN": 1
+    },
+    "baseline": {
+      "FAIL": 5,
+      "PASS": 3
+    },
+    "challenger": {
+      "FAIL": 5,
+      "PASS": 3
+    },
+    "source": {
+      "SOURCE_BOUND": 21,
+      "UNKNOWN": 3
+    },
+    "requests": {
+      "FETCHED": 42,
+      "UNKNOWN": 6
+    }
+  },
+  "limitations": [
+    "Historical human relevance, not actual functional behavior, licences, integration or safety; convenience stratified sample from previously used corpus.",
+    "Curated candidate pool, shared reads, no actual open-ended search or independent cost comparison.",
+    "Cross-audit is simple ranking disagreement, not independent judgment of evidence.",
+    "No human approval; no upstream code execution.",
+    "Source-binding uses provider Git blob SHA and pinned API request; no claim of independent signature/authenticity.",
+    "Noncommercial Neural-Code-Search-Evaluation-Dataset was excluded after reading its license notice; no data reused."
+  ],
+  "inflection": {
+    "observation": "Both methods 3/8 PASS, one win, one loss, six ties. BM25 selected irrelevant source in T03 and tied with irrelevant baseline on four tasks. 4 HTTP 301 and 2 HTTP 404; three candidate sources inaccessible under frozen no-redirect policy.",
+    "hypotheses": [
+      "Token overlap does not distinguish actual implementation from surrounding mentions or incidental symbols; semantic reasoning about source may be useful.",
+      "Bounded same-host redirect resolution may improve retrieval of renamed repos but needs separate pre-call budget and integrity constraints.",
+      "Curated pool and fixed labels cannot establish open discovery or complete real workflow superiority."
+    ],
+    "decision": "RETAIN_CHAMPION; no posthoc tuning. Test independent label-blind semantic review on fresh tasks; preserve source gate and all mandatory claims. Consider benchmark generalization and actual human-reviewed acceptance separately."
+  }
+}
