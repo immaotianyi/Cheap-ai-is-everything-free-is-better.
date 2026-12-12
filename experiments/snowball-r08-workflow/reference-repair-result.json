@@ -1,0 +1,40 @@
+{
+  "id": "T07",
+  "template": {
+    "repo": "actions/starter-workflows",
+    "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+    "path": "ci/python-publish.yml",
+    "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+    "line": 68,
+    "used_ref": "release/v1"
+  },
+  "expected_repo": "pypa/gh-action-pypi-publish",
+  "required_inputs": [
+    "packages-dir"
+  ],
+  "manifest": "action.yml",
+  "status": "BLOCKED_REFERENCE",
+  "attempts": [
+    {
+      "kind": "branches_collection",
+      "status": "FETCHED",
+      "returned": 17,
+      "exact_matches": 1
+    },
+    {
+      "kind": "pinned_manifest",
+      "status": "FETCHED"
+    }
+  ],
+  "repo_id": 178055147,
+  "full_name": "pypa/gh-action-pypi-publish",
+  "reason": "Error: manifest not proven",
+  "repair_plan": "R08-REFERENCE-REPAIR-01",
+  "commit": "7245906fb61fa33a13554f9d5fb856fe61758086",
+  "evidence": {
+    "status": "UNKNOWN",
+    "reason": "unsupported/ambiguous YAML",
+    "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+    "size": 6501
+  }
+}
