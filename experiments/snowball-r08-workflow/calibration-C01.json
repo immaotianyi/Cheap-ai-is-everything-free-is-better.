@@ -1,0 +1,574 @@
+{
+  "id": "C01",
+  "split": "calibration",
+  "context": "environment",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.5,
+    "web": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 1,
+      "valid": 1,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "ashtonian/go-ci-actions",
+          "rank": 1,
+          "search_id": 1424826160,
+          "url": "https://github.com/ashtonian/go-ci-actions"
+        }
+      ],
+      "usage": null,
+      "provider_search_id": null,
+      "session_id": null
+    },
+    {
+      "channel": "web",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "UNKNOWN",
+      "returned": 0,
+      "valid": 0,
+      "within_duplicates": 0,
+      "short": [],
+      "usage": null,
+      "provider_search_id": null,
+      "session_id": null
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/go-versions",
+          "rank": 1,
+          "search_id": 269638312,
+          "url": "https://github.com/actions/go-versions"
+        },
+        {
+          "repo": "nektos/act",
+          "rank": 2,
+          "search_id": 163883279,
+          "url": "https://github.com/nektos/act"
+        }
+      ],
+      "usage": null,
+      "provider_search_id": null,
+      "session_id": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ashtonian/go-ci-actions",
+          "query_ordinal": 1
+        }
+      ],
+      "search_ids": [
+        1424826160
+      ]
+    },
+    {
+      "repo": "actions/go-versions",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/go-versions",
+          "query_ordinal": 3
+        }
+      ],
+      "search_ids": [
+        269638312
+      ]
+    },
+    {
+      "repo": "nektos/act",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/nektos/act",
+          "query_ordinal": 3
+        }
+      ],
+      "search_ids": [
+        163883279
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ashtonian/go-ci-actions",
+          "query_ordinal": 1
+        }
+      ],
+      "search_ids": [
+        1424826160
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1424826160,
+        "name": "ashtonian/go-ci-actions",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "actions/go-versions",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/go-versions",
+          "query_ordinal": 3
+        }
+      ],
+      "search_ids": [
+        269638312
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 269638312,
+        "name": "actions/go-versions",
+        "branch": "main",
+        "archived": false,
+        "stars": 62,
+        "forks": 82,
+        "subscribers": 12,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "nektos/act",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/nektos/act",
+          "query_ordinal": 3
+        }
+      ],
+      "search_ids": [
+        163883279
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 163883279,
+        "name": "nektos/act",
+        "branch": "main",
+        "archived": false,
+        "stars": 72924,
+        "forks": 2146,
+        "subscribers": 203,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "nektos/act",
+      "repo_id": 163883279,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "actions/go-versions",
+      "repo_id": 269638312,
+      "priority_interval": [
+        37.5,
+        62.5
+      ]
+    },
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "repo_id": 1424826160,
+      "priority_interval": [
+        0,
+        25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "nektos/act",
+      "repo_id": 163883279,
+      "canonical_repo": "nektos/act",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "go-version",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "commit": "9ae6f10002ba61c3af7112d2a2df1458e22d872a",
+      "provenance": {
+        "id": "C01",
+        "alias": "nektos/act",
+        "path": "action.yml",
+        "commit": "9ae6f10002ba61c3af7112d2a2df1458e22d872a",
+        "expected_repo_id": 163883279,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 163883279,
+        "full_name": "nektos/act",
+        "reason": "PINNED_FILE_UNAVAILABLE"
+      },
+      "reason": "pinned contract unknown"
+    },
+    {
+      "repo": "actions/go-versions",
+      "repo_id": 269638312,
+      "canonical_repo": "actions/go-versions",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "go-version",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "commit": "2c98112f66839484b9590b75782ec5af24841df1",
+      "provenance": {
+        "id": "C01",
+        "alias": "actions/go-versions",
+        "path": "action.yml",
+        "commit": "2c98112f66839484b9590b75782ec5af24841df1",
+        "expected_repo_id": 269638312,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 269638312,
+        "full_name": "actions/go-versions",
+        "reason": "PINNED_FILE_UNAVAILABLE"
+      },
+      "reason": "pinned contract unknown"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "go toolchain setup action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:16.998Z",
+      "elapsed_ms": 1010,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 1,
+        "valid": 1,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "ashtonian/go-ci-actions",
+            "rank": 1,
+            "search_id": 1424826160,
+            "url": "https://github.com/ashtonian/go-ci-actions"
+          }
+        ],
+        "usage": null,
+        "provider_search_id": null,
+        "session_id": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_web",
+      "args": {
+        "objective": "Find public GitHub action repositories for this CI step: Install a chosen Go toolchain for CI. Prefer the repository itself.",
+        "search_queries": [
+          "site:github.com go toolchain setup action"
+        ]
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:35:18.009Z",
+      "error": "RATE_LIMITED: Error code: RATE_LIMITED; Error: McpServerError: You've hit the free-tier rate limit for Parallel MCP. Try again later or sign in to Parallel from your app's connector settings for higher limits. For manual setup with OAuth or an API key, see https://docs.parallel.a",
+      "elapsed_ms": 572,
+      "search": {
+        "channel": "web",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "UNKNOWN",
+        "returned": 0,
+        "valid": 0,
+        "within_duplicates": 0,
+        "short": [],
+        "usage": null,
+        "provider_search_id": null,
+        "session_id": null
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "go-version action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:18.581Z",
+      "elapsed_ms": 1421,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/go-versions",
+            "rank": 1,
+            "search_id": 269638312,
+            "url": "https://github.com/actions/go-versions"
+          },
+          {
+            "repo": "nektos/act",
+            "rank": 2,
+            "search_id": 163883279,
+            "url": "https://github.com/nektos/act"
+          }
+        ],
+        "usage": null,
+        "provider_search_id": null,
+        "session_id": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "ashtonian/go-ci-actions"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:20.003Z",
+      "elapsed_ms": 780,
+      "metadata": {
+        "id": 1424826160,
+        "name": "ashtonian/go-ci-actions",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "actions/go-versions"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:20.784Z",
+      "elapsed_ms": 859,
+      "metadata": {
+        "id": 269638312,
+        "name": "actions/go-versions",
+        "branch": "main",
+        "archived": false,
+        "stars": 62,
+        "forks": 82,
+        "subscribers": 12,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "nektos/act"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:21.644Z",
+      "elapsed_ms": 834,
+      "metadata": {
+        "id": 163883279,
+        "name": "nektos/act",
+        "branch": "main",
+        "archived": false,
+        "stars": 72924,
+        "forks": 2146,
+        "subscribers": 203,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "nektos/act",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:22.479Z",
+      "elapsed_ms": 772,
+      "commit": "9ae6f10002ba61c3af7112d2a2df1458e22d872a"
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "nektos/act",
+        "path": "action.yml",
+        "commit": "9ae6f10002ba61c3af7112d2a2df1458e22d872a"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:35:23.252Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "elapsed_ms": 636,
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      }
+    },
+    {
+      "ordinal": 9,
+      "kind": "branch",
+      "args": {
+        "repo": "actions/go-versions",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:35:23.889Z",
+      "elapsed_ms": 1010,
+      "commit": "2c98112f66839484b9590b75782ec5af24841df1"
+    },
+    {
+      "ordinal": 10,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "actions/go-versions",
+        "path": "action.yml",
+        "commit": "2c98112f66839484b9590b75782ec5af24841df1"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:35:24.899Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "elapsed_ms": 651,
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      }
+    }
+  ],
+  "attempts": 10,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "f2b96850f15d931ef792d06ed2829296baed2bd4",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "b5c9e9accacebf75e462ea3855d591ec381e9e7f"
+}
