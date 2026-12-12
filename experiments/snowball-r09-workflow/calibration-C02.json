@@ -1,0 +1,776 @@
+{
+  "id": "C02",
+  "split": "calibration",
+  "context": "environment",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.5,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+          "rank": 1,
+          "search_id": 1073307715,
+          "url": "https://github.com/devtalent2030/lab5-nodejs-snyk-npm",
+          "source_pin": null
+        },
+        {
+          "repo": "xhunter1/dm",
+          "rank": 2,
+          "search_id": 141625557,
+          "url": "https://github.com/xhunter1/dm",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 5,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "jackulau/coding.sh",
+          "rank": 3,
+          "search_id": 1448971213,
+          "url": "https://github.com/jackulau/coding.sh/blob/cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a/action.yml",
+          "source_pin": {
+            "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+            "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "dont-be-evil-company/kulala-github-action",
+          "rank": 4,
+          "search_id": 978749683,
+          "url": "https://github.com/dont-be-evil-company/kulala-github-action/blob/45f084b17775a26a407244e35a0f23dd2000eee6/action.yml",
+          "source_pin": {
+            "commit": "45f084b17775a26a407244e35a0f23dd2000eee6",
+            "blob_sha": "9bf6d5d9433b2b3a6fba6c20c0450625a24c054a",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 25184,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "withastro/action",
+          "rank": 1,
+          "search_id": 522328696,
+          "url": "https://github.com/withastro/action",
+          "source_pin": null
+        },
+        {
+          "repo": "volta-cli/action",
+          "rank": 2,
+          "search_id": 215644717,
+          "url": "https://github.com/volta-cli/action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/devtalent2030/lab5-nodejs-snyk-npm",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1073307715
+      ]
+    },
+    {
+      "repo": "xhunter1/dm",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/xhunter1/dm",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        141625557
+      ]
+    },
+    {
+      "repo": "jackulau/coding.sh",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/jackulau/coding.sh/blob/cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+            "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1448971213
+      ]
+    },
+    {
+      "repo": "dont-be-evil-company/kulala-github-action",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/dont-be-evil-company/kulala-github-action/blob/45f084b17775a26a407244e35a0f23dd2000eee6/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "45f084b17775a26a407244e35a0f23dd2000eee6",
+            "blob_sha": "9bf6d5d9433b2b3a6fba6c20c0450625a24c054a",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        978749683
+      ]
+    },
+    {
+      "repo": "withastro/action",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/withastro/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        522328696
+      ]
+    },
+    {
+      "repo": "volta-cli/action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/volta-cli/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        215644717
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/devtalent2030/lab5-nodejs-snyk-npm",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1073307715
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1073307715,
+        "name": "devtalent2030/lab5-nodejs-snyk-npm",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "jackulau/coding.sh",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/jackulau/coding.sh/blob/cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+            "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1448971213
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1448971213,
+        "name": "jackulau/coding.sh",
+        "branch": "main",
+        "archived": false,
+        "stars": 371,
+        "forks": 27,
+        "subscribers": 8,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "xhunter1/dm",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/xhunter1/dm",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        141625557
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 141625557,
+        "name": "xhunter1/dm",
+        "branch": "master",
+        "archived": false,
+        "stars": 13,
+        "forks": 17,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+      "repo_id": 1073307715,
+      "priority_interval": [
+        0,
+        25
+      ]
+    },
+    {
+      "repo": "jackulau/coding.sh",
+      "repo_id": 1448971213,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "xhunter1/dm",
+      "repo_id": 141625557,
+      "priority_interval": [
+        37.5,
+        62.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+      "repo_id": 1073307715,
+      "canonical_repo": "devtalent2030/lab5-nodejs-snyk-npm",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": null,
+      "required": [
+        {
+          "key": "node-version",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "cache",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "c727977b53986ac8d81ba9f3506c21c21b2eb611",
+      "provenance": {
+        "id": "C02",
+        "alias": "devtalent2030/lab5-nodejs-snyk-npm",
+        "path": "action.yml",
+        "commit": "c727977b53986ac8d81ba9f3506c21c21b2eb611",
+        "expected_repo_id": 1073307715,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1073307715,
+        "full_name": "devtalent2030/lab5-nodejs-snyk-npm",
+        "reason": "PINNED_FILE_UNAVAILABLE"
+      },
+      "reason": "pinned contract unknown"
+    },
+    {
+      "repo": "jackulau/coding.sh",
+      "repo_id": 1448971213,
+      "canonical_repo": "jackulau/coding.sh",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "node-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 44,
+            "key": "node-version"
+          }
+        },
+        {
+          "key": "cache",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+        "size": 5952,
+        "inputs": [
+          "command",
+          "version",
+          "path",
+          "working-directory",
+          "comment",
+          "github-token",
+          "annotate",
+          "fail",
+          "node-version"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "command": {
+            "line": 12,
+            "key": "command"
+          },
+          "version": {
+            "line": 16,
+            "key": "version"
+          },
+          "path": {
+            "line": 20,
+            "key": "path"
+          },
+          "working-directory": {
+            "line": 24,
+            "key": "working-directory"
+          },
+          "comment": {
+            "line": 28,
+            "key": "comment"
+          },
+          "github-token": {
+            "line": 32,
+            "key": "github-token"
+          },
+          "annotate": {
+            "line": 36,
+            "key": "annotate"
+          },
+          "fail": {
+            "line": 40,
+            "key": "fail"
+          },
+          "node-version": {
+            "line": 44,
+            "key": "node-version"
+          }
+        },
+        "using_anchor": {
+          "line": 58,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+        "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+        "path": "action.yml"
+      },
+      "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+      "provenance": {
+        "id": "C02",
+        "alias": "jackulau/coding.sh",
+        "path": "action.yml",
+        "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+        "expected_repo_id": 1448971213,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1448971213,
+        "full_name": "jackulau/coding.sh",
+        "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+        "size": 5952,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "nodejs version npm action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:16.404Z",
+      "elapsed_ms": 1387,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+            "rank": 1,
+            "search_id": 1073307715,
+            "url": "https://github.com/devtalent2030/lab5-nodejs-snyk-npm",
+            "source_pin": null
+          },
+          {
+            "repo": "xhunter1/dm",
+            "rank": 2,
+            "search_id": 141625557,
+            "url": "https://github.com/xhunter1/dm",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"node-version\" \"cache\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:17.792Z",
+      "elapsed_ms": 2565,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 5,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "jackulau/coding.sh",
+            "rank": 3,
+            "search_id": 1448971213,
+            "url": "https://github.com/jackulau/coding.sh/blob/cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a/action.yml",
+            "source_pin": {
+              "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a",
+              "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "dont-be-evil-company/kulala-github-action",
+            "rank": 4,
+            "search_id": 978749683,
+            "url": "https://github.com/dont-be-evil-company/kulala-github-action/blob/45f084b17775a26a407244e35a0f23dd2000eee6/action.yml",
+            "source_pin": {
+              "commit": "45f084b17775a26a407244e35a0f23dd2000eee6",
+              "blob_sha": "9bf6d5d9433b2b3a6fba6c20c0450625a24c054a",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 25184,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "node-version action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:20.358Z",
+      "elapsed_ms": 1770,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "withastro/action",
+            "rank": 1,
+            "search_id": 522328696,
+            "url": "https://github.com/withastro/action",
+            "source_pin": null
+          },
+          {
+            "repo": "volta-cli/action",
+            "rank": 2,
+            "search_id": 215644717,
+            "url": "https://github.com/volta-cli/action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "devtalent2030/lab5-nodejs-snyk-npm"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:22.128Z",
+      "elapsed_ms": 873,
+      "metadata": {
+        "id": 1073307715,
+        "name": "devtalent2030/lab5-nodejs-snyk-npm",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "jackulau/coding.sh"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:23.001Z",
+      "elapsed_ms": 857,
+      "metadata": {
+        "id": 1448971213,
+        "name": "jackulau/coding.sh",
+        "branch": "main",
+        "archived": false,
+        "stars": 371,
+        "forks": 27,
+        "subscribers": 8,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "xhunter1/dm"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:23.858Z",
+      "elapsed_ms": 728,
+      "metadata": {
+        "id": 141625557,
+        "name": "xhunter1/dm",
+        "branch": "master",
+        "archived": false,
+        "stars": 13,
+        "forks": 17,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:24.587Z",
+      "elapsed_ms": 927,
+      "commit": "c727977b53986ac8d81ba9f3506c21c21b2eb611"
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "devtalent2030/lab5-nodejs-snyk-npm",
+        "path": "action.yml",
+        "commit": "c727977b53986ac8d81ba9f3506c21c21b2eb611"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:39:25.515Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "elapsed_ms": 943,
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      }
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "jackulau/coding.sh",
+        "path": "action.yml",
+        "commit": "cc55f7e8bc5af4c31d21db8a79578a6f6bfc9f4a"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:26.459Z",
+      "elapsed_ms": 850,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "17269ff4b1ec02989e9772c1349a43beefdc4544",
+        "size": 5952,
+        "inputs": [
+          "command",
+          "version",
+          "path",
+          "working-directory",
+          "comment",
+          "github-token",
+          "annotate",
+          "fail",
+          "node-version"
+        ],
+        "using": "composite"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91"
+}

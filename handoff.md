@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: b7ced056926c79b5f0e074cff2ea2e6370d87b18. R09 calibration C01 actual run committed.
+Last verified parent: 6dd66bc9616631cedef9130c7298ede96512456b. R09 calibration C02 actual run committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -16,3 +16,6 @@ Last verified parent: b7ced056926c79b5f0e074cff2ea2e6370d87b18. R09 calibration 
 
 ## R09 calibration C01
 {"id":"C01","attempts":9,"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":1,"short":["ashtonian/go-ci-actions"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"short":["actions/setup-go","NVIDIA/aistore"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"short":["actions/go-versions","nektos/act"]}],"selected":"ashtonian/go-ci-actions","reviewed":[{"repo":"ashtonian/go-ci-actions","decision":"REVIEW_SOURCE_ONLY","reason":"DECLARED_INTERFACE_VERIFIED"},{"repo":"actions/setup-go","decision":"REVIEW_SOURCE_ONLY","reason":"DECLARED_INTERFACE_VERIFIED"}],"errors":[]}. Next: C02, C03, C04 actual baseline empty credit. No eval labels read.
+
+## R09 calibration C02
+{"id":"C02","attempts":9,"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"short":["devtalent2030/lab5-nodejs-snyk-npm","xhunter1/dm"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"short":["jackulau/coding.sh","dont-be-evil-company/kulala-github-action"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"short":["withastro/action","volta-cli/action"]}],"selected":null,"reviewed":[{"repo":"devtalent2030/lab5-nodejs-snyk-npm","decision":"HOLD_UNKNOWN","reason":"pinned contract unknown"},{"repo":"jackulau/coding.sh","decision":"HOLD_UNKNOWN","reason":"REQUIRED_INPUT_ABSENT"}],"errors":[{"kind":"pinned_file","error":"NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}]}. Next: C03,C04 actual baseline empty credit. No eval labels read.
