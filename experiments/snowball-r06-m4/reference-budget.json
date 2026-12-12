@@ -1,0 +1,39 @@
+{
+  "id": "R06-REFERENCE-BUDGET-CLARIFICATION",
+  "contract_commit": "ee24a8c1b9f62555e74b1dac561ea9f812d67c21",
+  "prior_reference_commit": "136d58900dcee4fc90b6d75aa810ff677df863ab",
+  "reuse": {
+    "T02": {
+      "reason": "Reuse independently frozen canonical Jinja pin and blob; fresh alias observation remains required",
+      "reference": {
+        "id": "T17",
+        "group": "direct_control",
+        "expected": "BOUND",
+        "repo_id": 994551,
+        "full_name": "pallets/jinja",
+        "path": "README.md",
+        "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+        "blob_sha": "564d12a2b8ff6b49b7c22929a8b2b5abf07a9267"
+      }
+    },
+    "T12": {
+      "reason": "Reuse independently frozen canonical pip numeric ID only; actual wrong-repo file independently frozen in R06",
+      "reference": {
+        "id": "T18",
+        "group": "direct_control",
+        "expected": "BOUND",
+        "repo_id": 1446467,
+        "full_name": "pypa/pip",
+        "path": "README.rst",
+        "commit": "16e24adacc627af2b19354326d59210716d76c5c",
+        "blob_sha": "a4f5f8173ce614bf6c6889752221685b199bc6a5"
+      }
+    },
+    "T14": {
+      "reason": "Reuse T13 canonical ID; deliberate all-zero wrong commit; no extra canonical fetch"
+    }
+  },
+  "max_reference_connector_attempts": 48,
+  "calculated_worst_case": 46,
+  "scope": "Clarification before any new R06 alias reads; no changes to sample, outcomes, thresholds, or live policies. Canonical anchor overlap with R05 disclosed, alias tasks are new."
+}
