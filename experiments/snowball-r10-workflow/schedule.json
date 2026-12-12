@@ -1,0 +1,30 @@
+{
+  "id": "R10-LIVE-COMPETITION-01",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "blobs": {
+    "tasks": "e4e549774ac34e667380851685b10281dfb02b93",
+    "reference": "36897c5011c2ecad2f55779d8c1201ca925d5840",
+    "credit": "a7475c92156a341834eb63db87d5c323288ef46b",
+    "baseline": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+    "candidate": "ee60156cf911dc986ed03fe4dd498b8b2482c430",
+    "provenance": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+    "old_judge": "e9cf5e6f05b8719a0c3863dfaaa0a6bc09aa791e",
+    "contract": "8e4e264ea0bc0e1564deffd358b5b44d68c957d6"
+  },
+  "evaluation": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "policy_order": [
+    "baseline",
+    "candidate"
+  ],
+  "per_task_limit": 12,
+  "per_policy_limit": 84,
+  "rule": "Actual separate task/policy connector runs; persist each actual report atomically with handoff; no evaluation references in selector; no retries or substitutions. Independent native judge after all 14. Any positive scoped eligibility requires selected-source independent exact pinned re-read audit (max 14 reads) and historical/fresh recurrence before scoped default promotion. This does not change global release gates."
+}

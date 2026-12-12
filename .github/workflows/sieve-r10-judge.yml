@@ -1,0 +1,33 @@
+name: SIEVE R10 independent complete comparison
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'experiments/snowball-r10-workflow/evaluation-T07-candidate.json'
+permissions:
+  contents: read
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify frozen baseline, candidate and independent R10 judge
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          cd ../..
+          PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v
+          node --input-type=module -e "import {selfTest as a} from './sieve_live/research_workflow_r09.mjs'; import {selfTest as b} from './sieve_live/research_workflow_r10.mjs'; const r=[...await a(),...await b()];console.log('R10_TESTS '+JSON.stringify(r));if(r.some(x=>!x.pass))process.exit(1)"
+          PYTHONPATH=desf-preprod:. python3 -B experiments/snowball-r10-workflow/evaluate.py

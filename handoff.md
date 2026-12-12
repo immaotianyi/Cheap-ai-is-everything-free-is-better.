@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: b9a52d79f336b274d9b64649f07f7575157bce7c. R10 all seven references frozen and candidate implementation tested.
+Last verified parent: 25443c35f516aa1e7cf81123087a1276fbd7f23d. R10 execution contract, independent native judge and connector runner frozen.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -29,3 +29,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 implementation freeze
 [Contract](experiments/snowball-r10-workflow/contract.json), [reference](experiments/snowball-r10-workflow/reference.json), [candidate](sieve_live/research_workflow_r10.mjs). Baseline unchanged exact R09 baseline module. 17 reference requests, 12 template reads + 1 tree read. Candidate full result page, purpose-aware retrieval, positive-only prior, pinned declaration purpose, comparative two-candidate stopping; 19 controlled tests passed. Initial code transformation failed because DEFAULT_POLICY was part of combined declaration; corrected before commit, no policy execution. Next: freeze independent judge/schedule and runner before policy execution. All seven tasks denominator; no global promotion.
+
+## R10 execution freeze
+[Schedule](experiments/snowball-r10-workflow/schedule.json), [independent native judge](experiments/snowball-r10-workflow/evaluate.py), [connector runner](experiments/snowball-r10-workflow/run_connector.mjs). Exact immutable R09 baseline, R10 candidate, task/reference/credit/contract blobs. Seven pairs, <=12 requests each, no label leakage into selector. Next exact action: execute T01 baseline, then T01 candidate, sequentially all pairs; each checkpoint atomic. Any scoped eligibility requires exact selected-source re-read audit and recurrence. No global promotion.
