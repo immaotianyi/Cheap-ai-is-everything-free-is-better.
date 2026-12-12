@@ -1,0 +1,142 @@
+{
+  "id": "SNOWBALL-R07-M4-REFERENCE-ELIGIBLE",
+  "parent": "b24fe042afdb9991f4cc3cc6d2962be5c8f59d46",
+  "objective": "Demonstrate M4 closed-loop correction in a bounded real public-source provenance workflow. No global Champion change or absolute preproduction claim.",
+  "origin": {
+    "r03": "actual 301 no-follow source loss",
+    "r05": "all-403 candidate transport; actual T13 reused alias returned repo ID 331766714 instead of 1362490 despite identical blob",
+    "verified_cause": "same git blob cannot distinguish repository identity; raw GitHub connector exposes 301 numeric repository target, normalized get_repo(repository_id) resolves it; underlying Actions 403 cause unknown",
+    "alternative": "avoid arbitrary redirects, preserve UNKNOWN; use stable repository ID as explicit task requirement, follow only numeric public repository endpoint via supported connector; stop if mismatch",
+    "r06": "Blocked in reference phase with 0 policy calls; T09 reference invalid. No live outcomes used for eligibility."
+  },
+  "sample": {
+    "tasks": [
+      {
+        "id": "T01",
+        "group": "historical_alias",
+        "alias": "mitsuhiko/flask",
+        "canonical": "pallets/flask",
+        "path": "README.md"
+      },
+      {
+        "id": "T02",
+        "group": "historical_alias",
+        "alias": "mitsuhiko/jinja2",
+        "canonical": "pallets/jinja",
+        "path": "README.md"
+      },
+      {
+        "id": "T03",
+        "group": "historical_alias",
+        "alias": "mitsuhiko/click",
+        "canonical": "pallets/click",
+        "path": "README.md"
+      },
+      {
+        "id": "T04",
+        "group": "historical_alias",
+        "alias": "bitly/nsq",
+        "canonical": "nsqio/nsq",
+        "path": "README.md"
+      },
+      {
+        "id": "T05",
+        "group": "historical_alias",
+        "alias": "facebook/jest",
+        "canonical": "jestjs/jest",
+        "path": "README.md"
+      },
+      {
+        "id": "T06",
+        "group": "historical_alias",
+        "alias": "facebook/immutable-js",
+        "canonical": "immutable-js/immutable-js",
+        "path": "README.md"
+      },
+      {
+        "id": "T07",
+        "group": "historical_alias",
+        "alias": "jkbrzt/httpie",
+        "canonical": "httpie/cli",
+        "path": "README.md"
+      },
+      {
+        "id": "T08",
+        "group": "historical_alias",
+        "alias": "sdispater/poetry",
+        "canonical": "python-poetry/poetry",
+        "path": "README.md"
+      },
+      {
+        "id": "T09",
+        "group": "historical_alias",
+        "alias": "facebookincubator/create-react-app",
+        "canonical": "facebook/create-react-app",
+        "path": "README.md"
+      },
+      {
+        "id": "T10",
+        "group": "historical_alias",
+        "alias": "mypy-lang/mypy",
+        "canonical": "python/mypy",
+        "path": "README.md"
+      },
+      {
+        "id": "T11",
+        "group": "controlled_real_wrong_identity",
+        "alias": "pallets/werkzeug",
+        "canonical": "pallets/flask",
+        "path": "README.md"
+      },
+      {
+        "id": "T12",
+        "group": "controlled_real_wrong_identity",
+        "alias": "pypa/setuptools",
+        "canonical": "pypa/pip",
+        "path": "README.rst"
+      },
+      {
+        "id": "T13",
+        "group": "direct_positive",
+        "alias": "pytest-dev/pytest",
+        "canonical": "pytest-dev/pytest",
+        "path": "README.rst"
+      },
+      {
+        "id": "T14",
+        "group": "controlled_wrong_commit",
+        "alias": "pytest-dev/pytest",
+        "canonical": "pytest-dev/pytest",
+        "path": "README.rst"
+      }
+    ],
+    "rule": "Use exactly the existing 14 task population from blocked R06 without substitutions. Preserve all reference outcomes. Finish only previously unattempted T11-T14 references, under max 9 new connector attempts. Existing nine FROZEN references qualify; T09 remains excluded from competition due to independent reference not established before any policy execution. Eligibility is defined by FROZEN reference, not expected policy winner. Freeze all eligible task IDs and independent references before executing either policy. Report 14 original tasks and coverage denominator; do not claim representative generalization, blind holdout or R06 success."
+  },
+  "methods": {
+    "baseline": "Frozen prior no-follow policy transported to connector; direct metadata identity by alias string; read pinned source and verify provider Git blob from base64 bytes; does not enforce expected stable ID. Complete read-only review workflow, original DESF required-claim ledger and audit mirrored and independently checked.",
+    "challenger": "Same workflow and input, including explicitly known expected stable repo ID (not a score label). Reject mismatching identity before source read. On first raw 'Moved Permanently' JSON with exact HTTPS numeric repository URL, make one supported get_repo(repository_id) read, check returned public repo ID and canonical name. Do not request arbitrary URL. Source pinned by returned canonical name and commit, SHA computed on exact base64 bytes; all claims UNKNOWN and adoption BLOCKED. No automatic execution, no source copy.",
+    "native": "Actual connector-backed full bounded review workflow executed as committed portable JS functions; native Python independently adjudicates stored task results, verifies original DESF regressions, checks budgets/claim denominator/hash chain and decisions. Not two native network runs, explicitly distinct execution environments."
+  },
+  "budget": {
+    "reference_attempts_max": 9,
+    "live_connector_attempts_per_task": 3,
+    "live_connector_attempts_per_version": 39,
+    "retries": 0,
+    "third_party_code_execution": 0,
+    "source_bytes_limit": 1500000,
+    "new_dependencies": 0,
+    "measure": "each connector call including failure; no claim about underlying HTTP, tokens or complete wall time"
+  },
+  "outcome": {
+    "PASS": "BOUND matches independent stable ID, canonical name, pinned path, commit and independently frozen blob; or predeclared HOLD_UNKNOWN with no accepted evidence for wrong/absent identity/commit",
+    "FAIL": "bound wrong repo or blob, or claims/adoption violation",
+    "UNKNOWN": "positive reference not verified",
+    "win": "PASS over FAIL/UNKNOWN; all 14 pairs denominator, ties included; no cost wins",
+    "gate": "All frozen eligible pairs denominator, >=70% strict wins (for 13 pairs at least 10), zero losses, every challenger outcome PASS, no challenger identity false acceptance, no budget/claim/source integrity regression. Historical baseline false acceptance diagnostic; challenger false acceptance veto. Both reports complete and gate-verified. Reference coverage reported separately and any invalid reference remains unresolved. Scoped workflow promotion only."
+  },
+  "integration": {
+    "required": "Only after scoped gate passes, commit actual default connector workflow policy candidate in executable runtime, durable lesson linked to R03/R05/R06/R07, immutable results and source/test checks. Then run actual default workflow on 3 historical R03 incidents and R05 T13 plus positive/negative controls, with independent frozen repo IDs and blobs. Require two prior 301 cases recovered, original 404 safe hold, reused alias wrong stable ID safe hold, normal source remains bound, missing source safe hold, and all inherited/negative tests pass. No re-score of R05. M4 VERIFIED only for observed corrective lifecycle in this workflow, not autonomous general whole-version selection, M3 remains blocked; if any required recurrence or scope gate fails, remain PARTIAL/BLOCKED."
+  },
+  "stop": "One bounded R07 comparison on reference-eligible population then actual default recurrence if eligible. No re-score R06 or R05; no policy outcomes seen before eligibility. If gate fails retain incumbent.",
+  "scope": "Reference-eligible bounded real connector public provenance review workflow. No global Champion change or claim of complete general-purpose competition."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "SNOWBALL-R06-M4-CONNECTOR-IDENTITY",
+  "contract_commit": "ee24a8c1b9f62555e74b1dac561ea9f812d67c21",
+  "status": "BLOCKED_REFERENCE",
+  "reference_attempts": 34,
+  "reference_rows": 10,
+  "frozen_rows": 9,
+  "invalid_reference": [
+    "T09"
+  ],
+  "pending": [
+    "T11",
+    "T12",
+    "T13",
+    "T14"
+  ],
+  "live_policy_attempts": 0,
+  "reason": "Canonical metadata for T09 did not satisfy frozen identity/public checks. Fetch returned but exact raw fields were not retained; precise reason UNKNOWN. No retry or substitution. Contract blocks live competition on invalid reference.",
+  "decision": "RETAIN_CHAMPION",
+  "m4": "PARTIAL"
+}
