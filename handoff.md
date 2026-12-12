@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: dbc6479466421569af7469f12a75018a40297948. R11 actual pinned source review completed.
+Last verified parent: ce88c0cca23e1c672953cda4369e4715ed76f03c. R11 independent standards-based own implementations and behavior judge frozen.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -41,3 +41,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## R11 source evidence
 [Source records](experiments/snowball-r11-behavior/source-review.json). [{"family":"PATCH","name":"RobinBressan/json-git","path":"src/applyPatch.js","status":"BOUND_SOURCE","anchors":4,"reason":"Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."},{"family":"PATCH","name":"steveukx/git-js","path":"simple-git/src/git.mjs","status":"BOUND_SOURCE","anchors":4,"reason":"Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."},{"family":"JCS","name":"RubyLouvre/avalon.oniui","path":"mocha/mocha.js","status":"BOUND_SOURCE","anchors":14,"reason":"Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."},{"family":"JCS","name":"AGProjects/sylkrtc.js","path":"lib/zrtp.js","status":"BOUND_SOURCE","anchors":7,"reason":"Identity and source bytes bound; anchor matches are candidate evidence, not capability proof."}]. Next: inspect actual anchors, record design decision tied to RFC, implement own isolated PATCH/JCS and freeze evaluator before executing external test data. No upstream execution, no channel-credit conclusion.
+
+## R11 implementation freeze
+[Own isolated implementations](sieve_live/behavior_r11.mjs), [design decisions](experiments/snowball-r11-behavior/mechanism-decision.json), [independent behavior judge](experiments/snowball-r11-behavior/evaluate.mjs). Four actual source reviews did not justify dependency adoption; primary RFC semantics drive own code. Code/criteria frozen before external suite values. Next exact action: bind exact blobs in schedule and CI, execute 27 controlled tests and 14 data-only reads, preserve native outcome. No whole-version promotion or historical hash migration.
