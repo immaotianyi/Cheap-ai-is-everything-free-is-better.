@@ -1,0 +1,28 @@
+{
+  "id": "M1-M4-CHECKPOINT-R09",
+  "based_on": "a9e7a2d3fa425046c7a4e41ae25241918ba69b96",
+  "goal": "GOAL-M1-M4-001",
+  "global_champion": "DESF 0.3.1-preprod",
+  "M0": "VERIFIED_HISTORICAL_NATIVE",
+  "M1": "PARTIAL",
+  "M2": "PARTIAL_E2_ONLY",
+  "M3": "BLOCKED",
+  "M4": "PARTIAL",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "r09": {
+    "decision": "RETAIN_CHAMPION",
+    "pairs": 7,
+    "wins": 0,
+    "baseline_pass": 4,
+    "candidate_pass": 4,
+    "actual_requests": 140,
+    "judge_run": 49006092267
+  },
+  "remaining": [
+    "validated contextual channel credit and allocation in complete accepted version",
+    "independently supported task-purpose/capability evidence with required claims and actual authorized tests",
+    "new independently accepted complete-version competition at frozen threshold",
+    "integrated validated correction and recurrence including unresolved historical blocker"
+  ]
+}

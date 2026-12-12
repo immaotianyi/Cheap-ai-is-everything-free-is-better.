@@ -1,0 +1,463 @@
+{
+  "id": "INFLECTION-R09-INTENT-STOP-001",
+  "state": "OBSERVED_NOT_INTERNALIZED",
+  "scope": "real complete scoped research workflow, not global M4 closure",
+  "observations": [
+    "R08 provider rate limited; R09 code-search endpoint demonstrably usable and seven pairs actually completed.",
+    "R09 strict wins 0/7, pass 4/7 vs 4/7, 54 vs 50 observable calls. Rejected under frozen gate.",
+    "T01 actual correct candidate discovered by candidate code variant 1, but selection stopped at another repository with same declared input.",
+    "T05/T06 exact official reference absent from both shortlists; generic name/path query terms did not distinguish task purpose. T06 candidate selected an alternative component, while baseline abstained."
+  ],
+  "diagnostics": [
+    {
+      "id": "T01",
+      "policy": "baseline",
+      "expected": "actions/setup-python",
+      "expected_id": 192625525,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": "openonion/connectonion",
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "openonion/connectonion",
+          "priority_interval": [
+            75,
+            100
+          ]
+        },
+        {
+          "repo": "ansible/tox-ansible",
+          "priority_interval": [
+            37.5,
+            62.5
+          ]
+        },
+        {
+          "repo": "Andersson007/tox-ansible",
+          "priority_interval": [
+            0,
+            25
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "openonion/connectonion",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 7,
+          "short": [
+            "ansible/tox-ansible",
+            "Andersson007/tox-ansible"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "openonion/connectonion",
+            "AutoCodeRoverSG/auto-code-rover"
+          ]
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "actions/python-versions",
+            "deadsnakes/action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "policy": "candidate",
+      "expected": "actions/setup-python",
+      "expected_id": 192625525,
+      "correct_in_shortlist": true,
+      "correct_metadata_attempted": true,
+      "correct_in_review_queue": true,
+      "correct_reviewed": false,
+      "selected": "openonion/connectonion",
+      "stage": "REVIEW_NOT_REACHED",
+      "queue": [
+        {
+          "repo": "openonion/connectonion",
+          "priority_interval": [
+            10,
+            35
+          ]
+        },
+        {
+          "repo": "actions/setup-python",
+          "priority_interval": [
+            45,
+            70
+          ]
+        },
+        {
+          "repo": "AutoCodeRoverSG/auto-code-rover",
+          "priority_interval": [
+            57.5,
+            82.5
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "openonion/connectonion",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 7,
+          "short": [
+            "ansible/tox-ansible",
+            "Andersson007/tox-ansible"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "openonion/connectonion",
+            "AutoCodeRoverSG/auto-code-rover"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "actions/setup-python",
+            "pypa/cibuildwheel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "policy": "baseline",
+      "expected": "actions/upload-artifact",
+      "expected_id": 192625955,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "sheeki03/tirith",
+          "priority_interval": [
+            67.5,
+            92.5
+          ]
+        },
+        {
+          "repo": "Dicklesworthstone/doodlestein_self_releaser",
+          "priority_interval": [
+            25,
+            50
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            20,
+            45
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "Dicklesworthstone/doodlestein_self_releaser",
+          "reason": "pinned contract unknown"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "Dicklesworthstone/doodlestein_self_releaser"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "sheeki03/tirith",
+            "OWASP/OFFAT"
+          ]
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "changesets/action",
+            "pre-commit/action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "policy": "candidate",
+      "expected": "actions/upload-artifact",
+      "expected_id": 192625955,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "sheeki03/tirith",
+          "priority_interval": [
+            62.5,
+            87.5
+          ]
+        },
+        {
+          "repo": "Legit-Labs/legitify",
+          "priority_interval": [
+            35,
+            60
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            15,
+            40
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "Legit-Labs/legitify",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "Dicklesworthstone/doodlestein_self_releaser"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "sheeki03/tirith",
+            "OWASP/OFFAT"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "Legit-Labs/legitify",
+            "tauri-apps/tauri-action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "policy": "baseline",
+      "expected": "actions/download-artifact",
+      "expected_id": 192626254,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "stellar/quickstart",
+          "priority_interval": [
+            75,
+            100
+          ]
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "priority_interval": [
+            25,
+            50
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            12.5,
+            37.5
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "stellar/quickstart",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "reason": "pinned contract unknown"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "marcinmajsc/uup-dump-build-and-get-windows-iso"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "stellar/quickstart",
+            "fuxicodex/Fuxi"
+          ]
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "changesets/action",
+            "pre-commit/action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "policy": "candidate",
+      "expected": "actions/download-artifact",
+      "expected_id": 192626254,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": "dawidd6/action-download-artifact",
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "stellar/quickstart",
+          "priority_interval": [
+            42.5,
+            67.5
+          ]
+        },
+        {
+          "repo": "dawidd6/action-download-artifact",
+          "priority_interval": [
+            70,
+            95
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            0,
+            25
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "stellar/quickstart",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "dawidd6/action-download-artifact",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "marcinmajsc/uup-dump-build-and-get-windows-iso"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "stellar/quickstart",
+            "fuxicodex/Fuxi"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "dawidd6/action-download-artifact",
+            "sipyourdrink-ltd/bernstein"
+          ]
+        }
+      ]
+    }
+  ],
+  "causal_hypotheses": [
+    "Missing task-purpose evidence in selection: exact input names prove declared interface, not what component does.",
+    "Early stopping on first interface match can discard independently relevant alternatives even when acquired.",
+    "Queries dominated by generic input keys have poor precision; intent terms need to anchor discovery in context.",
+    "Credit formula can prefer a channel with no positive evidence simply because it received fewer calls. Small calibration is not reliable channel-quality evidence.",
+    "Frozen PASS-vs-other comparator collapses FAIL vs UNKNOWN; future exact-identity tasks should predeclare wrong-target selection as a separate veto/negative outcome, without rescoring R09."
+  ],
+  "alternatives": [
+    "Retain fixed allocation baseline, no unsupported channel preference.",
+    "Add intent-aware queries using task description, exact declared inputs and task-purpose terms, measure recall and avoid generic tokens; do not leak reference labels.",
+    "Compare candidates with pinned name/description, action metadata and actual independent semantic evidence; explicitly abstain when purpose cannot be established; reserve final review slot for conflicting evidence.",
+    "Use bounded independent feedback and conservative unknown-aware channel credit, preserve exploration. Freeze calibration and new evaluation before execution."
+  ],
+  "next": "Freeze genuinely new real tasks and a complete R10 challenger, not re-score seven R09 tasks. Use R09 as regression/development evidence, and evaluate general research scopes with independent observable task outcomes, actual authorized functional tests where needed. Compare complete accepted incumbent envelope and challenger with identical gates and costs; only internalize if strict 70% and mandatory no-regression pass."
+}

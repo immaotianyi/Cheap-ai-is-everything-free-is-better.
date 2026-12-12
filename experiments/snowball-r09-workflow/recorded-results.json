@@ -1,0 +1,761 @@
+{
+  "id": "SNOWBALL-R09-COMPLETE-RESEARCH-WORKFLOW-01",
+  "calibration": {
+    "calibration_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "contexts": {
+      "environment": {
+        "repo": {
+          "calls": 4,
+          "returned": 25,
+          "exposures": 7,
+          "duplicates": 0,
+          "good": 0,
+          "bad": 1,
+          "unknown": 6,
+          "reviewed": 1
+        },
+        "code": {
+          "calls": 2,
+          "returned": 16,
+          "exposures": 4,
+          "duplicates": 0,
+          "good": 1,
+          "bad": 1,
+          "unknown": 2,
+          "reviewed": 2
+        }
+      },
+      "release": {
+        "repo": {
+          "calls": 4,
+          "returned": 32,
+          "exposures": 8,
+          "duplicates": 0,
+          "good": 0,
+          "bad": 1,
+          "unknown": 7,
+          "reviewed": 1
+        },
+        "code": {
+          "calls": 2,
+          "returned": 16,
+          "exposures": 4,
+          "duplicates": 0,
+          "good": 0,
+          "bad": 2,
+          "unknown": 2,
+          "reviewed": 2
+        }
+      }
+    },
+    "attempts": 36,
+    "outcomes": [
+      {
+        "id": "C01",
+        "outcome": "FAIL"
+      },
+      {
+        "id": "C02",
+        "outcome": "UNKNOWN"
+      },
+      {
+        "id": "C03",
+        "outcome": "FAIL"
+      },
+      {
+        "id": "C04",
+        "outcome": "UNKNOWN"
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "id": "T01",
+      "context": "environment",
+      "baseline": "FAIL",
+      "challenger": "FAIL",
+      "comparison": "TIE",
+      "baseline_selected": 1027472552,
+      "challenger_selected": 1027472552,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "openonion/connectonion",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "openonion/connectonion",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "context": "environment",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": 196057608,
+      "challenger_selected": 196057608,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "actions/setup-java",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "actions/setup-java",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "context": "environment",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": 351211695,
+      "challenger_selected": 351211695,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "sigstore/cosign-installer",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "sigstore/cosign-installer",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "context": "release",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": 241092383,
+      "challenger_selected": 241092383,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "docker/build-push-action",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "docker/build-push-action",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "context": "release",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "baseline_selected": null,
+      "challenger_selected": null,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "Dicklesworthstone/doodlestein_self_releaser",
+          "reason": "pinned contract unknown"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "Legit-Labs/legitify",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "context": "release",
+      "baseline": "UNKNOWN",
+      "challenger": "FAIL",
+      "comparison": "TIE",
+      "baseline_selected": null,
+      "challenger_selected": 239218448,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "stellar/quickstart",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "reason": "pinned contract unknown"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "stellar/quickstart",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "dawidd6/action-download-artifact",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "context": "release",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": 178055147,
+      "challenger_selected": 178055147,
+      "baseline_third": "repo",
+      "challenger_third": "code",
+      "baseline_reviewed": [
+        {
+          "repo": "pypa/gh-action-pypi-publish",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "pypa/gh-action-pypi-publish",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ]
+    }
+  ],
+  "wins": 0,
+  "losses": 0,
+  "ties": 7,
+  "win_rate": 0,
+  "baseline_pass": 4,
+  "challenger_pass": 4,
+  "cost": {
+    "baseline": 54,
+    "candidate": 50,
+    "calibration": 36,
+    "total_actual_r09": 140,
+    "reference_setup_r08": 42,
+    "template_discovery_r08": 12,
+    "r08_failed_calibration": 10,
+    "r09_probe": 1,
+    "comparison_request_saving": 4,
+    "comparison_request_reduction_pct": 7.407407407407407,
+    "not_measured": [
+      "actual underlying HTTP requests",
+      "provider dollars",
+      "tokens",
+      "complete human effort"
+    ]
+  },
+  "chain_head": "989d63d1fa17ab17071493f5bb24f4a27be5896e20e0ea504c43bd37b2c0cd9f",
+  "chain_events": 111,
+  "native_gate_verified": true,
+  "decision": "RETAIN_CHAMPION",
+  "global_promotion": "BLOCKED",
+  "preproduction": "NOT_DEMONSTRATED",
+  "human_approval": "NOT_GIVEN",
+  "provenance": {
+    "checkout": "a9e7a2d3fa425046c7a4e41ae25241918ba69b96",
+    "run_id": 49006092267,
+    "job_id": 150733913919,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49006092267",
+    "native_tests": {
+      "desf": 28,
+      "snowball": 20,
+      "python_transport": 15,
+      "node_workflow": 16
+    },
+    "scope": "Independent native adjudication of separately executed actual connector traces; not native network replay"
+  },
+  "outcome_counts": {
+    "baseline": {
+      "PASS": 4,
+      "FAIL": 1,
+      "UNKNOWN": 2
+    },
+    "candidate": {
+      "PASS": 4,
+      "FAIL": 2,
+      "UNKNOWN": 1
+    }
+  },
+  "limitations": [
+    "Seven convenience tasks reconstructing official CI component identity and declared input interface; no proof of general research superiority or execution/adoption readiness.",
+    "Two distinct search surfaces share GitHub provider; no independent provider redundancy.",
+    "Calibration has four tasks, one verified qualified code-search candidate, no qualified release candidate; release credit preference derives from smoothing prior rather than positive observations.",
+    "Original DESF 0.3.1-preprod has no live network runtime; R09 baseline/candidate are complete scoped live envelopes, not proof of global Champion replacement.",
+    "T06 candidate chose a different real artifact-downloading action; FAIL under exact official reference, not proof of general unsuitability. Under frozen comparator FAIL vs UNKNOWN is a tie; cost reductions did not count as wins.",
+    "Source declarations are not semantic equivalence, security, license compatibility or successful execution. All adoption blocked."
+  ],
+  "diagnostics": [
+    {
+      "id": "T01",
+      "policy": "baseline",
+      "expected": "actions/setup-python",
+      "expected_id": 192625525,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": "openonion/connectonion",
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "openonion/connectonion",
+          "priority_interval": [
+            75,
+            100
+          ]
+        },
+        {
+          "repo": "ansible/tox-ansible",
+          "priority_interval": [
+            37.5,
+            62.5
+          ]
+        },
+        {
+          "repo": "Andersson007/tox-ansible",
+          "priority_interval": [
+            0,
+            25
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "openonion/connectonion",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 7,
+          "short": [
+            "ansible/tox-ansible",
+            "Andersson007/tox-ansible"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "openonion/connectonion",
+            "AutoCodeRoverSG/auto-code-rover"
+          ]
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "actions/python-versions",
+            "deadsnakes/action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "policy": "candidate",
+      "expected": "actions/setup-python",
+      "expected_id": 192625525,
+      "correct_in_shortlist": true,
+      "correct_metadata_attempted": true,
+      "correct_in_review_queue": true,
+      "correct_reviewed": false,
+      "selected": "openonion/connectonion",
+      "stage": "REVIEW_NOT_REACHED",
+      "queue": [
+        {
+          "repo": "openonion/connectonion",
+          "priority_interval": [
+            10,
+            35
+          ]
+        },
+        {
+          "repo": "actions/setup-python",
+          "priority_interval": [
+            45,
+            70
+          ]
+        },
+        {
+          "repo": "AutoCodeRoverSG/auto-code-rover",
+          "priority_interval": [
+            57.5,
+            82.5
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "openonion/connectonion",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 7,
+          "short": [
+            "ansible/tox-ansible",
+            "Andersson007/tox-ansible"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "openonion/connectonion",
+            "AutoCodeRoverSG/auto-code-rover"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "actions/setup-python",
+            "pypa/cibuildwheel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "policy": "baseline",
+      "expected": "actions/upload-artifact",
+      "expected_id": 192625955,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "sheeki03/tirith",
+          "priority_interval": [
+            67.5,
+            92.5
+          ]
+        },
+        {
+          "repo": "Dicklesworthstone/doodlestein_self_releaser",
+          "priority_interval": [
+            25,
+            50
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            20,
+            45
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "Dicklesworthstone/doodlestein_self_releaser",
+          "reason": "pinned contract unknown"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "Dicklesworthstone/doodlestein_self_releaser"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "sheeki03/tirith",
+            "OWASP/OFFAT"
+          ]
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "changesets/action",
+            "pre-commit/action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "policy": "candidate",
+      "expected": "actions/upload-artifact",
+      "expected_id": 192625955,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "sheeki03/tirith",
+          "priority_interval": [
+            62.5,
+            87.5
+          ]
+        },
+        {
+          "repo": "Legit-Labs/legitify",
+          "priority_interval": [
+            35,
+            60
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            15,
+            40
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "sheeki03/tirith",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "Legit-Labs/legitify",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "Dicklesworthstone/doodlestein_self_releaser"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "sheeki03/tirith",
+            "OWASP/OFFAT"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "Legit-Labs/legitify",
+            "tauri-apps/tauri-action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "policy": "baseline",
+      "expected": "actions/download-artifact",
+      "expected_id": 192626254,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "stellar/quickstart",
+          "priority_interval": [
+            75,
+            100
+          ]
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "priority_interval": [
+            25,
+            50
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            12.5,
+            37.5
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "stellar/quickstart",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "reason": "pinned contract unknown"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "marcinmajsc/uup-dump-build-and-get-windows-iso"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "stellar/quickstart",
+            "fuxicodex/Fuxi"
+          ]
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "changesets/action",
+            "pre-commit/action"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "policy": "candidate",
+      "expected": "actions/download-artifact",
+      "expected_id": 192626254,
+      "correct_in_shortlist": false,
+      "correct_metadata_attempted": false,
+      "correct_in_review_queue": false,
+      "correct_reviewed": false,
+      "selected": "dawidd6/action-download-artifact",
+      "stage": "NOT_IN_SHORTLIST",
+      "queue": [
+        {
+          "repo": "stellar/quickstart",
+          "priority_interval": [
+            42.5,
+            67.5
+          ]
+        },
+        {
+          "repo": "dawidd6/action-download-artifact",
+          "priority_interval": [
+            70,
+            95
+          ]
+        },
+        {
+          "repo": "skills/workflow-artifacts",
+          "priority_interval": [
+            0,
+            25
+          ]
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "stellar/quickstart",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "dawidd6/action-download-artifact",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "searches": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "skills/workflow-artifacts",
+            "marcinmajsc/uup-dump-build-and-get-windows-iso"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "returned": 8,
+          "short": [
+            "stellar/quickstart",
+            "fuxicodex/Fuxi"
+          ]
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "returned": 8,
+          "short": [
+            "dawidd6/action-download-artifact",
+            "sipyourdrink-ltd/bernstein"
+          ]
+        }
+      ]
+    }
+  ]
+}
