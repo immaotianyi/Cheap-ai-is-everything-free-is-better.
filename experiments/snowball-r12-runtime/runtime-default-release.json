@@ -1,0 +1,27 @@
+{
+  "id": "R12-KNOWN-OFFICIAL-RUNTIME-DEFAULT-01",
+  "status": "ACTIVE_SCOPED_DEFAULT",
+  "based_on": "510ac0275888d408fe159d7c8140f79c39f4560e",
+  "module": "sieve_live/runtime_default_r12.mjs",
+  "module_blob": "eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c",
+  "scope": "known-official-runtime-document",
+  "entrypoint": "node sieve_live/runtime_default_r12.mjs --task task.json",
+  "transport": "native read-only pinned public docs or injected compatible bounded connector transport",
+  "evidence": {
+    "competition": "803820f101c30ffab9af591186a7ea000118c8e2",
+    "recurrence": "ac8fc41e0676aa462f553e8f83d6ab90112346ac",
+    "credit": "86ec0af9786cb2123be5b564a934810d05868dc4",
+    "integration_run": 49011946489,
+    "integration_job": 150753077830
+  },
+  "rules": [
+    "Exact fixed official registry and independently qualified credit only; known valid path -> direct first; absent/unsupported locator within context -> fixed search-first; unrelated context or malformed task -> HOLD_UNKNOWN without external calls.",
+    "Wrong hint may cost an extra request; no duplicate same failed path retry; mismatched bytes fail closed; no claim of verified capability from source declaration alone.",
+    "Existing original Champion, historical digests, approval gates, and broader research defaults unchanged. No upstream installation or execution."
+  ],
+  "limitations": [
+    "Active for scoped source acquisition/review only, not a general autonomous research agent or overall preproduction release.",
+    "The staging label inside the immutable tested PROOF is retained; this release record is the activation decision."
+  ],
+  "global_promotion": "BLOCKED"
+}

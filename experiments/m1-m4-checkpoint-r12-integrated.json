@@ -1,0 +1,36 @@
+{
+  "id": "M1-M4-CHECKPOINT-R12-INTEGRATED",
+  "based_on": "510ac0275888d408fe159d7c8140f79c39f4560e",
+  "goal": "GOAL-M1-M4-001",
+  "global_champion": "DESF 0.3.1-preprod",
+  "M0": "VERIFIED_HISTORICAL_NATIVE",
+  "M1": "PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED",
+  "M2": "PARTIAL_WITH_SCOPED_E4_RUNTIME",
+  "M3": "PARTIAL_SCOPED_COMPETITION_PASSED",
+  "M4": "PARTIAL_SCOPED_DEFAULT_INTERNALIZED",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "scope": "known-official-runtime-document",
+  "scope_result": {
+    "competition_wins": 7,
+    "competition_pairs": 7,
+    "records_per_policy": 1668,
+    "measured_requests": {
+      "baseline": 21,
+      "candidate": 14
+    },
+    "positive_recurrence": "3/3",
+    "live_recovery": "PASS_WITH_COST_LOSS",
+    "recurrence_records_per_policy": 434,
+    "fresh_records_per_policy": 260,
+    "controlled_recurrence": "5/5",
+    "default_integration": "7/7",
+    "actual_default_requests": 2
+  },
+  "remaining": [
+    "Real prospective general research with genuinely unknown source locators, independently adjudicated meaningful channel credit, bounded exploration and counterevidence.",
+    "Independent observable task-specific evidence across additional domains, including unknown/negative cases and required claims/permissions.",
+    "Complete incumbent/challenger evaluation with a credible strong direct/lookup/cache control where appropriate, nontrivial improvements and no critical regressions.",
+    "Accepted general-scope complete version with executable internalization and recurrence; no aggregation of isolated scoped wins."
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "R12-DEFAULT-INTEGRATION-01",
+  "checks": [
+    {
+      "id": "live_default_D01",
+      "pass": true
+    },
+    {
+      "id": "live_default_D02",
+      "pass": true
+    },
+    {
+      "id": "unsupported_scope_zero_requests",
+      "pass": true
+    },
+    {
+      "id": "invalid_task_zero_requests",
+      "pass": true
+    },
+    {
+      "id": "unknown_locator_uses_search_first",
+      "pass": true
+    },
+    {
+      "id": "wrong_known_locator_recovers",
+      "pass": true
+    },
+    {
+      "id": "mismatched_bytes_fail_closed",
+      "pass": true
+    }
+  ],
+  "live": [
+    {
+      "id": "D01",
+      "split": "evaluation",
+      "context": "known-official-runtime-document",
+      "policy": "candidate",
+      "route": "direct",
+      "attempts": 1,
+      "limit": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "args": {
+            "repo": "nodejs/node",
+            "path": "doc/api/crypto.md",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+          },
+          "status": "FETCHED",
+          "proof": {
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "size": 197047,
+            "anchors": [
+              {
+                "symbol": "createHmac",
+                "line": 3303,
+                "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+              }
+            ]
+          }
+        }
+      ],
+      "source_reviews": [
+        {
+          "path": "doc/api/crypto.md",
+          "route": "direct",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "expected_blob": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+          "status": "BOUND",
+          "anchors": [
+            {
+              "symbol": "createHmac",
+              "line": 3303,
+              "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+            }
+          ],
+          "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+          "size": 197047
+        }
+      ],
+      "selected": {
+        "api": "createHmac",
+        "source": {
+          "repo": "nodejs/node",
+          "repo_id": 27193779,
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "path": "doc/api/crypto.md",
+          "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+          "line": 3303,
+          "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+        },
+        "route": "direct"
+      },
+      "claims": {
+        "source_binding": "VERIFIED",
+        "declared_interface": "VERIFIED",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+      "integrity_failure": false,
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "scope": "known-official-runtime-document",
+      "default_policy": "VERIFIED_KNOWN_LOCATOR_DIRECT_FIRST",
+      "proof": {
+        "contract_blob": "58610262bc6e40c5176fc4a82b463adb6353004e",
+        "credit_blob": "86ec0af9786cb2123be5b564a934810d05868dc4",
+        "competition_blob": "803820f101c30ffab9af591186a7ea000118c8e2",
+        "recurrence_blob": "ac8fc41e0676aa462f553e8f83d6ab90112346ac",
+        "policy_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+        "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+        "competition_run": 49011063212,
+        "recurrence_run": 49011734598,
+        "scope": "known-official-runtime-document",
+        "status": "SCOPED_DEFAULT_PENDING_INTEGRATION"
+      }
+    },
+    {
+      "id": "D02",
+      "split": "evaluation",
+      "context": "known-official-runtime-document",
+      "policy": "candidate",
+      "route": "direct",
+      "attempts": 1,
+      "limit": 3,
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "pinned_doc",
+          "args": {
+            "repo": "nodejs/node",
+            "path": "doc/api/url.md",
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+          },
+          "status": "FETCHED",
+          "proof": {
+            "path": "doc/api/url.md",
+            "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+            "size": 57474,
+            "anchors": [
+              {
+                "symbol": "URL.canParse",
+                "line": 671,
+                "heading": "#### `URL.canParse(input[, base])`"
+              }
+            ]
+          }
+        }
+      ],
+      "source_reviews": [
+        {
+          "path": "doc/api/url.md",
+          "route": "direct",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "expected_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+          "status": "BOUND",
+          "anchors": [
+            {
+              "symbol": "URL.canParse",
+              "line": 671,
+              "heading": "#### `URL.canParse(input[, base])`"
+            }
+          ],
+          "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+          "size": 57474
+        }
+      ],
+      "selected": {
+        "api": "URL.canParse",
+        "source": {
+          "repo": "nodejs/node",
+          "repo_id": 27193779,
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+          "path": "doc/api/url.md",
+          "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+          "line": 671,
+          "heading": "#### `URL.canParse(input[, base])`"
+        },
+        "route": "direct"
+      },
+      "claims": {
+        "source_binding": "VERIFIED",
+        "declared_interface": "VERIFIED",
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+      "integrity_failure": false,
+      "adoption": "BLOCKED",
+      "human_approval": "NOT_GIVEN",
+      "scope": "known-official-runtime-document",
+      "default_policy": "VERIFIED_KNOWN_LOCATOR_DIRECT_FIRST",
+      "proof": {
+        "contract_blob": "58610262bc6e40c5176fc4a82b463adb6353004e",
+        "credit_blob": "86ec0af9786cb2123be5b564a934810d05868dc4",
+        "competition_blob": "803820f101c30ffab9af591186a7ea000118c8e2",
+        "recurrence_blob": "ac8fc41e0676aa462f553e8f83d6ab90112346ac",
+        "policy_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+        "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+        "competition_run": 49011063212,
+        "recurrence_run": 49011734598,
+        "scope": "known-official-runtime-document",
+        "status": "SCOPED_DEFAULT_PENDING_INTEGRATION"
+      }
+    }
+  ],
+  "live_attempts": 2,
+  "prior_accounting_verified": true,
+  "proof": {
+    "contract_blob": "58610262bc6e40c5176fc4a82b463adb6353004e",
+    "credit_blob": "86ec0af9786cb2123be5b564a934810d05868dc4",
+    "competition_blob": "803820f101c30ffab9af591186a7ea000118c8e2",
+    "recurrence_blob": "ac8fc41e0676aa462f553e8f83d6ab90112346ac",
+    "policy_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+    "competition_run": 49011063212,
+    "recurrence_run": 49011734598,
+    "scope": "known-official-runtime-document",
+    "status": "SCOPED_DEFAULT_PENDING_INTEGRATION"
+  },
+  "node_version": "v24.22.3",
+  "decision": "SCOPED_DEFAULT_INTEGRATION_VERIFIED",
+  "global_promotion": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "provenance": {
+    "checkout": "510ac0275888d408fe159d7c8140f79c39f4560e",
+    "run_id": 49011946489,
+    "job_id": 150753077830,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49011946489",
+    "module_blob": "eb9dfb7e6e2eb85fbcab544a2cd1ed1d2562d88c",
+    "test_blob": "ba9e21cf34c99cafc18bf694fdb6b8953641e4fe",
+    "inherited_native_tests": 63
+  },
+  "scope_limits": [
+    "Two actual default source declaration reads; five controlled wrapper checks; prior R12 behavior results remain scope-specific. New URL.canParse declaration does not prove its runtime behavior.",
+    "Frozen module PROOF.status is historical staging provenance, not activation authority. The separately pinned release record governs the scoped default activation. Module bytes unchanged after native verification.",
+    "Known official Node documentation only, same provider; cannot use this scoped result to declare general research, adoption, runtime security, or global promotion."
+  ]
+}
