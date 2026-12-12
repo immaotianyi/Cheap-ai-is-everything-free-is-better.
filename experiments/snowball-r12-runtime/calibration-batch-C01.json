@@ -1,0 +1,227 @@
+[
+  {
+    "id": "C01",
+    "split": "calibration",
+    "context": "known-official-runtime-document",
+    "policy": "baseline",
+    "route": "direct",
+    "attempts": 1,
+    "limit": 2,
+    "trace": [
+      {
+        "ordinal": 1,
+        "kind": "pinned_doc",
+        "args": {
+          "repo": "nodejs/node",
+          "path": "doc/api/url.md",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+        },
+        "status": "FETCHED",
+        "proof": {
+          "path": "doc/api/url.md",
+          "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+          "size": 57474,
+          "anchors": [
+            {
+              "symbol": "URLSearchParams",
+              "line": 711,
+              "heading": "### Class: `URLSearchParams`"
+            }
+          ]
+        }
+      }
+    ],
+    "source_reviews": [
+      {
+        "path": "doc/api/url.md",
+        "route": "direct",
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "expected_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "status": "BOUND",
+        "anchors": [
+          {
+            "symbol": "URLSearchParams",
+            "line": 711,
+            "heading": "### Class: `URLSearchParams`"
+          }
+        ],
+        "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "size": 57474
+      }
+    ],
+    "selected": {
+      "api": "URLSearchParams",
+      "source": {
+        "repo": "nodejs/node",
+        "repo_id": 27193779,
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "path": "doc/api/url.md",
+        "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "line": 711,
+        "heading": "### Class: `URLSearchParams`"
+      },
+      "route": "direct"
+    },
+    "claims": {
+      "source_binding": "VERIFIED",
+      "declared_interface": "VERIFIED",
+      "capability": "UNKNOWN",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+    "integrity_failure": false,
+    "adoption": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "module_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "policy_commit": "c51759e1e58b3730928479759d67016a30d06ba3"
+  },
+  {
+    "id": "C01",
+    "split": "calibration",
+    "context": "known-official-runtime-document",
+    "policy": "baseline",
+    "route": "code",
+    "attempts": 2,
+    "limit": 2,
+    "trace": [
+      {
+        "ordinal": 1,
+        "kind": "search_code",
+        "args": {
+          "query": "repo:nodejs/node path:doc/api \"URLSearchParams\"",
+          "per_page": 8
+        },
+        "status": "FETCHED",
+        "results": [
+          {
+            "rank": 1,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/querystring.md",
+            "sha": "f7f45d57d927ce94174453936b3fa5be18217d63",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/querystring.md"
+          },
+          {
+            "rank": 2,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/url.md",
+            "sha": "afd12caad4abab8d2ccd1b57d56a2157d0af711c",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/url.md"
+          },
+          {
+            "rank": 3,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/globals.md",
+            "sha": "1b23fe9bb1e0916ac07b40cd1d296dd3e5750a16",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/globals.md"
+          },
+          {
+            "rank": 4,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/errors.md",
+            "sha": "8c546af328522af14996d92a126a5b62d9f7d97b",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/errors.md"
+          },
+          {
+            "rank": 5,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/http.md",
+            "sha": "33b3826ba99a93e655e3ca5c2bacdcf60f43f047",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/http.md"
+          },
+          {
+            "rank": 6,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/http2.md",
+            "sha": "82dfc99e898f6a8775f36d7f11f457df7e437044",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/http2.md"
+          }
+        ],
+        "total_count": 6,
+        "incomplete": false,
+        "chosen_hit": {
+          "rank": 2,
+          "repo_id": 27193779,
+          "repo": "nodejs/node",
+          "path": "doc/api/url.md",
+          "sha": "afd12caad4abab8d2ccd1b57d56a2157d0af711c",
+          "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/url.md"
+        }
+      },
+      {
+        "ordinal": 2,
+        "kind": "pinned_doc",
+        "args": {
+          "repo": "nodejs/node",
+          "path": "doc/api/url.md",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+        },
+        "status": "FETCHED",
+        "proof": {
+          "path": "doc/api/url.md",
+          "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+          "size": 57474,
+          "anchors": [
+            {
+              "symbol": "URLSearchParams",
+              "line": 711,
+              "heading": "### Class: `URLSearchParams`"
+            }
+          ]
+        }
+      }
+    ],
+    "source_reviews": [
+      {
+        "path": "doc/api/url.md",
+        "route": "code",
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "expected_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "status": "BOUND",
+        "anchors": [
+          {
+            "symbol": "URLSearchParams",
+            "line": 711,
+            "heading": "### Class: `URLSearchParams`"
+          }
+        ],
+        "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "size": 57474
+      }
+    ],
+    "selected": {
+      "api": "URLSearchParams",
+      "source": {
+        "repo": "nodejs/node",
+        "repo_id": 27193779,
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "path": "doc/api/url.md",
+        "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "line": 711,
+        "heading": "### Class: `URLSearchParams`"
+      },
+      "route": "code"
+    },
+    "claims": {
+      "source_binding": "VERIFIED",
+      "declared_interface": "VERIFIED",
+      "capability": "UNKNOWN",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+    "integrity_failure": false,
+    "adoption": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "module_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "policy_commit": "c51759e1e58b3730928479759d67016a30d06ba3"
+  }
+]
