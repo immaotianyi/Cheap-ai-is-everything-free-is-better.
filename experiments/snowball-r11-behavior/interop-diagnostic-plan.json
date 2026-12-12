@@ -1,0 +1,38 @@
+{
+  "id": "R11-JCS-INTEROP-DIAGNOSTIC-01",
+  "parent": "dee5e14d54d7817cc90606ffac8d328a1b95fc50",
+  "source": {
+    "repo": "cyberphone/json-canonicalization",
+    "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+    "vectors": [
+      {
+        "name": "structures",
+        "input": {
+          "path": "testdata/input/structures.json",
+          "sha": "eb71efb84cf0bb9a022d0c3cbe1e286f0000f824"
+        },
+        "output": {
+          "path": "testdata/output/structures.json",
+          "sha": "dc21e2424e9cc4c84e4cc1114826f3d146bd6156"
+        }
+      },
+      {
+        "name": "weird",
+        "input": {
+          "path": "testdata/input/weird.json",
+          "sha": "53fabe67bc60bb1897a91c9387caf4b8abb5ef29"
+        },
+        "output": {
+          "path": "testdata/output/weird.json",
+          "sha": "62c83a333e3141f9e16767a7829debbd34bfa913"
+        }
+      }
+    ]
+  },
+  "old_core_blob": "597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23",
+  "own_module_blob": "5ceaf7473aca1a380eb94c9a0ba191b8b846595a",
+  "read_limit": 4,
+  "no_retry": true,
+  "rule": "Re-read exact previously failing input and output data pins; verify bytes, compare own output to pinned expected and rerun actual original Python canonical function on those two inputs. Inspect differences using first mismatched positions and short excerpts. No changes to historical digest or existing outcome. Any inconsistent result is recorded as an evidence integrity issue, not silently corrected. This is diagnostic replay, not new holdout.",
+  "authority": "Read-only inert public data, own code only; no upstream execution or vendor data."
+}

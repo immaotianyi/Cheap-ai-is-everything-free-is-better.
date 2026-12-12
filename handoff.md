@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: e0f4a650d481b1399b38584688acd4c093e2b61f. R11 native scoped behavioral qualification archived. Update at each material checkpoint.
+Last verified parent: dee5e14d54d7817cc90606ffac8d328a1b95fc50. R11 two-vector interoperability diagnosis frozen.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -17,3 +17,6 @@ Last verified parent: e0f4a650d481b1399b38584688acd4c093e2b61f. R11 native scope
 2. Build common runnable research-to-verification workflow, not merely two isolated utilities. One credible fixed baseline and challenger with bounded actual acquisition, evidence/claim denominator, independent behavior acceptance, review packet and audit/Inflection. New tasks on multiple useful task families, with acceptance artifacts independently pinned before evaluation; alternatives allowed if demonstrably meet purpose. R11 cases are NOT individual independent whole-version tasks. Avoid another identity-only corpus.
 3. Freeze meaningful equal-PASS cost win rule before either run if needed to avoid unreachable pure-outcome gate; use qualified outcome preflight when applicable. Complete matched outcomes; no unsupported inference of independent provider or global credit.
 4. M4 only after same accepted workflow internalizes an experimentally supported correction and reproduces it on new recurrence. User goal remains joint M1–M4; no fabricated approval. Keep handoff atomic. 
+
+## R11 bounded interoperability diagnosis
+[Diagnostic contract](experiments/snowball-r11-behavior/interop-diagnostic-plan.json): four exact data reads for structures/weird only; compare old native canonical and new module, preserve mismatch causes or inconsistency. No change to historical digest contract. Then resume R12 common complete workflow.
