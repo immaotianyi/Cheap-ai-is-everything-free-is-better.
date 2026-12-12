@@ -1,0 +1,63 @@
+[
+  {
+    "event": {
+      "case_sha256": "41b042c26f474abe461cdbd97dcc310d7cf9973f8f7eaaae8f29a40941fc3d19",
+      "sha256": "33bc7c53ffbea3199960fdfb30df6fcd0959057350f05e67a32bb9362aa0bcc2",
+      "type": "frozen_contract"
+    },
+    "index": 0,
+    "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "9b8ac52b69fe1c0c6bfd708dd22a26566677851b3a6e0f87e48e74180b681737"
+  },
+  {
+    "event": {
+      "calls": 13,
+      "status": "BLOCKED_BUDGET_OVERRUN",
+      "type": "original_acquisition"
+    },
+    "index": 1,
+    "previous": "9b8ac52b69fe1c0c6bfd708dd22a26566677851b3a6e0f87e48e74180b681737",
+    "sha256": "606af6b818fcdcb6bea57370dc45812741b1c30c8132601c51f76776f0e9ac3f"
+  },
+  {
+    "event": {
+      "dossier_sha256": "1d67f7e6eac27b6fd9b1a06c2ed6b824315e7a193646e6068d8cd80f48401b31",
+      "type": "replay"
+    },
+    "index": 2,
+    "previous": "606af6b818fcdcb6bea57370dc45812741b1c30c8132601c51f76776f0e9ac3f",
+    "sha256": "c0cb732fbb0aa3d1597caf1ff48c2d8e7f3d5e9a928b8670248ff64f077f97d5"
+  },
+  {
+    "event": {
+      "audit_sha256": "a375909d32d65caa743cd219480cd68fec64e6779353aa599335dcad1576b728",
+      "result": "ACCEPT_FOR_NEXT_RUN",
+      "scope": "contract tests",
+      "type": "meta"
+    },
+    "index": 3,
+    "previous": "c0cb732fbb0aa3d1597caf1ff48c2d8e7f3d5e9a928b8670248ff64f077f97d5",
+    "sha256": "0263b0440c0678ae5fdabdf0414d3c2f4b283146b312e310d5c538ba69d8e46a"
+  },
+  {
+    "event": {
+      "meta": "STOP_META_BUDGET",
+      "reason": "STOP_BUDGET",
+      "type": "stop"
+    },
+    "index": 4,
+    "previous": "0263b0440c0678ae5fdabdf0414d3c2f4b283146b312e310d5c538ba69d8e46a",
+    "sha256": "87c348968147a8dc3241a7a3e213f94494c24401d1c5c5de1ae97d19bab96f09"
+  },
+  {
+    "event": {
+      "human_approval": "NOT_GIVEN",
+      "scope": "OFFLINE HUMAN-REVIEW DOSSIER AND DRAFT PLAN ONLY",
+      "status": "HUMAN_REVIEW_PREPROD",
+      "type": "readiness"
+    },
+    "index": 5,
+    "previous": "87c348968147a8dc3241a7a3e213f94494c24401d1c5c5de1ae97d19bab96f09",
+    "sha256": "b94463139e7a938dcbace9f7a905809e6757154daa7f1415e074e1a4240f2902"
+  }
+]

@@ -1,0 +1,27 @@
+{
+ "source":"GitHub connector tool results, 2026-12-12; manually transcribed selected fields. GEPA metadata from preceding research, refreshed pinned excerpt in this run. Relevance and origin are author classifications, not external measurements.",
+ "original_query_calls":13,
+ "distinct_queries":12,
+ "call_budget":12,
+ "budget_violation":true,
+ "metadata_success_this_run":16,
+ "metadata_reused":1,
+ "metadata_attempts_note":"A 24-repository batch stopped at tool call limit after 16 successful full metadata reads. Eight planned refreshes not counted as successful. No completeness claim.",
+ "queries":[
+ "active learning systematic review stars:>100",
+ "factuality evaluation atomic facts stars:>50",
+ "llm evaluation harness sandbox stars:>100",
+ "open source security scorecard stars:>100",
+ "reflective prompt optimization stars:>50",
+ "deep research agent citations stars:>100",
+ "active learning systematic review stars:>100",
+ "active learning screening in:name,description",
+ "fact verification LLM in:name,description",
+ "agent evaluation in:name,description",
+ "open source supply chain security in:name,description",
+ "prompt optimization in:name,description",
+ "systematic review screening in:name,description"
+ ],
+ "recovered_candidates":["asreview/asreview","shmsw25/FActScore","gepa-ai/gepa","ossf/scorecard","coleygroup/molpal","som-shahlab/factehr","mbzuai-nlp/fire","harbor-framework/harbor","THUDM/AgentBench","aquasecurity/chain-bench","ChaokunHong/MetaScreener","bwallace/citation-screening"],
+ "limitations":["Search result pagination not exhausted; candidate universe deliberately incomplete.","The code evidence was collected before the local ranking implementation; the pilot is a retrospective replay, not a prospective causal test of ranking.","Network DNS blocked container downloads; upstream repositories were not installed, executed or scanned.","No independent labels for relative selection quality. No E4/E5 upstream claims."]
+}

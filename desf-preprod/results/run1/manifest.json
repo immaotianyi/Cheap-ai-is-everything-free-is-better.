@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "contract.json": "33bc7c53ffbea3199960fdfb30df6fcd0959057350f05e67a32bb9362aa0bcc2",
+    "desf/__init__.py": "6efe80a8ba432b2ad2eb97cdebf1e09f8fd42e9fae59742ddd650eaddc388283",
+    "desf/__main__.py": "df90b58cdcd287a803ba7163929ee92047ced61c4c76b823cbd63cd824d3df74",
+    "desf/core.py": "2f250de32a590cfe3c782efd9bb64135932e27feef31a6df1202d20c21ee611d",
+    "evidence/acquisition.json": "5e582526219b3e5acf2a633a0b8365b3880bfc636e7a9d1d1e895bf885d0803e",
+    "evidence/claims.json": "3cce8eb5fb014df10b92d905e17da17efbbfd44de7e1d9d171f3b21da945b11b",
+    "fixtures/candidates.tsv": "922abbc56756001095d096d068d000593557dcae64da00df0e03cc93dca43a44",
+    "fixtures/frozen_cases.json": "41b042c26f474abe461cdbd97dcc310d7cf9973f8f7eaaae8f29a40941fc3d19",
+    "tests/test_core.py": "bf6051feaccf37dd9bfdf84c5e49d81df1644cfacba74bcbb03f027e4d214b5b"
+  },
+  "integrity_note": "SHA-256 binds local files; not a signed provenance or authenticated reviewer.",
+  "outputs": {
+    "audit.json": "a375909d32d65caa743cd219480cd68fec64e6779353aa599335dcad1576b728",
+    "benchmark.json": "af9ef8f38df47dbd9491779701c2c9440ba93cc90dc9702fe83da791cdb373c3",
+    "dossier.json": "1d67f7e6eac27b6fd9b1a06c2ed6b824315e7a193646e6068d8cd80f48401b31",
+    "events.json": "361b6656e60063b496ffc6e264d2430bae124f610357fb352c1d866807c9d1f0",
+    "readiness.json": "d1a68f8daaa2266f54eda58b992f1d7e130e46100a8252ee8c288a6ed0d22d6f",
+    "review_packet.md": "43124833b8d8ce04e67304e192ee263c9bda724b398715f4cfe529808c3ba9b9",
+    "review_receipt_template.json": "b3d43d23eea0bc15260cba18e53f202a2d3924aa275ba72d2e120bcd498b0160",
+    "test.log": "035474293871a6ec789601e30eaac63920d4350e46ff487cec65ed88940c5a5d"
+  },
+  "status": "HUMAN_REVIEW_PREPROD"
+}

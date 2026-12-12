@@ -1,0 +1,152 @@
+{
+  "inflections": [
+    {
+      "actual_original_overrun_preserved": true,
+      "candidates": [
+        "prompt-only reminder",
+        "post-hoc ledger",
+        "pre-call deterministic reservation"
+      ],
+      "cause_hypothesis": "No enforced reservation/deduplication and ambiguous budget wording. Not a causal experiment.",
+      "chosen": "pre-call deterministic reservation",
+      "counterfactual_replay_allowed": 12,
+      "counterfactual_replay_blocked": 1,
+      "discrepancy": 1,
+      "expectation": "Each external search call reserved before execution; no duplicate calls, hard 12-slot limit.",
+      "id": "I001",
+      "observation": "13 actual calls, 12 distinct query strings.",
+      "validation": "frozen budget cases C05-C08/C20 and exact query replay; no live adapter installed"
+    },
+    {
+      "candidates": [
+        "additional prose",
+        "explicit all-claim ledger plus required field validation"
+      ],
+      "cause_hypothesis": "No denominator enforcement; optional output fields.",
+      "chosen": "explicit ledger",
+      "critical": "E2 observations do not verify integration or safety.",
+      "expectation": "Every declared claim has a status and missing evidence does not become success.",
+      "id": "I002",
+      "observation": "Prior research reported positive code evidence without a full required-claim ledger.",
+      "validation": "68 required cells, {'VERIFIED': 8, 'UNKNOWN': 60}."
+    },
+    {
+      "cause_hypothesis": "Conceptual mechanisms were being proposed before evaluation.",
+      "chosen": "frozen-case proxy and no-regression release gate; one meta update only",
+      "expectation": "Meta-selection stops; no automatic promotion on a critical regression.",
+      "id": "I003",
+      "limit": "same-author fixtures, not independent selection superiority",
+      "observation": "No old executable comparator existed.",
+      "validation": {
+        "baseline_proxy": 8,
+        "candidate": 20,
+        "decision": "ACCEPT_FOR_NEXT_RUN",
+        "n": 20,
+        "regressions": 0
+      }
+    }
+  ],
+  "iteration_limit": 2,
+  "iterations": [
+    {
+      "iteration": 0,
+      "policy": "observed process / legacy proxy",
+      "reason": "original acquisition over budget; no complete claims or run tests",
+      "status": "BLOCKED"
+    },
+    {
+      "iteration": 1,
+      "policy": "bounded offline preproduction candidate",
+      "reason": "no new external queries, original overrun retained",
+      "status": "REPLAY_EVALUATED"
+    }
+  ],
+  "meta_iteration_limit": 1,
+  "meta_stop": "STOP_META_BUDGET",
+  "query_replay": [
+    {
+      "allowed": true,
+      "query": "active learning systematic review stars:>100",
+      "reason": "RESERVED",
+      "spent": 1
+    },
+    {
+      "allowed": true,
+      "query": "factuality evaluation atomic facts stars:>50",
+      "reason": "RESERVED",
+      "spent": 2
+    },
+    {
+      "allowed": true,
+      "query": "llm evaluation harness sandbox stars:>100",
+      "reason": "RESERVED",
+      "spent": 3
+    },
+    {
+      "allowed": true,
+      "query": "open source security scorecard stars:>100",
+      "reason": "RESERVED",
+      "spent": 4
+    },
+    {
+      "allowed": true,
+      "query": "reflective prompt optimization stars:>50",
+      "reason": "RESERVED",
+      "spent": 5
+    },
+    {
+      "allowed": true,
+      "query": "deep research agent citations stars:>100",
+      "reason": "RESERVED",
+      "spent": 6
+    },
+    {
+      "allowed": false,
+      "query": "active learning systematic review stars:>100",
+      "reason": "DUPLICATE",
+      "spent": 6
+    },
+    {
+      "allowed": true,
+      "query": "active learning screening in:name,description",
+      "reason": "RESERVED",
+      "spent": 7
+    },
+    {
+      "allowed": true,
+      "query": "fact verification llm in:name,description",
+      "reason": "RESERVED",
+      "spent": 8
+    },
+    {
+      "allowed": true,
+      "query": "agent evaluation in:name,description",
+      "reason": "RESERVED",
+      "spent": 9
+    },
+    {
+      "allowed": true,
+      "query": "open source supply chain security in:name,description",
+      "reason": "RESERVED",
+      "spent": 10
+    },
+    {
+      "allowed": true,
+      "query": "prompt optimization in:name,description",
+      "reason": "RESERVED",
+      "spent": 11
+    },
+    {
+      "allowed": true,
+      "query": "systematic review screening in:name,description",
+      "reason": "RESERVED",
+      "spent": 12
+    }
+  ],
+  "remaining": [
+    "prospective source adapter integration",
+    "real candidate execution and independent labels",
+    "human-reviewed trial and security/permission review"
+  ],
+  "stop": "STOP_BUDGET"
+}

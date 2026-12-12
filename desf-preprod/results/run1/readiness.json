@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "holdout": true,
+    "meta_evaluation": true,
+    "operator_replay": true,
+    "real_pilot": true,
+    "unit_and_negative_tests": true
+  },
+  "fresh_process_replay": {
+    "actual": {
+      "audit": "c1bb1c5710dad31d309a1ed720b07a902b09c64a702b5a6ff7eb6de588ede458",
+      "benchmark": "65ed59c045abf3688ff57b1e42a0de7548550ab814d6037d8dfe2daeb8059030",
+      "dossier": "e11c2f03792b8926bff6340814e8f0b99cfee409c9053275b248edbab191968f"
+    },
+    "exit_code": 0,
+    "expected": {
+      "audit": "c1bb1c5710dad31d309a1ed720b07a902b09c64a702b5a6ff7eb6de588ede458",
+      "benchmark": "65ed59c045abf3688ff57b1e42a0de7548550ab814d6037d8dfe2daeb8059030",
+      "dossier": "e11c2f03792b8926bff6340814e8f0b99cfee409c9053275b248edbab191968f"
+    }
+  },
+  "human_approval": "NOT_GIVEN",
+  "meta_promotion_scope": "author-defined frozen contract tests only; not empirical discovery quality",
+  "original_online_acquisition": "BLOCKED_BUDGET_OVERRUN",
+  "scope": "OFFLINE HUMAN-REVIEW DOSSIER AND DRAFT PLAN ONLY",
+  "scope_exclusions": [
+    "external search completeness",
+    "independently labelled real-world selection superiority",
+    "real upstream install or security scans",
+    "authenticated approval, multi-user security, automated adoption",
+    "full external evidence authenticity from local hashes alone"
+  ],
+  "status": "HUMAN_REVIEW_PREPROD",
+  "test_count": 28,
+  "test_exit_code": 0,
+  "upstream_runtime_evidence": 0
+}

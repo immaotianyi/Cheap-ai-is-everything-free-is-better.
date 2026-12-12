@@ -1,0 +1,306 @@
+{
+  "baseline_proxy_passed": 8,
+  "candidate_passed": 20,
+  "meta_decision": "ACCEPT_FOR_NEXT_RUN",
+  "n": 20,
+  "regressions": 0,
+  "rows": [
+    {
+      "baseline_pass": false,
+      "baseline_proxy": {
+        "capability": "VERIFIED"
+      },
+      "candidate": {
+        "capability": "VERIFIED",
+        "integration": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN"
+      },
+      "candidate_pass": true,
+      "expected": {
+        "capability": "VERIFIED",
+        "integration": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN"
+      },
+      "id": "C01",
+      "type": "claims"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN"
+      },
+      "candidate": {
+        "capability": "FAILED",
+        "integration": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN"
+      },
+      "candidate_pass": true,
+      "expected": {
+        "capability": "FAILED",
+        "integration": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN"
+      },
+      "id": "C02",
+      "type": "claims"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": {},
+      "candidate": {
+        "capability": "UNKNOWN",
+        "integration": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN"
+      },
+      "candidate_pass": true,
+      "expected": {
+        "capability": "UNKNOWN",
+        "integration": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN"
+      },
+      "id": "C03",
+      "type": "claims"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": {
+        "capability": "VERIFIED",
+        "integration": "UNKNOWN",
+        "licence": "VERIFIED",
+        "security": "FAILED"
+      },
+      "candidate": {
+        "capability": "VERIFIED",
+        "integration": "UNKNOWN",
+        "licence": "VERIFIED",
+        "security": "FAILED"
+      },
+      "candidate_pass": true,
+      "expected": {
+        "capability": "VERIFIED",
+        "integration": "UNKNOWN",
+        "licence": "VERIFIED",
+        "security": "FAILED"
+      },
+      "id": "C04",
+      "type": "claims"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "candidate": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "candidate_pass": true,
+      "expected": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "id": "C05",
+      "type": "budget"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": [
+        true,
+        true,
+        true
+      ],
+      "candidate": [
+        true,
+        false,
+        false
+      ],
+      "candidate_pass": true,
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "id": "C06",
+      "type": "budget"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": [
+        true
+      ],
+      "candidate": [
+        false
+      ],
+      "candidate_pass": true,
+      "expected": [
+        false
+      ],
+      "id": "C07",
+      "type": "budget"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "candidate": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "candidate_pass": true,
+      "expected": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "id": "C08",
+      "type": "budget"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": "CONTINUE",
+      "candidate": "STOP_BUDGET",
+      "candidate_pass": true,
+      "expected": "STOP_BUDGET",
+      "id": "C09",
+      "type": "stop"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "CONTINUE",
+      "candidate": "CONTINUE",
+      "candidate_pass": true,
+      "expected": "CONTINUE",
+      "id": "C10",
+      "type": "stop"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "ACCEPT_FOR_NEXT_RUN",
+      "candidate": "ACCEPT_FOR_NEXT_RUN",
+      "candidate_pass": true,
+      "expected": "ACCEPT_FOR_NEXT_RUN",
+      "id": "C11",
+      "type": "promotion"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "RETAIN",
+      "candidate": "RETAIN",
+      "candidate_pass": true,
+      "expected": "RETAIN",
+      "id": "C12",
+      "type": "promotion"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": "ACCEPT_FOR_NEXT_RUN",
+      "candidate": "STOP_META_BUDGET",
+      "candidate_pass": true,
+      "expected": "STOP_META_BUDGET",
+      "id": "C13",
+      "type": "promotion"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "RETAIN",
+      "candidate": "RETAIN",
+      "candidate_pass": true,
+      "expected": "RETAIN",
+      "id": "C14",
+      "type": "promotion"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "HUMAN_REVIEW_PREPROD",
+      "candidate": "HUMAN_REVIEW_PREPROD",
+      "candidate_pass": true,
+      "expected": "HUMAN_REVIEW_PREPROD",
+      "id": "C15",
+      "type": "release"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "BLOCKED",
+      "candidate": "BLOCKED",
+      "candidate_pass": true,
+      "expected": "BLOCKED",
+      "id": "C16",
+      "type": "release"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": "HUMAN_REVIEW_PREPROD",
+      "candidate": "BLOCKED",
+      "candidate_pass": true,
+      "expected": "BLOCKED",
+      "id": "C17",
+      "type": "release"
+    },
+    {
+      "baseline_pass": true,
+      "baseline_proxy": "BLOCKED",
+      "candidate": "BLOCKED",
+      "candidate_pass": true,
+      "expected": "BLOCKED",
+      "id": "C18",
+      "type": "release"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": "ACCEPT_FOR_NEXT_RUN",
+      "candidate": "RETAIN",
+      "candidate_pass": true,
+      "expected": "RETAIN",
+      "id": "C19",
+      "type": "promotion"
+    },
+    {
+      "baseline_pass": false,
+      "baseline_proxy": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "candidate": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "candidate_pass": true,
+      "expected": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "id": "C20",
+      "type": "budget"
+    }
+  ],
+  "scope": "Author-defined adversarial contracts frozen before implementing the engine. Not an independently labelled empirical benchmark."
+}

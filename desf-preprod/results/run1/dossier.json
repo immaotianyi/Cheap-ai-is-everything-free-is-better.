@@ -1,0 +1,1011 @@
+{
+  "all_adoption_blocked": true,
+  "candidate_count": 17,
+  "candidates": [
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "evaluation",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "2112a40d217e8cd1c89d806c0d77c6b0621c167c",
+            "claim": "Trace-aware assertion types include tool sequencing and tool usage; assertionUsesTrace checks nested assertion sets.",
+            "commit": "9d994e6532876b42343fe778444d183e983cb7d3",
+            "excerpt": "'trajectory:tool-sequence',\nif (assertion.type === 'assert-set') {\n  return assertion.assert.some(assertionUsesTrace);\n}",
+            "excerpt_sha256": "782980fd0b1b77a40fcfc9d1dce7ad56746d49f5e779e5a297548c408b3b9ab2",
+            "level": "E2",
+            "limit": "Type selection and nested routing only; grading and trace collection behavior untested.",
+            "lines": [
+              127,
+              161
+            ],
+            "path": "src/assertions/index.ts",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "promptfoo/promptfoo",
+            "status": "VERIFIED",
+            "url": "https://github.com/promptfoo/promptfoo/blob/9d994e6532876b42343fe778444d183e983cb7d3/src/assertions/index.ts#L127-L161"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        75.0,
+        100.0
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "MIT",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 1.0,
+        "maintained": null,
+        "stars": 1.0,
+        "subscribers": 1.0
+      },
+      "pushed_at": "2026-12-12T11:39:13Z",
+      "relevance_author_ordinal": 4,
+      "repo": "promptfoo/promptfoo",
+      "review_lane": "community",
+      "stars": 28290
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "security",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        75.0,
+        100.0
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 1.0,
+        "maintained": null,
+        "stars": 1.0,
+        "subscribers": 1.0
+      },
+      "pushed_at": "2026-12-11T20:57:06Z",
+      "relevance_author_ordinal": 3,
+      "repo": "google/osv-scanner",
+      "review_lane": "community",
+      "stars": 11763
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "screening",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        68.33,
+        93.33
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.6666666666666666,
+        "maintained": null,
+        "stars": 1.0,
+        "subscribers": 0.8333333333333334
+      },
+      "pushed_at": "2026-06-11T17:36:39Z",
+      "relevance_author_ordinal": 3,
+      "repo": "ChaokunHong/MetaScreener",
+      "review_lane": "community",
+      "stars": 1346
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "factuality",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "6793fe5dad835508a044e4673ee235fe108ac440",
+            "claim": "register_knowledge_source binds a named document database and retrieval caches.",
+            "commit": "f28272deffcf33efc1f1117d5479c10bb75221a9",
+            "excerpt": "self.db[name] = DocDB(db_path=db_path, data_path=data_path)\nself.retrieval[name] = Retrieval(self.db[name], cache_path, embed_cache_path, batch_size=self.batch_size)",
+            "excerpt_sha256": "09bffee63479ac3ccce608a341019a6c356167803310e8574051835e984e885d",
+            "level": "E2",
+            "limit": "Only database/retrieval registration verified, not full fact-check accuracy.",
+            "lines": [
+              65,
+              81
+            ],
+            "path": "factscore/factscorer.py",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "shmsw25/FActScore",
+            "status": "VERIFIED",
+            "url": "https://github.com/shmsw25/FActScore/blob/f28272deffcf33efc1f1117d5479c10bb75221a9/factscore/factscorer.py#L65-L81"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        48.33,
+        73.33
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "MIT",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.6666666666666666,
+        "maintained": null,
+        "stars": 0.6666666666666666,
+        "subscribers": 0.5
+      },
+      "pushed_at": "2025-04-13T20:41:02Z",
+      "relevance_author_ordinal": 4,
+      "repo": "shmsw25/FActScore",
+      "review_lane": "community",
+      "stars": 466
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "security",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "17ee623924b16ec6f1cbdd1028cfb3a041f3696d",
+            "claim": "DangerousWorkflow rating returns inconclusive if workflows absent, runtime error for invalid probes, min score on detected patterns.",
+            "commit": "315fcf486ec33d15721263037cf7d5394251e386",
+            "excerpt": "if !hasWorkflows(findings) {\n  return checker.CreateInconclusiveResult(name, \"no workflows found\")\n}\nif hasDWWithUntrustedCheckout(findings) || hasDWWithScriptInjection(findings) {",
+            "excerpt_sha256": "f646fc1ed301189435737189a333be81468d2592d117c4b5dacd3dae20c11e2d",
+            "level": "E2",
+            "limit": "Scoring policy only; no actual repository security scan or false-negative estimate.",
+            "lines": [
+              25,
+              62
+            ],
+            "path": "checks/evaluation/dangerous_workflow.go",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "ossf/scorecard",
+            "status": "VERIFIED",
+            "url": "https://github.com/ossf/scorecard/blob/315fcf486ec33d15721263037cf7d5394251e386/checks/evaluation/dangerous_workflow.go#L25-L62"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        50.0,
+        75.0
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.6666666666666666,
+        "maintained": null,
+        "stars": 0.6666666666666666,
+        "subscribers": 0.6666666666666666
+      },
+      "pushed_at": "2026-12-11T08:24:07Z",
+      "relevance_author_ordinal": 4,
+      "repo": "ossf/scorecard",
+      "review_lane": "community",
+      "stars": 5919
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "evaluation",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        50.0,
+        75.0
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.6666666666666666,
+        "maintained": null,
+        "stars": 0.6666666666666666,
+        "subscribers": 0.6666666666666666
+      },
+      "pushed_at": "2026-12-12T06:50:51Z",
+      "relevance_author_ordinal": 3,
+      "repo": "harbor-framework/harbor",
+      "review_lane": "community",
+      "stars": 7979
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "factuality",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        19.17,
+        44.17
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "UNKNOWN",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.16666666666666666,
+        "maintained": null,
+        "stars": 0.3333333333333333,
+        "subscribers": 0.0
+      },
+      "pushed_at": "2025-12-22T15:37:16Z",
+      "relevance_author_ordinal": 2,
+      "repo": "som-shahlab/factehr",
+      "review_lane": "community",
+      "stars": 44
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "screening",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        0.0,
+        25.0
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "UNKNOWN",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.0,
+        "maintained": null,
+        "stars": 0.0,
+        "subscribers": 0.0
+      },
+      "pushed_at": "2010-06-04T15:06:58Z",
+      "relevance_author_ordinal": 2,
+      "repo": "bwallace/citation-screening",
+      "review_lane": "community",
+      "stars": 5
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "security",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        25.0,
+        50.0
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.3333333333333333,
+        "maintained": null,
+        "stars": 0.3333333333333333,
+        "subscribers": 0.3333333333333333
+      },
+      "pushed_at": "2024-12-11T23:52:10Z",
+      "relevance_author_ordinal": 3,
+      "repo": "aquasecurity/chain-bench",
+      "review_lane": "community",
+      "stars": 769
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "evaluation",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        20.0,
+        45.0
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.0,
+        "maintained": null,
+        "stars": 0.3333333333333333,
+        "subscribers": 0.3333333333333333
+      },
+      "pushed_at": "2026-02-08T17:01:05Z",
+      "relevance_author_ordinal": 3,
+      "repo": "THUDM/AgentBench",
+      "review_lane": "community",
+      "stars": 3851
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "factuality",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        7.5,
+        32.5
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "UNKNOWN",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.16666666666666666,
+        "maintained": null,
+        "stars": 0.0,
+        "subscribers": 0.5
+      },
+      "pushed_at": "2025-06-04T12:44:30Z",
+      "relevance_author_ordinal": 3,
+      "repo": "mbzuai-nlp/fire",
+      "review_lane": "community",
+      "stars": 27
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "security",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "21306929b3b41e014887ae2bedd28b5c13986139",
+            "claim": "SQL identifies low-activity accounts within a time window and counts their stars by repository.",
+            "commit": "a912ed5f3d8601ff35b747a13024aef20eaa7622",
+            "excerpt": "GROUP BY actor_login\nHAVING\n  DATE(MIN(created_at)) = DATE(MAX(created_at))\n  AND COUNT(DISTINCT created_at) <= 2\n  AND COUNT(DISTINCT repo_name) <= 1",
+            "excerpt_sha256": "fa57fb31d4be921c5be5ce302b844f8b3a33f09074f0368b9e333b74357e8e8f",
+            "level": "E2",
+            "limit": "Heuristic indicator, not proof of fraudulent stars; query not executed.",
+            "lines": [
+              12,
+              42
+            ],
+            "path": "scripts/local/sql/dagster/stg_all_repos_with_low_activity_stars.sql",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "hehao98/StarScout",
+            "status": "VERIFIED",
+            "url": "https://github.com/hehao98/StarScout/blob/a912ed5f3d8601ff35b747a13024aef20eaa7622/scripts/local/sql/dagster/stg_all_repos_with_low_activity_stars.sql#L12-L42"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        0.0,
+        25.0
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.0,
+        "maintained": null,
+        "stars": 0.0,
+        "subscribers": 0.0
+      },
+      "pushed_at": "2026-11-19T20:19:25Z",
+      "relevance_author_ordinal": 4,
+      "repo": "hehao98/StarScout",
+      "review_lane": "community",
+      "stars": 209
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "evaluation",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "949b3dcc138794c8433d40f8f082a6b72c7f41db",
+            "claim": "eval_set accepts log, retry, sandbox, checkpoint and approval configuration arguments.",
+            "commit": "41bccc80779ba2d7c9ad32d93f3a02277439989f",
+            "excerpt": "log_dir: str | None = None,\nsandbox: SandboxEnvironmentType | None = None,\ncheckpoint: CheckpointConfig | bool | None = None,\napproval: str | list[ApprovalPolicy] | ApprovalPolicyConfig | None = None,",
+            "excerpt_sha256": "dfeea1f0d9223c81f419e5f1d3ad540fffd36e48502574841d3090d23e307a89",
+            "level": "E2",
+            "limit": "Interface surface verified; runtime isolation, recovery, and effectiveness not verified.",
+            "lines": [
+              337,
+              365
+            ],
+            "path": "src/inspect_ai/_eval/evalset.py",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "UKGovernmentBEIS/inspect_ai",
+            "status": "VERIFIED",
+            "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/41bccc80779ba2d7c9ad32d93f3a02277439989f/src/inspect_ai/_eval/evalset.py#L337-L365"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        5.0,
+        30.0
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "MIT",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.3333333333333333,
+        "maintained": null,
+        "stars": 0.0,
+        "subscribers": 0.0
+      },
+      "pushed_at": "2026-12-12T05:05:52Z",
+      "relevance_author_ordinal": 4,
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "review_lane": "relevance",
+      "stars": 3512
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "optimization",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "e67d9c6a7379304262c13b3de1de4770e90e1ea9",
+            "claim": "StrictImprovementAcceptance compares sums of new and old subsample scores, requiring a strict increase.",
+            "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+            "excerpt": "old_sum = sum(proposal.subsample_scores_before or [])\nnew_sum = sum(proposal.subsample_scores_after or [])\nreturn new_sum > old_sum",
+            "excerpt_sha256": "146d98bad6e626422fa33a032f10f5ee7398afdbe9917c4369899c574eec14b2",
+            "level": "E2",
+            "limit": "Subsample improvement alone does not imply unseen-task improvement; implementation not executed.",
+            "lines": [
+              45,
+              66
+            ],
+            "path": "src/gepa/strategies/acceptance.py",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "gepa-ai/gepa",
+            "status": "VERIFIED",
+            "url": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/src/gepa/strategies/acceptance.py#L45-L66"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        37.5,
+        62.5
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "MIT",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.5,
+        "maintained": null,
+        "stars": 0.5,
+        "subscribers": 0.5
+      },
+      "pushed_at": "2026-12-09T20:28:12Z",
+      "relevance_author_ordinal": 4,
+      "repo": "gepa-ai/gepa",
+      "review_lane": "relevance",
+      "stars": 7803
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "factuality",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "bc13b11d7f6afb5b5e7a6d1195e49a5bddf65a96",
+            "claim": "SAFE retries individual atomic-fact checks and appends successfully checked statements; exhausted failures may be absent from checked_statements.",
+            "commit": "9d27158d198ced0a9d8271a80147cae580614601",
+            "excerpt": "for atomic_fact in sentence_data['atomic_facts']:\nwhile checked_statement is None and num_fails < _MAX_PIPELINE_RETRIES:\nif isinstance(checked_statement, CheckedStatement):\n  checked_statements.append(checked_statement)",
+            "excerpt_sha256": "e782510b6d01097f8ecf76cd9254a82b416399e0d923f4b285b174966055d795",
+            "level": "E2",
+            "limit": "Direct reuse of final denominator unsafe without accounting for exhausted retries; no accuracy experiment.",
+            "lines": [
+              145,
+              186
+            ],
+            "path": "eval/safe/search_augmented_factuality_eval.py",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "google-deepmind/long-form-factuality",
+            "status": "VERIFIED",
+            "url": "https://github.com/google-deepmind/long-form-factuality/blob/9d27158d198ced0a9d8271a80147cae580614601/eval/safe/search_augmented_factuality_eval.py#L145-L186"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        75.0,
+        100.0
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "NOASSERTION",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 1.0,
+        "maintained": null,
+        "stars": 1.0,
+        "subscribers": 1.0
+      },
+      "pushed_at": "2026-06-18T12:47:42Z",
+      "relevance_author_ordinal": 4,
+      "repo": "google-deepmind/long-form-factuality",
+      "review_lane": "relevance",
+      "stars": 700
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "screening",
+      "claims": {
+        "capability": {
+          "evidence_level": "E2",
+          "observation": {
+            "blob_sha": "2b5c47adf0be08d6405d346ed0ee87c2597762b2",
+            "claim": "Learner passes optional balancing weights to classifier fit, and ranks by classifier probabilities through a querier.",
+            "commit": "c1d7dee08da4b083c713340127e571fded2046b1",
+            "excerpt": "self.classifier.fit(X, y, sample_weight=sample_weight)\nproba = self.classifier.predict_proba(X)\nreturn self.querier.query(proba[:, 1])",
+            "excerpt_sha256": "ef7eb493481430b71fa7e097fa7eee835b270d20af198a564ea0291c4755d0b5",
+            "level": "E2",
+            "limit": "Selected lines from connector response; ranking mechanism exists, domain accuracy and integration untested.",
+            "lines": [
+              159,
+              186
+            ],
+            "path": "asreview/learner.py",
+            "provenance": "connector source fragment transcribed by author; full blob bytes not locally present",
+            "repo": "asreview/asreview",
+            "status": "VERIFIED",
+            "url": "https://github.com/asreview/asreview/blob/c1d7dee08da4b083c713340127e571fded2046b1/asreview/learner.py#L159-L186"
+          },
+          "scope": "specific code fragment only",
+          "status": "VERIFIED"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        56.67,
+        81.67
+      ],
+      "decision": "REVIEW_SOURCE_ONLY",
+      "declared_license_metadata": "Apache-2.0",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 1.0,
+        "maintained": null,
+        "stars": 0.6666666666666666,
+        "subscribers": 0.8333333333333334
+      },
+      "pushed_at": "2026-12-07T18:17:43Z",
+      "relevance_author_ordinal": 4,
+      "repo": "asreview/asreview",
+      "review_lane": "explore",
+      "stars": 1087
+    },
+    {
+      "adoption": "BLOCKED",
+      "archived": false,
+      "category": "screening",
+      "claims": {
+        "capability": {
+          "evidence_level": null,
+          "observation": null,
+          "scope": "specific code fragment only",
+          "status": "UNKNOWN"
+        },
+        "integration": {
+          "evidence_level": null,
+          "reason": "no upstream installation, execution or paired task evaluation",
+          "status": "UNKNOWN"
+        },
+        "licence": {
+          "evidence_level": null,
+          "reason": "API metadata is not compatibility audit",
+          "status": "UNKNOWN"
+        },
+        "security": {
+          "evidence_level": null,
+          "reason": "no dependency or runtime security scan",
+          "status": "UNKNOWN"
+        }
+      },
+      "community_priority_interval": [
+        25.0,
+        50.0
+      ],
+      "decision": "HOLD_UNKNOWN",
+      "declared_license_metadata": "MIT",
+      "metric_coverage_pct": 75.0,
+      "percentiles": {
+        "adoption": null,
+        "forks": 0.3333333333333333,
+        "maintained": null,
+        "stars": 0.3333333333333333,
+        "subscribers": 0.3333333333333333
+      },
+      "pushed_at": "2024-06-15T14:57:53Z",
+      "relevance_author_ordinal": 1,
+      "repo": "coleygroup/molpal",
+      "review_lane": "explore",
+      "stars": 216
+    }
+  ],
+  "category_count": 5,
+  "claim_counts": {
+    "UNKNOWN": 60,
+    "VERIFIED": 8
+  },
+  "pinned_source_count": 8,
+  "purpose": "Human-supervised discovery, evidence review, and generation of a reviewable selection dossier. No automatic adoption, third-party execution, or deployment.",
+  "ranker": {
+    "lanes": {
+      "community": 12,
+      "explore": 2,
+      "relevance": 3
+    },
+    "method": "within-class midrank, score interval, reserved quotas",
+    "relevance": "human/author-assigned initial ordinal; uncalibrated",
+    "weights": {
+      "adoption": 0.1,
+      "forks": 0.15,
+      "maintained": 0.15,
+      "stars": 0.5,
+      "subscribers": 0.1
+    }
+  },
+  "source_acquisition": {
+    "budget_violation": true,
+    "call_budget": 12,
+    "distinct_queries": 12,
+    "limitations": [
+      "Search result pagination not exhausted; candidate universe deliberately incomplete.",
+      "The code evidence was collected before the local ranking implementation; the pilot is a retrospective replay, not a prospective causal test of ranking.",
+      "Network DNS blocked container downloads; upstream repositories were not installed, executed or scanned.",
+      "No independent labels for relative selection quality. No E4/E5 upstream claims."
+    ],
+    "metadata_attempts_note": "A 24-repository batch stopped at tool call limit after 16 successful full metadata reads. Eight planned refreshes not counted as successful. No completeness claim.",
+    "metadata_reused": 1,
+    "metadata_success_this_run": 16,
+    "original_query_calls": 13,
+    "queries": [
+      "active learning systematic review stars:>100",
+      "factuality evaluation atomic facts stars:>50",
+      "llm evaluation harness sandbox stars:>100",
+      "open source security scorecard stars:>100",
+      "reflective prompt optimization stars:>50",
+      "deep research agent citations stars:>100",
+      "active learning systematic review stars:>100",
+      "active learning screening in:name,description",
+      "fact verification LLM in:name,description",
+      "agent evaluation in:name,description",
+      "open source supply chain security in:name,description",
+      "prompt optimization in:name,description",
+      "systematic review screening in:name,description"
+    ],
+    "recovered_candidates": [
+      "asreview/asreview",
+      "shmsw25/FActScore",
+      "gepa-ai/gepa",
+      "ossf/scorecard",
+      "coleygroup/molpal",
+      "som-shahlab/factehr",
+      "mbzuai-nlp/fire",
+      "harbor-framework/harbor",
+      "THUDM/AgentBench",
+      "aquasecurity/chain-bench",
+      "ChaokunHong/MetaScreener",
+      "bwallace/citation-screening"
+    ],
+    "source": "GitHub connector tool results, 2026-12-12; manually transcribed selected fields. GEPA metadata from preceding research, refreshed pinned excerpt in this run. Relevance and origin are author classifications, not external measurements."
+  },
+  "source_mode": "retrospective offline replay; no live adapter",
+  "total_required_claims": 68
+}

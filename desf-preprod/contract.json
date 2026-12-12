@@ -1,0 +1,25 @@
+{
+  "version": "0.3.0-preprod",
+  "purpose": "Human-supervised discovery, evidence review, and generation of a reviewable selection dossier. No automatic adoption, third-party execution, or deployment.",
+  "iteration_limit": 2,
+  "candidate_review_limit": 24,
+  "search_query_limit": 12,
+  "meta_iteration_limit": 1,
+  "unknown_policy": "preserve; never count as verified",
+  "discovery_quotas": {"community": 0.7, "relevance": 0.2, "explore": 0.1},
+  "priority_weights": {"stars": 0.5, "forks": 0.15, "maintained": 0.15, "subscribers": 0.1, "adoption": 0.1},
+  "priority_policy": "within capability class; missing values produce intervals; ranking is not evidence; deterministic seeded exploration",
+  "evidence_kinds": {"E0":"claim", "E1":"documentation", "E2":"source implementation", "E3":"test material", "E4":"executed local verification", "E5":"paired domain validation", "E6":"operational evidence"},
+  "candidate_required": ["capability", "licence", "security", "integration"],
+  "dossier_minimum": "source-pinned evidence OR explicit UNKNOWN for every required claim; no unverified recommendation may be marked adopted",
+  "human_gate": "human review only; adoption requires E4/E5 and separate authorization, beyond this package",
+  "release_checks": {
+    "unit_and_negative_tests": "all frozen tests pass; no silent missing evidence or invalid release transition",
+    "holdout": "all frozen adversarial scenarios handled; no automatic acceptance of unknown/failed critical facts",
+    "real_pilot": "at least 3 capability classes and 6 real repositories, pinned code for at least 6 candidates, every required claim accounted for, source vs runtime clearly distinguished",
+    "meta_evaluation": "compare old and new on frozen cases with exact denominators; no critical regression; report performance uncertainty",
+    "operator_replay": "fresh offline execution produces dossier, audit and verification with no external credential",
+    "readiness": "limited HUMAN_REVIEW_PREPROD only if all checks met; autonomous/production adoption always blocked"
+  },
+  "scope_exclusions": ["external search completeness", "independently labelled real-world selection superiority", "real upstream install or security scans", "authenticated approval, multi-user security, automated adoption", "full external evidence authenticity from local hashes alone"]
+}

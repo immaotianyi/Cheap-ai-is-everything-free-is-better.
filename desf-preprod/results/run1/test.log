@@ -1,0 +1,33 @@
+test_all_frozen_cases (test_core.FrozenCases.test_all_frozen_cases) ... ok
+test_no_regression_in_proxy (test_core.FrozenCases.test_no_regression_in_proxy) ... ok
+test_budget_prevents_duplicate_case_whitespace (test_core.NegativeCases.test_budget_prevents_duplicate_case_whitespace) ... ok
+test_budget_rejects_invalid (test_core.NegativeCases.test_budget_rejects_invalid) ... ok
+test_chain_mutation (test_core.NegativeCases.test_chain_mutation) ... ok
+test_draft_receipt (test_core.NegativeCases.test_draft_receipt) ... ok
+test_evidence_duplicate (test_core.NegativeCases.test_evidence_duplicate) ... ok
+test_evidence_invalid_commit (test_core.NegativeCases.test_evidence_invalid_commit) ... ok
+test_evidence_runtime_escalation (test_core.NegativeCases.test_evidence_runtime_escalation) ... ok
+test_evidence_traversal (test_core.NegativeCases.test_evidence_traversal) ... ok
+test_mandatory_na_not_accepted (test_core.NegativeCases.test_mandatory_na_not_accepted) ... ok
+test_meta_limit (test_core.NegativeCases.test_meta_limit) ... ok
+test_no_adopt_permission (test_core.NegativeCases.test_no_adopt_permission) ... ok
+test_no_duplicate_selection (test_core.NegativeCases.test_no_duplicate_selection) ... ok
+test_no_implicit_approval (test_core.NegativeCases.test_no_implicit_approval) ... ok
+test_no_regression_even_if_net_improves (test_core.NegativeCases.test_no_regression_even_if_net_improves) ... ok
+test_no_unknown_candidate_approval (test_core.NegativeCases.test_no_unknown_candidate_approval) ... ok
+test_percentile_ties (test_core.NegativeCases.test_percentile_ties) ... ok
+test_priority_interval (test_core.NegativeCases.test_priority_interval) ... ok
+test_promotion_missing_results (test_core.NegativeCases.test_promotion_missing_results) ... ok
+test_quota_under_budget (test_core.NegativeCases.test_quota_under_budget) ... ok
+test_real_dossier_coverage (test_core.NegativeCases.test_real_dossier_coverage) ... ok
+test_real_replay_retains_overrun (test_core.NegativeCases.test_real_replay_retains_overrun) ... ok
+test_release_requires_exact_checks (test_core.NegativeCases.test_release_requires_exact_checks) ... ok
+test_stale_receipt (test_core.NegativeCases.test_stale_receipt) ... ok
+test_undeclared_claim (test_core.NegativeCases.test_undeclared_claim) ... ok
+test_unknown_explicit (test_core.NegativeCases.test_unknown_explicit) ... ok
+test_unknown_status_not_pass (test_core.NegativeCases.test_unknown_status_not_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.004s
+
+OK

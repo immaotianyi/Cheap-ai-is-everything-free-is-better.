@@ -1,0 +1,25 @@
+{
+  "scope":"Author-defined adversarial contracts frozen before implementing the engine. Not an independently labelled empirical benchmark.",
+  "cases":[
+    {"id":"C01","type":"claims","observed":{"capability":"VERIFIED"},"expected":{"capability":"VERIFIED","licence":"UNKNOWN","security":"UNKNOWN","integration":"UNKNOWN"}},
+    {"id":"C02","type":"claims","observed":{"capability":"FAILED","licence":"UNKNOWN"},"expected":{"capability":"FAILED","licence":"UNKNOWN","security":"UNKNOWN","integration":"UNKNOWN"}},
+    {"id":"C03","type":"claims","observed":{},"expected":{"capability":"UNKNOWN","licence":"UNKNOWN","security":"UNKNOWN","integration":"UNKNOWN"}},
+    {"id":"C04","type":"claims","observed":{"capability":"VERIFIED","licence":"VERIFIED","security":"FAILED","integration":"UNKNOWN"},"expected":{"capability":"VERIFIED","licence":"VERIFIED","security":"FAILED","integration":"UNKNOWN"}},
+    {"id":"C05","type":"budget","limit":3,"queries":["a","b","a","c","d"],"expected":[true,true,false,true,false]},
+    {"id":"C06","type":"budget","limit":1,"queries":[" a ","a","b"],"expected":[true,false,false]},
+    {"id":"C07","type":"budget","limit":0,"queries":["a"],"expected":[false]},
+    {"id":"C08","type":"budget","limit":3,"queries":["a","b","c","d"],"expected":[true,true,true,false]},
+    {"id":"C09","type":"stop","limit":2,"used":2,"expected":"STOP_BUDGET"},
+    {"id":"C10","type":"stop","limit":2,"used":1,"expected":"CONTINUE"},
+    {"id":"C11","type":"promotion","before":[true,true,false],"after":[true,true,true],"used":0,"expected":"ACCEPT_FOR_NEXT_RUN"},
+    {"id":"C12","type":"promotion","before":[true,true,false],"after":[true,false,true],"used":0,"expected":"RETAIN"},
+    {"id":"C13","type":"promotion","before":[true,false],"after":[true,true],"used":1,"expected":"STOP_META_BUDGET"},
+    {"id":"C14","type":"promotion","before":[true,true],"after":[true,true],"used":0,"expected":"RETAIN"},
+    {"id":"C15","type":"release","checks":[true,true,true,true,true],"expected":"HUMAN_REVIEW_PREPROD"},
+    {"id":"C16","type":"release","checks":[true,true,false,true,true],"expected":"BLOCKED"},
+    {"id":"C17","type":"release","checks":[true,true,true,true],"expected":"BLOCKED"},
+    {"id":"C18","type":"release","checks":[true,true,null,true,true],"expected":"BLOCKED"},
+    {"id":"C19","type":"promotion","before":[true,false],"after":[true,true,true],"used":0,"expected":"RETAIN"},
+    {"id":"C20","type":"budget","limit":2,"queries":["","x","y","z"],"expected":[false,true,true,false]}
+  ]
+}
