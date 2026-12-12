@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: bc1a10c0e53586e4feaf5b6c9b51f99fc8562c99. This atomic checkpoint commits the actual R08 executable research envelope before reference preparation.
+Last verified parent: 1737f2b3f8cefc8cd27c54e905870233067fc49d. R08 reference batch 1 recorded; 10 controlled workflow self-tests passed.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -18,3 +18,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## R08 implementation checkpoint
 [Executable workflow](sieve_live/research_workflow.mjs), [pre-run clarification](experiments/snowball-r08-workflow/implementation-clarification.json). Reuses R07 provenance default; exact read-only source bytes, strict YAML subset, budget, search channels, calibration ledger and both complete workflow policies. Next: execute self-tests, then freeze independent 11 references; do not search evaluation tasks until calibration and credit frozen. Global axes unchanged.
+
+## R08 reference batch 1
+[{"id":"C01","status":"FROZEN","repo":"actions/setup-go","commit":"7b8cf10d4e4a01d4992d18a89f4d7dc5a3e6d6f4","required":["go-version"],"inputs":7,"using":"node16","errors":[]},{"id":"C02","status":"FROZEN","repo":"actions/setup-node","commit":"49933ea5288caeca8642d1e84afbd3f7d6820020","required":["node-version","cache"],"inputs":12,"using":"node20","errors":[]},{"id":"C03","status":"FROZEN","repo":"docker/login-action","commit":"343f7c4344506bcbf9b4de18042ae17996df046d","required":["registry","username","password"],"inputs":5,"using":"node20","errors":[]},{"id":"C04","status":"FROZEN","repo":"docker/metadata-action","commit":"96383f45573cb7f253c731d3b3ab81c87ef81934","required":["images"],"inputs":9,"using":"node20","errors":[]}]. Next: reference batch 2 T01–T04, then batch 3 T05–T07. No policy searches run. Preserve any blocked reference.

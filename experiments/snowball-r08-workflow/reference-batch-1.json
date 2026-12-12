@@ -1,0 +1,405 @@
+{
+  "frozen_commit": "1737f2b3f8cefc8cd27c54e905870233067fc49d",
+  "batch": 1,
+  "rows": [
+    {
+      "id": "C01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/go.yml",
+        "blob": "215474073318517ed321606f9638de0d7fa94f54",
+        "line": 20,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-go",
+      "required_inputs": [
+        "go-version"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192624594,
+      "full_name": "actions/setup-go",
+      "commit": "7b8cf10d4e4a01d4992d18a89f4d7dc5a3e6d6f4",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "12b47b6973d9c4b17b6d2a2bb4279646af493b4f",
+        "size": 1623,
+        "inputs": [
+          "go-version",
+          "go-version-file",
+          "check-latest",
+          "token",
+          "cache",
+          "cache-dependency-path",
+          "architecture"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "go-version": {
+            "line": 5,
+            "key": "go-version"
+          },
+          "go-version-file": {
+            "line": 7,
+            "key": "go-version-file"
+          },
+          "check-latest": {
+            "line": 9,
+            "key": "check-latest"
+          },
+          "token": {
+            "line": 12,
+            "key": "token"
+          },
+          "cache": {
+            "line": 15,
+            "key": "cache"
+          },
+          "cache-dependency-path": {
+            "line": 18,
+            "key": "cache-dependency-path"
+          },
+          "architecture": {
+            "line": 20,
+            "key": "architecture"
+          }
+        },
+        "using_anchor": {
+          "line": 28,
+          "key": "using"
+        }
+      },
+      "blob_sha": "12b47b6973d9c4b17b6d2a2bb4279646af493b4f"
+    },
+    {
+      "id": "C02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/node.js.yml",
+        "blob": "d5ccc1494a2ffce6ef899211c3bcf19401fb8a13",
+        "line": 25,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-node",
+      "required_inputs": [
+        "node-version",
+        "cache"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 189476904,
+      "full_name": "actions/setup-node",
+      "commit": "49933ea5288caeca8642d1e84afbd3f7d6820020",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "ef58e69919a94e6a823d333159fad95e2720c896",
+        "size": 2614,
+        "inputs": [
+          "always-auth",
+          "node-version",
+          "node-version-file",
+          "architecture",
+          "check-latest",
+          "registry-url",
+          "scope",
+          "token",
+          "cache",
+          "cache-dependency-path",
+          "mirror",
+          "mirror-token"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "always-auth": {
+            "line": 5,
+            "key": "always-auth"
+          },
+          "node-version": {
+            "line": 8,
+            "key": "node-version"
+          },
+          "node-version-file": {
+            "line": 10,
+            "key": "node-version-file"
+          },
+          "architecture": {
+            "line": 12,
+            "key": "architecture"
+          },
+          "check-latest": {
+            "line": 14,
+            "key": "check-latest"
+          },
+          "registry-url": {
+            "line": 17,
+            "key": "registry-url"
+          },
+          "scope": {
+            "line": 19,
+            "key": "scope"
+          },
+          "token": {
+            "line": 21,
+            "key": "token"
+          },
+          "cache": {
+            "line": 24,
+            "key": "cache"
+          },
+          "cache-dependency-path": {
+            "line": 26,
+            "key": "cache-dependency-path"
+          },
+          "mirror": {
+            "line": 28,
+            "key": "mirror"
+          },
+          "mirror-token": {
+            "line": 30,
+            "key": "mirror-token"
+          }
+        },
+        "using_anchor": {
+          "line": 40,
+          "key": "using"
+        }
+      },
+      "blob_sha": "ef58e69919a94e6a823d333159fad95e2720c896"
+    },
+    {
+      "id": "C03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 58,
+        "used_ref": "343f7c4344506bcbf9b4de18042ae17996df046d"
+      },
+      "expected_repo": "docker/login-action",
+      "required_inputs": [
+        "registry",
+        "username",
+        "password"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 287743349,
+      "full_name": "docker/login-action",
+      "commit": "343f7c4344506bcbf9b4de18042ae17996df046d",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "3a0856d087970aff853a0b7c6152903391f054ea",
+        "size": 908,
+        "inputs": [
+          "registry",
+          "username",
+          "password",
+          "ecr",
+          "logout"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "registry": {
+            "line": 10,
+            "key": "registry"
+          },
+          "username": {
+            "line": 13,
+            "key": "username"
+          },
+          "password": {
+            "line": 16,
+            "key": "password"
+          },
+          "ecr": {
+            "line": 19,
+            "key": "ecr"
+          },
+          "logout": {
+            "line": 23,
+            "key": "logout"
+          }
+        },
+        "using_anchor": {
+          "line": 29,
+          "key": "using"
+        }
+      },
+      "blob_sha": "3a0856d087970aff853a0b7c6152903391f054ea"
+    },
+    {
+      "id": "C04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 68,
+        "used_ref": "96383f45573cb7f253c731d3b3ab81c87ef81934"
+      },
+      "expected_repo": "docker/metadata-action",
+      "required_inputs": [
+        "images"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 306769011,
+      "full_name": "docker/metadata-action",
+      "commit": "96383f45573cb7f253c731d3b3ab81c87ef81934",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "238c588060bdb939d6c3f446443f6eaf48084a5b",
+        "size": 1480,
+        "inputs": [
+          "context",
+          "images",
+          "tags",
+          "flavor",
+          "labels",
+          "sep-tags",
+          "sep-labels",
+          "bake-target",
+          "github-token"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "context": {
+            "line": 10,
+            "key": "context"
+          },
+          "images": {
+            "line": 14,
+            "key": "images"
+          },
+          "tags": {
+            "line": 17,
+            "key": "tags"
+          },
+          "flavor": {
+            "line": 20,
+            "key": "flavor"
+          },
+          "labels": {
+            "line": 23,
+            "key": "labels"
+          },
+          "sep-tags": {
+            "line": 26,
+            "key": "sep-tags"
+          },
+          "sep-labels": {
+            "line": 29,
+            "key": "sep-labels"
+          },
+          "bake-target": {
+            "line": 32,
+            "key": "bake-target"
+          },
+          "github-token": {
+            "line": 35,
+            "key": "github-token"
+          }
+        },
+        "using_anchor": {
+          "line": 53,
+          "key": "using"
+        }
+      },
+      "blob_sha": "238c588060bdb939d6c3f446443f6eaf48084a5b"
+    }
+  ],
+  "attempts": 10,
+  "selftests": [
+    {
+      "name": "simple inputs and runs",
+      "pass": true
+    },
+    {
+      "name": "duplicate input rejected",
+      "pass": true
+    },
+    {
+      "name": "aliases rejected",
+      "pass": true
+    },
+    {
+      "name": "nested keys not input",
+      "pass": true
+    },
+    {
+      "name": "GitHub exact host",
+      "pass": true
+    },
+    {
+      "name": "unsafe redirect",
+      "pass": true
+    },
+    {
+      "name": "zero is metric",
+      "pass": true
+    },
+    {
+      "name": "pre-call budget and dedup",
+      "pass": true
+    },
+    {
+      "name": "context preference",
+      "pass": true
+    },
+    {
+      "name": "required unknown remains unknown",
+      "pass": true
+    }
+  ]
+}
