@@ -1,0 +1,657 @@
+{
+  "id": "EVAL-R02",
+  "contract_commit": "f4019ad1876530483bea0b00877c0736ee37721e",
+  "sample_commit": "46b5622e4ca02f510996e880761c20eddbfbf629",
+  "evaluator_commit": "f6337475f49bdef50ea6062ec8bc0b8055c39777",
+  "evaluator_blob": "636a65f029966621d2a8c5c4d876b3259866c1da",
+  "exact_executed_source_match": true,
+  "selftests": [
+    {
+      "name": "valid locator",
+      "pass": true
+    },
+    {
+      "name": "invalid reversed span",
+      "pass": true
+    },
+    {
+      "name": "traversal",
+      "pass": true
+    },
+    {
+      "name": "empty file",
+      "pass": true
+    },
+    {
+      "name": "trailing newline",
+      "pass": true
+    },
+    {
+      "name": "CRLF",
+      "pass": true
+    },
+    {
+      "name": "resolved",
+      "pass": true
+    },
+    {
+      "name": "out of bounds",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "pass": true
+    },
+    {
+      "name": "wrong identity",
+      "pass": true
+    },
+    {
+      "name": "missing rating",
+      "pass": true
+    },
+    {
+      "name": "rating bounds",
+      "pass": true
+    },
+    {
+      "name": "threshold",
+      "pass": true
+    },
+    {
+      "name": "token overlap",
+      "pass": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "heatmap from 3d coordinates",
+      "candidates": [
+        {
+          "url": "https://github.com/twpayne/go-geom/blob/e21b3afba225b21d05fbcbeb8ece2c79c96554c5/xy/cga.go#L231-L248",
+          "first_record_index": 3,
+          "ratings": [
+            {
+              "record_index": 3,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/go-gl/gl/blob/bf2b1f2f34d7f6a60a99a830f65dcd6afb0c6587/v3.1/gles2/package.go#L9402-L9404",
+          "first_record_index": 19,
+          "ratings": [
+            {
+              "record_index": 19,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/cloudfoundry/bosh-utils/blob/757f0ce2bf30bab7848e17679ca54f74e574facb/httpclient/socksify.go#L25-L107",
+          "first_record_index": 34,
+          "ratings": [
+            {
+              "record_index": 34,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 0,
+          "outcome": "FAIL"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/twpayne/go-geom/blob/e21b3afba225b21d05fbcbeb8ece2c79c96554c5/xy/cga.go#L231-L248",
+        "rating": 1,
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "url": "https://github.com/twpayne/go-geom/blob/e21b3afba225b21d05fbcbeb8ece2c79c96554c5/xy/cga.go#L231-L248",
+        "rating": 1,
+        "outcome": "FAIL"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    },
+    {
+      "id": "T02",
+      "language": "Go",
+      "query": "extract data from html content",
+      "candidates": [
+        {
+          "url": "https://github.com/urandom/readeef/blob/63b79a7bde3f3da1f4b6b3224235c346a34906f0/content/repo/logging/extract.go#L27-L35",
+          "first_record_index": 6,
+          "ratings": [
+            {
+              "record_index": 6,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 2,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/kataras/iris/blob/6aafc0b9d5e97d0c52e325d8c4b4d23d61eb3f9d/context/context.go#L2767-L2770",
+          "first_record_index": 33,
+          "ratings": [
+            {
+              "record_index": 33,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/aymerick/douceur/blob/f9e29746e1161076eae141dd235f5d98b546ec3e/inliner/inliner.go#L93-L102",
+          "first_record_index": 36,
+          "ratings": [
+            {
+              "record_index": 36,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/urandom/readeef/blob/63b79a7bde3f3da1f4b6b3224235c346a34906f0/content/repo/logging/extract.go#L27-L35",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "url": "https://github.com/urandom/readeef/blob/63b79a7bde3f3da1f4b6b3224235c346a34906f0/content/repo/logging/extract.go#L27-L35",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    },
+    {
+      "id": "T03",
+      "language": "Go",
+      "query": "get current process id",
+      "candidates": [
+        {
+          "url": "https://github.com/go-vgo/robotgo/blob/d643b9ffe5a44c524740136edc428be68ddbecae/examples/window/main.go#L30-L52",
+          "first_record_index": 7,
+          "ratings": [
+            {
+              "record_index": 7,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/runtime/v2/runhcs/service.go#L178-L183",
+          "first_record_index": 72,
+          "ratings": [
+            {
+              "record_index": 72,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/windows/task.go#L404-L410",
+          "first_record_index": 94,
+          "ratings": [
+            {
+              "record_index": 94,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/go-vgo/robotgo/blob/d643b9ffe5a44c524740136edc428be68ddbecae/examples/window/main.go#L30-L52",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "url": "https://github.com/go-vgo/robotgo/blob/d643b9ffe5a44c524740136edc428be68ddbecae/examples/window/main.go#L30-L52",
+        "rating": 0,
+        "outcome": "FAIL"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    },
+    {
+      "id": "T04",
+      "language": "Go",
+      "query": "get inner html",
+      "candidates": [
+        {
+          "url": "https://github.com/labstack/echo/blob/5d2c33ad5dbb78540a56dd08d09d91f991bc3156/context.go#L402-L404",
+          "first_record_index": 8,
+          "ratings": [
+            {
+              "record_index": 8,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/yosssi/ace/blob/2b21b56204aee785bf8d500c3f9dcbe3ed7d4515/helper_method_content.go#L16-L39",
+          "first_record_index": 76,
+          "ratings": [
+            {
+              "record_index": 76,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        },
+        {
+          "url": "https://github.com/zorkian/go-datadog-api/blob/fcf4c3b6edfd28f3bf01965725f290489b10d1ec/datadog-accessors.go#L18618-L18623",
+          "first_record_index": 99,
+          "ratings": [
+            {
+              "record_index": 99,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1,
+          "overlap": 0,
+          "outcome": "FAIL"
+        }
+      ],
+      "baseline": {
+        "url": "https://github.com/labstack/echo/blob/5d2c33ad5dbb78540a56dd08d09d91f991bc3156/context.go#L402-L404",
+        "rating": 1,
+        "outcome": "FAIL"
+      },
+      "challenger": {
+        "url": "https://github.com/labstack/echo/blob/5d2c33ad5dbb78540a56dd08d09d91f991bc3156/context.go#L402-L404",
+        "rating": 1,
+        "outcome": "FAIL"
+      },
+      "ordinal_comparison": "TIE",
+      "binary_comparison": "TIE"
+    }
+  ],
+  "locator_audit": [
+    {
+      "task": "T01",
+      "url": "https://github.com/twpayne/go-geom/blob/e21b3afba225b21d05fbcbeb8ece2c79c96554c5/xy/cga.go#L231-L248",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "twpayne/go-geom",
+        "commit": "e21b3afba225b21d05fbcbeb8ece2c79c96554c5",
+        "path": "xy/cga.go",
+        "start": 231,
+        "end": 248
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "twpayne/go-geom",
+        "path": "xy/cga.go",
+        "commit": "e21b3afba225b21d05fbcbeb8ece2c79c96554c5",
+        "line_count": 371,
+        "reported_blob": "c6e521ef430c3f8f9461dda66886e899ccf448a0",
+        "reported_url": "https://github.com/twpayne/go-geom/blob/e21b3afba225b21d05fbcbeb8ece2c79c96554c5/xy/cga.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T01",
+      "url": "https://github.com/go-gl/gl/blob/bf2b1f2f34d7f6a60a99a830f65dcd6afb0c6587/v3.1/gles2/package.go#L9402-L9404",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "go-gl/gl",
+        "commit": "bf2b1f2f34d7f6a60a99a830f65dcd6afb0c6587",
+        "path": "v3.1/gles2/package.go",
+        "start": 9402,
+        "end": 9404
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "go-gl/gl",
+        "path": "v3.1/gles2/package.go",
+        "commit": "bf2b1f2f34d7f6a60a99a830f65dcd6afb0c6587",
+        "line_count": 11247,
+        "reported_blob": "0919b1d046f3d3ebc62420a281df17de0539db12",
+        "reported_url": "https://github.com/go-gl/gl/blob/bf2b1f2f34d7f6a60a99a830f65dcd6afb0c6587/v3.1/gles2/package.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T01",
+      "url": "https://github.com/cloudfoundry/bosh-utils/blob/757f0ce2bf30bab7848e17679ca54f74e574facb/httpclient/socksify.go#L25-L107",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "cloudfoundry/bosh-utils",
+        "commit": "757f0ce2bf30bab7848e17679ca54f74e574facb",
+        "path": "httpclient/socksify.go",
+        "start": 25,
+        "end": 107
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "cloudfoundry/bosh-utils",
+        "path": "httpclient/socksify.go",
+        "commit": "757f0ce2bf30bab7848e17679ca54f74e574facb",
+        "line_count": 113,
+        "reported_blob": "bd1dc70f8224b39b271d49d86734aaf128a9ae81",
+        "reported_url": "https://github.com/cloudfoundry/bosh-utils/blob/757f0ce2bf30bab7848e17679ca54f74e574facb/httpclient/socksify.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T02",
+      "url": "https://github.com/urandom/readeef/blob/63b79a7bde3f3da1f4b6b3224235c346a34906f0/content/repo/logging/extract.go#L27-L35",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "urandom/readeef",
+        "commit": "63b79a7bde3f3da1f4b6b3224235c346a34906f0",
+        "path": "content/repo/logging/extract.go",
+        "start": 27,
+        "end": 35
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "urandom/readeef",
+        "path": "content/repo/logging/extract.go",
+        "commit": "63b79a7bde3f3da1f4b6b3224235c346a34906f0",
+        "line_count": 35,
+        "reported_blob": "9ba3405da2e7d62397f3f83f9fbb201d0fb21e84",
+        "reported_url": "https://github.com/urandom/readeef/blob/63b79a7bde3f3da1f4b6b3224235c346a34906f0/content/repo/logging/extract.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T02",
+      "url": "https://github.com/kataras/iris/blob/6aafc0b9d5e97d0c52e325d8c4b4d23d61eb3f9d/context/context.go#L2767-L2770",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "kataras/iris",
+        "commit": "6aafc0b9d5e97d0c52e325d8c4b4d23d61eb3f9d",
+        "path": "context/context.go",
+        "start": 2767,
+        "end": 2770
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "kataras/iris",
+        "path": "context/context.go",
+        "commit": "6aafc0b9d5e97d0c52e325d8c4b4d23d61eb3f9d",
+        "line_count": 3537,
+        "reported_blob": "f437e447507ac04d4b94625b10f2b4224c07f46d",
+        "reported_url": "https://github.com/kataras/iris/blob/6aafc0b9d5e97d0c52e325d8c4b4d23d61eb3f9d/context/context.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T02",
+      "url": "https://github.com/aymerick/douceur/blob/f9e29746e1161076eae141dd235f5d98b546ec3e/inliner/inliner.go#L93-L102",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "aymerick/douceur",
+        "commit": "f9e29746e1161076eae141dd235f5d98b546ec3e",
+        "path": "inliner/inliner.go",
+        "start": 93,
+        "end": 102
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "aymerick/douceur",
+        "path": "inliner/inliner.go",
+        "commit": "f9e29746e1161076eae141dd235f5d98b546ec3e",
+        "line_count": 243,
+        "reported_blob": "842a92d434ab2ad04d5a065f6a6b0fed41ae004e",
+        "reported_url": "https://github.com/aymerick/douceur/blob/f9e29746e1161076eae141dd235f5d98b546ec3e/inliner/inliner.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T03",
+      "url": "https://github.com/go-vgo/robotgo/blob/d643b9ffe5a44c524740136edc428be68ddbecae/examples/window/main.go#L30-L52",
+      "rating": 0,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "go-vgo/robotgo",
+        "commit": "d643b9ffe5a44c524740136edc428be68ddbecae",
+        "path": "examples/window/main.go",
+        "start": 30,
+        "end": 52
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "go-vgo/robotgo",
+        "path": "examples/window/main.go",
+        "commit": "d643b9ffe5a44c524740136edc428be68ddbecae",
+        "line_count": 139,
+        "reported_blob": "65f1389018d83f1a39f9c21acd436d9a47430f7e",
+        "reported_url": "https://github.com/go-vgo/robotgo/blob/d643b9ffe5a44c524740136edc428be68ddbecae/examples/window/main.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T03",
+      "url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/runtime/v2/runhcs/service.go#L178-L183",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "containerd/containerd",
+        "commit": "a17c8095716415cebb1157a27db5fccace56b0fc",
+        "path": "runtime/v2/runhcs/service.go",
+        "start": 178,
+        "end": 183
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "containerd/containerd",
+        "path": "runtime/v2/runhcs/service.go",
+        "commit": "a17c8095716415cebb1157a27db5fccace56b0fc",
+        "line_count": 1076,
+        "reported_blob": "ee6f9b72e19cc74bec2a6c47186f4f79228aeeb3",
+        "reported_url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/runtime/v2/runhcs/service.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T03",
+      "url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/windows/task.go#L404-L410",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "containerd/containerd",
+        "commit": "a17c8095716415cebb1157a27db5fccace56b0fc",
+        "path": "windows/task.go",
+        "start": 404,
+        "end": 410
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "containerd/containerd",
+        "path": "windows/task.go",
+        "commit": "a17c8095716415cebb1157a27db5fccace56b0fc",
+        "line_count": 464,
+        "reported_blob": "c2c23aff106053ce531180bd788a63e7055ee18b",
+        "reported_url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/windows/task.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T04",
+      "url": "https://github.com/labstack/echo/blob/5d2c33ad5dbb78540a56dd08d09d91f991bc3156/context.go#L402-L404",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "labstack/echo",
+        "commit": "5d2c33ad5dbb78540a56dd08d09d91f991bc3156",
+        "path": "context.go",
+        "start": 402,
+        "end": 404
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "labstack/echo",
+        "path": "context.go",
+        "commit": "5d2c33ad5dbb78540a56dd08d09d91f991bc3156",
+        "line_count": 606,
+        "reported_blob": "98cf50bc00fd65a69d2a0d491b2cda96466b3872",
+        "reported_url": "https://github.com/labstack/echo/blob/5d2c33ad5dbb78540a56dd08d09d91f991bc3156/context.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T04",
+      "url": "https://github.com/yosssi/ace/blob/2b21b56204aee785bf8d500c3f9dcbe3ed7d4515/helper_method_content.go#L16-L39",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "yosssi/ace",
+        "commit": "2b21b56204aee785bf8d500c3f9dcbe3ed7d4515",
+        "path": "helper_method_content.go",
+        "start": 16,
+        "end": 39
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "yosssi/ace",
+        "path": "helper_method_content.go",
+        "commit": "2b21b56204aee785bf8d500c3f9dcbe3ed7d4515",
+        "line_count": 57,
+        "reported_blob": "e96328588ec07c0146833b20436067dc60445740",
+        "reported_url": "https://github.com/yosssi/ace/blob/2b21b56204aee785bf8d500c3f9dcbe3ed7d4515/helper_method_content.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    },
+    {
+      "task": "T04",
+      "url": "https://github.com/zorkian/go-datadog-api/blob/fcf4c3b6edfd28f3bf01965725f290489b10d1ec/datadog-accessors.go#L18618-L18623",
+      "rating": 1,
+      "outcome": "FAIL",
+      "locator": {
+        "repository": "zorkian/go-datadog-api",
+        "commit": "fcf4c3b6edfd28f3bf01965725f290489b10d1ec",
+        "path": "datadog-accessors.go",
+        "start": 18618,
+        "end": 18623
+      },
+      "snapshot": {
+        "status": "FETCHED",
+        "repository": "zorkian/go-datadog-api",
+        "path": "datadog-accessors.go",
+        "commit": "fcf4c3b6edfd28f3bf01965725f290489b10d1ec",
+        "line_count": 21064,
+        "reported_blob": "43b36ffbafaf472b518d63ac918d5117532bbf93",
+        "reported_url": "https://github.com/zorkian/go-datadog-api/blob/fcf4c3b6edfd28f3bf01965725f290489b10d1ec/datadog-accessors.go"
+      },
+      "baseline": "BOUND",
+      "candidate": "LOCATOR_RESOLVED",
+      "reason": "RANGE_PRESENT"
+    }
+  ],
+  "counts": {
+    "candidates": 12,
+    "reference_outcomes": {
+      "FAIL": 12
+    },
+    "baseline_locator": {
+      "BOUND": 12
+    },
+    "candidate_locator": {
+      "LOCATOR_RESOLVED": 12
+    },
+    "resolved_but_irrelevant": 12,
+    "natural_out_of_range": 0,
+    "ordinal_comparison": {
+      "TIE": 4
+    },
+    "binary_comparison": {
+      "TIE": 4
+    },
+    "baseline_task_outcomes": {
+      "FAIL": 4
+    },
+    "challenger_task_outcomes": {
+      "FAIL": 4
+    }
+  },
+  "cost": {
+    "dataset_read_attempts": 1,
+    "upstream_file_read_attempts": 12,
+    "upstream_success": 12,
+    "grader_llm_calls": 0,
+    "external_code_execution": 0,
+    "new_dependencies": 0,
+    "retries": 0,
+    "underlying_http_requests": "UNKNOWN",
+    "money": "UNKNOWN",
+    "tokens": "UNKNOWN",
+    "time": "UNKNOWN",
+    "human_effort": "UNKNOWN"
+  },
+  "decision": {
+    "source_locator": "INCONCLUSIVE_RETRY",
+    "relevance": "EXTERNAL_LABEL_FEASIBILITY_ONLY",
+    "reason": "No label >=2 in frozen sample; no demonstrated positive selection ability. Retain sample and evaluate sampling bias. Locator reachability is not semantic relevance. Full excerpt/blob check not evaluated.",
+    "actual_champion": "0.3.1-preprod",
+    "promotion": "BLOCKED",
+    "preproduction": "NOT_DEMONSTRATED"
+  },
+  "limitations": [
+    "Dataset labels are external historic human judgments, not contemporary task outcomes or independently adjudicated current evaluations.",
+    "First four groups are all Go; no positive candidate; no representativeness.",
+    "Locator source snapshots were fetched via connector, hashes reported, not independently recomputed; no full expected excerpts/blob in dataset.",
+    "Baseline and challenger are trivial selection proxies, not complete SIEVE.",
+    "No third-party code executed; only metadata persisted."
+  ]
+}
