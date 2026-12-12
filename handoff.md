@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 313c7725a8e788853977e52cc4ec15cee210e46b. R12 calibration:C03 actual acquisition checkpoint.
+Last verified parent: 8ee43f4956b3f43bbce7a9b4c235c5711685f33a. R12 calibration:C04 actual acquisition checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -50,3 +50,6 @@ Last verified parent: 313c7725a8e788853977e52cc4ec15cee210e46b. R12 calibration:
 
 ## R12 actual calibration:C03
 [{"id":"C03","policy":"baseline","route":"direct","attempts":1,"selected":"createHash","source":"doc/api/crypto.md","errors":[]},{"id":"C03","policy":"baseline","route":"code","attempts":2,"selected":"createHash","source":"doc/api/crypto.md","errors":[]}]. Next retrieve native calibration judge, freeze credit only after independent source parity. No evaluation run.
+
+## R12 actual calibration:C04
+[{"id":"C04","policy":"baseline","route":"direct","attempts":1,"selected":"subtle.digest","source":"doc/api/webcrypto.md","errors":[]},{"id":"C04","policy":"baseline","route":"code","attempts":2,"selected":"subtle.digest","source":"doc/api/webcrypto.md","errors":[]}]. Next retrieve native calibration judge, freeze credit only after independent source parity. No evaluation run.
