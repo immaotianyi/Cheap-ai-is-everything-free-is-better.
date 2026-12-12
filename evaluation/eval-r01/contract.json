@@ -1,0 +1,84 @@
+{
+  "id": "EVAL-R01",
+  "parent": "74f3b8a040420ed754c1175ebd5553b0539e18d9",
+  "protocol": "EVALUATION.md v0.1",
+  "hypothesis_family": "SOURCE_LOCATOR_BINDING",
+  "attempt": 1,
+  "max_attempts": 3,
+  "scope": "controlled qualification of a narrow evidence-binding check on eight previously observed real source records; no autonomous SIEVE promotion, no semantic truth or independent generalization claim",
+  "input": {
+    "repo": "immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded",
+    "path": "desf-preprod/evidence/claims.json",
+    "ref": "74f3b8a040420ed754c1175ebd5553b0539e18d9",
+    "expected_records": 8,
+    "expected_blob": "3cf953217366ae94ed0fa7ab4d90ffaab1e3818e"
+  },
+  "comparison": {
+    "baseline": "syntax-only proxy of current evidence_records importer; not an execution of DESF",
+    "candidate": "same syntax plus connector-reported pinned blob match and ordered normalized excerpt substrings within the declared inclusive line span; unavailable source -> UNKNOWN; no semantic judgment",
+    "reference": "existing real original evidence records re-read from their exact upstream pinned commits; controlled faults assigned by intervention, with fetched source used to check preconditions. Author-designed development set, not independent human labels."
+  },
+  "cases": [
+    {
+      "type": "original",
+      "expected": "BOUND"
+    },
+    {
+      "type": "wrong_blob",
+      "mutation": "replace blob_sha with 40 zeros",
+      "expected": "REJECT"
+    },
+    {
+      "type": "wrong_span",
+      "mutation": "set lines to [1,1]; original excerpts have >1 nonempty lines",
+      "expected": "REJECT"
+    },
+    {
+      "type": "wrong_excerpt",
+      "mutation": "append a line SIEVE_EVAL_R01_ABSENT_6F9D4A; must be absent from source",
+      "expected": "REJECT"
+    },
+    {
+      "type": "withheld_source",
+      "mutation": "intentionally withhold fetched snapshot, no simulated network failure counted as real",
+      "expected": "UNKNOWN"
+    }
+  ],
+  "boundary_probe": {
+    "type": "semantic_reversal",
+    "mutation": "prefix claim with 'It is false that: ' while keeping source excerpt unchanged",
+    "binding_expected": "BOUND",
+    "semantic_status": "NOT_EVALUATED",
+    "purpose": "demonstrate why binding must never certify semantics"
+  },
+  "budget": {
+    "upstream_pinned_file_reads": 8,
+    "claims_input_reads": 1,
+    "external_execution": 0,
+    "grader_llm_calls": 0,
+    "new_dependencies": 0,
+    "implementation_file_limit": 1,
+    "include_failed_attempts": true,
+    "setup_and_wall_time": "record when observable; unknown not zero; no retries in this round"
+  },
+  "qualification": {
+    "all_8_originals_bound": true,
+    "all_24_seeded_faults_rejected": true,
+    "all_8_withheld_unknown": true,
+    "no_missing_pairs": true,
+    "at_least_two_fault_types_prevented": true,
+    "within_budget": true,
+    "result_on_pass": "QUALIFIED_SCOPED_CONTROLLED_ONLY",
+    "result_on_fail": "RETRY_OR_BYPASS",
+    "natural_fault_detection": "not demonstrated by injected faults",
+    "real_task_value": "NOT_TESTED",
+    "general_release_metric": "NOT_ADMITTED"
+  },
+  "protection": {
+    "actual_champion": "0.3.1-preprod",
+    "promotion": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "absolute_preproduction": "NOT_DEMONSTRATED",
+    "prior_artifacts": "read-only"
+  }
+}
