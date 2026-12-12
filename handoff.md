@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 456e996f7a074122d5879a83807d0a4a906d65b5. This commit freezes recurrence references; one original 404 lacks a stable ID. Read this file first; update atomically.
+Last verified parent: 917ac312fe56c89a560154c463ee8892b6ffa274. This commit freezes the recurrence schedule and native judge. Read this file first; update atomically.
 
 ## Goal and status
 User goal: M1/M2/M3/M4 all VERIFIED on the same accepted complete runnable version. [Goal](experiments/goal-m1-m4-001.json) · [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute proof](PREPRODUCTION.md). Original full Champion DESF 0.3.1-preprod; tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; global M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution or adoption authorized. Preserve frozen artifacts. >=70% strict wins and mandatory gates remain.
@@ -18,3 +18,6 @@ Next whole-version round must exercise live prospective multi-channel discovery 
 
 ## Recurrence reference checkpoint
 [Reference](experiments/snowball-r07-m4/recurrence-reference.json) frozen before default policy execution. [{"id":"REC01","status":"FROZEN","expected":"BOUND","full_name":"dennissivia/crypto-toolbox"},{"id":"REC02","status":"FROZEN","expected":"BOUND","full_name":"grokify/mogo"},{"id":"REC03","status":"BLOCKED_UNKNOWN_STABLE_ID","expected":"HOLD_UNKNOWN","error":"NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"},{"id":"REC04","status":"FROZEN","expected":"HOLD_UNKNOWN","full_name":"psf/requests"},{"id":"REC05","status":"FROZEN","expected":"BOUND","full_name":"pytest-dev/pytest"},{"id":"REC06","status":"FROZEN","expected":"HOLD_UNKNOWN","full_name":"pytest-dev/pytest"}]. Only FROZEN rows may execute. REC03 remains blocked; do not claim all required historical recurrence passed. Next exact action: run default connector workflow on frozen rows, retain missing original and score against independent reference. Supersedes prior preparation instruction.
+
+## Recurrence execution schedule
+[Schedule](experiments/snowball-r07-m4/recurrence-schedule.json) and [judge](experiments/snowball-r07-m4/recurrence_evaluate.py) frozen. Five eligible tasks in two batches, REC03 blocked independently. Run module at 456e996 with no explicit policy override. Commit batch 1 then batch 2 with handoff; final batch triggers native judge. No full scoped closure or global axis promotion on 5/6.

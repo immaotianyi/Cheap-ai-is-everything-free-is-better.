@@ -1,0 +1,62 @@
+{
+  "id": "R07-RECURRENCE-01",
+  "reference_commit": "917ac312fe56c89a560154c463ee8892b6ffa274",
+  "policy_commit": "456e996f7a074122d5879a83807d0a4a906d65b5",
+  "default_policy": "candidate",
+  "original_count": 6,
+  "eligible_count": 5,
+  "blocked_ids": [
+    "REC03"
+  ],
+  "batches": [
+    [
+      "REC01",
+      "REC02"
+    ],
+    [
+      "REC04",
+      "REC05",
+      "REC06"
+    ]
+  ],
+  "tasks": [
+    {
+      "id": "REC01",
+      "alias": "scepticulous/crypto-toolbox",
+      "path": "lib/crypto-toolbox/ciphers/aes.rb",
+      "commit": "cdbe371109e497db2c2af5c1fe0f359612f44816",
+      "expected_repo_id": 33063053
+    },
+    {
+      "id": "REC02",
+      "alias": "grokify/gotilla",
+      "path": "time/timeutil/timeutil.go",
+      "commit": "a89420864b4d1cc22c57bcc025cc960a91372b37",
+      "expected_repo_id": 30695025
+    },
+    {
+      "id": "REC04",
+      "alias": "kennethreitz/requests",
+      "path": "README.md",
+      "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "expected_repo_id": 1362490
+    },
+    {
+      "id": "REC05",
+      "alias": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+      "expected_repo_id": 37489525
+    },
+    {
+      "id": "REC06",
+      "alias": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "0000000000000000000000000000000000000000",
+      "expected_repo_id": 37489525
+    }
+  ],
+  "request_limit": 15,
+  "no_retries": true,
+  "rule": "Run actual default without explicit policy argument. Five frozen references grade only; REC03 remains BLOCKED, no invented stable ID. Even if five pass, all required recurrence not completed. No global axis promotion."
+}
