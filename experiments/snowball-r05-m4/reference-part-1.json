@@ -1,0 +1,157 @@
+{
+  "contract_commit": "194493f0209f32e9114001aa3c112a1d1818fc42",
+  "part": 1,
+  "rows": [
+    {
+      "task": "T01",
+      "canonical": "twbs/bootstrap",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "repo_id": 2126244,
+      "full_name": "twbs/bootstrap",
+      "branch": "main",
+      "commit": "f58a7c1f093535118a1217dfe11d20b737e80b16",
+      "blob_sha": "c769c342eea56159325d22ec068e49ab71fc08c5"
+    },
+    {
+      "task": "T02",
+      "canonical": "moby/moby",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "repo_id": 7691631,
+      "full_name": "moby/moby",
+      "branch": "master",
+      "commit": "a4ae44fe9affabc51c6a1be596e6b10f37716f2d",
+      "blob_sha": "fae3ea838fb6d1034d0e6ebf3ee39491d1812438"
+    },
+    {
+      "task": "T03",
+      "canonical": "protocolbuffers/protobuf",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "repo_id": 23357588,
+      "full_name": "protocolbuffers/protobuf",
+      "branch": "main",
+      "commit": "1fac2d32e3a90300ec59c4e55b2d12f9bda2f127",
+      "blob_sha": "40e88ba96f212f829644caa634ecf7c1684afb1c"
+    },
+    {
+      "task": "T04",
+      "canonical": "kubernetes/kubernetes",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "repo_id": 20580498,
+      "full_name": "kubernetes/kubernetes",
+      "branch": "master",
+      "commit": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210",
+      "blob_sha": "831bf0164f8e625d70c35a99ae23fd3522870f52"
+    },
+    {
+      "task": "T05",
+      "canonical": "rclone/rclone",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "repo_id": 17803236,
+      "full_name": "rclone/rclone",
+      "branch": "master",
+      "commit": "ef60470c51e7256375de14f0cf7276f2b32e230a",
+      "blob_sha": "0ba7f413a815d1e593f42029a4dc3544bb2a0534"
+    },
+    {
+      "task": "T06",
+      "canonical": "ytdl-org/youtube-dl",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "repo_id": 1039520,
+      "full_name": "ytdl-org/youtube-dl",
+      "branch": "master",
+      "commit": "41b8560994f9c9a6d1591cd48e0b5d768634b100",
+      "blob_sha": "47e686f845c5b28aced9878debf0eaef19d5d5cc"
+    }
+  ],
+  "attempts": 18
+}
