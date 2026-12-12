@@ -1,0 +1,243 @@
+[
+  {
+    "id": "C02",
+    "split": "calibration",
+    "context": "known-official-runtime-document",
+    "policy": "baseline",
+    "route": "direct",
+    "attempts": 1,
+    "limit": 2,
+    "trace": [
+      {
+        "ordinal": 1,
+        "kind": "pinned_doc",
+        "args": {
+          "repo": "nodejs/node",
+          "path": "doc/api/util.md",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+        },
+        "status": "FETCHED",
+        "proof": {
+          "path": "doc/api/util.md",
+          "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+          "size": 103258,
+          "anchors": [
+            {
+              "symbol": "TextDecoder",
+              "line": 1939,
+              "heading": "## Class: `util.TextDecoder`"
+            }
+          ]
+        }
+      }
+    ],
+    "source_reviews": [
+      {
+        "path": "doc/api/util.md",
+        "route": "direct",
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "expected_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "status": "BOUND",
+        "anchors": [
+          {
+            "symbol": "TextDecoder",
+            "line": 1939,
+            "heading": "## Class: `util.TextDecoder`"
+          }
+        ],
+        "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "size": 103258
+      }
+    ],
+    "selected": {
+      "api": "TextDecoder",
+      "source": {
+        "repo": "nodejs/node",
+        "repo_id": 27193779,
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "path": "doc/api/util.md",
+        "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "line": 1939,
+        "heading": "## Class: `util.TextDecoder`"
+      },
+      "route": "direct"
+    },
+    "claims": {
+      "source_binding": "VERIFIED",
+      "declared_interface": "VERIFIED",
+      "capability": "UNKNOWN",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+    "integrity_failure": false,
+    "adoption": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "module_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "policy_commit": "c51759e1e58b3730928479759d67016a30d06ba3"
+  },
+  {
+    "id": "C02",
+    "split": "calibration",
+    "context": "known-official-runtime-document",
+    "policy": "baseline",
+    "route": "code",
+    "attempts": 2,
+    "limit": 2,
+    "trace": [
+      {
+        "ordinal": 1,
+        "kind": "search_code",
+        "args": {
+          "query": "repo:nodejs/node path:doc/api \"TextDecoder\"",
+          "per_page": 8
+        },
+        "status": "FETCHED",
+        "results": [
+          {
+            "rank": 1,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/intl.md",
+            "sha": "d073146f92c77260ef29b5553553cce64ae2e4ce",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/intl.md"
+          },
+          {
+            "rank": 2,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/webstreams.md",
+            "sha": "3917d732d8f77c84991b854af8801245d9721982",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/webstreams.md"
+          },
+          {
+            "rank": 3,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/globals.md",
+            "sha": "1b23fe9bb1e0916ac07b40cd1d296dd3e5750a16",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/globals.md"
+          },
+          {
+            "rank": 4,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/module.md",
+            "sha": "e1740b2a7b5c327ae789d56108a416b535fb91e6",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/module.md"
+          },
+          {
+            "rank": 5,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/util.md",
+            "sha": "d947d7de9d46d006e03a6a1c7ed20db3c812348c",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/util.md"
+          },
+          {
+            "rank": 6,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/quic.md",
+            "sha": "1cf4f86c24795943a63b111ae0805234bd2ad9f6",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/quic.md"
+          },
+          {
+            "rank": 7,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/errors.md",
+            "sha": "8c546af328522af14996d92a126a5b62d9f7d97b",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/errors.md"
+          },
+          {
+            "rank": 8,
+            "repo_id": 27193779,
+            "repo": "nodejs/node",
+            "path": "doc/api/webcrypto.md",
+            "sha": "91b6db403a9489de8b5ea467ce3eb2065598a87c",
+            "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/webcrypto.md"
+          }
+        ],
+        "total_count": 12,
+        "incomplete": false,
+        "chosen_hit": {
+          "rank": 5,
+          "repo_id": 27193779,
+          "repo": "nodejs/node",
+          "path": "doc/api/util.md",
+          "sha": "d947d7de9d46d006e03a6a1c7ed20db3c812348c",
+          "url": "https://github.com/nodejs/node/blob/21450ed705651f7f55c0fea188ceecebd1d49883/doc/api/util.md"
+        }
+      },
+      {
+        "ordinal": 2,
+        "kind": "pinned_doc",
+        "args": {
+          "repo": "nodejs/node",
+          "path": "doc/api/util.md",
+          "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec"
+        },
+        "status": "FETCHED",
+        "proof": {
+          "path": "doc/api/util.md",
+          "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+          "size": 103258,
+          "anchors": [
+            {
+              "symbol": "TextDecoder",
+              "line": 1939,
+              "heading": "## Class: `util.TextDecoder`"
+            }
+          ]
+        }
+      }
+    ],
+    "source_reviews": [
+      {
+        "path": "doc/api/util.md",
+        "route": "code",
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "expected_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "status": "BOUND",
+        "anchors": [
+          {
+            "symbol": "TextDecoder",
+            "line": 1939,
+            "heading": "## Class: `util.TextDecoder`"
+          }
+        ],
+        "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "size": 103258
+      }
+    ],
+    "selected": {
+      "api": "TextDecoder",
+      "source": {
+        "repo": "nodejs/node",
+        "repo_id": 27193779,
+        "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+        "path": "doc/api/util.md",
+        "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "line": 1939,
+        "heading": "## Class: `util.TextDecoder`"
+      },
+      "route": "code"
+    },
+    "claims": {
+      "source_binding": "VERIFIED",
+      "declared_interface": "VERIFIED",
+      "capability": "UNKNOWN",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "decision": "PENDING_INDEPENDENT_BEHAVIOR",
+    "integrity_failure": false,
+    "adoption": "BLOCKED",
+    "human_approval": "NOT_GIVEN",
+    "module_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+    "policy_commit": "c51759e1e58b3730928479759d67016a30d06ba3"
+  }
+]
