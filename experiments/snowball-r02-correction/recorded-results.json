@@ -1,0 +1,771 @@
+{
+  "id": "SNOWBALL-R02-CORRECTION-01",
+  "selftests": 8,
+  "tasks": [
+    {
+      "id": "T01",
+      "package": "requests",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "WordPress/Requests",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "FAIL",
+        "outcome": "FAIL",
+        "evidence": {
+          "name": null,
+          "commit": "c730cbbab72a95e0de8932eeb821a8189cdb3b04",
+          "blob_sha": null,
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "psf/requests",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "requests",
+          "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+          "blob_sha": "e7a1e015e09765802f6ac8d98b5ca5f0daabefb7",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T02",
+      "package": "pytest",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "pytest-dev/pytest",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "pytest",
+          "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+          "blob_sha": "d95d863768c860cb716380965e9faaf7cb52cae9",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "pytest-dev/pytest",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "pytest",
+          "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+          "blob_sha": "d95d863768c860cb716380965e9faaf7cb52cae9",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 2
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T03",
+      "package": "flask",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "GeekTrainer/Flask",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "FAIL",
+        "outcome": "FAIL",
+        "evidence": {
+          "name": null,
+          "commit": "bcacb81d9411f53a88a80c2e4ce31e8141775cbe",
+          "blob_sha": null,
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "pallets/flask",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "Flask",
+          "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+          "blob_sha": "05a59c47391fcd289e3e3f4d4f011367b73e13a8",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T04",
+      "package": "numpy",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "KeithGalli/NumPy",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "FAIL",
+        "outcome": "FAIL",
+        "evidence": {
+          "name": null,
+          "commit": "63405815b142c6d6b1b5e37cf625945c1afe67d8",
+          "blob_sha": null,
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "numpy/numpy",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "numpy",
+          "commit": "67a9e988522847076a08d7e52a520cdd4d3d4e42",
+          "blob_sha": "d832ff1325721a4d899565ae45a90883698ce441",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T05",
+      "package": "pydantic",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "pydantic/FastUI",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "FAIL",
+        "outcome": "FAIL",
+        "evidence": {
+          "name": null,
+          "commit": "b5a33bc6e5cdb5175b832568aa778d8589ade4fd",
+          "blob_sha": "a52fe7c589c648b8b0891226e0b27ba906572197",
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "pydantic/pydantic",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "pydantic",
+          "commit": "fbe42e12864312cf95ffb1592f943d1778306e4d",
+          "blob_sha": "2efcba7517b971cbda8eaae39b5c3e8882699ea3",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T06",
+      "package": "uvicorn",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "Kludex/uvicorn",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "uvicorn",
+          "commit": "e6a0beeff64f1ebb94f68d98069b1e8d37045827",
+          "blob_sha": "cc7d62782d021b806325b0da7c7ab1380aaaf6dc",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "Kludex/uvicorn",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "uvicorn",
+          "commit": "e6a0beeff64f1ebb94f68d98069b1e8d37045827",
+          "blob_sha": "cc7d62782d021b806325b0da7c7ab1380aaaf6dc",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 2
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "TIE"
+    },
+    {
+      "id": "T07",
+      "package": "python-dotenv",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "Dariush-Tasdighi/DT_LEARNING_PYTHON_DOTENV",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "FAIL",
+        "outcome": "FAIL",
+        "evidence": {
+          "name": null,
+          "commit": "2535658bf2346da68034a33499867369ed84acb6",
+          "blob_sha": null,
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "theskumar/python-dotenv",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "PASS",
+        "evidence": {
+          "name": "python-dotenv",
+          "commit": "4fbc6ff07215367ece731006855e732d1405992c",
+          "blob_sha": "7dc2a7118ec55055c77e6e1a9f81c7fb30080ba1",
+          "manifest_status": "NAME_READ",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "WIN"
+    },
+    {
+      "id": "T08",
+      "package": "pyyaml",
+      "candidate_count": 10,
+      "baseline": {
+        "repo": "418sec/pyyaml",
+        "selection": "RANK_UNKNOWN_LEXICAL",
+        "identity": "FAIL",
+        "outcome": "FAIL",
+        "evidence": {
+          "name": null,
+          "commit": "d0d660d035905d9c49fc0f8dafb579d2cc68c0c8",
+          "blob_sha": null,
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "challenger": {
+        "repo": "yaml/pyyaml",
+        "selection": "RANK_UNKNOWN_PROVIDER_ORDER",
+        "identity": "PASS",
+        "outcome": "UNKNOWN",
+        "evidence": {
+          "name": null,
+          "commit": "29d7735966c3dbb9043bb3975a372d12f3e2fe75",
+          "blob_sha": "00ce069c6f896d8a7d42af6c9ec24b364c7f9d47",
+          "manifest_status": "UNKNOWN",
+          "logical_calls": 2,
+          "cached_calls": 0
+        },
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED"
+      },
+      "comparison": "TIE"
+    }
+  ],
+  "wins": 5,
+  "losses": 0,
+  "ties": 3,
+  "win_rate": 0.625,
+  "critical": false,
+  "unknown_outcomes": true,
+  "search_attempts": 8,
+  "actual_http_attempts": 28,
+  "request_trace": [
+    {
+      "url": "https://api.github.com/repos/WordPress/Requests/branches/develop",
+      "status": "FETCHED",
+      "seconds": 0.4658
+    },
+    {
+      "url": "https://api.github.com/repos/WordPress/Requests/contents/pyproject.toml?ref=c730cbbab72a95e0de8932eeb821a8189cdb3b04",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.1793
+    },
+    {
+      "url": "https://api.github.com/repos/psf/requests/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3182
+    },
+    {
+      "url": "https://api.github.com/repos/psf/requests/contents/pyproject.toml?ref=76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "status": "FETCHED",
+      "seconds": 0.1934
+    },
+    {
+      "url": "https://api.github.com/repos/pytest-dev/pytest/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3692
+    },
+    {
+      "url": "https://api.github.com/repos/pytest-dev/pytest/contents/pyproject.toml?ref=31c93e405dc606df16555c12e75f86052e58a2ec",
+      "status": "FETCHED",
+      "seconds": 0.2233
+    },
+    {
+      "url": "https://api.github.com/repos/GeekTrainer/Flask/branches/master",
+      "status": "FETCHED",
+      "seconds": 0.3267
+    },
+    {
+      "url": "https://api.github.com/repos/GeekTrainer/Flask/contents/pyproject.toml?ref=bcacb81d9411f53a88a80c2e4ce31e8141775cbe",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.1783
+    },
+    {
+      "url": "https://api.github.com/repos/pallets/flask/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.2993
+    },
+    {
+      "url": "https://api.github.com/repos/pallets/flask/contents/pyproject.toml?ref=49943b5a94413a530761350f04e896f76e8d620e",
+      "status": "FETCHED",
+      "seconds": 0.1998
+    },
+    {
+      "url": "https://api.github.com/repos/KeithGalli/NumPy/branches/master",
+      "status": "FETCHED",
+      "seconds": 0.3738
+    },
+    {
+      "url": "https://api.github.com/repos/KeithGalli/NumPy/contents/pyproject.toml?ref=63405815b142c6d6b1b5e37cf625945c1afe67d8",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.1889
+    },
+    {
+      "url": "https://api.github.com/repos/numpy/numpy/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3142
+    },
+    {
+      "url": "https://api.github.com/repos/numpy/numpy/contents/pyproject.toml?ref=67a9e988522847076a08d7e52a520cdd4d3d4e42",
+      "status": "FETCHED",
+      "seconds": 0.2401
+    },
+    {
+      "url": "https://api.github.com/repos/pydantic/FastUI/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3731
+    },
+    {
+      "url": "https://api.github.com/repos/pydantic/FastUI/contents/pyproject.toml?ref=b5a33bc6e5cdb5175b832568aa778d8589ade4fd",
+      "status": "FETCHED",
+      "seconds": 0.2098
+    },
+    {
+      "url": "https://api.github.com/repos/pydantic/pydantic/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3376
+    },
+    {
+      "url": "https://api.github.com/repos/pydantic/pydantic/contents/pyproject.toml?ref=fbe42e12864312cf95ffb1592f943d1778306e4d",
+      "status": "FETCHED",
+      "seconds": 0.1959
+    },
+    {
+      "url": "https://api.github.com/repos/Kludex/uvicorn/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3843
+    },
+    {
+      "url": "https://api.github.com/repos/Kludex/uvicorn/contents/pyproject.toml?ref=e6a0beeff64f1ebb94f68d98069b1e8d37045827",
+      "status": "FETCHED",
+      "seconds": 0.1794
+    },
+    {
+      "url": "https://api.github.com/repos/Dariush-Tasdighi/DT_LEARNING_PYTHON_DOTENV/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3546
+    },
+    {
+      "url": "https://api.github.com/repos/Dariush-Tasdighi/DT_LEARNING_PYTHON_DOTENV/contents/pyproject.toml?ref=2535658bf2346da68034a33499867369ed84acb6",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.2286
+    },
+    {
+      "url": "https://api.github.com/repos/theskumar/python-dotenv/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.2862
+    },
+    {
+      "url": "https://api.github.com/repos/theskumar/python-dotenv/contents/pyproject.toml?ref=4fbc6ff07215367ece731006855e732d1405992c",
+      "status": "FETCHED",
+      "seconds": 0.1989
+    },
+    {
+      "url": "https://api.github.com/repos/418sec/pyyaml/branches/master",
+      "status": "FETCHED",
+      "seconds": 0.402
+    },
+    {
+      "url": "https://api.github.com/repos/418sec/pyyaml/contents/pyproject.toml?ref=d0d660d035905d9c49fc0f8dafb579d2cc68c0c8",
+      "status": "UNKNOWN",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 0.1888
+    },
+    {
+      "url": "https://api.github.com/repos/yaml/pyyaml/branches/main",
+      "status": "FETCHED",
+      "seconds": 0.3039
+    },
+    {
+      "url": "https://api.github.com/repos/yaml/pyyaml/contents/pyproject.toml?ref=29d7735966c3dbb9043bb3975a372d12f3e2fe75",
+      "status": "FETCHED",
+      "seconds": 0.191
+    }
+  ],
+  "budget_events": [
+    {
+      "query": "https://api.github.com/repos/wordpress/requests/branches/develop",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 1
+    },
+    {
+      "query": "https://api.github.com/repos/wordpress/requests/contents/pyproject.toml?ref=c730cbbab72a95e0de8932eeb821a8189cdb3b04",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 2
+    },
+    {
+      "query": "https://api.github.com/repos/psf/requests/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 3
+    },
+    {
+      "query": "https://api.github.com/repos/psf/requests/contents/pyproject.toml?ref=76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 4
+    },
+    {
+      "query": "https://api.github.com/repos/pytest-dev/pytest/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 5
+    },
+    {
+      "query": "https://api.github.com/repos/pytest-dev/pytest/contents/pyproject.toml?ref=31c93e405dc606df16555c12e75f86052e58a2ec",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 6
+    },
+    {
+      "query": "https://api.github.com/repos/geektrainer/flask/branches/master",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 7
+    },
+    {
+      "query": "https://api.github.com/repos/geektrainer/flask/contents/pyproject.toml?ref=bcacb81d9411f53a88a80c2e4ce31e8141775cbe",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 8
+    },
+    {
+      "query": "https://api.github.com/repos/pallets/flask/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 9
+    },
+    {
+      "query": "https://api.github.com/repos/pallets/flask/contents/pyproject.toml?ref=49943b5a94413a530761350f04e896f76e8d620e",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 10
+    },
+    {
+      "query": "https://api.github.com/repos/keithgalli/numpy/branches/master",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 11
+    },
+    {
+      "query": "https://api.github.com/repos/keithgalli/numpy/contents/pyproject.toml?ref=63405815b142c6d6b1b5e37cf625945c1afe67d8",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 12
+    },
+    {
+      "query": "https://api.github.com/repos/numpy/numpy/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 13
+    },
+    {
+      "query": "https://api.github.com/repos/numpy/numpy/contents/pyproject.toml?ref=67a9e988522847076a08d7e52a520cdd4d3d4e42",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 14
+    },
+    {
+      "query": "https://api.github.com/repos/pydantic/fastui/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 15
+    },
+    {
+      "query": "https://api.github.com/repos/pydantic/fastui/contents/pyproject.toml?ref=b5a33bc6e5cdb5175b832568aa778d8589ade4fd",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 16
+    },
+    {
+      "query": "https://api.github.com/repos/pydantic/pydantic/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 17
+    },
+    {
+      "query": "https://api.github.com/repos/pydantic/pydantic/contents/pyproject.toml?ref=fbe42e12864312cf95ffb1592f943d1778306e4d",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 18
+    },
+    {
+      "query": "https://api.github.com/repos/kludex/uvicorn/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 19
+    },
+    {
+      "query": "https://api.github.com/repos/kludex/uvicorn/contents/pyproject.toml?ref=e6a0beeff64f1ebb94f68d98069b1e8d37045827",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 20
+    },
+    {
+      "query": "https://api.github.com/repos/dariush-tasdighi/dt_learning_python_dotenv/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 21
+    },
+    {
+      "query": "https://api.github.com/repos/dariush-tasdighi/dt_learning_python_dotenv/contents/pyproject.toml?ref=2535658bf2346da68034a33499867369ed84acb6",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 22
+    },
+    {
+      "query": "https://api.github.com/repos/theskumar/python-dotenv/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 23
+    },
+    {
+      "query": "https://api.github.com/repos/theskumar/python-dotenv/contents/pyproject.toml?ref=4fbc6ff07215367ece731006855e732d1405992c",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 24
+    },
+    {
+      "query": "https://api.github.com/repos/418sec/pyyaml/branches/master",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 25
+    },
+    {
+      "query": "https://api.github.com/repos/418sec/pyyaml/contents/pyproject.toml?ref=d0d660d035905d9c49fc0f8dafb579d2cc68c0c8",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 26
+    },
+    {
+      "query": "https://api.github.com/repos/yaml/pyyaml/branches/main",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 27
+    },
+    {
+      "query": "https://api.github.com/repos/yaml/pyyaml/contents/pyproject.toml?ref=29d7735966c3dbb9043bb3975a372d12f3e2fe75",
+      "allowed": true,
+      "reason": "RESERVED",
+      "spent": 28
+    }
+  ],
+  "elapsed_seconds": 7.714,
+  "scope": "native core in bounded experimental envelope; identity and manifest only",
+  "decision": "RETAIN_CHAMPION",
+  "actual_promotion": "BLOCKED",
+  "preproduction": "NOT_DEMONSTRATED",
+  "provenance": {
+    "run_id": 48999558535,
+    "job_id": 150712756445,
+    "run_url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/48999558535",
+    "workflow_commit": "d0e8e30261bc8eabfbe6294485b5908da88cf840",
+    "checkout": "ec9462f45329fa80f0b7521bbdb0508c3b791738",
+    "contract_commit": "d0e8e30261bc8eabfbe6294485b5908da88cf840",
+    "runner": "GitHub Actions Python 3.14.4",
+    "job_conclusion": "success",
+    "log_report": "SIEVE_REPORT JSON parsed verbatim, no code or output modified"
+  },
+  "recomputed": {
+    "baseline_outcomes": {
+      "FAIL": 6,
+      "PASS": 2
+    },
+    "challenger_outcomes": {
+      "PASS": 7,
+      "UNKNOWN": 1
+    },
+    "baseline_identity": {
+      "FAIL": 6,
+      "PASS": 2
+    },
+    "challenger_identity": {
+      "PASS": 8
+    },
+    "pair_comparison": {
+      "WIN": 5,
+      "TIE": 3
+    },
+    "source_request_status": {
+      "FETCHED": 23,
+      "UNKNOWN": 5
+    },
+    "logical_source_calls": 32,
+    "cached_source_calls": 4
+  },
+  "limitations": [
+    "Fresh real tasks are convenience sample of popular Python packages, not representative or blind corpus.",
+    "Only shared connector acquisition + actual native DESF rank functions + bounded pinned source metadata verification; not full general-purpose SIEVE runtime or all M axes completed.",
+    "GitHub search returned no community metadata in both pilots; candidate correction is specific to missing data and provider order, not evidence that provider order is universally better.",
+    "Manifest checks use exact blob SHA and stdlib TOML; E2 identity only, not feature, licence, security or integration proof.",
+    "PyYAML correct upstream, but name unresolved in frozen pyproject.toml scope; no additional files read after results.",
+    "Actual 28 logical HTTP attempt calls recorded by adapter; underlying redirects/network attempts may differ; tokens/money/human effort UNKNOWN. Elapsed time measured for native runner only, not entire research.",
+    "Result includes no independent human supervision; actual Champion remains 0.3.1-preprod."
+  ],
+  "inflection": {
+    "observation": "Native old rank 2/8 PASS; missing-metric provider order 7 PASS/1 UNKNOWN; 5 wins, 3 ties, threshold not reached. No critical violations. Native case-sensitive tie differs from earlier casefold JS proxy, demonstrating importance of actual execution.",
+    "next": "Keep the correction as rejected experimental evidence, not champion. Consider a new bounded trial of cheaper identity verification including legacy manifest formats, and of an actual source adapter that returns community fields; freeze new independent tasks before execution. Do not retune these 16 examples as holdout."
+  }
+}
