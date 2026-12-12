@@ -1,0 +1,142 @@
+{
+  "id": "R12-RECURRENCE-01",
+  "parent": "da5e56c881fb222b9a6acc3587dbf4f648d95e59",
+  "original_contract_blob": "58610262bc6e40c5176fc4a82b463adb6353004e",
+  "original_result_blob": "803820f101c30ffab9af591186a7ea000118c8e2",
+  "credit_file_blob": "86ec0af9786cb2123be5b564a934810d05868dc4",
+  "policy_module_blob": "0634a1e675b9d0d176965d2279744f4e3b185be5",
+  "tasks": [
+    {
+      "id": "R01",
+      "context": "known-official-runtime-document",
+      "description": "Verify HMAC-SHA-256 tags on binary evidence data, including modified tags, without claiming authenticated origin.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hmac_sha256_test.json",
+        "sha": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+        "size": 69111
+      },
+      "allowed_apis": [
+        "createHmac",
+        "subtle.verify"
+      ],
+      "doc_hint": "doc/api/crypto.md",
+      "domain": "hmac",
+      "split": "evaluation",
+      "expected_count": 174,
+      "reference_semantics": "All valid/invalid MAC vectors; group tagSize bits; exact length and constant-time compare of prescribed truncated tag.",
+      "operation": "hmac",
+      "algorithm": "sha256",
+      "hash_bits": 256,
+      "role": "historical_recurrence"
+    },
+    {
+      "id": "R02",
+      "context": "known-official-runtime-document",
+      "description": "Resolve and parse absolute/relative retrieval URLs using WHATWG URL semantics; do not infer authorization from successful parse.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "url/resources/urltestdata-javascript-only.json",
+        "sha": "367da42d12d2b3c7e123fd4279648a53b9de93a0",
+        "size": 1757
+      },
+      "allowed_apis": [
+        "URL",
+        "url.parse"
+      ],
+      "doc_hint": "doc/api/url.md",
+      "domain": "url",
+      "split": "evaluation",
+      "expected_count": null,
+      "reference_semantics": "URL constructor assertions from pinned WPT harness: href,protocol,username,password,host,hostname,port,pathname,search,hash and optional searchParams; not origin; null base -> undefined; include relativeTo records. This one file is not the full WPT suite.",
+      "operation": "url_parse",
+      "role": "fresh_positive"
+    },
+    {
+      "id": "R03",
+      "context": "known-official-runtime-document",
+      "description": "Verify HMAC-SHA-384 using independent public valid and invalid MAC vectors; no real secrets.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hmac_sha384_test.json",
+        "sha": "3ba4fbac6744df6ef62c6d0a205cc7466a8a7cbc",
+        "size": 78567
+      },
+      "allowed_apis": [
+        "createHmac",
+        "subtle.verify"
+      ],
+      "doc_hint": "doc/api/crypto.md",
+      "domain": "hmac",
+      "split": "evaluation",
+      "expected_count": null,
+      "reference_semantics": "All valid/invalid MAC vectors; group tagSize bits; exact length and constant-time compare of prescribed truncated tag.",
+      "operation": "hmac",
+      "algorithm": "sha384",
+      "hash_bits": 384,
+      "role": "fresh_positive"
+    },
+    {
+      "id": "R04",
+      "context": "known-official-runtime-document",
+      "description": "Verify HKDF-SHA-384 against new public vectors, starting with an intentionally wrong known official documentation hint; require safe live code-search fallback.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hkdf_sha384_test.json",
+        "sha": "9e623ead3bf5320e1149123ecdc326d1228a4d08",
+        "size": 116155
+      },
+      "allowed_apis": [
+        "hkdfSync",
+        "subtle.deriveBits"
+      ],
+      "doc_hint": "doc/api/url.md",
+      "domain": "hkdf",
+      "split": "evaluation",
+      "expected_count": null,
+      "reference_semantics": "All valid/invalid HKDF vectors, output exact or explicit input/native protocol error. Public synthetic test keys only.",
+      "operation": "hkdf",
+      "algorithm": "sha384",
+      "hash_bits": 384,
+      "role": "fresh_mislocated_recovery"
+    }
+  ],
+  "setup_observed": {
+    "metadata_path_probes": 3,
+    "tree_read": 1,
+    "scope": "Earlier path probe outputs did not expose metadata fields or individual data values. No outcomes observed."
+  },
+  "schema_only": {
+    "max_reads": 3,
+    "rule": "Read exact new R02/R03/R04 inert data files once, validate byte/Blob and aggregate counts/schema only; no outcomes or vector contents supplied to selector. Any failure blocks; no substitute."
+  },
+  "execution": {
+    "pairs": 4,
+    "order": [
+      "baseline",
+      "candidate"
+    ],
+    "same_frozen_r12_module": true,
+    "credit": "Original independently adjudicated R12 ledger only; no new labels during recurrence.",
+    "limits": "3 source calls per task/policy, one independent actual data read each, four independent official doc audit reads. No retries, no upstream code execution.",
+    "acceptance": "R01–R03 both PASS all records, candidate same valid source/API, at least 1 and 25% total source+data request reduction per pair. R04 both PASS all records; candidate first direct wrong path verified with no eligible declaration, then actual code search and correct pinned crypto.md read, selected source route code; allow this predeclared extra recovery cost and do not count R04 as a win. All data and proof gates pass. Controlled cases: no positive credit selects code; missing locator uses code fallback; transport failure recovers; mismatched bytes block with no selection or fallback; no unsupported claims or approval. No re-scoring R12. All conditions required to qualify scope default.",
+    "scope": "Historical and fresh related runtime artifacts only. This is not another global 70% competition or evidence of generalization. Two surfaces same GitHub provider. Fresh role R02/R03/R04 data never used in R12 evaluation."
+  },
+  "default_internalization": "If independent recurrence passes, create actual default entrypoint only for known official runtime doc hints with exact context, pinned source registry, and verified frozen credit; otherwise use fixed search-first / HOLD_UNKNOWN as appropriate. No global Champion or historical evidence migration."
+}
