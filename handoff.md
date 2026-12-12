@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 98d2579f40b6a37e2872fc66338a2325b0cd2e7c. R12 K01 actual acquisition checkpoint.
+Last verified parent: ca86a70f193e76ebee5af2b55ce46cd4d2a19a82. R12 K02 actual acquisition checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_WITH_SCOPED_E4_OWN_CODE; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption approval. Preserve 70% gate, immutable original evidence and bounded three-round evaluator rule.
@@ -77,3 +77,6 @@ Last verified parent: 98d2579f40b6a37e2872fc66338a2325b0cd2e7c. R12 K01 actual a
 
 ## R12 actual K01
 [{"id":"K01","policy":"baseline","route":"code","attempts":2,"selected":"hkdfSync","source":"doc/api/crypto.md","errors":[]},{"id":"K01","policy":"candidate","route":"direct","attempts":1,"selected":"hkdfSync","source":"doc/api/crypto.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
+
+## R12 actual K02
+[{"id":"K02","policy":"baseline","route":"code","attempts":2,"selected":"hkdfSync","source":"doc/api/crypto.md","errors":[]},{"id":"K02","policy":"candidate","route":"direct","attempts":1,"selected":"hkdfSync","source":"doc/api/crypto.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
