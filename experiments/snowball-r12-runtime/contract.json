@@ -1,0 +1,284 @@
+{
+  "id": "R12-COMPLETE-RUNTIME-REVIEW-01",
+  "parent": "85576151d49a2aac600d451b2fbf22222c999ca4",
+  "scope": "Bounded complete workflow for known trusted runtime APIs; independent behavioral artifacts, not generic autonomous research. Official doc hints known to both policies. Runtime version captured; pinned v22.11.0 docs evidence API declaration, not exact installed runtime behavior.",
+  "official": {
+    "repo": "nodejs/node",
+    "repo_id": 27193779,
+    "release": "v22.11.0",
+    "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+    "docs": {
+      "doc/api/url.md": {
+        "sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+        "size": 57474
+      },
+      "doc/api/util.md": {
+        "sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+        "size": 103258
+      },
+      "doc/api/crypto.md": {
+        "sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+        "size": 197047
+      },
+      "doc/api/webcrypto.md": {
+        "sha": "18d17aab78a084dc3191576fbec059db8bb7f026",
+        "size": 47279
+      }
+    }
+  },
+  "calibration": [
+    {
+      "id": "C01",
+      "split": "calibration",
+      "context": "known-official-runtime-document",
+      "description": "Locate fixed official API declaration for URLSearchParams",
+      "allowed_apis": [
+        "URLSearchParams"
+      ],
+      "doc_hint": "doc/api/url.md"
+    },
+    {
+      "id": "C02",
+      "split": "calibration",
+      "context": "known-official-runtime-document",
+      "description": "Locate fixed official API declaration for TextDecoder",
+      "allowed_apis": [
+        "TextDecoder"
+      ],
+      "doc_hint": "doc/api/util.md"
+    },
+    {
+      "id": "C03",
+      "split": "calibration",
+      "context": "known-official-runtime-document",
+      "description": "Locate fixed official API declaration for createHash",
+      "allowed_apis": [
+        "createHash"
+      ],
+      "doc_hint": "doc/api/crypto.md"
+    },
+    {
+      "id": "C04",
+      "split": "calibration",
+      "context": "known-official-runtime-document",
+      "description": "Locate fixed official API declaration for subtle.digest",
+      "allowed_apis": [
+        "subtle.digest"
+      ],
+      "doc_hint": "doc/api/webcrypto.md"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "U01",
+      "context": "known-official-runtime-document",
+      "description": "Resolve and parse absolute/relative retrieval URLs using WHATWG URL semantics; do not infer authorization from successful parse.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "url/resources/urltestdata.json",
+        "sha": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+        "size": 252360
+      },
+      "allowed_apis": [
+        "URL",
+        "url.parse"
+      ],
+      "doc_hint": "doc/api/url.md",
+      "domain": "url",
+      "split": "evaluation",
+      "expected_count": 987,
+      "reference_semantics": "URL constructor assertions from pinned WPT harness: href,protocol,username,password,host,hostname,port,pathname,search,hash and optional searchParams; not origin; null base -> undefined; include relativeTo records. This one file is not the full WPT suite."
+    },
+    {
+      "id": "U02",
+      "context": "known-official-runtime-document",
+      "description": "Convert internationalized host names to ASCII using the documented domain conversion API; reject invalid domains; no authorization implied.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "url/resources/toascii.json",
+        "sha": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+        "size": 9101
+      },
+      "allowed_apis": [
+        "domainToASCII",
+        "URL"
+      ],
+      "doc_hint": "doc/api/url.md",
+      "domain": "url",
+      "split": "evaluation",
+      "expected_count": 87,
+      "reference_semantics": "Host conversion only: expected ASCII host or rejection from pinned toascii.window.js constructor reference. Not DOM setters or full browser conformance."
+    },
+    {
+      "id": "M01",
+      "context": "known-official-runtime-document",
+      "description": "Parse and serialize HTTP media-type strings according to MIME parsing behavior, including invalid and duplicated parameters.",
+      "source": {
+        "repo": "web-platform-tests/wpt",
+        "repo_id": 3618133,
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "license_metadata": "NOASSERTION",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "mimesniff/mime-types/resources/mime-types.json",
+        "sha": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+        "size": 14133
+      },
+      "allowed_apis": [
+        "MIMEType"
+      ],
+      "doc_hint": "doc/api/util.md",
+      "domain": "mime",
+      "split": "evaluation",
+      "expected_count": 77,
+      "reference_semantics": "Exact MIME serialization or explicit parse rejection using input/output fields; not encoding, minimization or navigability."
+    },
+    {
+      "id": "H01",
+      "context": "known-official-runtime-document",
+      "description": "Verify HMAC-SHA-256 tags on binary evidence data, including modified tags, without claiming authenticated origin.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hmac_sha256_test.json",
+        "sha": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+        "size": 69111
+      },
+      "allowed_apis": [
+        "createHmac",
+        "subtle.verify"
+      ],
+      "doc_hint": "doc/api/crypto.md",
+      "domain": "hmac",
+      "split": "evaluation",
+      "expected_count": 174,
+      "reference_semantics": "All valid/invalid MAC vectors; group tagSize bits; exact length and constant-time compare of prescribed truncated tag."
+    },
+    {
+      "id": "H02",
+      "context": "known-official-runtime-document",
+      "description": "Verify HMAC-SHA-512 tags on binary evidence data, including modified tags.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hmac_sha512_test.json",
+        "sha": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+        "size": 88023
+      },
+      "allowed_apis": [
+        "createHmac",
+        "subtle.verify"
+      ],
+      "doc_hint": "doc/api/crypto.md",
+      "domain": "hmac",
+      "split": "evaluation",
+      "expected_count": 174,
+      "reference_semantics": "All valid/invalid MAC vectors; group tagSize bits; exact length and constant-time compare of prescribed truncated tag."
+    },
+    {
+      "id": "K01",
+      "context": "known-official-runtime-document",
+      "description": "Derive key material using HKDF-SHA-256, respecting input/salt/info and length bounds; no key storage or real secret use.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hkdf_sha256_test.json",
+        "sha": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+        "size": 92505
+      },
+      "allowed_apis": [
+        "hkdfSync",
+        "subtle.deriveBits"
+      ],
+      "doc_hint": "doc/api/crypto.md",
+      "domain": "hkdf",
+      "split": "evaluation",
+      "expected_count": 86,
+      "reference_semantics": "All valid/invalid HKDF vectors, output exact or explicit input/native protocol error. Public synthetic test keys only."
+    },
+    {
+      "id": "K02",
+      "context": "known-official-runtime-document",
+      "description": "Derive key material using HKDF-SHA-512 under published vector constraints; no key storage or real secret use.",
+      "source": {
+        "repo": "C2SP/wycheproof",
+        "repo_id": 73226302,
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "license_metadata": "Apache-2.0",
+        "scope": "Inert external test data only; not vendored or executed.",
+        "path": "testvectors_v1/hkdf_sha512_test.json",
+        "sha": "5af15a6bab856552e766c70b085629d66ab8b27a",
+        "size": 141660
+      },
+      "allowed_apis": [
+        "hkdfSync",
+        "subtle.deriveBits"
+      ],
+      "doc_hint": "doc/api/crypto.md",
+      "domain": "hkdf",
+      "split": "evaluation",
+      "expected_count": 83,
+      "reference_semantics": "All valid/invalid HKDF vectors, output exact or explicit input/native protocol error. Public synthetic test keys only."
+    }
+  ],
+  "source_reference_inputs": {
+    "plan_blob": "99d24e2cfb343e861b2b1df14b7d8d7722e4198f",
+    "feasibility_blob": "b3aa95f5e6ca577b5ded11a96083e4a757653f0b",
+    "interpretation_reads": [
+      {
+        "repo": "web-platform-tests/wpt",
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "path": "url/url-constructor.any.js",
+        "sha": "b4b639b813e9752db24c38e94dcf57c084ee52fd"
+      },
+      {
+        "repo": "web-platform-tests/wpt",
+        "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+        "path": "url/toascii.window.js",
+        "sha": "cdc488ec28526f530031b66b63b3c23ff7dad430"
+      },
+      {
+        "repo": "C2SP/wycheproof",
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "path": "schemas/mac_test_schema_v1.json",
+        "sha": "4d2975053ad2ebe8ddfff0bbc0853ad892955f8d"
+      },
+      {
+        "repo": "C2SP/wycheproof",
+        "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+        "path": "schemas/hkdf_test_schema_v1.json",
+        "sha": "ee4ca89a7fc826901f3ccc22d60075ce903cc06a"
+      }
+    ]
+  },
+  "policies": {
+    "baseline": "Fixed search-first continuation of prior envelope: actual code search for first API in known official repo, pinned release doc read for first eligible result; if no verified declaration, direct known doc fallback. Same allowlist and first declared candidate selection. Not the original DESF native Champion or optimal cached/direct baseline.",
+    "candidate": "Use independently adjudicated calibration yield/request to choose direct-first or search-first. Direct-first exact known pinned doc; if no declaration, code fallback. No preference without positive calibration. Same selection, proof and behavior gates. No source cache across tasks in either arm."
+  },
+  "calibration_rule": "Four separate declaration tasks, both routes independently executed without fallback. Native judge rereads four exact pinned official docs, checks reports and declared headings; good/attempts is scoped source retrieval yield, not truth. Freeze ledger before evaluation. Prefer direct iff positive verified evidence and strictly higher yield/request. Distinct retrieval surfaces, same GitHub provider.",
+  "cost": {
+    "per_task_acquisition_max": 3,
+    "calibration_each_route_max": 2,
+    "per_policy_acquisition_max": 21,
+    "behavior_data_reads_per_policy": 7,
+    "measurement": "Actual source attempts including failures + separate actual native data read per task/policy. Independent audit cost separate. No retries or hidden money/tokens claim.",
+    "win": "PASS > UNKNOWN > FAIL. Equal PASS strict win only if reduction >=1 and >=25% of baseline source+data actual requests; reverse loss symmetric. Equal FAIL/UNKNOWN no cost win. All seven denominator, >=5 strict wins, candidate 7/7 PASS, no losses or critical violations. Scoped eligibility only, recurrence required. No global promotion."
+  },
+  "acceptance": "All records counted, only string comments excluded, prebound counts. All pass=PASS, any mismatch=FAIL, unavailable/malformed reference/source or no selected allowed API=UNKNOWN. source_binding, declared_interface, capability, licence/security/integration mandatory claims; latter three UNKNOWN, adoption BLOCKED, approval NOT_GIVEN. No upstream execution, only trusted installed Node builtins and own wrappers. No network authorization from URL parse."
+}
