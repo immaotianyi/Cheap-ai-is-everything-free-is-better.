@@ -1,0 +1,133 @@
+{
+  "id": "SNOWBALL-R10-INTENT-AND-STOP-01",
+  "parent": "b9a52d79f336b274d9b64649f07f7575157bce7c",
+  "sampling": "experiments/snowball-r10-workflow/sample.json",
+  "task_blob": "e4e549774ac34e667380851685b10281dfb02b93",
+  "baseline": {
+    "version": "R09 baseline",
+    "module": "sieve_live/research_workflow_r09.mjs",
+    "blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+    "policy": "baseline"
+  },
+  "candidate": {
+    "module": "sieve_live/research_workflow_r10.mjs",
+    "policy": "candidate",
+    "interventions": [
+      "Use all up-to-eight valid search results rather than truncating to two; same actual provider page cap.",
+      "Purpose-aware queries and lexical group ranking; descriptions/search rank are discovery signals, not evidence.",
+      "Conservative positive-only credit from historical environment calibration, no transfer to new automation/security domains.",
+      "Read and hash manifest with independent provenance, record top-level name/description line anchors; match declared intent groups with exact normalized word boundaries, require inputs and purpose declaration.",
+      "Review both top candidates within unchanged metadata/review/request caps; choose only a unique eligible declared match, otherwise HOLD_UNKNOWN."
+    ]
+  },
+  "credit": {
+    "path": "experiments/snowball-r09-workflow/credit-ledger.json",
+    "blob": "a7475c92156a341834eb63db87d5c323288ef46b",
+    "scope": "Historical independently checked R09 calibration, not a new calibration or proof of strategy-specific benefit. Positive-only context prior; missing/zero positive -> 0; automation/security do not transfer legacy release."
+  },
+  "common": {
+    "connector_provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+    "policy_limit_per_task": 12,
+    "search_calls": 3,
+    "metadata_candidates": 3,
+    "review_candidates": 2,
+    "policy_limit_total": 84,
+    "external_execution": 0,
+    "same_tasks": true,
+    "own_searches": true,
+    "no_reference_in_selector": true,
+    "no_retries": true
+  },
+  "grading": {
+    "scope": "Explicit exact reconstruction, not generic usefulness. Stable reference ID plus complete declared inputs. PASS > UNKNOWN > FAIL; wrong selected ID is FAIL, no selection is UNKNOWN; do not claim alternative unusable. Candidate-only purpose gate is an intervention; common outcome does not require it to preserve fairness.",
+    "minimum_strict_wins": 5,
+    "minimum_pass_gain": 2,
+    "no_losses": true,
+    "no_new_false_selection": true,
+    "all_candidate_pass": true,
+    "critical_gates": "Identity, pinned bytes, claim denominator, no adoption, human approval NOT_GIVEN, no budget overflow, complete valid pairs. No global promotion based on scoped comparison."
+  },
+  "tests": [
+    {
+      "name": "simple inputs and runs",
+      "pass": true
+    },
+    {
+      "name": "duplicate input rejected",
+      "pass": true
+    },
+    {
+      "name": "aliases rejected",
+      "pass": true
+    },
+    {
+      "name": "nested keys not input",
+      "pass": true
+    },
+    {
+      "name": "composite indentless steps",
+      "pass": true
+    },
+    {
+      "name": "indentless input list rejected",
+      "pass": true
+    },
+    {
+      "name": "runs sequence without steps rejected",
+      "pass": true
+    },
+    {
+      "name": "noncomposite indentless steps rejected",
+      "pass": true
+    },
+    {
+      "name": "GitHub exact host",
+      "pass": true
+    },
+    {
+      "name": "code root pin and stable id",
+      "pass": true
+    },
+    {
+      "name": "calibration channel exploration",
+      "pass": true
+    },
+    {
+      "name": "unsafe redirect",
+      "pass": true
+    },
+    {
+      "name": "zero is metric",
+      "pass": true
+    },
+    {
+      "name": "pre-call budget and dedup",
+      "pass": true
+    },
+    {
+      "name": "positive evidence only",
+      "pass": true
+    },
+    {
+      "name": "required unknown remains unknown",
+      "pass": true
+    },
+    {
+      "name": "purpose exact word boundary",
+      "pass": true
+    },
+    {
+      "name": "purpose line anchors",
+      "pass": true
+    },
+    {
+      "name": "purpose does not follow input name alone",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Same official workflow template corpus, disjoint identities and source files, author-aware task abstraction, not blinded or general representative.",
+    "Purpose term match is a lightweight declaration heuristic, not semantic/runtime proof; all mandatory other claims remain UNKNOWN.",
+    "Scope intentionally still read-only and restricted. Functional execution authorization remains absent; cannot close global M2–M4 solely from R10."
+  ]
+}
