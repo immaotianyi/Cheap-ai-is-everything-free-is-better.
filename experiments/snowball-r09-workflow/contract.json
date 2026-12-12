@@ -1,0 +1,111 @@
+{
+  "id": "SNOWBALL-R09-COMPLETE-RESEARCH-WORKFLOW-01",
+  "parent": "f11d6be052d861651254479820f542f9515dce24",
+  "goal": "First complete live acquisition-to-review competition on frozen external task contracts, retain global M1-M4 goal; no absolute promotion from narrow pilot",
+  "origin": {
+    "r08": "Actual C01 Parallel free-tier rate limit, no selected candidate, 10 requests. No evaluation policy run. Preserve R08 and all 11 references.",
+    "probe": "experiments/r09-channel-probe/result.json: actual supported raw code search returned stable repo IDs, pinned root manifest paths and blob hashes. Feasibility only."
+  },
+  "input": {
+    "tasks": "experiments/snowball-r08-workflow/tasks.json",
+    "tasks_blob": "4b14c596a4cf00a76d31d5c59116ea02f10077d8",
+    "reference": "experiments/snowball-r08-workflow/reference.json",
+    "reference_blob": "b8c9495f55afc133fedc2563f73f35786109de6c",
+    "reference_commit": "47507bae5c1716dda9323e5b25bd87eee90c34d3",
+    "population": "4 calibration and 7 evaluation tasks, all independent references frozen. C01 exposed R08/probe, calibration only; no evaluation live outcome observed. Same official external scope, not independent corpus/generalization."
+  },
+  "channels": {
+    "repo": "GitHub search_repositories normalized name/description and input/readme variants",
+    "code": "GitHub raw REST search/code with exact input-key terms; require root action.yml result, stable ID, exact pinned GitHub file URL and provider blob. Variant 0 first three required keys, add first task word for generic name/path. Variant 1 first required key, first two task words, in:file. Same provider, distinct endpoints/query surfaces, not independent providers."
+  },
+  "versions": {
+    "baseline": "Same complete R08 read-only envelope, replace blocked web with code search. 1 repo + 1 code + 1 repo search; top two distinct valid repo hits per call, original acquisition order top 3 metadata; original native community percentile ranking, inspect max 2 pinned candidates, first complete declared interface. Code result pins available to both policies; use exact pin + provider blob check, otherwise branch head. Stable identity/claim/permission gates identical.",
+    "candidate": "Same complete envelope with third query contextual credit allocation and discovery order weighted reciprocal source rank; preserve one call each channel; same source evidence and candidate caps, no evaluation reference.",
+    "calibration": "Four separate actual calibration tasks, fixed baseline 3 calls each. Choose one distinct discovery from each channel first, then remaining; review up to 2 candidates regardless of first qualifying result, for feedback. First qualified candidate remains task selection. Independent references grade reviewed candidates; equal fractional credit for distinct candidate across contributing channels, unknown/unreviewed preserved, no blacklist. Freeze ledger before eval."
+  },
+  "budget": {
+    "per_task_total": 12,
+    "per_task_search": 3,
+    "metadata_max": 3,
+    "review_max": 2,
+    "calibration_max": 48,
+    "eval_each_max": 84,
+    "no_retries": true,
+    "external_execution": 0,
+    "new_dependencies": 0,
+    "reference_reuse": "42 prior reference calls and 12 template discovery calls separately preserved; R08 C01 10 and R09 probe 1 sunk setup; no hidden cost claims."
+  },
+  "acceptance": {
+    "task": "Selected correct stable repo ID from official actual use reference with exact pinned action.yml bytes and complete required declared inputs + runs.using. Any wrong selected identity or verified missing required input fails; missing/no selection UNKNOWN. All 7 evaluation pairs denominator.",
+    "promotion": ">=5/7 strict wins, >=2 pass gain, no losses, candidate all 7 PASS, no critical claim/source/budget violations, native judge valid. Scoped live envelope eligibility only; no global Champion change until general M1–M4 on same complete accepted version.",
+    "m4": "Observed blocked provider and insufficient interface search; corrected executable workflow, real comparison, if eligible default internalization and recurrence on C01 failure plus fresh disjoint tasks, no general promotion. Retain original if fails."
+  },
+  "scope": "Complete bounded read-only official CI component reconstruction; genuine prospective retrieval and atomic declaration checks, no semantic/runtime/adoption proof. Original DESF 0.3.1-preprod remains global Champion; R07 scoped default reused; no upstream execution.",
+  "stop": "One bounded complete R09 comparison; preserve all failures and handoff. Stop on genuine budget/provider/independent gate blocker; no automatic background or rebranding of optional retired metric.",
+  "tests": [
+    {
+      "name": "simple inputs and runs",
+      "pass": true
+    },
+    {
+      "name": "duplicate input rejected",
+      "pass": true
+    },
+    {
+      "name": "aliases rejected",
+      "pass": true
+    },
+    {
+      "name": "nested keys not input",
+      "pass": true
+    },
+    {
+      "name": "composite indentless steps",
+      "pass": true
+    },
+    {
+      "name": "indentless input list rejected",
+      "pass": true
+    },
+    {
+      "name": "runs sequence without steps rejected",
+      "pass": true
+    },
+    {
+      "name": "noncomposite indentless steps rejected",
+      "pass": true
+    },
+    {
+      "name": "GitHub exact host",
+      "pass": true
+    },
+    {
+      "name": "code root pin and stable id",
+      "pass": true
+    },
+    {
+      "name": "calibration channel exploration",
+      "pass": true
+    },
+    {
+      "name": "unsafe redirect",
+      "pass": true
+    },
+    {
+      "name": "zero is metric",
+      "pass": true
+    },
+    {
+      "name": "pre-call budget and dedup",
+      "pass": true
+    },
+    {
+      "name": "context preference",
+      "pass": true
+    },
+    {
+      "name": "required unknown remains unknown",
+      "pass": true
+    }
+  ]
+}
