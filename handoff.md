@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 12543a5cf59def9fc7db1d3b35b71c8ae9a3a0aa. R12 R04 actual acquisition checkpoint.
+Last verified parent: 2a4e95a647f56494d2588c807e1828456c866ba8. R12 four recurrence source pairs combined.
 
 ## Governing goal
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on one accepted complete executable version for declared general research scope. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical verified; M1 PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED; M2 PARTIAL_WITH_SCOPED_E4_RUNTIME; M3 PARTIAL_SCOPED_COMPETITION_PASSED; M4 PARTIAL_PENDING_SCOPED_RECURRENCE; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption permission. Keep >=70% strict wins and original critical gates.
@@ -39,3 +39,6 @@ Freeze small R12 recurrence before execution: actual old known-source overhead o
 
 ## R12 actual R04
 [{"id":"R04","policy":"baseline","route":"code","attempts":2,"selected":"hkdfSync","source":"doc/api/crypto.md","errors":[]},{"id":"R04","policy":"candidate","route":"direct","attempts":3,"selected":"hkdfSync","source":"doc/api/crypto.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
+
+## R12 recurrence acquisition complete
+8 actual reports; source calls {"baseline":8,"candidate":6}. R01–R03 direct route 1 vs code 2; R04 wrong-hint candidate used three calls and selected correct crypto.md via code fallback. Independent native behavior and control verification pending. Next retrieve actual recurrence judge; only integrate scoped default if all frozen gates pass.
