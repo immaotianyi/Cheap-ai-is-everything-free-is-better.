@@ -123,3 +123,7 @@ See [lightweight evaluation protocol](EVALUATION.md) and [latest evaluation chec
 
 ## Native replay and real-task pilot
 See [Snowball R02 checkpoint](experiments/R02-CHECKPOINT.md). Historical native DESF/R01 replay now independently ran on GitHub Actions. Real package-identity pilot exposed missing search metadata; a native-core bounded correction improved 2/8 to 7/8 task passes, but 5/8 strict wins (62.5%) and one UNKNOWN did not pass the frozen gate. Champion unchanged; full preproduction not demonstrated.
+
+
+## Latest Snowball checkpoint: R03–R04
+See [R03/R04 recorded outcomes](experiments/R03-R04-CHECKPOINT.md) and [absolute preproduction proof state](PREPRODUCTION.md). R03 BM25: 1/8 strict wins; R04 actual-agent review: 4/8 strict wins, 2 losses. Both rejected. Original Champion retained, human approval NOT_GIVEN and absolute preproduction NOT_DEMONSTRATED.

@@ -1,0 +1,60 @@
+{
+  "id": "PREPRODUCTION-CHECKPOINT-003",
+  "based_on": "125a7f9e4620f95d4d0aa42a641683d90f3d8ee4",
+  "user_goal": "Continue bounded snowball until substantively demonstrated initial human-supervised preproduction; preserve all failures",
+  "champion": "DESF 0.3.1-preprod",
+  "relative_promotion": "RETAIN_CHAMPION",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "human_approval": "NOT_GIVEN",
+  "axes": {
+    "M0": {
+      "status": "VERIFIED_HISTORICAL_NATIVE_REPLAY",
+      "evidence": "Actions 48999206065; 28 DESF and 20 Snowball tests"
+    },
+    "M1": {
+      "status": "PARTIAL",
+      "evidence": "R03 48 source/metadata API attempts; R04 48 connector + 14 native reads; no full prospective live discovery/channel evidence"
+    },
+    "M2": {
+      "status": "PARTIAL_E2_ONLY",
+      "evidence": "R03 21/24 source bounds, R04 16/16 selected source bounds and 8/8 anchor sets; semantic/runtime/adoption claims not established"
+    },
+    "M3": {
+      "status": "BLOCKED",
+      "reason": "R03 1/8 wins; R04 4/8 wins, 2 losses; narrow historic curated benchmark, no full version independent competition"
+    },
+    "M4": {
+      "status": "PARTIAL",
+      "reason": "Actual failures and rejected candidates preserved; validated complete version correction not promoted"
+    },
+    "M5": {
+      "status": "BLOCKED",
+      "reason": "No real approved human-supervised pilot or authenticated scope acceptance"
+    }
+  },
+  "rounds": [
+    {
+      "id": "SNOWBALL-R03-CAPABILITY-01",
+      "commit": "fbd2f66d36faea7eba66496c64fd67509a4bb88f",
+      "wins": 1,
+      "losses": 1,
+      "ties": 6,
+      "baseline_pass": 3,
+      "challenger_pass": 3,
+      "decision": "RETAIN_CHAMPION"
+    },
+    {
+      "id": "SNOWBALL-R04-SEMANTIC-01",
+      "commit": "125a7f9e4620f95d4d0aa42a641683d90f3d8ee4",
+      "wins": 4,
+      "losses": 2,
+      "ties": 2,
+      "baseline_pass": 4,
+      "challenger_pass": 6,
+      "decision": "RETAIN_CHAMPION"
+    }
+  ],
+  "next": "Freeze genuinely different independent real task acceptance and complete live read-only workflow comparison; do not retune CodeSearchNet or claim actual human review.",
+  "stop_reason": "BOUNDED_ROUNDS_COMPLETE_AND_ABSOLUTE_PROOF_BLOCKED",
+  "limitations": "No background work, no unsupported proof, no unauthorized upstream execution or adoption."
+}

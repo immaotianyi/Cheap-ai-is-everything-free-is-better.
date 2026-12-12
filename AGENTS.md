@@ -47,3 +47,7 @@ Before new evaluation work read [EVALUATION.md](EVALUATION.md) and [evaluation/C
 
 ## Latest real-task checkpoint
 Read [experiments/R02-CHECKPOINT.md](experiments/R02-CHECKPOINT.md) before continuing. Original native replay succeeded on GitHub Actions (fixed 74f3b8a); first connector pilot failed because normalized results lacked community fields. Correction 01 ran actual core functions and bounded source reads: 5 wins/0 losses/3 ties, 62.5%, RETAIN_CHAMPION. Do not mistake identity-only evidence for capability or retune on these tasks. Preserve previous evidence and freeze new contracts.
+
+
+## Resume after R04
+Read [absolute proof checkpoint](PREPRODUCTION.md) and [R03/R04 evidence](experiments/R03-R04-CHECKPOINT.md). Preserve both rejected challengers and all real source/label failures; no post-hoc relabeling or threshold adjustment. Next bounded experiment must use a genuinely different task acceptance basis and compare complete workflow versions, not another CodeSearchNet ranker-only test. Actual human approval and complete independent preproduction evidence remain absent. Do not misrepresent the old offline readiness label or continue unattended beyond authorized scope.

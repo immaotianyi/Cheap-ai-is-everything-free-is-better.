@@ -29,3 +29,7 @@ Initial promotion: >=70% strict wins, ties in denominator; meaningful gain, loss
 
 ## R02 real-task checkpoint
 See [R02 checkpoint](experiments/R02-CHECKPOINT.md). M0 native fixed baseline replay verified. M1 actual acquisition and bounded public source reads observed, missing metadata remains. M2 source identity evidence only. M3 scoped native paired experiment 5/8 strict wins and one UNKNOWN; no full-version promotion. M4 verified discrepancy and rejected correction under frozen gate. M5 open. Next: new independent capability/acceptance tasks and a bounded acquisition path with observable field availability; preserve Champion.
+
+
+## R03–R04 checkpoint
+[Evidence](experiments/R03-R04-CHECKPOINT.md) · [absolute gate](PREPRODUCTION.md). M0 verified historical native replay; M1 actual bounded acquisition on curated candidates; M2 pinned source/anchors only; M3 R03 12.5% and R04 50% strict wins, reject both; M4 actual failures retained, no promoted complete correction; M5 NOT_GIVEN. Next: genuinely independent observable real outcomes plus complete workflow and actual human-supervised trial. Absolute NOT_DEMONSTRATED.
