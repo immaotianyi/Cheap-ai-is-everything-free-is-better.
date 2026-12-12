@@ -1,0 +1,855 @@
+{
+  "id": "T06",
+  "split": "evaluation",
+  "context": "environment",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "erlef/setup-beam",
+          "rank": 1,
+          "search_id": 331103973,
+          "url": "https://github.com/erlef/setup-beam",
+          "source_pin": null
+        },
+        {
+          "repo": "step-security/setup-beam",
+          "rank": 2,
+          "search_id": 1314602449,
+          "url": "https://github.com/step-security/setup-beam",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 4,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "erlef/setup-beam",
+          "rank": 1,
+          "search_id": 331103973,
+          "url": "https://github.com/erlef/setup-beam/blob/8736e9244717f9207464c14c6051b71d22253f60/action.yml",
+          "source_pin": {
+            "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+            "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "Oeditus/yoke",
+          "rank": 2,
+          "search_id": 1336746918,
+          "url": "https://github.com/Oeditus/yoke/blob/feb83520afb26f4a07f14a4cf026c0462295ed17/action.yml",
+          "source_pin": {
+            "commit": "feb83520afb26f4a07f14a4cf026c0462295ed17",
+            "blob_sha": "675a4989c82f844a9f7c950271d0451a6b633eb0",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 246,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "sasa1977/elixir-in-action",
+          "rank": 1,
+          "search_id": 27028878,
+          "url": "https://github.com/sasa1977/elixir-in-action",
+          "source_pin": null
+        },
+        {
+          "repo": "taylor/kiex",
+          "rank": 2,
+          "search_id": 15460812,
+          "url": "https://github.com/taylor/kiex",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "erlef/setup-beam",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/erlef/setup-beam",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/erlef/setup-beam/blob/8736e9244717f9207464c14c6051b71d22253f60/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+            "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        331103973
+      ]
+    },
+    {
+      "repo": "step-security/setup-beam",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/step-security/setup-beam",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1314602449
+      ]
+    },
+    {
+      "repo": "Oeditus/yoke",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Oeditus/yoke/blob/feb83520afb26f4a07f14a4cf026c0462295ed17/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "feb83520afb26f4a07f14a4cf026c0462295ed17",
+            "blob_sha": "675a4989c82f844a9f7c950271d0451a6b633eb0",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1336746918
+      ]
+    },
+    {
+      "repo": "sasa1977/elixir-in-action",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/sasa1977/elixir-in-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        27028878
+      ]
+    },
+    {
+      "repo": "taylor/kiex",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/taylor/kiex",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        15460812
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "erlef/setup-beam",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/erlef/setup-beam",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/erlef/setup-beam/blob/8736e9244717f9207464c14c6051b71d22253f60/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+            "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        331103973
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 331103973,
+        "name": "erlef/setup-beam",
+        "branch": "main",
+        "archived": false,
+        "stars": 459,
+        "forks": 87,
+        "subscribers": 11,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "step-security/setup-beam",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/step-security/setup-beam",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1314602449
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1314602449,
+        "name": "step-security/setup-beam",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 1,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "Oeditus/yoke",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Oeditus/yoke/blob/feb83520afb26f4a07f14a4cf026c0462295ed17/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "feb83520afb26f4a07f14a4cf026c0462295ed17",
+            "blob_sha": "675a4989c82f844a9f7c950271d0451a6b633eb0",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1336746918
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1336746918,
+        "name": "Oeditus/yoke",
+        "branch": "main",
+        "archived": false,
+        "stars": 59,
+        "forks": 6,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "NOASSERTION",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "erlef/setup-beam",
+      "repo_id": 331103973,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "Oeditus/yoke",
+      "repo_id": 1336746918,
+      "priority_interval": [
+        35,
+        60
+      ]
+    },
+    {
+      "repo": "step-security/setup-beam",
+      "repo_id": 1314602449,
+      "priority_interval": [
+        2.5,
+        27.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "erlef/setup-beam",
+      "repo_id": 331103973,
+      "canonical_repo": "erlef/setup-beam",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "elixir-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 35,
+            "key": "elixir-version"
+          }
+        },
+        {
+          "key": "otp-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 25,
+            "key": "otp-version"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+        "size": 3092,
+        "inputs": [
+          "github-token",
+          "otp-version",
+          "otp-architecture",
+          "elixir-version",
+          "gleam-version",
+          "install-hex",
+          "install-rebar",
+          "rebar3-version",
+          "version-type",
+          "disable_problem_matchers",
+          "version-file",
+          "hexpm-mirrors"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "github-token": {
+            "line": 14,
+            "key": "github-token"
+          },
+          "otp-version": {
+            "line": 25,
+            "key": "otp-version"
+          },
+          "otp-architecture": {
+            "line": 30,
+            "key": "otp-architecture"
+          },
+          "elixir-version": {
+            "line": 35,
+            "key": "elixir-version"
+          },
+          "gleam-version": {
+            "line": 39,
+            "key": "gleam-version"
+          },
+          "install-hex": {
+            "line": 43,
+            "key": "install-hex"
+          },
+          "install-rebar": {
+            "line": 49,
+            "key": "install-rebar"
+          },
+          "rebar3-version": {
+            "line": 55,
+            "key": "rebar3-version"
+          },
+          "version-type": {
+            "line": 59,
+            "key": "version-type"
+          },
+          "disable_problem_matchers": {
+            "line": 65,
+            "key": "disable_problem_matchers"
+          },
+          "version-file": {
+            "line": 71,
+            "key": "version-file"
+          },
+          "hexpm-mirrors": {
+            "line": 78,
+            "key": "hexpm-mirrors"
+          }
+        },
+        "using_anchor": {
+          "line": 101,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+        "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+        "path": "action.yml"
+      },
+      "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+      "provenance": {
+        "id": "T06",
+        "alias": "erlef/setup-beam",
+        "path": "action.yml",
+        "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+        "expected_repo_id": 331103973,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 331103973,
+        "full_name": "erlef/setup-beam",
+        "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+        "size": 3092,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 331103973,
+  "selected_dossier": {
+    "repo": "erlef/setup-beam",
+    "repo_id": 331103973,
+    "canonical_repo": "erlef/setup-beam",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "elixir-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 35,
+          "key": "elixir-version"
+        }
+      },
+      {
+        "key": "otp-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 25,
+          "key": "otp-version"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+      "size": 3092,
+      "inputs": [
+        "github-token",
+        "otp-version",
+        "otp-architecture",
+        "elixir-version",
+        "gleam-version",
+        "install-hex",
+        "install-rebar",
+        "rebar3-version",
+        "version-type",
+        "disable_problem_matchers",
+        "version-file",
+        "hexpm-mirrors"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "github-token": {
+          "line": 14,
+          "key": "github-token"
+        },
+        "otp-version": {
+          "line": 25,
+          "key": "otp-version"
+        },
+        "otp-architecture": {
+          "line": 30,
+          "key": "otp-architecture"
+        },
+        "elixir-version": {
+          "line": 35,
+          "key": "elixir-version"
+        },
+        "gleam-version": {
+          "line": 39,
+          "key": "gleam-version"
+        },
+        "install-hex": {
+          "line": 43,
+          "key": "install-hex"
+        },
+        "install-rebar": {
+          "line": 49,
+          "key": "install-rebar"
+        },
+        "rebar3-version": {
+          "line": 55,
+          "key": "rebar3-version"
+        },
+        "version-type": {
+          "line": 59,
+          "key": "version-type"
+        },
+        "disable_problem_matchers": {
+          "line": 65,
+          "key": "disable_problem_matchers"
+        },
+        "version-file": {
+          "line": 71,
+          "key": "version-file"
+        },
+        "hexpm-mirrors": {
+          "line": 78,
+          "key": "hexpm-mirrors"
+        }
+      },
+      "using_anchor": {
+        "line": 101,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+      "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+      "path": "action.yml"
+    },
+    "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+    "provenance": {
+      "id": "T06",
+      "alias": "erlef/setup-beam",
+      "path": "action.yml",
+      "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+      "expected_repo_id": 331103973,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 331103973,
+      "full_name": "erlef/setup-beam",
+      "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+      "size": 3092,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "elixir erlang setup action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:57.175Z",
+      "elapsed_ms": 1221,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "erlef/setup-beam",
+            "rank": 1,
+            "search_id": 331103973,
+            "url": "https://github.com/erlef/setup-beam",
+            "source_pin": null
+          },
+          {
+            "repo": "step-security/setup-beam",
+            "rank": 2,
+            "search_id": 1314602449,
+            "url": "https://github.com/step-security/setup-beam",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"elixir-version\" \"otp-version\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:58.397Z",
+      "elapsed_ms": 1113,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 4,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "erlef/setup-beam",
+            "rank": 1,
+            "search_id": 331103973,
+            "url": "https://github.com/erlef/setup-beam/blob/8736e9244717f9207464c14c6051b71d22253f60/action.yml",
+            "source_pin": {
+              "commit": "8736e9244717f9207464c14c6051b71d22253f60",
+              "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "Oeditus/yoke",
+            "rank": 2,
+            "search_id": 1336746918,
+            "url": "https://github.com/Oeditus/yoke/blob/feb83520afb26f4a07f14a4cf026c0462295ed17/action.yml",
+            "source_pin": {
+              "commit": "feb83520afb26f4a07f14a4cf026c0462295ed17",
+              "blob_sha": "675a4989c82f844a9f7c950271d0451a6b633eb0",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 246,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "elixir-version action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:59.510Z",
+      "elapsed_ms": 1010,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "sasa1977/elixir-in-action",
+            "rank": 1,
+            "search_id": 27028878,
+            "url": "https://github.com/sasa1977/elixir-in-action",
+            "source_pin": null
+          },
+          {
+            "repo": "taylor/kiex",
+            "rank": 2,
+            "search_id": 15460812,
+            "url": "https://github.com/taylor/kiex",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "erlef/setup-beam"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:00.521Z",
+      "elapsed_ms": 721,
+      "metadata": {
+        "id": 331103973,
+        "name": "erlef/setup-beam",
+        "branch": "main",
+        "archived": false,
+        "stars": 459,
+        "forks": 87,
+        "subscribers": 11,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "step-security/setup-beam"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:01.242Z",
+      "elapsed_ms": 768,
+      "metadata": {
+        "id": 1314602449,
+        "name": "step-security/setup-beam",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 1,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "Oeditus/yoke"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:02.011Z",
+      "elapsed_ms": 656,
+      "metadata": {
+        "id": 1336746918,
+        "name": "Oeditus/yoke",
+        "branch": "main",
+        "archived": false,
+        "stars": 59,
+        "forks": 6,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "NOASSERTION"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "erlef/setup-beam",
+        "path": "action.yml",
+        "commit": "8736e9244717f9207464c14c6051b71d22253f60"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:02.669Z",
+      "elapsed_ms": 823,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "c2ec35a40dd51543da29ab070c0955fcd5c96442",
+        "size": 3092,
+        "inputs": [
+          "github-token",
+          "otp-version",
+          "otp-architecture",
+          "elixir-version",
+          "gleam-version",
+          "install-hex",
+          "install-rebar",
+          "rebar3-version",
+          "version-type",
+          "disable_problem_matchers",
+          "version-file",
+          "hexpm-mirrors"
+        ],
+        "using": "node24"
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
