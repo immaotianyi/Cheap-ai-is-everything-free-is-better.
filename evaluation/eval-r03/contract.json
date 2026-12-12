@@ -1,0 +1,39 @@
+{
+  "id": "EVAL-R03",
+  "parent": "3736a8e0b5578712682fced8cc6fa04bac6ae570",
+  "protocol": "SEP v0.1",
+  "hypothesis_family": "SOURCE_LOCATOR_BINDING",
+  "attempt": 3,
+  "max_attempts": 3,
+  "scope": "final bounded test of narrow locator reachability on disjoint naturally authored CodeSearchNet candidates; also diagnostic test of binary/ordinal external relevance on mixed-label tasks; no full-system competition",
+  "data": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf"
+  },
+  "sampling": {
+    "rule": "Use same CSV parser, median and original row order as R02. Exclude all Go groups and any R02 URLs. For each group (language, query), consider first 3 unique URLs. Select the first group per language in file order whose first three have at least one median >=2 and at least one median <2, and all three medians known. Take first four qualifying distinct languages in original group order. If fewer than four, keep available groups, record incomplete and do not replace. Label-stratified diagnostic, not natural prevalence or blind corpus-level holdout; selectors receive no ratings as ranking inputs. Freeze exact sample before fetching targets.",
+    "groups": 4,
+    "urls_per_group": 3,
+    "max_urls": 12
+  },
+  "methods": {
+    "module": "evaluation/sep.mjs at f6337475f49bdef50ea6062ec8bc0b8055c39777, unchanged. Syntax proxy vs checked file+line bounds; same first-url vs path token overlap selectors; external label >=2 PASS. Ordinal relevance recorded as diagnostic only.",
+    "selective_cost": "After running frozen selectors, compare auditing every candidate (up to 12 unique locators) with auditing only the challenger-selected recommendation (up to four). Use the same recorded snapshot for paired audit results. This is a counterfactual call-count calculation, not two independent live trials. Explicitly report unselected records left unchecked. Neither rule grants adoption."
+  },
+  "budget": {
+    "dataset_read_attempts": 1,
+    "upstream_file_read_attempts": 12,
+    "retries": 0,
+    "grader_llm_calls": 0,
+    "external_code_execution": 0,
+    "new_dependencies": 0,
+    "measurement": "observable connector attempts; actual HTTP, time, tokens, money and human effort UNKNOWN"
+  },
+  "decision": {
+    "locator": "If any syntactically accepted natural locator is demonstrably out-of-range, narrow natural error detection has evidence; scope and cost require review. If zero, RETIRE full-candidate source-locator audit as an optional universal quality metric after 3 attempts; keep existing mandatory provenance checks for claims used in conclusions and explore on-demand verification as a simpler policy, not blanket waiver. Unavailable snapshots remain UNKNOWN, not wrong source.",
+    "outcome": "If both PASS and FAIL present in frozen pool, report selector outcomes and compare discrimination; any meaningful binary win/loss shows evaluator can distinguish these predeclared selectors in this small diagnostic. Ties or lack of difference do not demonstrate selector superiority. Do not infer 70% release eligibility. Retain externally labeled outcome as scoped feasibility only, not general SIEVE validated metric.",
+    "stop": "Third attempt final, no renaming/reset of source-locator family. Preserve all attempts. No production, adoption or champion promotion."
+  }
+}
