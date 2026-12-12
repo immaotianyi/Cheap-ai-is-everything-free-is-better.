@@ -1,0 +1,65 @@
+{
+  "tests": [
+    {
+      "name": "sha1 empty",
+      "pass": true
+    },
+    {
+      "name": "git blob empty",
+      "pass": true
+    },
+    {
+      "name": "git blob hello",
+      "pass": true
+    },
+    {
+      "name": "unsafe redirects",
+      "pass": true
+    },
+    {
+      "name": "safe numeric redirect",
+      "pass": true
+    },
+    {
+      "name": "old no-follow vs bounded resolution",
+      "pass": true
+    },
+    {
+      "name": "wrong stable ID blocked before file",
+      "pass": true
+    },
+    {
+      "name": "reproduced unguarded wrong identity",
+      "pass": true
+    },
+    {
+      "name": "redirect identity mismatch",
+      "pass": true
+    },
+    {
+      "name": "offhost not called",
+      "pass": true
+    },
+    {
+      "name": "blob mismatch",
+      "pass": true
+    },
+    {
+      "name": "missing file remains unknown",
+      "pass": true
+    },
+    {
+      "name": "normal direct unchanged and claims blocked",
+      "pass": true
+    },
+    {
+      "name": "private metadata rejected",
+      "pass": true
+    },
+    {
+      "name": "unsafe task path rejected",
+      "pass": true
+    }
+  ],
+  "scope": "actual V8 execution before live policies; injected controlled transport only"
+}

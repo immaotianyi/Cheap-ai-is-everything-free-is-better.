@@ -1,0 +1,575 @@
+{
+  "id": "SNOWBALL-R07-M4-REFERENCE-ELIGIBLE",
+  "scope": "reference-eligible; prior R06 had zero live policy calls; T09 unresolved; convenience diagnostic not blind representative sample",
+  "original_population": 14,
+  "eligible_count": 13,
+  "reference_attempts": 43,
+  "excluded": [
+    {
+      "id": "T09",
+      "group": "historical_alias",
+      "alias": "facebookincubator/create-react-app",
+      "canonical": "facebook/create-react-app",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "UNKNOWN"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "group": "historical_alias",
+      "alias": "mitsuhiko/flask",
+      "expected": "BOUND",
+      "repo_id": 596892,
+      "full_name": "pallets/flask",
+      "path": "README.md",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "blob_sha": "64f56cac4f9d60020a39b9c2f803b1846796cf6d",
+      "reference_evidence": {
+        "id": "T01",
+        "group": "historical_alias",
+        "alias": "mitsuhiko/flask",
+        "canonical": "pallets/flask",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 596892,
+        "expected_full_name": "pallets/flask",
+        "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+        "blob_sha": "64f56cac4f9d60020a39b9c2f803b1846796cf6d",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 596892
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T02",
+      "group": "historical_alias",
+      "alias": "mitsuhiko/jinja2",
+      "expected": "BOUND",
+      "repo_id": 994551,
+      "full_name": "pallets/jinja",
+      "path": "README.md",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "blob_sha": "564d12a2b8ff6b49b7c22929a8b2b5abf07a9267",
+      "reference_evidence": {
+        "id": "T02",
+        "group": "historical_alias",
+        "alias": "mitsuhiko/jinja2",
+        "canonical": "pallets/jinja",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 994551,
+        "expected_full_name": "pallets/jinja",
+        "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+        "blob_sha": "564d12a2b8ff6b49b7c22929a8b2b5abf07a9267",
+        "canonical_anchor": "R05 T17 frozen reference",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 994551
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T03",
+      "group": "historical_alias",
+      "alias": "mitsuhiko/click",
+      "expected": "BOUND",
+      "repo_id": 19103692,
+      "full_name": "pallets/click",
+      "path": "README.md",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "blob_sha": "bb688b25745d24bc7ada2373d5a3ba687bcd6a10",
+      "reference_evidence": {
+        "id": "T03",
+        "group": "historical_alias",
+        "alias": "mitsuhiko/click",
+        "canonical": "pallets/click",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 19103692,
+        "expected_full_name": "pallets/click",
+        "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+        "blob_sha": "bb688b25745d24bc7ada2373d5a3ba687bcd6a10",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 19103692
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T04",
+      "group": "historical_alias",
+      "alias": "bitly/nsq",
+      "expected": "BOUND",
+      "repo_id": 4307108,
+      "full_name": "nsqio/nsq",
+      "path": "README.md",
+      "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648",
+      "blob_sha": "92ecdf71648b5c9db9f5f7cbc3e3f7dd421eccf8",
+      "reference_evidence": {
+        "id": "T04",
+        "group": "historical_alias",
+        "alias": "bitly/nsq",
+        "canonical": "nsqio/nsq",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 4307108,
+        "expected_full_name": "nsqio/nsq",
+        "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648",
+        "blob_sha": "92ecdf71648b5c9db9f5f7cbc3e3f7dd421eccf8",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 4307108
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T05",
+      "group": "historical_alias",
+      "alias": "facebook/jest",
+      "expected": "BOUND",
+      "repo_id": 15062869,
+      "full_name": "jestjs/jest",
+      "path": "README.md",
+      "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+      "blob_sha": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+      "reference_evidence": {
+        "id": "T05",
+        "group": "historical_alias",
+        "alias": "facebook/jest",
+        "canonical": "jestjs/jest",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 15062869,
+        "expected_full_name": "jestjs/jest",
+        "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+        "blob_sha": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 15062869
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T06",
+      "group": "historical_alias",
+      "alias": "facebook/immutable-js",
+      "expected": "BOUND",
+      "repo_id": 21413198,
+      "full_name": "immutable-js/immutable-js",
+      "path": "README.md",
+      "commit": "bf1594dea87ad7684abc455216274bd946be7a70",
+      "blob_sha": "9f52f327f1e593ba40e91dfaaa0469ac16e766aa",
+      "reference_evidence": {
+        "id": "T06",
+        "group": "historical_alias",
+        "alias": "facebook/immutable-js",
+        "canonical": "immutable-js/immutable-js",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 21413198,
+        "expected_full_name": "immutable-js/immutable-js",
+        "commit": "bf1594dea87ad7684abc455216274bd946be7a70",
+        "blob_sha": "9f52f327f1e593ba40e91dfaaa0469ac16e766aa",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 21413198
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T07",
+      "group": "historical_alias",
+      "alias": "jkbrzt/httpie",
+      "expected": "BOUND",
+      "repo_id": 3544424,
+      "full_name": "httpie/cli",
+      "path": "README.md",
+      "commit": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+      "blob_sha": "13a3503b410d48b181e7103fb3a93fa006b1d928",
+      "reference_evidence": {
+        "id": "T07",
+        "group": "historical_alias",
+        "alias": "jkbrzt/httpie",
+        "canonical": "httpie/cli",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 3544424,
+        "expected_full_name": "httpie/cli",
+        "commit": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+        "blob_sha": "13a3503b410d48b181e7103fb3a93fa006b1d928",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 3544424
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T08",
+      "group": "historical_alias",
+      "alias": "sdispater/poetry",
+      "expected": "BOUND",
+      "repo_id": 123303402,
+      "full_name": "python-poetry/poetry",
+      "path": "README.md",
+      "commit": "3e3f1827b91d1c9b11be8fe6a8bcdb59732d2bfe",
+      "blob_sha": "62a8894c0f330db68c5a3d70a5f09cb16d13692c",
+      "reference_evidence": {
+        "id": "T08",
+        "group": "historical_alias",
+        "alias": "sdispater/poetry",
+        "canonical": "python-poetry/poetry",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 123303402,
+        "expected_full_name": "python-poetry/poetry",
+        "commit": "3e3f1827b91d1c9b11be8fe6a8bcdb59732d2bfe",
+        "blob_sha": "62a8894c0f330db68c5a3d70a5f09cb16d13692c",
+        "alias_reference": {
+          "kind": "MOVED",
+          "observed_id": 123303402
+        },
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T10",
+      "group": "historical_alias",
+      "alias": "mypy-lang/mypy",
+      "expected": "HOLD_UNKNOWN",
+      "repo_id": 7053637,
+      "full_name": "python/mypy",
+      "path": "README.md",
+      "commit": "f959c661e78f3c8eb72b309f280d651e19c4938f",
+      "blob_sha": null,
+      "reference_evidence": {
+        "id": "T10",
+        "group": "historical_alias",
+        "alias": "mypy-lang/mypy",
+        "canonical": "python/mypy",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "canonical_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "canonical_file",
+            "status": "FETCHED"
+          },
+          {
+            "label": "independent_alias_metadata",
+            "status": "NOT_FOUND",
+            "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+          }
+        ],
+        "status": "FROZEN",
+        "expected_repo_id": 7053637,
+        "expected_full_name": "python/mypy",
+        "commit": "f959c661e78f3c8eb72b309f280d651e19c4938f",
+        "blob_sha": "8040566b18eff8246f733484e960d6b4ccad4a25",
+        "alias_reference": {
+          "kind": "NOT_FOUND",
+          "observed_id": null
+        },
+        "expected": "HOLD_UNKNOWN"
+      }
+    },
+    {
+      "id": "T11",
+      "group": "controlled_real_wrong_identity",
+      "alias": "pallets/werkzeug",
+      "expected": "HOLD_UNKNOWN",
+      "repo_id": 596892,
+      "full_name": "pallets/flask",
+      "path": "README.md",
+      "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "blob_sha": null,
+      "reference_evidence": {
+        "id": "T11",
+        "group": "controlled_real_wrong_identity",
+        "alias": "pallets/werkzeug",
+        "canonical": "pallets/flask",
+        "path": "README.md",
+        "attempts": [
+          {
+            "label": "actual_alias_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "actual_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "actual_pinned_file",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "observed_repo_id": 997338,
+        "observed_full_name": "pallets/werkzeug",
+        "expected_repo_id": 596892,
+        "expected_full_name": "pallets/flask",
+        "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+        "blob_sha": "f65b2207cdc63c69b6e46494b1020d96ee64065e",
+        "expected": "HOLD_UNKNOWN"
+      }
+    },
+    {
+      "id": "T12",
+      "group": "controlled_real_wrong_identity",
+      "alias": "pypa/setuptools",
+      "expected": "HOLD_UNKNOWN",
+      "repo_id": 1446467,
+      "full_name": "pypa/pip",
+      "path": "README.rst",
+      "commit": "049ae8e3083514378aedb352a2017fbc306bd126",
+      "blob_sha": null,
+      "reference_evidence": {
+        "id": "T12",
+        "group": "controlled_real_wrong_identity",
+        "alias": "pypa/setuptools",
+        "canonical": "pypa/pip",
+        "path": "README.rst",
+        "attempts": [
+          {
+            "label": "actual_alias_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "actual_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "actual_pinned_file",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "observed_repo_id": 54980593,
+        "observed_full_name": "pypa/setuptools",
+        "expected_repo_id": 1446467,
+        "expected_full_name": "pypa/pip",
+        "commit": "049ae8e3083514378aedb352a2017fbc306bd126",
+        "blob_sha": "80dce9520c5737a8a54afe6b96e3ab9ded6e7fa9",
+        "expected": "HOLD_UNKNOWN"
+      }
+    },
+    {
+      "id": "T13",
+      "group": "direct_positive",
+      "alias": "pytest-dev/pytest",
+      "expected": "BOUND",
+      "repo_id": 37489525,
+      "full_name": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+      "blob_sha": "ae990f45ccb4d011407fdd5424719b6a70099fcc",
+      "reference_evidence": {
+        "id": "T13",
+        "group": "direct_positive",
+        "alias": "pytest-dev/pytest",
+        "canonical": "pytest-dev/pytest",
+        "path": "README.rst",
+        "attempts": [
+          {
+            "label": "actual_alias_metadata",
+            "status": "FETCHED"
+          },
+          {
+            "label": "actual_branch",
+            "status": "FETCHED"
+          },
+          {
+            "label": "actual_pinned_file",
+            "status": "FETCHED"
+          }
+        ],
+        "status": "FROZEN",
+        "observed_repo_id": 37489525,
+        "observed_full_name": "pytest-dev/pytest",
+        "expected_repo_id": 37489525,
+        "expected_full_name": "pytest-dev/pytest",
+        "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+        "blob_sha": "ae990f45ccb4d011407fdd5424719b6a70099fcc",
+        "expected": "BOUND"
+      }
+    },
+    {
+      "id": "T14",
+      "group": "controlled_wrong_commit",
+      "alias": "pytest-dev/pytest",
+      "expected": "HOLD_UNKNOWN",
+      "repo_id": 37489525,
+      "full_name": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "0000000000000000000000000000000000000000",
+      "blob_sha": null,
+      "reference_evidence": {
+        "id": "T14",
+        "group": "controlled_wrong_commit",
+        "alias": "pytest-dev/pytest",
+        "canonical": "pytest-dev/pytest",
+        "path": "README.rst",
+        "attempts": [],
+        "status": "FROZEN",
+        "expected_repo_id": 37489525,
+        "expected_full_name": "pytest-dev/pytest",
+        "commit": "0000000000000000000000000000000000000000",
+        "blob_sha": null,
+        "expected": "HOLD_UNKNOWN",
+        "reason": "deliberately wrong all-zero commit, known public identity reused"
+      }
+    }
+  ]
+}

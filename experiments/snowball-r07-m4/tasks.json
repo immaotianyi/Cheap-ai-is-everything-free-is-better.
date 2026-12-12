@@ -1,0 +1,97 @@
+{
+  "id": "SNOWBALL-R07-M4-REFERENCE-ELIGIBLE",
+  "contract_commit": "85e759dee2a657bbe22addfdb690c368e571d583",
+  "tasks": [
+    {
+      "id": "T01",
+      "alias": "mitsuhiko/flask",
+      "path": "README.md",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "expected_repo_id": 596892
+    },
+    {
+      "id": "T02",
+      "alias": "mitsuhiko/jinja2",
+      "path": "README.md",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "expected_repo_id": 994551
+    },
+    {
+      "id": "T03",
+      "alias": "mitsuhiko/click",
+      "path": "README.md",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "expected_repo_id": 19103692
+    },
+    {
+      "id": "T04",
+      "alias": "bitly/nsq",
+      "path": "README.md",
+      "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648",
+      "expected_repo_id": 4307108
+    },
+    {
+      "id": "T05",
+      "alias": "facebook/jest",
+      "path": "README.md",
+      "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+      "expected_repo_id": 15062869
+    },
+    {
+      "id": "T06",
+      "alias": "facebook/immutable-js",
+      "path": "README.md",
+      "commit": "bf1594dea87ad7684abc455216274bd946be7a70",
+      "expected_repo_id": 21413198
+    },
+    {
+      "id": "T07",
+      "alias": "jkbrzt/httpie",
+      "path": "README.md",
+      "commit": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+      "expected_repo_id": 3544424
+    },
+    {
+      "id": "T08",
+      "alias": "sdispater/poetry",
+      "path": "README.md",
+      "commit": "3e3f1827b91d1c9b11be8fe6a8bcdb59732d2bfe",
+      "expected_repo_id": 123303402
+    },
+    {
+      "id": "T10",
+      "alias": "mypy-lang/mypy",
+      "path": "README.md",
+      "commit": "f959c661e78f3c8eb72b309f280d651e19c4938f",
+      "expected_repo_id": 7053637
+    },
+    {
+      "id": "T11",
+      "alias": "pallets/werkzeug",
+      "path": "README.md",
+      "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "expected_repo_id": 596892
+    },
+    {
+      "id": "T12",
+      "alias": "pypa/setuptools",
+      "path": "README.rst",
+      "commit": "049ae8e3083514378aedb352a2017fbc306bd126",
+      "expected_repo_id": 1446467
+    },
+    {
+      "id": "T13",
+      "alias": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+      "expected_repo_id": 37489525
+    },
+    {
+      "id": "T14",
+      "alias": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "0000000000000000000000000000000000000000",
+      "expected_repo_id": 37489525
+    }
+  ]
+}
