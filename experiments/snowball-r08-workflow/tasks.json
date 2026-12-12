@@ -1,0 +1,150 @@
+{
+  "id": "SNOWBALL-R08-COMPLETE-READONLY-WORKFLOW-01",
+  "tasks": [
+    {
+      "id": "C01",
+      "split": "calibration",
+      "context": "environment",
+      "description": "Install a chosen Go toolchain for CI",
+      "required_inputs": [
+        "go-version"
+      ],
+      "search_phrase": "Go toolchain install GitHub Action",
+      "short_query": "go toolchain setup action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "C02",
+      "split": "calibration",
+      "context": "environment",
+      "description": "Install a selected Node.js version with npm cache",
+      "required_inputs": [
+        "node-version",
+        "cache"
+      ],
+      "search_phrase": "Node.js version npm cache GitHub Action",
+      "short_query": "nodejs version npm cache action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "C03",
+      "split": "calibration",
+      "context": "release",
+      "description": "Authenticate to a container registry with registry, username and password inputs",
+      "required_inputs": [
+        "registry",
+        "username",
+        "password"
+      ],
+      "search_phrase": "container registry authentication GitHub Action",
+      "short_query": "docker registry authentication action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "C04",
+      "split": "calibration",
+      "context": "release",
+      "description": "Generate container image metadata from an image name",
+      "required_inputs": [
+        "images"
+      ],
+      "search_phrase": "container image tags labels metadata GitHub Action",
+      "short_query": "container image tags labels action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T01",
+      "split": "evaluation",
+      "context": "environment",
+      "description": "Install a selected Python interpreter for CI",
+      "required_inputs": [
+        "python-version"
+      ],
+      "search_phrase": "Python interpreter install GitHub Action",
+      "short_query": "python interpreter version action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T02",
+      "split": "evaluation",
+      "context": "environment",
+      "description": "Install a selected Java distribution and JDK with Maven server configuration",
+      "required_inputs": [
+        "java-version",
+        "distribution",
+        "server-id",
+        "settings-path"
+      ],
+      "search_phrase": "Java JDK distribution Maven settings GitHub Action",
+      "short_query": "java jdk maven settings action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T03",
+      "split": "evaluation",
+      "context": "environment",
+      "description": "Install a specified Cosign release for signing containers",
+      "required_inputs": [
+        "cosign-release"
+      ],
+      "search_phrase": "Cosign release installer GitHub Action",
+      "short_query": "cosign binary installer action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T04",
+      "split": "evaluation",
+      "context": "release",
+      "description": "Build and push a container with tags labels and bidirectional build cache",
+      "required_inputs": [
+        "context",
+        "push",
+        "tags",
+        "labels",
+        "cache-from",
+        "cache-to"
+      ],
+      "search_phrase": "build push container cache tags GitHub Action",
+      "short_query": "docker build push cache action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T05",
+      "split": "evaluation",
+      "context": "release",
+      "description": "Upload named build distributions from a filesystem path",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "search_phrase": "upload workflow build artifacts GitHub Action",
+      "short_query": "upload workflow artifacts action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T06",
+      "split": "evaluation",
+      "context": "release",
+      "description": "Download named build distributions into a filesystem path",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "search_phrase": "download workflow build artifacts GitHub Action",
+      "short_query": "download workflow artifacts action",
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T07",
+      "split": "evaluation",
+      "context": "release",
+      "description": "Publish Python distributions from a specified package directory to PyPI",
+      "required_inputs": [
+        "packages-dir"
+      ],
+      "search_phrase": "publish Python distributions PyPI GitHub Action",
+      "short_query": "python package pypi publish action",
+      "manifest": "action.yml"
+    }
+  ]
+}

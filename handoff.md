@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 3d7caa3056a005197fe6bf054a10562ae4d3dffe. This atomic checkpoint archives the R07 final recurrence adjudication. Update this file alongside every material contract, run, decision, blocker and batch.
+Last verified parent: bee3d5e6f77c18c50016432ab8d346e83fe4c1b3. This atomic checkpoint freezes R08 complete read-only research workflow scope and tasks.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -12,3 +12,6 @@ Last verified parent: 3d7caa3056a005197fe6bf054a10562ae4d3dffe. This atomic chec
 
 ## Next exact action
 Move beyond isolated transport fixes. Freeze a whole runnable prospective research workflow with distinct retrieval surfaces, actual per-channel/context feedback and allocation, complete required claim ledger and counterevidence, pinned evidence and independently observable task-specific outcome. Preserve existing native core gates and scoped identity correction. Compare complete runnable workflow versions under frozen budgets and independent evaluator; distinguish an initial live envelope from original offline Champion. No reusing CodeSearchNet or prior pilot cases as independent holdout. Use lightweight reference artifacts; if required functional execution is not authorized, hold that claim UNKNOWN and clearly report scope. Record every checkpoint and keep this handoff current. Do not claim unattended continuation.
+
+## Active R08
+[Contract](experiments/snowball-r08-workflow/contract.json), [abstract tasks](experiments/snowball-r08-workflow/tasks.json), [reference plan](experiments/snowball-r08-workflow/reference-plan.json). Actual starter-workflow source pin e3c451d60f119b71caebf13c98ac45da6e15b4b7. 4 calibration, 7 independent-from-calibration evaluation tasks; distinct component repos; real repo and web search channels. No policy execution yet. Next exact action: freeze all 11 independent references using raw canonical metadata, exact used ref resolution and pinned action manifest bytes/keys; preserve any blocker. Then commit runnable envelope/independent judge before calibration, freeze credit before evaluation. Global M1-M4 unchanged.

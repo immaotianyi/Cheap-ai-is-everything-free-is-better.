@@ -1,0 +1,72 @@
+{
+  "id": "SNOWBALL-R08-COMPLETE-READONLY-WORKFLOW-01",
+  "parent": "bee3d5e6f77c18c50016432ab8d346e83fe4c1b3",
+  "goal": "Build and test an end-to-end live research envelope, not another isolated ranker; M1-M4 jointly verified only after same complete version passes all scope requirements.",
+  "champion": "DESF 0.3.1-preprod (offline; preserved); initial live envelope baseline is an explicit runnable extension, not retrospective reconstruction of a live original",
+  "scope": "Reconstruct a component from a real published official CI starter-workflow step abstracted to its task and explicit input contract; verify declared action interface and source provenance, draft a human-review dossier. Exact official reference repository required for this reconstruction task. Not arbitrary library selection or proof of third-party execution, security, or adoption. No narrowing of global goal.",
+  "data": {
+    "template": {
+      "repo": "actions/starter-workflows",
+      "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7"
+    },
+    "source": "https://github.com/actions/starter-workflows/tree/e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+    "selection": "Convenience 11 distinct root action repositories observed in real pinned official starter workflows. 4 calibration and 7 evaluation tasks in 2 contexts, disjoint repository names. User needs inexpensive independent outcome; actual external workflow `uses` and `with` provide reference. Author-selected nonrepresentative, not blinded to model prior knowledge. All references frozen before policy runs; no substitutions. If any reference invalid, keep blocker and do not call it an evaluated pass."
+  },
+  "reference": {
+    "rule": "For each official uses repo, independently read public stable repo ID, resolve exact used ref to commit via API (if already full SHA use that), and fetch root action.yml at that commit. Verify whole Git Blob against returned SHA, parse declared inputs and runs.using. Require every explicit input from real template. If absent, non-simple or unavailable -> BLOCKED_REFERENCE, no retry/substitution. Persist IDs, commit, blob, keys and template source location; no full upstream source retained. Reference never given to selection except abstract task. All 7 evaluation IDs denominator.",
+    "max_connector_attempts": 33
+  },
+  "versions": {
+    "baseline": "Complete live envelope: independently execute three search requests, one per channel plus repo variant; freeze calibration ledger but fixed allocation. Review up to three distinct returned repo candidates via public metadata then rank using original DESF community percentile lower bound and deterministic tie-break; inspect up to two pinned source manifests, stop at first declared-contract match. Same claims, identity and provenance gates, review packet, cost and evidence trace. No automatic adoption.",
+    "challenger": "Same complete envelope but allocate third search and candidate discovery order using contextual qualified yield from independent calibration feedback; preserve one exploration call per channel, prioritize exact source-surface rank and contextual credit rather than assuming missing stars or lexical ordering. Same source checks and review limits. No frozen reference identity used in acquisition or ranking. Compare full task envelope, no shared live responses.",
+    "calibration": "Baseline envelope on C01–C04 only. Independently grade verified candidate interface and identity against canonical workflow references, retain unknown for unreviewed, fractional credit per distinct reviewed canonical repository across contributing channels. Freeze ledger before evaluating T01–T07; no evaluation feedback used to alter policy mid-comparison. Record exposure/duplicates, return count, call IDs, errors, context, observed latency, cost, review status, unique contribution. Small-sample credits descriptive; no blacklist."
+  },
+  "channels": {
+    "repo": {
+      "provider": "GitHub",
+      "endpoint": "search_repositories",
+      "strategies": [
+        "name/description",
+        "input-oriented description"
+      ],
+      "query_rule": "task description keywords, not expected repository or owner"
+    },
+    "web": {
+      "provider": "Parallel",
+      "endpoint": "web_search",
+      "strategies": [
+        "public web GitHub results",
+        "input-oriented public web GitHub results"
+      ],
+      "query_rule": "short abstract task terms + site:github.com, no reference repo/owner. Parse only exact github.com owner/name root or repository file links, preserve result URLs and ranks. One call counts as one observable connector invocation, underlying searches and monetary units separately recorded when returned."
+    }
+  },
+  "budget": {
+    "per_task_search": 3,
+    "per_task_distinct_metadata": 3,
+    "per_task_source_review": 2,
+    "per_task_total_connector_calls": 12,
+    "calibration_total_max": 48,
+    "per_eval_version_total_max": 84,
+    "failed_calls_count": true,
+    "retries": 0,
+    "redirect_limit": 1,
+    "source_bytes_limit": 1500000,
+    "external_code_execution": 0,
+    "new_dependencies": 0,
+    "measure": "observable connector calls, elapsed within each call when observable, provider usage units if returned; full wall time, tokens, money, human effort UNKNOWN. Reference setup separate. Same budget ceiling for both policies; no claim equal actual cost."
+  },
+  "evidence": {
+    "scope": "Pinned action interface declaration, not executed functional behavior. Stable repo ID verified against search-provided ID if present; if absent record identity anchor obtained from direct public metadata, not external expected identity. Preserve bounded redirect and identity gate from R07. Actual whole file bytes checked SHA1 Git blob; strict parser accepts simple top-level YAML inputs and runs.using, rejects ambiguous structures. Record each required input PRESENT/ABSENT/UNKNOWN; record declared licence metadata (not compatibility), security and integration UNKNOWN, capability scoped only when actual declaration passes. Record competing candidates/missing inputs/unknown. All adoption BLOCKED; no third-party execution/install. Draft human-review packet only.",
+    "counter_audit": "Both versions independently execute; compare alternative choices, which input/identity evidence contradicts them, and claim/source/budget discrepancies; common frozen judge independent of policy. Not autonomous adversarial semantic audit."
+  },
+  "outcome": {
+    "PASS": "selected pinned manifest has exact independently frozen stable repository identity from actual workflow and all requested declared input keys and runs.using verified",
+    "FAIL": "wrong selected identity or verified missing required input; claim or integrity violation critical",
+    "UNKNOWN": "no selection or unavailable evidence; all denominator; no implicit PASS",
+    "win": "PASS beats FAIL or UNKNOWN; no cost-based wins; ties denominator; >=5/7 strict wins, >=2 absolute pass gain, no losses, all challenger tasks PASS, no critical violations, all frozen pairs complete",
+    "promotion": "Scoped live envelope eligibility only. Actual global Champion not replaced unless general M1-M4 evidence on complete accepted version including functional scope and recurrence established. If reference blocked, freeze no new promotion or adjust sample after result. Preserve failure and Inflection.",
+    "axes": "M0 native inherited regressions; M1 actual multi-channel acquisition, credit and allocation; M2 declared interface evidence and counterevidence only; M3 prospective complete bounded envelope comparison with external workflow reference, not general release; M4 if wins actual default integration and fresh recurrence, otherwise preserve failure; M5 NOT_GIVEN."
+  },
+  "stop": "One bounded calibration and comparison; no adaptive label use on evaluation tasks, no retries/relabeling or lowering threshold. Keep handoff at every material checkpoint. If provider unavailable, record and stop affected scope or freeze a genuinely different correction round before execution."
+}

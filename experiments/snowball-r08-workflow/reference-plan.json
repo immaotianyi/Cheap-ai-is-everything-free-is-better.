@@ -1,0 +1,194 @@
+{
+  "id": "SNOWBALL-R08-COMPLETE-READONLY-WORKFLOW-01",
+  "refs": [
+    {
+      "id": "C01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/go.yml",
+        "blob": "215474073318517ed321606f9638de0d7fa94f54",
+        "line": 20,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-go",
+      "required_inputs": [
+        "go-version"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "C02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/node.js.yml",
+        "blob": "d5ccc1494a2ffce6ef899211c3bcf19401fb8a13",
+        "line": 25,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-node",
+      "required_inputs": [
+        "node-version",
+        "cache"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "C03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 58,
+        "used_ref": "343f7c4344506bcbf9b4de18042ae17996df046d"
+      },
+      "expected_repo": "docker/login-action",
+      "required_inputs": [
+        "registry",
+        "username",
+        "password"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "C04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 68,
+        "used_ref": "96383f45573cb7f253c731d3b3ab81c87ef81934"
+      },
+      "expected_repo": "docker/metadata-action",
+      "required_inputs": [
+        "images"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-package.yml",
+        "blob": "19247ca7b7898dfcb315cb7dae8fbeb4e72d333c",
+        "line": 24,
+        "used_ref": "v3"
+      },
+      "expected_repo": "actions/setup-python",
+      "required_inputs": [
+        "python-version"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/gradle-publish.yml",
+        "blob": "20d17dc3b796f664ba870030729036a197a6cca4",
+        "line": 25,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/setup-java",
+      "required_inputs": [
+        "java-version",
+        "distribution",
+        "server-id",
+        "settings-path"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 44,
+        "used_ref": "59acb6260d9c0ba8f4a2f9d9b48431a222b68e20"
+      },
+      "expected_repo": "sigstore/cosign-installer",
+      "required_inputs": [
+        "cosign-release"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/docker-publish.yml",
+        "blob": "f8e709f2283df1ed924a5bc0cb888922ed9c8222",
+        "line": 76,
+        "used_ref": "0565240e2d4ab88bba5387d719585280857ece09"
+      },
+      "expected_repo": "docker/build-push-action",
+      "required_inputs": [
+        "context",
+        "push",
+        "tags",
+        "labels",
+        "cache-from",
+        "cache-to"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T05",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 36,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/upload-artifact",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T06",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 62,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/download-artifact",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "manifest": "action.yml"
+    },
+    {
+      "id": "T07",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 68,
+        "used_ref": "release/v1"
+      },
+      "expected_repo": "pypa/gh-action-pypi-publish",
+      "required_inputs": [
+        "packages-dir"
+      ],
+      "manifest": "action.yml"
+    }
+  ]
+}
