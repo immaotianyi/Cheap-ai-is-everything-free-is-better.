@@ -1,0 +1,890 @@
+{
+  "id": "T07",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 5,
+      "valid": 5,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "lfreleng-actions/grype-scan-action",
+          "rank": 1,
+          "search_id": 1340049234,
+          "url": "https://github.com/lfreleng-actions/grype-scan-action",
+          "source_pin": null
+        },
+        {
+          "repo": "modeseven-lfreleng-actions/grype-scan-action",
+          "rank": 2,
+          "search_id": 1340049552,
+          "url": "https://github.com/modeseven-lfreleng-actions/grype-scan-action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 4,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "anchore/scan-action",
+          "rank": 2,
+          "search_id": 212692077,
+          "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+          "source_pin": {
+            "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+            "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "OligoCyberSecurity/oligo-code-scanner",
+          "rank": 4,
+          "search_id": 729837652,
+          "url": "https://github.com/OligoCyberSecurity/oligo-code-scanner/blob/c964b7490f81ccdd9de751338da36399a7458aaf/action.yml",
+          "source_pin": {
+            "commit": "c964b7490f81ccdd9de751338da36399a7458aaf",
+            "blob_sha": "5c6c6d76163d2f156f0751361889f7cfb46b5d0f",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 93,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "editor-js/image",
+          "rank": 1,
+          "search_id": 153910222,
+          "url": "https://github.com/editor-js/image",
+          "source_pin": null
+        },
+        {
+          "repo": "Gregwar/Image",
+          "rank": 2,
+          "search_id": 2137402,
+          "url": "https://github.com/Gregwar/Image",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "lfreleng-actions/grype-scan-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/lfreleng-actions/grype-scan-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1340049234
+      ]
+    },
+    {
+      "repo": "modeseven-lfreleng-actions/grype-scan-action",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/modeseven-lfreleng-actions/grype-scan-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1340049552
+      ]
+    },
+    {
+      "repo": "anchore/scan-action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+            "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        212692077
+      ]
+    },
+    {
+      "repo": "OligoCyberSecurity/oligo-code-scanner",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/OligoCyberSecurity/oligo-code-scanner/blob/c964b7490f81ccdd9de751338da36399a7458aaf/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "c964b7490f81ccdd9de751338da36399a7458aaf",
+            "blob_sha": "5c6c6d76163d2f156f0751361889f7cfb46b5d0f",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        729837652
+      ]
+    },
+    {
+      "repo": "editor-js/image",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/editor-js/image",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        153910222
+      ]
+    },
+    {
+      "repo": "Gregwar/Image",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/Gregwar/Image",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        2137402
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "lfreleng-actions/grype-scan-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/lfreleng-actions/grype-scan-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1340049234
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1340049234,
+        "name": "lfreleng-actions/grype-scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 2,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "modeseven-lfreleng-actions/grype-scan-action",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/modeseven-lfreleng-actions/grype-scan-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1340049552
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1340049552,
+        "name": "modeseven-lfreleng-actions/grype-scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "anchore/scan-action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+            "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        212692077
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 212692077,
+        "name": "anchore/scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 293,
+        "forks": 95,
+        "subscribers": 11,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "anchore/scan-action",
+      "repo_id": 212692077,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "lfreleng-actions/grype-scan-action",
+      "repo_id": 1340049234,
+      "priority_interval": [
+        22.5,
+        47.5
+      ]
+    },
+    {
+      "repo": "modeseven-lfreleng-actions/grype-scan-action",
+      "repo_id": 1340049552,
+      "priority_interval": [
+        15,
+        40
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "anchore/scan-action",
+      "repo_id": 212692077,
+      "canonical_repo": "anchore/scan-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "image",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 7,
+            "key": "image"
+          }
+        },
+        {
+          "key": "fail-build",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 16,
+            "key": "fail-build"
+          }
+        },
+        {
+          "key": "severity-cutoff",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 27,
+            "key": "severity-cutoff"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "output-file",
+          "severity-cutoff",
+          "only-fixed",
+          "add-cpes-if-none",
+          "by-cve",
+          "grype-version",
+          "vex",
+          "config",
+          "cache-db"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "image": {
+            "line": 7,
+            "key": "image"
+          },
+          "path": {
+            "line": 10,
+            "key": "path"
+          },
+          "sbom": {
+            "line": 13,
+            "key": "sbom"
+          },
+          "fail-build": {
+            "line": 16,
+            "key": "fail-build"
+          },
+          "output-format": {
+            "line": 20,
+            "key": "output-format"
+          },
+          "output-file": {
+            "line": 24,
+            "key": "output-file"
+          },
+          "severity-cutoff": {
+            "line": 27,
+            "key": "severity-cutoff"
+          },
+          "only-fixed": {
+            "line": 31,
+            "key": "only-fixed"
+          },
+          "add-cpes-if-none": {
+            "line": 35,
+            "key": "add-cpes-if-none"
+          },
+          "by-cve": {
+            "line": 39,
+            "key": "by-cve"
+          },
+          "grype-version": {
+            "line": 43,
+            "key": "grype-version"
+          },
+          "vex": {
+            "line": 46,
+            "key": "vex"
+          },
+          "config": {
+            "line": 49,
+            "key": "config"
+          },
+          "cache-db": {
+            "line": 52,
+            "key": "cache-db"
+          }
+        },
+        "using_anchor": {
+          "line": 65,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "path": "action.yml"
+      },
+      "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+      "provenance": {
+        "id": "T07",
+        "alias": "anchore/scan-action",
+        "path": "action.yml",
+        "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+        "expected_repo_id": 212692077,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 212692077,
+        "full_name": "anchore/scan-action",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 212692077,
+  "selected_dossier": {
+    "repo": "anchore/scan-action",
+    "repo_id": 212692077,
+    "canonical_repo": "anchore/scan-action",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "image",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 7,
+          "key": "image"
+        }
+      },
+      {
+        "key": "fail-build",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 16,
+          "key": "fail-build"
+        }
+      },
+      {
+        "key": "severity-cutoff",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 27,
+          "key": "severity-cutoff"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+      "size": 2817,
+      "inputs": [
+        "image",
+        "path",
+        "sbom",
+        "fail-build",
+        "output-format",
+        "output-file",
+        "severity-cutoff",
+        "only-fixed",
+        "add-cpes-if-none",
+        "by-cve",
+        "grype-version",
+        "vex",
+        "config",
+        "cache-db"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "image": {
+          "line": 7,
+          "key": "image"
+        },
+        "path": {
+          "line": 10,
+          "key": "path"
+        },
+        "sbom": {
+          "line": 13,
+          "key": "sbom"
+        },
+        "fail-build": {
+          "line": 16,
+          "key": "fail-build"
+        },
+        "output-format": {
+          "line": 20,
+          "key": "output-format"
+        },
+        "output-file": {
+          "line": 24,
+          "key": "output-file"
+        },
+        "severity-cutoff": {
+          "line": 27,
+          "key": "severity-cutoff"
+        },
+        "only-fixed": {
+          "line": 31,
+          "key": "only-fixed"
+        },
+        "add-cpes-if-none": {
+          "line": 35,
+          "key": "add-cpes-if-none"
+        },
+        "by-cve": {
+          "line": 39,
+          "key": "by-cve"
+        },
+        "grype-version": {
+          "line": 43,
+          "key": "grype-version"
+        },
+        "vex": {
+          "line": 46,
+          "key": "vex"
+        },
+        "config": {
+          "line": 49,
+          "key": "config"
+        },
+        "cache-db": {
+          "line": 52,
+          "key": "cache-db"
+        }
+      },
+      "using_anchor": {
+        "line": 65,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+      "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+      "path": "action.yml"
+    },
+    "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+    "provenance": {
+      "id": "T07",
+      "alias": "anchore/scan-action",
+      "path": "action.yml",
+      "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+      "expected_repo_id": 212692077,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 212692077,
+      "full_name": "anchore/scan-action",
+      "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+      "size": 2817,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "anchore grype scan action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:41.482Z",
+      "elapsed_ms": 1256,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 5,
+        "valid": 5,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "lfreleng-actions/grype-scan-action",
+            "rank": 1,
+            "search_id": 1340049234,
+            "url": "https://github.com/lfreleng-actions/grype-scan-action",
+            "source_pin": null
+          },
+          {
+            "repo": "modeseven-lfreleng-actions/grype-scan-action",
+            "rank": 2,
+            "search_id": 1340049552,
+            "url": "https://github.com/modeseven-lfreleng-actions/grype-scan-action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"image\" \"fail-build\" \"severity-cutoff\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:42.738Z",
+      "elapsed_ms": 1426,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 4,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "anchore/scan-action",
+            "rank": 2,
+            "search_id": 212692077,
+            "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+            "source_pin": {
+              "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+              "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "OligoCyberSecurity/oligo-code-scanner",
+            "rank": 4,
+            "search_id": 729837652,
+            "url": "https://github.com/OligoCyberSecurity/oligo-code-scanner/blob/c964b7490f81ccdd9de751338da36399a7458aaf/action.yml",
+            "source_pin": {
+              "commit": "c964b7490f81ccdd9de751338da36399a7458aaf",
+              "blob_sha": "5c6c6d76163d2f156f0751361889f7cfb46b5d0f",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 93,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "image action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:44.164Z",
+      "elapsed_ms": 1068,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "editor-js/image",
+            "rank": 1,
+            "search_id": 153910222,
+            "url": "https://github.com/editor-js/image",
+            "source_pin": null
+          },
+          {
+            "repo": "Gregwar/Image",
+            "rank": 2,
+            "search_id": 2137402,
+            "url": "https://github.com/Gregwar/Image",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "lfreleng-actions/grype-scan-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:45.232Z",
+      "elapsed_ms": 983,
+      "metadata": {
+        "id": 1340049234,
+        "name": "lfreleng-actions/grype-scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 2,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "modeseven-lfreleng-actions/grype-scan-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:46.216Z",
+      "elapsed_ms": 942,
+      "metadata": {
+        "id": 1340049552,
+        "name": "modeseven-lfreleng-actions/grype-scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "anchore/scan-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:47.158Z",
+      "elapsed_ms": 937,
+      "metadata": {
+        "id": 212692077,
+        "name": "anchore/scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 293,
+        "forks": 95,
+        "subscribers": 11,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "anchore/scan-action",
+        "path": "action.yml",
+        "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:05:48.096Z",
+      "elapsed_ms": 631,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "output-file",
+          "severity-cutoff",
+          "only-fixed",
+          "add-cpes-if-none",
+          "by-cve",
+          "grype-version",
+          "vex",
+          "config",
+          "cache-db"
+        ],
+        "using": "node24"
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
