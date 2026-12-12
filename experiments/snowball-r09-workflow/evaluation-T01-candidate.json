@@ -1,0 +1,779 @@
+{
+  "id": "T01",
+  "split": "evaluation",
+  "context": "environment",
+  "policy": "candidate",
+  "third_channel": "code",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 7,
+      "valid": 7,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "ansible/tox-ansible",
+          "rank": 1,
+          "search_id": 233180779,
+          "url": "https://github.com/ansible/tox-ansible",
+          "source_pin": null
+        },
+        {
+          "repo": "Andersson007/tox-ansible",
+          "rank": 2,
+          "search_id": 850956635,
+          "url": "https://github.com/Andersson007/tox-ansible",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "openonion/connectonion",
+          "rank": 1,
+          "search_id": 1027472552,
+          "url": "https://github.com/openonion/connectonion/blob/0466aeef8bf23f0fb31e778295f1435ed7bf20f3/action.yml",
+          "source_pin": {
+            "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+            "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "AutoCodeRoverSG/auto-code-rover",
+          "rank": 2,
+          "search_id": 783546882,
+          "url": "https://github.com/AutoCodeRoverSG/auto-code-rover/blob/585d3e639aeda58ef0b6a151dd1cc2721a94d267/action.yml",
+          "source_pin": {
+            "commit": "585d3e639aeda58ef0b6a151dd1cc2721a94d267",
+            "blob_sha": "b9e8bc39a64f02212ae14c44603ffde7d297b20b",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 20960,
+      "incomplete": false
+    },
+    {
+      "channel": "code",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 5,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/setup-python",
+          "rank": 1,
+          "search_id": 192625525,
+          "url": "https://github.com/actions/setup-python/blob/bb5e5575e12eb054fcabfc659449102a2e4d0c9d/action.yml",
+          "source_pin": {
+            "commit": "bb5e5575e12eb054fcabfc659449102a2e4d0c9d",
+            "blob_sha": "645de4f5108b28bcc7ed043ee171770b0754cc35",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "pypa/cibuildwheel",
+          "rank": 2,
+          "search_id": 85508223,
+          "url": "https://github.com/pypa/cibuildwheel/blob/c00fd09edf27d24e38c7ca523f71e198115bee93/action.yml",
+          "source_pin": {
+            "commit": "c00fd09edf27d24e38c7ca523f71e198115bee93",
+            "blob_sha": "f4e1fb52eb237152349039926e170fcdc1f0c43b",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 715,
+      "incomplete": false
+    }
+  ],
+  "pool": [
+    {
+      "repo": "ansible/tox-ansible",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ansible/tox-ansible",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        233180779
+      ]
+    },
+    {
+      "repo": "Andersson007/tox-ansible",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Andersson007/tox-ansible",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        850956635
+      ]
+    },
+    {
+      "repo": "openonion/connectonion",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/openonion/connectonion/blob/0466aeef8bf23f0fb31e778295f1435ed7bf20f3/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+            "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1027472552
+      ]
+    },
+    {
+      "repo": "AutoCodeRoverSG/auto-code-rover",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/AutoCodeRoverSG/auto-code-rover/blob/585d3e639aeda58ef0b6a151dd1cc2721a94d267/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "585d3e639aeda58ef0b6a151dd1cc2721a94d267",
+            "blob_sha": "b9e8bc39a64f02212ae14c44603ffde7d297b20b",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        783546882
+      ]
+    },
+    {
+      "repo": "actions/setup-python",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/setup-python/blob/bb5e5575e12eb054fcabfc659449102a2e4d0c9d/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "bb5e5575e12eb054fcabfc659449102a2e4d0c9d",
+            "blob_sha": "645de4f5108b28bcc7ed043ee171770b0754cc35",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        192625525
+      ]
+    },
+    {
+      "repo": "pypa/cibuildwheel",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/pypa/cibuildwheel/blob/c00fd09edf27d24e38c7ca523f71e198115bee93/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "c00fd09edf27d24e38c7ca523f71e198115bee93",
+            "blob_sha": "f4e1fb52eb237152349039926e170fcdc1f0c43b",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        85508223
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "openonion/connectonion",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/openonion/connectonion/blob/0466aeef8bf23f0fb31e778295f1435ed7bf20f3/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+            "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1027472552
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1027472552,
+        "name": "openonion/connectonion",
+        "branch": "main",
+        "archived": false,
+        "stars": 1568,
+        "forks": 246,
+        "subscribers": 125,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "actions/setup-python",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/setup-python/blob/bb5e5575e12eb054fcabfc659449102a2e4d0c9d/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "bb5e5575e12eb054fcabfc659449102a2e4d0c9d",
+            "blob_sha": "645de4f5108b28bcc7ed043ee171770b0754cc35",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        192625525
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 192625525,
+        "name": "actions/setup-python",
+        "branch": "main",
+        "archived": false,
+        "stars": 2266,
+        "forks": 758,
+        "subscribers": 50,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "AutoCodeRoverSG/auto-code-rover",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/AutoCodeRoverSG/auto-code-rover/blob/585d3e639aeda58ef0b6a151dd1cc2721a94d267/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "585d3e639aeda58ef0b6a151dd1cc2721a94d267",
+            "blob_sha": "b9e8bc39a64f02212ae14c44603ffde7d297b20b",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        783546882
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 783546882,
+        "name": "AutoCodeRoverSG/auto-code-rover",
+        "branch": "main",
+        "archived": false,
+        "stars": 3106,
+        "forks": 325,
+        "subscribers": 25,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "NOASSERTION",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "openonion/connectonion",
+      "repo_id": 1027472552,
+      "priority_interval": [
+        10,
+        35
+      ]
+    },
+    {
+      "repo": "actions/setup-python",
+      "repo_id": 192625525,
+      "priority_interval": [
+        45,
+        70
+      ]
+    },
+    {
+      "repo": "AutoCodeRoverSG/auto-code-rover",
+      "repo_id": 783546882,
+      "priority_interval": [
+        57.5,
+        82.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "openonion/connectonion",
+      "repo_id": 1027472552,
+      "canonical_repo": "openonion/connectonion",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "Apache-2.0",
+      "required": [
+        {
+          "key": "python-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 12,
+            "key": "python-version"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+        "size": 1568,
+        "inputs": [
+          "pr-number",
+          "model",
+          "python-version",
+          "openonion-api-key"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "pr-number": {
+            "line": 5,
+            "key": "pr-number"
+          },
+          "model": {
+            "line": 8,
+            "key": "model"
+          },
+          "python-version": {
+            "line": 12,
+            "key": "python-version"
+          },
+          "openonion-api-key": {
+            "line": 16,
+            "key": "openonion-api-key"
+          }
+        },
+        "using_anchor": {
+          "line": 26,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+        "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+        "path": "action.yml"
+      },
+      "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+      "provenance": {
+        "id": "T01",
+        "alias": "openonion/connectonion",
+        "path": "action.yml",
+        "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+        "expected_repo_id": 1027472552,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1027472552,
+        "full_name": "openonion/connectonion",
+        "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+        "size": 1568,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 1027472552,
+  "selected_dossier": {
+    "repo": "openonion/connectonion",
+    "repo_id": 1027472552,
+    "canonical_repo": "openonion/connectonion",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "Apache-2.0",
+    "required": [
+      {
+        "key": "python-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 12,
+          "key": "python-version"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+      "size": 1568,
+      "inputs": [
+        "pr-number",
+        "model",
+        "python-version",
+        "openonion-api-key"
+      ],
+      "using": "composite",
+      "input_anchors": {
+        "pr-number": {
+          "line": 5,
+          "key": "pr-number"
+        },
+        "model": {
+          "line": 8,
+          "key": "model"
+        },
+        "python-version": {
+          "line": 12,
+          "key": "python-version"
+        },
+        "openonion-api-key": {
+          "line": 16,
+          "key": "openonion-api-key"
+        }
+      },
+      "using_anchor": {
+        "line": 26,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+      "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+      "path": "action.yml"
+    },
+    "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+    "provenance": {
+      "id": "T01",
+      "alias": "openonion/connectonion",
+      "path": "action.yml",
+      "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+      "expected_repo_id": 1027472552,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 1027472552,
+      "full_name": "openonion/connectonion",
+      "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+      "size": 1568,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "python interpreter version action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:15.078Z",
+      "elapsed_ms": 1350,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 7,
+        "valid": 7,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "ansible/tox-ansible",
+            "rank": 1,
+            "search_id": 233180779,
+            "url": "https://github.com/ansible/tox-ansible",
+            "source_pin": null
+          },
+          {
+            "repo": "Andersson007/tox-ansible",
+            "rank": 2,
+            "search_id": 850956635,
+            "url": "https://github.com/Andersson007/tox-ansible",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"python-version\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:16.429Z",
+      "elapsed_ms": 815,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "openonion/connectonion",
+            "rank": 1,
+            "search_id": 1027472552,
+            "url": "https://github.com/openonion/connectonion/blob/0466aeef8bf23f0fb31e778295f1435ed7bf20f3/action.yml",
+            "source_pin": {
+              "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3",
+              "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "AutoCodeRoverSG/auto-code-rover",
+            "rank": 2,
+            "search_id": 783546882,
+            "url": "https://github.com/AutoCodeRoverSG/auto-code-rover/blob/585d3e639aeda58ef0b6a151dd1cc2721a94d267/action.yml",
+            "source_pin": {
+              "commit": "585d3e639aeda58ef0b6a151dd1cc2721a94d267",
+              "blob_sha": "b9e8bc39a64f02212ae14c44603ffde7d297b20b",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 20960,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"python-version\" python interpreter in:file",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:17.244Z",
+      "elapsed_ms": 8357,
+      "search": {
+        "channel": "code",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 5,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/setup-python",
+            "rank": 1,
+            "search_id": 192625525,
+            "url": "https://github.com/actions/setup-python/blob/bb5e5575e12eb054fcabfc659449102a2e4d0c9d/action.yml",
+            "source_pin": {
+              "commit": "bb5e5575e12eb054fcabfc659449102a2e4d0c9d",
+              "blob_sha": "645de4f5108b28bcc7ed043ee171770b0754cc35",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "pypa/cibuildwheel",
+            "rank": 2,
+            "search_id": 85508223,
+            "url": "https://github.com/pypa/cibuildwheel/blob/c00fd09edf27d24e38c7ca523f71e198115bee93/action.yml",
+            "source_pin": {
+              "commit": "c00fd09edf27d24e38c7ca523f71e198115bee93",
+              "blob_sha": "f4e1fb52eb237152349039926e170fcdc1f0c43b",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 715,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "openonion/connectonion"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:25.602Z",
+      "elapsed_ms": 966,
+      "metadata": {
+        "id": 1027472552,
+        "name": "openonion/connectonion",
+        "branch": "main",
+        "archived": false,
+        "stars": 1568,
+        "forks": 246,
+        "subscribers": 125,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "actions/setup-python"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:26.568Z",
+      "elapsed_ms": 1102,
+      "metadata": {
+        "id": 192625525,
+        "name": "actions/setup-python",
+        "branch": "main",
+        "archived": false,
+        "stars": 2266,
+        "forks": 758,
+        "subscribers": 50,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "AutoCodeRoverSG/auto-code-rover"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:27.670Z",
+      "elapsed_ms": 1115,
+      "metadata": {
+        "id": 783546882,
+        "name": "AutoCodeRoverSG/auto-code-rover",
+        "branch": "main",
+        "archived": false,
+        "stars": 3106,
+        "forks": 325,
+        "subscribers": 25,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "NOASSERTION"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "openonion/connectonion",
+        "path": "action.yml",
+        "commit": "0466aeef8bf23f0fb31e778295f1435ed7bf20f3"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:42:28.786Z",
+      "elapsed_ms": 787,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "00937a2ec3ef4029b19b3940267625cbfa228703",
+        "size": 1568,
+        "inputs": [
+          "pr-number",
+          "model",
+          "python-version",
+          "openonion-api-key"
+        ],
+        "using": "composite"
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}

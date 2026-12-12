@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e. R09 actual evaluation T01 baseline committed.
+Last verified parent: 60fb0850036e36745ba6dfbf923c580ea2cc89d5. R09 actual evaluation T01 candidate committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -31,3 +31,6 @@ Last verified parent: 79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e. R09 actual evalu
 
 ## R09 evaluation T01 baseline
 {"id":"T01","policy":"baseline","attempts":7,"third":"repo","selected":"openonion/connectonion","reviewed":[{"repo":"openonion/connectonion","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["ansible/tox-ansible","Andersson007/tox-ansible"]},{"channel":"code","variant":0,"status":"FETCHED","short":["openonion/connectonion","AutoCodeRoverSG/auto-code-rover"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["actions/python-versions","deadsnakes/action"]}],"errors":[]}. No grading yet. Next exact action: T01 candidate, then T02–T07 paired baseline/candidate, same frozen module and ledger; final CI judge. No global promotion.
+
+## R09 evaluation T01 candidate
+{"id":"T01","policy":"candidate","attempts":7,"third":"code","selected":"openonion/connectonion","reviewed":[{"repo":"openonion/connectonion","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["ansible/tox-ansible","Andersson007/tox-ansible"]},{"channel":"code","variant":0,"status":"FETCHED","short":["openonion/connectonion","AutoCodeRoverSG/auto-code-rover"]},{"channel":"code","variant":1,"status":"FETCHED","short":["actions/setup-python","pypa/cibuildwheel"]}],"errors":[]}. No grading yet. Next exact action: T02–T07 paired baseline/candidate, same frozen module and ledger; final CI judge. No global promotion.
