@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 24d7bdeb07da7b75f4f4ea1a904b3c1014fb30c1. R10 seven new tasks selected by frozen file order.
+Last verified parent: c99e8017f2757c3948e051415c0e1ccfb8be27ca. R10 actual reference batch 1 archived.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -20,3 +20,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 task population
 [Tasks](experiments/snowball-r10-workflow/tasks.json), [selection and exclusions](experiments/snowball-r10-workflow/sample.json), [reference plan](experiments/snowball-r10-workflow/reference-plan.json). Seven new component identities; 3 automation, 3 environment, 1 security; all independent of R09 evaluation identities, same template corpus. No policy calls yet. Next: freeze 7 canonical stable IDs, used ref and exact action.yml bytes; no substitutions. Preserve any failed reference.
+
+## R10 reference batch 1
+[{"id":"T01","status":"FROZEN","repo":"actions/first-interaction","commit":"3c71ce730280171fd1cfb57c00c774f8998586f7","blob":"a500057efc94907242783e5734b5bea9fc76b892","errors":[]},{"id":"T02","status":"FROZEN","repo":"actions/labeler","commit":"ac9175f8a1f3625fd0d4fb234536d26811351594","blob":"3a944394a7f50cdb24614ba114730557d147aec0","errors":[]},{"id":"T03","status":"FROZEN","repo":"actions/stale","commit":"f7176fd3007623b69d27091f9b9d4ab7995f0a06","blob":"ded635269df73a75595fd439a9af421306b5353a","errors":[]},{"id":"T04","status":"FROZEN","repo":"denoland/setup-deno","commit":"61fe2df320078202e33d7d5ad347e7dcfa0e8f31","blob":"aec3c992a3d0bd08151d228c3a30525ee67268a0","errors":[]}]. Next: pin T05–T07; preserve any failed reference. No policy runs.

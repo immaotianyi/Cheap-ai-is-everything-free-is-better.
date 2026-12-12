@@ -1,0 +1,508 @@
+{
+  "rows": [
+    {
+      "id": "T01",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/greetings.yml",
+        "blob": "46774343e35f223325d8cd57d35643ddaa388a6e",
+        "line": 12,
+        "used_ref": "v1"
+      },
+      "expected_repo": "actions/first-interaction",
+      "required_inputs": [
+        "repo-token",
+        "issue-message",
+        "pr-message"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 200271950,
+      "full_name": "actions/first-interaction",
+      "commit": "3c71ce730280171fd1cfb57c00c774f8998586f7",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "a500057efc94907242783e5734b5bea9fc76b892",
+        "size": 503,
+        "inputs": [
+          "repo-token",
+          "issue-message",
+          "pr-message"
+        ],
+        "using": "docker",
+        "input_anchors": {
+          "repo-token": {
+            "line": 5,
+            "key": "repo-token"
+          },
+          "issue-message": {
+            "line": 8,
+            "key": "issue-message"
+          },
+          "pr-message": {
+            "line": 10,
+            "key": "pr-message"
+          }
+        },
+        "using_anchor": {
+          "line": 13,
+          "key": "using"
+        }
+      },
+      "blob_sha": "a500057efc94907242783e5734b5bea9fc76b892"
+    },
+    {
+      "id": "T02",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/label.yml",
+        "blob": "4613569074b3e6ed51256a1bacd847788a86cc8d",
+        "line": 20,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/labeler",
+      "required_inputs": [
+        "repo-token"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 177139928,
+      "full_name": "actions/labeler",
+      "commit": "ac9175f8a1f3625fd0d4fb234536d26811351594",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "3a944394a7f50cdb24614ba114730557d147aec0",
+        "size": 972,
+        "inputs": [
+          "repo-token",
+          "configuration-path",
+          "sync-labels",
+          "dot",
+          "pr-number"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "repo-token": {
+            "line": 5,
+            "key": "repo-token"
+          },
+          "configuration-path": {
+            "line": 9,
+            "key": "configuration-path"
+          },
+          "sync-labels": {
+            "line": 13,
+            "key": "sync-labels"
+          },
+          "dot": {
+            "line": 17,
+            "key": "dot"
+          },
+          "pr-number": {
+            "line": 21,
+            "key": "pr-number"
+          }
+        },
+        "using_anchor": {
+          "line": 31,
+          "key": "using"
+        }
+      },
+      "blob_sha": "3a944394a7f50cdb24614ba114730557d147aec0"
+    },
+    {
+      "id": "T03",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "automation/stale.yml",
+        "blob": "1322eafd69729f4d12eb6886a36bddb16f6a6d83",
+        "line": 21,
+        "used_ref": "v5"
+      },
+      "expected_repo": "actions/stale",
+      "required_inputs": [
+        "repo-token",
+        "stale-issue-message",
+        "stale-pr-message",
+        "stale-issue-label",
+        "stale-pr-label"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 200437066,
+      "full_name": "actions/stale",
+      "commit": "f7176fd3007623b69d27091f9b9d4ab7995f0a06",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "ded635269df73a75595fd439a9af421306b5353a",
+        "size": 11095,
+        "inputs": [
+          "repo-token",
+          "stale-issue-message",
+          "stale-pr-message",
+          "close-issue-message",
+          "close-pr-message",
+          "days-before-stale",
+          "days-before-issue-stale",
+          "days-before-pr-stale",
+          "days-before-close",
+          "days-before-issue-close",
+          "days-before-pr-close",
+          "stale-issue-label",
+          "close-issue-label",
+          "exempt-issue-labels",
+          "close-issue-reason",
+          "stale-pr-label",
+          "close-pr-label",
+          "exempt-pr-labels",
+          "exempt-milestones",
+          "exempt-issue-milestones",
+          "exempt-pr-milestones",
+          "exempt-all-milestones",
+          "exempt-all-issue-milestones",
+          "exempt-all-pr-milestones",
+          "only-labels",
+          "any-of-labels",
+          "any-of-issue-labels",
+          "any-of-pr-labels",
+          "only-issue-labels",
+          "only-pr-labels",
+          "operations-per-run",
+          "remove-stale-when-updated",
+          "remove-issue-stale-when-updated",
+          "remove-pr-stale-when-updated",
+          "debug-only",
+          "ascending",
+          "delete-branch",
+          "start-date",
+          "exempt-assignees",
+          "exempt-issue-assignees",
+          "exempt-pr-assignees",
+          "exempt-all-assignees",
+          "exempt-all-issue-assignees",
+          "exempt-all-pr-assignees",
+          "exempt-draft-pr",
+          "enable-statistics",
+          "labels-to-add-when-unstale",
+          "labels-to-remove-when-unstale",
+          "ignore-updates",
+          "ignore-issue-updates",
+          "ignore-pr-updates",
+          "include-only-assigned"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "repo-token": {
+            "line": 5,
+            "key": "repo-token"
+          },
+          "stale-issue-message": {
+            "line": 9,
+            "key": "stale-issue-message"
+          },
+          "stale-pr-message": {
+            "line": 12,
+            "key": "stale-pr-message"
+          },
+          "close-issue-message": {
+            "line": 15,
+            "key": "close-issue-message"
+          },
+          "close-pr-message": {
+            "line": 18,
+            "key": "close-pr-message"
+          },
+          "days-before-stale": {
+            "line": 21,
+            "key": "days-before-stale"
+          },
+          "days-before-issue-stale": {
+            "line": 25,
+            "key": "days-before-issue-stale"
+          },
+          "days-before-pr-stale": {
+            "line": 28,
+            "key": "days-before-pr-stale"
+          },
+          "days-before-close": {
+            "line": 31,
+            "key": "days-before-close"
+          },
+          "days-before-issue-close": {
+            "line": 35,
+            "key": "days-before-issue-close"
+          },
+          "days-before-pr-close": {
+            "line": 38,
+            "key": "days-before-pr-close"
+          },
+          "stale-issue-label": {
+            "line": 41,
+            "key": "stale-issue-label"
+          },
+          "close-issue-label": {
+            "line": 45,
+            "key": "close-issue-label"
+          },
+          "exempt-issue-labels": {
+            "line": 48,
+            "key": "exempt-issue-labels"
+          },
+          "close-issue-reason": {
+            "line": 52,
+            "key": "close-issue-reason"
+          },
+          "stale-pr-label": {
+            "line": 56,
+            "key": "stale-pr-label"
+          },
+          "close-pr-label": {
+            "line": 60,
+            "key": "close-pr-label"
+          },
+          "exempt-pr-labels": {
+            "line": 63,
+            "key": "exempt-pr-labels"
+          },
+          "exempt-milestones": {
+            "line": 67,
+            "key": "exempt-milestones"
+          },
+          "exempt-issue-milestones": {
+            "line": 71,
+            "key": "exempt-issue-milestones"
+          },
+          "exempt-pr-milestones": {
+            "line": 75,
+            "key": "exempt-pr-milestones"
+          },
+          "exempt-all-milestones": {
+            "line": 79,
+            "key": "exempt-all-milestones"
+          },
+          "exempt-all-issue-milestones": {
+            "line": 83,
+            "key": "exempt-all-issue-milestones"
+          },
+          "exempt-all-pr-milestones": {
+            "line": 87,
+            "key": "exempt-all-pr-milestones"
+          },
+          "only-labels": {
+            "line": 91,
+            "key": "only-labels"
+          },
+          "any-of-labels": {
+            "line": 95,
+            "key": "any-of-labels"
+          },
+          "any-of-issue-labels": {
+            "line": 99,
+            "key": "any-of-issue-labels"
+          },
+          "any-of-pr-labels": {
+            "line": 103,
+            "key": "any-of-pr-labels"
+          },
+          "only-issue-labels": {
+            "line": 107,
+            "key": "only-issue-labels"
+          },
+          "only-pr-labels": {
+            "line": 111,
+            "key": "only-pr-labels"
+          },
+          "operations-per-run": {
+            "line": 115,
+            "key": "operations-per-run"
+          },
+          "remove-stale-when-updated": {
+            "line": 119,
+            "key": "remove-stale-when-updated"
+          },
+          "remove-issue-stale-when-updated": {
+            "line": 123,
+            "key": "remove-issue-stale-when-updated"
+          },
+          "remove-pr-stale-when-updated": {
+            "line": 127,
+            "key": "remove-pr-stale-when-updated"
+          },
+          "debug-only": {
+            "line": 131,
+            "key": "debug-only"
+          },
+          "ascending": {
+            "line": 135,
+            "key": "ascending"
+          },
+          "delete-branch": {
+            "line": 139,
+            "key": "delete-branch"
+          },
+          "start-date": {
+            "line": 143,
+            "key": "start-date"
+          },
+          "exempt-assignees": {
+            "line": 147,
+            "key": "exempt-assignees"
+          },
+          "exempt-issue-assignees": {
+            "line": 151,
+            "key": "exempt-issue-assignees"
+          },
+          "exempt-pr-assignees": {
+            "line": 155,
+            "key": "exempt-pr-assignees"
+          },
+          "exempt-all-assignees": {
+            "line": 159,
+            "key": "exempt-all-assignees"
+          },
+          "exempt-all-issue-assignees": {
+            "line": 163,
+            "key": "exempt-all-issue-assignees"
+          },
+          "exempt-all-pr-assignees": {
+            "line": 167,
+            "key": "exempt-all-pr-assignees"
+          },
+          "exempt-draft-pr": {
+            "line": 171,
+            "key": "exempt-draft-pr"
+          },
+          "enable-statistics": {
+            "line": 175,
+            "key": "enable-statistics"
+          },
+          "labels-to-add-when-unstale": {
+            "line": 179,
+            "key": "labels-to-add-when-unstale"
+          },
+          "labels-to-remove-when-unstale": {
+            "line": 183,
+            "key": "labels-to-remove-when-unstale"
+          },
+          "ignore-updates": {
+            "line": 187,
+            "key": "ignore-updates"
+          },
+          "ignore-issue-updates": {
+            "line": 191,
+            "key": "ignore-issue-updates"
+          },
+          "ignore-pr-updates": {
+            "line": 195,
+            "key": "ignore-pr-updates"
+          },
+          "include-only-assigned": {
+            "line": 199,
+            "key": "include-only-assigned"
+          }
+        },
+        "using_anchor": {
+          "line": 209,
+          "key": "using"
+        }
+      },
+      "blob_sha": "ded635269df73a75595fd439a9af421306b5353a"
+    },
+    {
+      "id": "T04",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/deno.yml",
+        "blob": "abbf29442995e30ec4474a2fc055112e1f8a2349",
+        "line": 30,
+        "used_ref": "61fe2df320078202e33d7d5ad347e7dcfa0e8f31"
+      },
+      "expected_repo": "denoland/setup-deno",
+      "required_inputs": [
+        "deno-version"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 356423100,
+      "full_name": "denoland/setup-deno",
+      "commit": "61fe2df320078202e33d7d5ad347e7dcfa0e8f31",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "aec3c992a3d0bd08151d228c3a30525ee67268a0",
+        "size": 592,
+        "inputs": [
+          "deno-version"
+        ],
+        "using": "node16",
+        "input_anchors": {
+          "deno-version": {
+            "line": 8,
+            "key": "deno-version"
+          }
+        },
+        "using_anchor": {
+          "line": 17,
+          "key": "using"
+        }
+      },
+      "blob_sha": "aec3c992a3d0bd08151d228c3a30525ee67268a0"
+    }
+  ],
+  "attempts": 11
+}
