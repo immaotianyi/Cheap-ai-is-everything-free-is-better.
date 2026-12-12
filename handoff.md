@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 43274e3d1deadf7403ff6a288574b8381d89926f. This atomic checkpoint archives R10 final native adjudication and its real failure diagnostics. Update with every material checkpoint.
+Last verified parent: ca028dd4de688018b54b14acc62e19e2b2dbfbb4. Frozen bounded R10 diagnostic re-read before executing.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -14,3 +14,6 @@ Last verified parent: 43274e3d1deadf7403ff6a288574b8381d89926f. This atomic chec
 
 ## Next exact action
 Independently read T01 historical versus actual reviewed manifest pins; inspect T03 purpose declaration and T07 canonical/derivative identity and exact source evidence. Freeze a small diagnostic budget first; preserve missing facts, do not infer cause or run third-party code. Then STOP treating exact-identity Action reconstruction as a proxy for general research. Freeze a new lightweight real research-to-verification task family with independent observable acceptance, alternatives allowed when demonstrably suitable, appropriate authorized functional tests of our own code, and upfront metric headroom. Do not retroactively relax R10 gate; if using cost wins on equal valid outcome, preregister meaningful threshold as SEP allows. New independent task population; historical R09/R10 only regression/development. No unsupported background promise, no global promotion without joint proof. Every checkpoint atomic with handoff.
+
+## R10 diagnostic freeze
+[Diagnostic plan](experiments/snowball-r10-workflow/diagnostic-plan.json): 6 exact pinned manifest reads + 2 public metadata reads, no retries, no changed outcome. Next: execute and archive these eight reads; then qualify lightweight outcome-gate headroom check and move beyond exact identity Action tasks.

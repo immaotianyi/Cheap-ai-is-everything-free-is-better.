@@ -1,0 +1,60 @@
+{
+  "id": "R10-FAILURE-DIAGNOSTICS-01",
+  "parent": "ca028dd4de688018b54b14acc62e19e2b2dbfbb4",
+  "sources": [
+    {
+      "id": "D01-OLD",
+      "repo": "actions/first-interaction",
+      "commit": "3c71ce730280171fd1cfb57c00c774f8998586f7",
+      "blob": "a500057efc94907242783e5734b5bea9fc76b892",
+      "path": "action.yml"
+    },
+    {
+      "id": "D01-LIVE",
+      "repo": "actions/first-interaction",
+      "commit": "a1db7729b356323c7988c20ed6f0d33fe31297be",
+      "blob": "3c29e4b389f386da42fedfe1d9d7119fbf5052c3",
+      "path": "action.yml"
+    },
+    {
+      "id": "D03-0",
+      "repo": "actions/stale",
+      "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+      "blob": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+      "path": "action.yml"
+    },
+    {
+      "id": "D03-1",
+      "repo": "aws-actions/stale-issue-cleanup",
+      "commit": "0604f2edf84a3a66bc0dfb4a30eb07814cbdf440",
+      "blob": "dd36025e67780fcdef723397c0bed2a80f9c1959",
+      "path": "action.yml"
+    },
+    {
+      "id": "D07-0",
+      "repo": "anchore/scan-action",
+      "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+      "blob": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+      "path": "action.yml"
+    },
+    {
+      "id": "D07-1",
+      "repo": "step-security/anchore-scan-action",
+      "commit": "d2950d083d01276c1d5cd9b4d536897c3612fc40",
+      "blob": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+      "path": "action.yml"
+    }
+  ],
+  "metadata_repos": [
+    "anchore/scan-action",
+    "step-security/anchore-scan-action"
+  ],
+  "budget": 8,
+  "no_retries": true,
+  "scope": "Independent fixed-pin source re-read; compare actual input keys, top-level name and description text and anchor lines, actual Git blob; separately read canonical public repository metadata for fork lineage. No inference of functional equivalence or execution; absent metadata -> UNKNOWN. R10 frozen outcomes not changed.",
+  "acceptance": {
+    "D01": "Both historical and reviewed bytes bind to original evidence and show explicit old required keys presence/absence.",
+    "D03": "Both actual declarations reproduced; independently apply frozen exact word normalization to show why mismatch occurred, no alternative judged functionally inferior.",
+    "D07": "Both actual declarations reproduced, inspect API fork/parent/source if available; do not infer lineage from matching text alone."
+  }
+}
