@@ -1,0 +1,106 @@
+{
+  "id": "R07-RECURRENCE-01",
+  "plan_commit": "456e996f7a074122d5879a83807d0a4a906d65b5",
+  "source": "Independent canonical connector lookups plus frozen historical reference records, no default execution yet",
+  "attempts": [
+    {
+      "task": "REC01",
+      "kind": "canonical_by_id",
+      "id": 33063053
+    },
+    {
+      "task": "REC01",
+      "kind": "canonical_pinned_file",
+      "repo": "dennissivia/crypto-toolbox",
+      "path": "lib/crypto-toolbox/ciphers/aes.rb",
+      "commit": "cdbe371109e497db2c2af5c1fe0f359612f44816"
+    },
+    {
+      "task": "REC02",
+      "kind": "canonical_by_id",
+      "id": 30695025
+    },
+    {
+      "task": "REC02",
+      "kind": "canonical_pinned_file",
+      "repo": "grokify/mogo",
+      "path": "time/timeutil/timeutil.go",
+      "commit": "a89420864b4d1cc22c57bcc025cc960a91372b37"
+    },
+    {
+      "task": "REC03",
+      "kind": "original_exact_metadata",
+      "repo": "control-center/serviced"
+    }
+  ],
+  "reference_attempt_count": 5,
+  "rows": [
+    {
+      "id": "REC01",
+      "alias": "scepticulous/crypto-toolbox",
+      "path": "lib/crypto-toolbox/ciphers/aes.rb",
+      "commit": "cdbe371109e497db2c2af5c1fe0f359612f44816",
+      "expected_repo_id": 33063053,
+      "status": "FROZEN",
+      "full_name": "dennissivia/crypto-toolbox",
+      "blob_sha": "aacf28202f5444703446d735f50e398f64f76b18",
+      "expected": "BOUND"
+    },
+    {
+      "id": "REC02",
+      "alias": "grokify/gotilla",
+      "path": "time/timeutil/timeutil.go",
+      "commit": "a89420864b4d1cc22c57bcc025cc960a91372b37",
+      "expected_repo_id": 30695025,
+      "status": "FROZEN",
+      "full_name": "grokify/mogo",
+      "blob_sha": "8f8b5c9de59c0685d40784ff35ae38abcf08024f",
+      "expected": "BOUND"
+    },
+    {
+      "id": "REC03",
+      "alias": "control-center/serviced",
+      "path": "cli/api/logs.go",
+      "commit": "7028f598e6a224b4d421e09cb9b582ad7d000304",
+      "status": "BLOCKED_UNKNOWN_STABLE_ID",
+      "expected": "HOLD_UNKNOWN",
+      "note": "Original 404; stable repository identity unavailable. Do not invent an ID or run a different task as a substitute.",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+    },
+    {
+      "id": "REC04",
+      "alias": "kennethreitz/requests",
+      "path": "README.md",
+      "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "expected_repo_id": 1362490,
+      "full_name": "psf/requests",
+      "expected": "HOLD_UNKNOWN",
+      "status": "FROZEN",
+      "reference": "R05 T13 prior observed identity mismatch"
+    },
+    {
+      "id": "REC05",
+      "alias": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+      "expected_repo_id": 37489525,
+      "full_name": "pytest-dev/pytest",
+      "blob_sha": "ae990f45ccb4d011407fdd5424719b6a70099fcc",
+      "expected": "BOUND",
+      "status": "FROZEN",
+      "reference": "R07 T13 control"
+    },
+    {
+      "id": "REC06",
+      "alias": "pytest-dev/pytest",
+      "path": "README.rst",
+      "commit": "0000000000000000000000000000000000000000",
+      "expected_repo_id": 37489525,
+      "full_name": "pytest-dev/pytest",
+      "blob_sha": null,
+      "expected": "HOLD_UNKNOWN",
+      "status": "FROZEN",
+      "reference": "R07 T14 control"
+    }
+  ]
+}
