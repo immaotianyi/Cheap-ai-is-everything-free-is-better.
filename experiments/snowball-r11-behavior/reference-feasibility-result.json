@@ -1,0 +1,70 @@
+{
+  "id": "R11-BEHAVIORAL-REFERENCE-FEASIBILITY-01",
+  "contract_commit": "b4ea42241e2e03663cb314cd7bfc761da840fe4d",
+  "attempts": 2,
+  "rows": [
+    {
+      "path": "spec_tests.json",
+      "expected_blob": "c160535b340f7c21388a463616ef0bfb4db5f9ca",
+      "commit": "2a928f9044aad35c74e2788d498bcf2c6b91adea",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "blob_sha": "c160535b340f7c21388a463616ef0bfb4db5f9ca",
+      "size": 4031,
+      "counts": {
+        "total": 17,
+        "disabled": 1,
+        "comment_only": 0,
+        "incomplete": 0,
+        "ambiguous_outcome": 0,
+        "enabled_positive": 12,
+        "enabled_negative": 4,
+        "enabled_nonarray_patch": 0
+      },
+      "operations": {
+        "add": 7,
+        "remove": 2,
+        "replace": 1,
+        "move": 2,
+        "test": 5
+      }
+    },
+    {
+      "path": "tests.json",
+      "expected_blob": "ae1f7f02b66f3f924b21efcd3ce42b28296a024e",
+      "commit": "2a928f9044aad35c74e2788d498bcf2c6b91adea",
+      "attempts": 1,
+      "status": "BOUND_DATA",
+      "blob_sha": "ae1f7f02b66f3f924b21efcd3ce42b28296a024e",
+      "size": 18707,
+      "counts": {
+        "total": 95,
+        "disabled": 3,
+        "comment_only": 0,
+        "incomplete": 0,
+        "ambiguous_outcome": 0,
+        "enabled_positive": 62,
+        "enabled_negative": 30,
+        "enabled_nonarray_patch": 0
+      },
+      "operations": {
+        "add": 33,
+        "test": 24,
+        "remove": 11,
+        "replace": 16,
+        "move": 7,
+        "copy": 7,
+        "other_or_missing": 1
+      }
+    }
+  ],
+  "status": "FEASIBLE_DATA_REFERENCE",
+  "scope": "Pinned inert JSON data access and outcome schema only. No test cases supplied to selector, no upstream code or own implementation evaluated, no fixture bytes copied. Counts do not prove all cases can be independently graded. Future contract must freeze handling of disabled, ambiguous, malformed and error cases.",
+  "axes": {
+    "M1": "PARTIAL",
+    "M2": "PARTIAL_E2_ONLY",
+    "M3": "BLOCKED",
+    "M4": "PARTIAL"
+  },
+  "global_promotion": "BLOCKED"
+}

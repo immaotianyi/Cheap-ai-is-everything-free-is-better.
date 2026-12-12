@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 2ef00e8b5f33acfdaa188bc0e1aa2eaef51ede54. R11 independent behavioral-reference feasibility frozen before data read.
+Last verified parent: b4ea42241e2e03663cb314cd7bfc761da840fe4d. R11 behavioral reference feasibility executed and archived.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -29,3 +29,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## Active R11 behavioral evidence pilot
 [Feasibility contract](experiments/snowball-r11-behavior/reference-feasibility-contract.json). Actual public JSON Patch suite metadata/tree/README/package declaration checked (5 connector reads), exact data file pins frozen. Real SIEVE task is safe structured evidence-record transformations, not repository identity or new dependency adoption. Only read inert data, no upstream execution or vendoring. Next exact action: fetch two exact pinned JSON data blobs, verify bytes and emit aggregate schema counts only, keep held-out values out of policy. Archive result and handoff. If feasible, design and freeze complete research-to-verification envelope and independent behavior acceptance for multiple task families; no global promotion from this pilot.
+
+## R11 actual reference feasibility
+[Result](experiments/snowball-r11-behavior/reference-feasibility-result.json): {"status":"FEASIBLE_DATA_REFERENCE","rows":[{"path":"spec_tests.json","status":"BOUND_DATA","counts":{"total":17,"disabled":1,"comment_only":0,"incomplete":0,"ambiguous_outcome":0,"enabled_positive":12,"enabled_negative":4,"enabled_nonarray_patch":0},"blob":"c160535b340f7c21388a463616ef0bfb4db5f9ca"},{"path":"tests.json","status":"BOUND_DATA","counts":{"total":95,"disabled":3,"comment_only":0,"incomplete":0,"ambiguous_outcome":0,"enabled_positive":62,"enabled_negative":30,"enabled_nonarray_patch":0},"blob":"ae1f7f02b66f3f924b21efcd3ce42b28296a024e"}]}. Two actual data reads; no upstream execution or test implementation, no full suite contents exposed to selector. Next exact action: freeze multi-family research-to-verification scope and own-code acceptance (JSON structured transformations plus at least one distinct SIEVE-relevant behavior family), choose comparable complete baseline/challenger, independent data-only evaluator, and actual acquisition/claim/functional-test budget. Keep R10/R09 as regression evidence only. Global axes unchanged.
