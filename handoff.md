@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 2e37be75f6dfcb050efe6a7d15336547edfacba8. R12 recurrence exact schedule frozen.
+Last verified parent: 068b50c2491713562eac9ebc7933de13371aae2d. R12 R01 actual acquisition checkpoint.
 
 ## Governing goal
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all VERIFIED on one accepted complete executable version for declared general research scope. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical verified; M1 PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED; M2 PARTIAL_WITH_SCOPED_E4_RUNTIME; M3 PARTIAL_SCOPED_COMPETITION_PASSED; M4 PARTIAL_PENDING_SCOPED_RECURRENCE; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No upstream execution/adoption permission. Keep >=70% strict wins and original critical gates.
@@ -27,3 +27,6 @@ Freeze small R12 recurrence before execution: actual old known-source overhead o
 
 ## R12 recurrence schedule
 [Schedule](experiments/snowball-r12-runtime/recurrence-schedule.json) binds original policy and prior calibration/result, fresh task contract, independent judge and runner. Next exact action: execute R01, R02, R03, R04 each as one actual source pair, combine eight reports, trigger native recurrence judge. No changes to outcome/thresholds.
+
+## R12 actual R01
+[{"id":"R01","policy":"baseline","route":"code","attempts":2,"selected":"createHmac","source":"doc/api/crypto.md","errors":[]},{"id":"R01","policy":"candidate","route":"direct","attempts":1,"selected":"createHmac","source":"doc/api/crypto.md","errors":[]}]. Next execute remaining frozen task pairs, then combine exact reports and run final native judge.
