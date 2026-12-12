@@ -1,0 +1,173 @@
+{
+  "id": "R11-TWO-FAMILY-BEHAVIOR-PILOT-01",
+  "parent": "97728d1d6e1f8842d0e1d33a35aa5f49a2de4f20",
+  "phase": "qualification, not global promotion",
+  "families": [
+    {
+      "id": "PATCH",
+      "task": "Research and construct an isolated bounded mechanism for safe JSON evidence-record transformations, supporting standard JSON Patch operations on already parsed JSON, input immutability and explicit protocol rejection.",
+      "standards": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc6901.html",
+          "sections": [
+            "3",
+            "4",
+            "7"
+          ]
+        },
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc6902.html",
+          "sections": [
+            "3",
+            "4",
+            "5",
+            "7"
+          ]
+        }
+      ],
+      "external": {
+        "repo": "json-patch/json-patch-tests",
+        "commit": "2a928f9044aad35c74e2788d498bcf2c6b91adea",
+        "files": [
+          {
+            "path": "spec_tests.json",
+            "sha": "c160535b340f7c21388a463616ef0bfb4db5f9ca",
+            "role": "development"
+          },
+          {
+            "path": "tests.json",
+            "sha": "ae1f7f02b66f3f924b21efcd3ce42b28296a024e",
+            "role": "evaluation"
+          }
+        ]
+      },
+      "acceptance": "All enabled externally specified positive cases produce exactly equivalent JSON and all negative cases reject with an explicit own typed protocol error (not arbitrary exception); document and patch remain unchanged on all calls. Disabled counted separately. Any missing/ambiguous reference blocks. Negative error-string match not required by upstream; generic typed rejection alone does not establish exact cause. In separate controlled tests check actual error codes for pointer escapes, nonexisting parents, failed tests, move descendant, invalid array indices, prototype pollution and mutation. All 16 development +92 evaluation enabled cases must pass for this pilot's behavior qualification. Never reclassify failing cases after execution.",
+      "limits": "Parsed JSON values, not raw parser/duplicate-key validation. Root deletion rejected when no resulting JSON document. Maximum 128 depth, 10000 patch operations, no filesystem/network side effects. Do not automatically apply patches to real evidence or mutate old records.",
+      "baseline": "No native patch capability found in original DESF; do not invent weak baseline or count its absence as seven strict wins."
+    },
+    {
+      "id": "JCS",
+      "task": "Research canonical bytes for new cross-language evidence records, without migrating historical digests.",
+      "standards": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+          "sections": [
+            "3.1",
+            "3.2.1",
+            "3.2.2",
+            "3.2.3",
+            "3.2.4",
+            "5"
+          ],
+          "category": "Informational RFC"
+        }
+      ],
+      "external": {
+        "repo": "cyberphone/json-canonicalization",
+        "id": 124783249,
+        "commit": "32a48195b9b20fe67b1795e39e4509f14d860b45",
+        "license": {
+          "path": "LICENSE",
+          "blob": "591211595aaa8d4b842a3aff2fcf26e32dc7f747",
+          "observed": "Apache-2.0 text, copyright 2018 Anders Rundgren; API NOASSERTION. Read-only data, no vendoring or execution. Not a full legal analysis."
+        },
+        "test_doc_blob": "3c094634ab913a72e9851f914c8e2122575b1da1",
+        "vectors": [
+          {
+            "name": "arrays",
+            "input": {
+              "path": "testdata/input/arrays.json",
+              "sha": "20e62263c430a205944284778973c7633d5879b1"
+            },
+            "output": {
+              "path": "testdata/output/arrays.json",
+              "sha": "5efb93db77cb8aaeffcda0c9bf7c474d5183360b"
+            }
+          },
+          {
+            "name": "french",
+            "input": {
+              "path": "testdata/input/french.json",
+              "sha": "4ff6d3de24ce8a488a205ac97f04c480cbc38ab8"
+            },
+            "output": {
+              "path": "testdata/output/french.json",
+              "sha": "2e15cd1b22fe2723596e4ba513e0e269a56939c6"
+            }
+          },
+          {
+            "name": "structures",
+            "input": {
+              "path": "testdata/input/structures.json",
+              "sha": "eb71efb84cf0bb9a022d0c3cbe1e286f0000f824"
+            },
+            "output": {
+              "path": "testdata/output/structures.json",
+              "sha": "dc21e2424e9cc4c84e4cc1114826f3d146bd6156"
+            }
+          },
+          {
+            "name": "unicode",
+            "input": {
+              "path": "testdata/input/unicode.json",
+              "sha": "4b5bc7699670c930aab223a46114c2c5c3e612cd"
+            },
+            "output": {
+              "path": "testdata/output/unicode.json",
+              "sha": "ee60fd121be2f97943e77eb16294c211a915faa7"
+            }
+          },
+          {
+            "name": "values",
+            "input": {
+              "path": "testdata/input/values.json",
+              "sha": "f7712c2fbb73d7afd30e14a15d8c5a2791ce1cd9"
+            },
+            "output": {
+              "path": "testdata/output/values.json",
+              "sha": "29b720b6e754a0dd9c4dbddac69bdc5cd3ab8792"
+            }
+          },
+          {
+            "name": "weird",
+            "input": {
+              "path": "testdata/input/weird.json",
+              "sha": "53fabe67bc60bb1897a91c9387caf4b8abb5ef29"
+            },
+            "output": {
+              "path": "testdata/output/weird.json",
+              "sha": "62c83a333e3141f9e16767a7829debbd34bfa913"
+            }
+          }
+        ]
+      },
+      "acceptance": "All six independent input/output pairs reproduce exact UTF-8 bytes and canonicalization is idempotent. Controlled tests for order invariance, numeric property keys, array ordering, lone surrogates and nonfinite values. Parsed I-JSON domain only; no claim of duplicate-key detection at raw parsing. 100m number corpus excluded before any outputs, resource disproportionate. No historical hash migration.",
+      "baseline": "Actual pinned DESF canonical() (core.py 597ce760b7e7eeba01dbdf7b41ee4c4b7e3a5f23, lines 25-28) measured on same external vectors for interoperability diagnosis, not a fair prior whole-version champion: original never claimed RFC8785 compliance."
+    }
+  ],
+  "research": {
+    "max_calls_per_family": 10,
+    "channels": [
+      "repository",
+      "code"
+    ],
+    "queries": {
+      "PATCH": {
+        "repo": "json patch rfc6902 language:JavaScript",
+        "code": "language:JavaScript \"applyPatch\" \"operation\" \"move\""
+      },
+      "JCS": {
+        "repo": "json canonicalization rfc8785 language:JavaScript",
+        "code": "language:JavaScript \"JSON.stringify\" \"sort\" \"canonicalize\""
+      }
+    },
+    "method": "One live repo and one live code search, per_page=8. Capture actual returned candidates and stable source pins; inspect first up to two valid pinned code hits, no retry, no arbitrary substitution, verify metadata identity and exact bytes. Compare source mechanisms against RFC; do not run or copy upstream implementation. Discovery evidence only; standards alone can justify own implementation if search is uninformative. No fabricated channel benefit.",
+    "credit": "Record discovered/valid/reviewed/unknown by channel; one small sample cannot justify new credit or quarantine."
+  },
+  "evaluation": {
+    "cost_unit": "Actual observable source and data request attempts; native test execution separately, no claim on money/tokens. Total planned evaluator data calls 14 (2 patch +12 canonicalization) with one per pin, no retry, no third-party execution.",
+    "blindness": "External suite data and six outputs not supplied to own implementation generation. Public RFC examples/README development context already exposed. These are external conformance vectors, not a secret statistical holdout. Freeze code and evaluator before test data values retrieved.",
+    "policy": "At most three attempts per evaluation-measure family. Pilot behavior eligibility only if both families pass all declared gates; individual test records are not independent whole-version tasks. Native test job uses only own code + inert pinned JSON. Existing M0 regression; no release or adoption. Global M1–M4 not inferred. For later whole-version matched comparisons freeze meaningful cost wins before runs, retain 70%."
+  },
+  "authority": "Only own code execution, read-only public evidence, no installation or upstream code execution, no data upload to external providers beyond public research queries."
+}

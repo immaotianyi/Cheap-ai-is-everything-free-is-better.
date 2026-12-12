@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: b4ea42241e2e03663cb314cd7bfc761da840fe4d. R11 behavioral reference feasibility executed and archived.
+Last verified parent: 97728d1d6e1f8842d0e1d33a35aa5f49a2de4f20. R11 two-family behavioral scope frozen before policy searches and held-out data values.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -32,3 +32,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## R11 actual reference feasibility
 [Result](experiments/snowball-r11-behavior/reference-feasibility-result.json): {"status":"FEASIBLE_DATA_REFERENCE","rows":[{"path":"spec_tests.json","status":"BOUND_DATA","counts":{"total":17,"disabled":1,"comment_only":0,"incomplete":0,"ambiguous_outcome":0,"enabled_positive":12,"enabled_negative":4,"enabled_nonarray_patch":0},"blob":"c160535b340f7c21388a463616ef0bfb4db5f9ca"},{"path":"tests.json","status":"BOUND_DATA","counts":{"total":95,"disabled":3,"comment_only":0,"incomplete":0,"ambiguous_outcome":0,"enabled_positive":62,"enabled_negative":30,"enabled_nonarray_patch":0},"blob":"ae1f7f02b66f3f924b21efcd3ce42b28296a024e"}]}. Two actual data reads; no upstream execution or test implementation, no full suite contents exposed to selector. Next exact action: freeze multi-family research-to-verification scope and own-code acceptance (JSON structured transformations plus at least one distinct SIEVE-relevant behavior family), choose comparable complete baseline/challenger, independent data-only evaluator, and actual acquisition/claim/functional-test budget. Keep R10/R09 as regression evidence only. Global axes unchanged.
+
+## R11 two-family pilot freeze
+[Contract](experiments/snowball-r11-behavior/pilot-contract.json): PATCH + JCS, 108 enabled patch cases and 6 exact byte pairs, controlled negative/immutability tests, no upstream execution. Actual old DESF canonical function is diagnostic comparator only; no native patch baseline. Freeze before further source queries. Next exact action: execute fixed two-channel research per family and verify pinned source evidence, then freeze self-authored implementations and independent native evaluator before reading suite values. No whole-version promotion claim.
