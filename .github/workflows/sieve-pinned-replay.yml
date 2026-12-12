@@ -1,0 +1,33 @@
+name: SIEVE pinned native replay
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/sieve-pinned-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify exact historical champion and original experiment
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init replay
+          cd replay
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git 74f3b8a040420ed754c1175ebd5553b0539e18d9
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "74f3b8a040420ed754c1175ebd5553b0539e18d9"
+          python3 --version
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          python3 -B -m desf run --out "$RUNNER_TEMP/sieve-desf-replay"
+          python3 -B -m desf verify --run "$RUNNER_TEMP/sieve-desf-replay"
+          cd ../experiments/snowball-r01
+          python3 -B generate.py
+          sha256sum -c frozen.sha256
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          PYTHONPATH=../../desf-preprod python3 -B run.py --out "$RUNNER_TEMP/sieve-r01-replay"
