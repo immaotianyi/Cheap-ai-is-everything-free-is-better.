@@ -1,0 +1,818 @@
+{
+  "id": "T05",
+  "split": "evaluation",
+  "context": "environment",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 3,
+      "valid": 3,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "gbicou/gh-action-jekyll",
+          "rank": 1,
+          "search_id": 348816079,
+          "url": "https://github.com/gbicou/gh-action-jekyll",
+          "source_pin": null
+        },
+        {
+          "repo": "hunter123asdjkl/romam",
+          "rank": 2,
+          "search_id": 459978754,
+          "url": "https://github.com/hunter123asdjkl/romam",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 6,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "ruby/setup-ruby",
+          "rank": 1,
+          "search_id": 231208785,
+          "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+          "source_pin": {
+            "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+            "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "MerchantsBonding/rspec-action",
+          "rank": 2,
+          "search_id": 409932017,
+          "url": "https://github.com/MerchantsBonding/rspec-action/blob/930fe6d6280eaa53a1f28810a8ebbfe411ee0eff/action.yml",
+          "source_pin": {
+            "commit": "930fe6d6280eaa53a1f28810a8ebbfe411ee0eff",
+            "blob_sha": "a0c508d77a6eb7a9d9befb609506d274c14fab48",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 552,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "rails/rails",
+          "rank": 1,
+          "search_id": 8514,
+          "url": "https://github.com/rails/rails",
+          "source_pin": null
+        },
+        {
+          "repo": "ruby/setup-ruby",
+          "rank": 2,
+          "search_id": 231208785,
+          "url": "https://github.com/ruby/setup-ruby",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "gbicou/gh-action-jekyll",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/gbicou/gh-action-jekyll",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        348816079
+      ]
+    },
+    {
+      "repo": "hunter123asdjkl/romam",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/hunter123asdjkl/romam",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        459978754
+      ]
+    },
+    {
+      "repo": "ruby/setup-ruby",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+            "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/ruby/setup-ruby",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        231208785
+      ]
+    },
+    {
+      "repo": "MerchantsBonding/rspec-action",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/MerchantsBonding/rspec-action/blob/930fe6d6280eaa53a1f28810a8ebbfe411ee0eff/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "930fe6d6280eaa53a1f28810a8ebbfe411ee0eff",
+            "blob_sha": "a0c508d77a6eb7a9d9befb609506d274c14fab48",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        409932017
+      ]
+    },
+    {
+      "repo": "rails/rails",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/rails/rails",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        8514
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "gbicou/gh-action-jekyll",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/gbicou/gh-action-jekyll",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        348816079
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 348816079,
+        "name": "gbicou/gh-action-jekyll",
+        "branch": "master",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "hunter123asdjkl/romam",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/hunter123asdjkl/romam",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        459978754
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 459978754,
+        "name": "hunter123asdjkl/romam",
+        "branch": "main",
+        "archived": false,
+        "stars": 1,
+        "forks": 0,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "ruby/setup-ruby",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+            "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/ruby/setup-ruby",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        231208785
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 231208785,
+        "name": "ruby/setup-ruby",
+        "branch": "master",
+        "archived": false,
+        "stars": 1016,
+        "forks": 382,
+        "subscribers": 32,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "ruby/setup-ruby",
+      "repo_id": 231208785,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "hunter123asdjkl/romam",
+      "repo_id": 459978754,
+      "priority_interval": [
+        31.25,
+        56.25
+      ]
+    },
+    {
+      "repo": "gbicou/gh-action-jekyll",
+      "repo_id": 348816079,
+      "priority_interval": [
+        6.25,
+        31.25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "ruby/setup-ruby",
+      "repo_id": 231208785,
+      "canonical_repo": "ruby/setup-ruby",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "ruby-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 8,
+            "key": "ruby-version"
+          }
+        },
+        {
+          "key": "bundler-cache",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 25,
+            "key": "bundler-cache"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "size": 3557,
+        "inputs": [
+          "ruby-version",
+          "rubygems",
+          "bundler",
+          "bundler-cache",
+          "working-directory",
+          "cache-version",
+          "self-hosted",
+          "windows-toolchain",
+          "token"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "ruby-version": {
+            "line": 8,
+            "key": "ruby-version"
+          },
+          "rubygems": {
+            "line": 11,
+            "key": "rubygems"
+          },
+          "bundler": {
+            "line": 18,
+            "key": "bundler"
+          },
+          "bundler-cache": {
+            "line": 25,
+            "key": "bundler-cache"
+          },
+          "working-directory": {
+            "line": 28,
+            "key": "working-directory"
+          },
+          "cache-version": {
+            "line": 30,
+            "key": "cache-version"
+          },
+          "self-hosted": {
+            "line": 34,
+            "key": "self-hosted"
+          },
+          "windows-toolchain": {
+            "line": 39,
+            "key": "windows-toolchain"
+          },
+          "token": {
+            "line": 47,
+            "key": "token"
+          }
+        },
+        "using_anchor": {
+          "line": 58,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "path": "action.yml"
+      },
+      "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "provenance": {
+        "id": "T05",
+        "alias": "ruby/setup-ruby",
+        "path": "action.yml",
+        "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+        "expected_repo_id": 231208785,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 231208785,
+        "full_name": "ruby/setup-ruby",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "size": 3557,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 231208785,
+  "selected_dossier": {
+    "repo": "ruby/setup-ruby",
+    "repo_id": 231208785,
+    "canonical_repo": "ruby/setup-ruby",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "ruby-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 8,
+          "key": "ruby-version"
+        }
+      },
+      {
+        "key": "bundler-cache",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 25,
+          "key": "bundler-cache"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+      "size": 3557,
+      "inputs": [
+        "ruby-version",
+        "rubygems",
+        "bundler",
+        "bundler-cache",
+        "working-directory",
+        "cache-version",
+        "self-hosted",
+        "windows-toolchain",
+        "token"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "ruby-version": {
+          "line": 8,
+          "key": "ruby-version"
+        },
+        "rubygems": {
+          "line": 11,
+          "key": "rubygems"
+        },
+        "bundler": {
+          "line": 18,
+          "key": "bundler"
+        },
+        "bundler-cache": {
+          "line": 25,
+          "key": "bundler-cache"
+        },
+        "working-directory": {
+          "line": 28,
+          "key": "working-directory"
+        },
+        "cache-version": {
+          "line": 30,
+          "key": "cache-version"
+        },
+        "self-hosted": {
+          "line": 34,
+          "key": "self-hosted"
+        },
+        "windows-toolchain": {
+          "line": 39,
+          "key": "windows-toolchain"
+        },
+        "token": {
+          "line": 47,
+          "key": "token"
+        }
+      },
+      "using_anchor": {
+        "line": 58,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+      "path": "action.yml"
+    },
+    "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+    "provenance": {
+      "id": "T05",
+      "alias": "ruby/setup-ruby",
+      "path": "action.yml",
+      "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "expected_repo_id": 231208785,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 231208785,
+      "full_name": "ruby/setup-ruby",
+      "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+      "size": 3557,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "ruby bundler cache action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:12.884Z",
+      "elapsed_ms": 772,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 3,
+        "valid": 3,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "gbicou/gh-action-jekyll",
+            "rank": 1,
+            "search_id": 348816079,
+            "url": "https://github.com/gbicou/gh-action-jekyll",
+            "source_pin": null
+          },
+          {
+            "repo": "hunter123asdjkl/romam",
+            "rank": 2,
+            "search_id": 459978754,
+            "url": "https://github.com/hunter123asdjkl/romam",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"ruby-version\" \"bundler-cache\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:13.657Z",
+      "elapsed_ms": 1672,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 6,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "ruby/setup-ruby",
+            "rank": 1,
+            "search_id": 231208785,
+            "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+            "source_pin": {
+              "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+              "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "MerchantsBonding/rspec-action",
+            "rank": 2,
+            "search_id": 409932017,
+            "url": "https://github.com/MerchantsBonding/rspec-action/blob/930fe6d6280eaa53a1f28810a8ebbfe411ee0eff/action.yml",
+            "source_pin": {
+              "commit": "930fe6d6280eaa53a1f28810a8ebbfe411ee0eff",
+              "blob_sha": "a0c508d77a6eb7a9d9befb609506d274c14fab48",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 552,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "ruby-version action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:15.329Z",
+      "elapsed_ms": 1358,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "rails/rails",
+            "rank": 1,
+            "search_id": 8514,
+            "url": "https://github.com/rails/rails",
+            "source_pin": null
+          },
+          {
+            "repo": "ruby/setup-ruby",
+            "rank": 2,
+            "search_id": 231208785,
+            "url": "https://github.com/ruby/setup-ruby",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "gbicou/gh-action-jekyll"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:16.688Z",
+      "elapsed_ms": 675,
+      "metadata": {
+        "id": 348816079,
+        "name": "gbicou/gh-action-jekyll",
+        "branch": "master",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "hunter123asdjkl/romam"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:17.363Z",
+      "elapsed_ms": 920,
+      "metadata": {
+        "id": 459978754,
+        "name": "hunter123asdjkl/romam",
+        "branch": "main",
+        "archived": false,
+        "stars": 1,
+        "forks": 0,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "ruby/setup-ruby"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:18.283Z",
+      "elapsed_ms": 980,
+      "metadata": {
+        "id": 231208785,
+        "name": "ruby/setup-ruby",
+        "branch": "master",
+        "archived": false,
+        "stars": 1016,
+        "forks": 382,
+        "subscribers": 32,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "ruby/setup-ruby",
+        "path": "action.yml",
+        "commit": "d04e0ade5751d863a3a446549819cebffb0a6973"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:19.264Z",
+      "elapsed_ms": 876,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "size": 3557,
+        "inputs": [
+          "ruby-version",
+          "rubygems",
+          "bundler",
+          "bundler-cache",
+          "working-directory",
+          "cache-version",
+          "self-hosted",
+          "windows-toolchain",
+          "token"
+        ],
+        "using": "node24"
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
