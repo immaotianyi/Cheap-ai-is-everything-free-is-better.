@@ -1,0 +1,786 @@
+{
+  "id": "T06",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "skills/workflow-artifacts",
+          "rank": 1,
+          "search_id": 1196015872,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "source_pin": null
+        },
+        {
+          "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "rank": 2,
+          "search_id": 1017897959,
+          "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "stellar/quickstart",
+          "rank": 1,
+          "search_id": 48247710,
+          "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+          "source_pin": {
+            "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+            "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "fuxicodex/Fuxi",
+          "rank": 2,
+          "search_id": 1322651268,
+          "url": "https://github.com/fuxicodex/Fuxi/blob/2e0dec694010ec49db66dd5b2c181f3922966264/action.yml",
+          "source_pin": {
+            "commit": "2e0dec694010ec49db66dd5b2c181f3922966264",
+            "blob_sha": "d334918cb0424d5f2a9f4a75e45b676bae4b34d4",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 42368,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "changesets/action",
+          "rank": 1,
+          "search_id": 202093906,
+          "url": "https://github.com/changesets/action",
+          "source_pin": null
+        },
+        {
+          "repo": "pre-commit/action",
+          "rank": 2,
+          "search_id": 204199630,
+          "url": "https://github.com/pre-commit/action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "skills/workflow-artifacts",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1196015872
+      ]
+    },
+    {
+      "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1017897959
+      ]
+    },
+    {
+      "repo": "stellar/quickstart",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+            "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        48247710
+      ]
+    },
+    {
+      "repo": "fuxicodex/Fuxi",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/fuxicodex/Fuxi/blob/2e0dec694010ec49db66dd5b2c181f3922966264/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "2e0dec694010ec49db66dd5b2c181f3922966264",
+            "blob_sha": "d334918cb0424d5f2a9f4a75e45b676bae4b34d4",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1322651268
+      ]
+    },
+    {
+      "repo": "changesets/action",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/changesets/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        202093906
+      ]
+    },
+    {
+      "repo": "pre-commit/action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/pre-commit/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        204199630
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "skills/workflow-artifacts",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/skills/workflow-artifacts",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1196015872
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1196015872,
+        "name": "skills/workflow-artifacts",
+        "branch": "main",
+        "archived": false,
+        "stars": 16,
+        "forks": 108,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1017897959
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1017897959,
+        "name": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+        "branch": "main",
+        "archived": false,
+        "stars": 28,
+        "forks": 64,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "stellar/quickstart",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+            "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        48247710
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 48247710,
+        "name": "stellar/quickstart",
+        "branch": "main",
+        "archived": false,
+        "stars": 224,
+        "forks": 238,
+        "subscribers": 37,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "stellar/quickstart",
+      "repo_id": 48247710,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+      "repo_id": 1017897959,
+      "priority_interval": [
+        25,
+        50
+      ]
+    },
+    {
+      "repo": "skills/workflow-artifacts",
+      "repo_id": 1196015872,
+      "priority_interval": [
+        12.5,
+        37.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "stellar/quickstart",
+      "repo_id": 48247710,
+      "canonical_repo": "stellar/quickstart",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "Apache-2.0",
+      "required": [
+        {
+          "key": "name",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "path",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "size": 5249,
+        "inputs": [
+          "tag",
+          "artifact",
+          "image",
+          "enable",
+          "network",
+          "protocol_version",
+          "core_log_level",
+          "enable_logs",
+          "health_interval",
+          "health_timeout",
+          "health_retries"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "tag": {
+            "line": 4,
+            "key": "tag"
+          },
+          "artifact": {
+            "line": 8,
+            "key": "artifact"
+          },
+          "image": {
+            "line": 11,
+            "key": "image"
+          },
+          "enable": {
+            "line": 14,
+            "key": "enable"
+          },
+          "network": {
+            "line": 17,
+            "key": "network"
+          },
+          "protocol_version": {
+            "line": 20,
+            "key": "protocol_version"
+          },
+          "core_log_level": {
+            "line": 23,
+            "key": "core_log_level"
+          },
+          "enable_logs": {
+            "line": 26,
+            "key": "enable_logs"
+          },
+          "health_interval": {
+            "line": 29,
+            "key": "health_interval"
+          },
+          "health_timeout": {
+            "line": 32,
+            "key": "health_timeout"
+          },
+          "health_retries": {
+            "line": 35,
+            "key": "health_retries"
+          }
+        },
+        "using_anchor": {
+          "line": 39,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "path": "action.yml"
+      },
+      "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+      "provenance": {
+        "id": "T06",
+        "alias": "stellar/quickstart",
+        "path": "action.yml",
+        "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+        "expected_repo_id": 48247710,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 48247710,
+        "full_name": "stellar/quickstart",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "size": 5249,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    },
+    {
+      "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+      "repo_id": 1017897959,
+      "canonical_repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "Apache-2.0",
+      "required": [
+        {
+          "key": "name",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "path",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "58c530461b7a68c0753f02be3eb5e3b25efc5a2f",
+      "provenance": {
+        "id": "T06",
+        "alias": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+        "path": "action.yml",
+        "commit": "58c530461b7a68c0753f02be3eb5e3b25efc5a2f",
+        "expected_repo_id": 1017897959,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1017897959,
+        "full_name": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+        "reason": "PINNED_FILE_UNAVAILABLE"
+      },
+      "reason": "pinned contract unknown"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "download workflow artifacts action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:06.727Z",
+      "elapsed_ms": 1510,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "skills/workflow-artifacts",
+            "rank": 1,
+            "search_id": 1196015872,
+            "url": "https://github.com/skills/workflow-artifacts",
+            "source_pin": null
+          },
+          {
+            "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+            "rank": 2,
+            "search_id": 1017897959,
+            "url": "https://github.com/marcinmajsc/uup-dump-build-and-get-windows-iso",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"name\" \"path\" download",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:08.238Z",
+      "elapsed_ms": 1967,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "stellar/quickstart",
+            "rank": 1,
+            "search_id": 48247710,
+            "url": "https://github.com/stellar/quickstart/blob/0b0244199799fa11ed2fb1b052209889bfed4487/action.yml",
+            "source_pin": {
+              "commit": "0b0244199799fa11ed2fb1b052209889bfed4487",
+              "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "fuxicodex/Fuxi",
+            "rank": 2,
+            "search_id": 1322651268,
+            "url": "https://github.com/fuxicodex/Fuxi/blob/2e0dec694010ec49db66dd5b2c181f3922966264/action.yml",
+            "source_pin": {
+              "commit": "2e0dec694010ec49db66dd5b2c181f3922966264",
+              "blob_sha": "d334918cb0424d5f2a9f4a75e45b676bae4b34d4",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 42368,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "name action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:10.205Z",
+      "elapsed_ms": 1655,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "changesets/action",
+            "rank": 1,
+            "search_id": 202093906,
+            "url": "https://github.com/changesets/action",
+            "source_pin": null
+          },
+          {
+            "repo": "pre-commit/action",
+            "rank": 2,
+            "search_id": 204199630,
+            "url": "https://github.com/pre-commit/action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "skills/workflow-artifacts"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:11.860Z",
+      "elapsed_ms": 1229,
+      "metadata": {
+        "id": 1196015872,
+        "name": "skills/workflow-artifacts",
+        "branch": "main",
+        "archived": false,
+        "stars": 16,
+        "forks": 108,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:13.089Z",
+      "elapsed_ms": 938,
+      "metadata": {
+        "id": 1017897959,
+        "name": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+        "branch": "main",
+        "archived": false,
+        "stars": 28,
+        "forks": 64,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "stellar/quickstart"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:14.027Z",
+      "elapsed_ms": 855,
+      "metadata": {
+        "id": 48247710,
+        "name": "stellar/quickstart",
+        "branch": "main",
+        "archived": false,
+        "stars": 224,
+        "forks": 238,
+        "subscribers": 37,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "stellar/quickstart",
+        "path": "action.yml",
+        "commit": "0b0244199799fa11ed2fb1b052209889bfed4487"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:14.883Z",
+      "elapsed_ms": 654,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab946caab19f5e3f6dd0cf56e81e706780cec223",
+        "size": 5249,
+        "inputs": [
+          "tag",
+          "artifact",
+          "image",
+          "enable",
+          "network",
+          "protocol_version",
+          "core_log_level",
+          "enable_logs",
+          "health_interval",
+          "health_timeout",
+          "health_retries"
+        ],
+        "using": "composite"
+      }
+    },
+    {
+      "ordinal": 8,
+      "kind": "branch",
+      "args": {
+        "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:47:15.552Z",
+      "elapsed_ms": 1204,
+      "commit": "58c530461b7a68c0753f02be3eb5e3b25efc5a2f"
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "marcinmajsc/uup-dump-build-and-get-windows-iso",
+        "path": "action.yml",
+        "commit": "58c530461b7a68c0753f02be3eb5e3b25efc5a2f"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:47:16.756Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "elapsed_ms": 858,
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}
