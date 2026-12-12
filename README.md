@@ -1,17 +1,109 @@
-# Cheap AI is everything, free is better.
+# SIEVE
 
-## Dichen Presentation Infra 3.0
+**Self-Improving Evidence-based Vetting Engine**
 
-An agent-driven presentation workflow for professional, artistic, natively editable PowerPoint decks.
+*Select. Verify. Evolve.*
 
-- Native export: PPT Master 6.11.0.
-- Narrative and editorial contracts informed by agent-skills.
-- Sample and slide orchestration informed by Codex PPT.
-- Render, visual inspection and repair evidence informed by PPTAgent.
-- High-complexity decorative artwork is routed to actual image generation, transparent-foreground processing, and independent image layers; factual data and semantic elements remain native/editable.
+SIEVE is an evidence-driven selection engine for AI-assisted research and technical decisions. It is designed to evaluate not only external candidates, but also the actions, evidence and selection methods used to choose them.
 
-Start with [SKILL.md](dichen-presentation-infra/SKILL.md), [architecture](dichen-presentation-infra/references/architecture.md), [asset complexity](dichen-presentation-infra/references/asset-complexity.md) and [operations](dichen-presentation-infra/references/operations.md).
+> **筛选、求证、进化。** 不仅筛选答案，还筛选产生答案的方法。
 
-The wrapper source is backed up here. Its pinned PPT Master archive is distributed separately inside the complete skill package (place it at `dichen-presentation-infra/assets/ppt-master-v6.11.0.zip`, with the exact SHA-256 in `assets/upstreams.json`). Do not replace this archive with an unverified version. The other upstream projects inform independent implementations; their runtimes are not bundled or executed. Upstream license notices are retained. Host-dependent image generation and visual review must be performed by the host; tests of deterministic gates alone do not prove a production visual review.
+## Why SIEVE?
 
-Do not commit API keys, private source materials, customer data, runtime caches, or proprietary presentation assets.
+Popularity is a useful starting point, not proof of quality. A GitHub star cannot establish that a feature works, that a dependency is safe, or that a system is better suited to a particular task. SIEVE separates discovery priority, evidence quality and adoption decisions.
+
+- **External selection (L0):** discover and compare technologies, models, papers, products and other candidates against explicit requirements.
+- **Internal selection (L1):** audit search actions, claims, tool use, evidence gaps, costs and stopping decisions.
+- **Meta-selection (L2):** evaluate changes to the selection method itself, reject regressions and internalize validated improvements.
+
+The design centers on **Inflection**: observe a discrepancy, identify a testable cause, compare corrective candidates, validate the improvement and encode the accepted change in rules, code, tests or governed knowledge. The process must terminate under a frozen goal and finite budget. Self-improvement is an architectural objective, not a claim of demonstrated autonomous learning.
+
+## Project status
+
+| Item | Verified baseline / boundary |
+|---|---|
+| Product | SIEVE |
+| Technical framework | DESF (Dichen Evidence Selection Framework) |
+| Implementation | 0.3.1-preprod |
+| Frozen policy | 0.3.0-preprod |
+| Current readiness | `HUMAN_REVIEW_PREPROD` — offline review and validation-plan drafting only |
+| Recorded local tests | 28/28 passed |
+| Frozen author-defined contract cases | 20/20; legacy behavior proxy 8/20; zero contract-case regressions |
+| Real-repository pilot | 17 candidates, 5 capability categories |
+| Evidence ledger | 68 required cells: 8 scoped E2 observations verified, 60 unknown |
+| Upstream execution | 0; all candidate adoption blocked |
+| Iteration bounds | 2 recorded iterations; at most 1 meta-update |
+| Human approval | NOT_GIVEN |
+
+These are the recorded results of the [original implementation baseline](https://github.com/immaotianyi/Cheap-ai-is-everything-free-is-better./commit/9b032128a6a610d53c6a76e7f84ddba8a7055da7). They do not establish superiority on independently labelled real-world tasks, complete internet coverage, authenticated approval or production readiness.
+
+**The user's preproduction target remains the development goal:** sufficient, complete, substantive evidence to begin human-supervised generation or operation within an explicitly agreed scope. The existing offline dossier is a narrower milestone; do not mistake its readiness label for completion of that wider goal. See [ROADMAP.md](ROADMAP.md).
+
+## How it works
+
+```text
+Frozen requirement and acceptance contract
+  -> Multi-channel discovery and community signals
+  -> Prioritization with uncertainty and reserved exploration
+  -> Atomic evidence ledger, counter-evidence and unknowns
+  -> Validation and risk / permission gates
+  -> Human-review dossier or blocked result
+             |
+             v
+      Inflection: discrepancy -> cause hypothesis
+             -> compare improvements -> evaluate
+             -> retain or internalize -> bounded stop
+```
+
+This diagram describes the intended selection protocol. The current Python package implements deterministic offline prioritization, claim accounting, budget replay, bounded audit, contract-case evaluation, local integrity checks and draft-only receipts. Live discovery adapters, trained active learning, generalized automatic claim extraction, independent upstream execution, authenticated approval and autonomous adoption are **not implemented or verified**.
+
+Star, forks and subscribers are initial signals. They never enter the final adoption decision as proof. Missing evidence remains UNKNOWN. Source-level evidence is distinct from executed tests and paired domain validation. License, security, integration and authorization are non-compensable gates.
+
+## Quick start
+
+Python 3.10+; standard library only. No API key or external package is required for the existing offline path. From a checked-out copy of this repository:
+
+```sh
+cd desf-preprod
+python -B -m desf verify --run results/run1
+python -B -m unittest discover -s tests -v
+python -B -m desf run --out results/operator-replay-001
+python -B -m desf verify --run results/operator-replay-001
+```
+
+Use a new or empty output directory. Preserve run1 as historical evidence. The verified offline path does not install or execute upstream projects. A real human can separately authorize preparation of a validation-plan draft using the receipt procedure in the [implementation README](desf-preprod/README.md); that receipt does not authenticate identity or authorize execution.
+
+## Repository guide
+
+| Start here | Purpose |
+|---|---|
+| [AGENTS.md](AGENTS.md) | Mandatory working conventions for incoming development agents |
+| [Handoff](desf-preprod/handoff.md) | High-fidelity project context, user goals, decisions, source evidence, failure history and next steps |
+| [Roadmap](ROADMAP.md) | Staged development toward the user-defined preproduction gate |
+| [Frozen contract](desf-preprod/contract.json) | Exact current scope, limits and acceptance checks |
+| [Core implementation](desf-preprod/desf/core.py) / [CLI](desf-preprod/desf/__main__.py) | Executable offline selection and review |
+| [Tests](desf-preprod/tests/test_core.py) / [Frozen cases](desf-preprod/fixtures/frozen_cases.json) | Existing regression evidence |
+| [Original evidence](desf-preprod/evidence/) | Acquisition record and pinned, scoped source observations |
+| [Human review packet](desf-preprod/results/run1/review_packet.md) | Candidate decisions and handoff |
+| [Readiness](desf-preprod/results/run1/readiness.json) / [Audit](desf-preprod/results/run1/audit.json) | Recorded checks, Inflections, budget violation and stopping reasons |
+| [Manifest](desf-preprod/results/run1/manifest.json) | Integrity of the original run inputs and outputs |
+
+The `desf-preprod/` path and Python module `desf` are deliberately preserved to maintain compatibility with the frozen evidence. **SIEVE is the project name; DESF is the technical framework.** The original handoff predates the branch split and retains a historical relative link to PPT Infra; use the branch link below for the current location.
+
+## Branches
+
+- `main`: SIEVE development, evidence and project documentation.
+- [`presentation-infra`](https://github.com/immaotianyi/Cheap-ai-is-everything-free-is-better./tree/presentation-infra): independently preserved Dichen Presentation Infra 3.0, its original README, source backup and recovery workflow.
+- [PPT Infra recovery release](https://github.com/immaotianyi/Cheap-ai-is-everything-free-is-better./releases/tag/infra-v3.0.0-recovery): historical recovery assets, preserved unchanged.
+
+The migration preserves the original commit history and the exact PPT Infra tree. Existing releases are repository-wide; no PPT release is a SIEVE release. Do not mix either project's acceptance criteria.
+
+## 中文说明
+
+SIEVE 是一套面向技术研究与工程选型的自进化证据筛选引擎。它把筛选对象从外部项目扩展到内部判断、研究行动以及筛选机制自身，通过 Inflection 将实际差异转化为经过验证的改进。
+
+项目坚持：Star 决定优先研究谁，证据决定相信什么，实验决定采用什么。保留未知、失败与反证，不用宣传、阅读源码或自我评价冒充真实运行结果。以固定目标、独立验证、有限预算为停止依据，不无限递归。
+
+当前版本是可供人工审阅的离线候选版本，不是通用生产系统。接下来以 [路线图](ROADMAP.md) 为基线逐步补齐真实检索、实质性证据、独立评测与人工介入闭环。所有升级均应记录可复现的证据，并遵循不退化及明确授权的门禁。
+
+Do not commit credentials, private customer materials, confidential inputs, or unlicensed third-party assets. No new software license is asserted by this documentation; verify rights before copying or redistributing upstream implementations.
