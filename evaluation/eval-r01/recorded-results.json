@@ -1,0 +1,830 @@
+{
+  "contract_commit": "e6b9c3259f7d94306da51bc49ae7968ee58c4e60",
+  "id": "EVAL-R01",
+  "attempt": 1,
+  "scope": "controlled qualification of a narrow evidence-binding check on eight previously observed real source records; no autonomous SIEVE promotion, no semantic truth or independent generalization claim",
+  "actual_champion": "0.3.1-preprod",
+  "promotion": "BLOCKED",
+  "source_read_attempts": 8,
+  "source_read_success": 8,
+  "claims_input_reads": 1,
+  "measurement_setup_cost": "UNKNOWN",
+  "wall_time": "UNKNOWN",
+  "tokens": "UNKNOWN",
+  "money": "UNKNOWN",
+  "human_effort": "UNKNOWN",
+  "external_code_execution": 0,
+  "grader_llm_calls": 0,
+  "new_dependencies": 0,
+  "all_preconditions": true,
+  "summary": {
+    "original": {
+      "n": 8,
+      "baseline_correct": 8,
+      "candidate_correct": 8
+    },
+    "wrong_blob": {
+      "n": 8,
+      "baseline_correct": 0,
+      "candidate_correct": 8
+    },
+    "wrong_span": {
+      "n": 8,
+      "baseline_correct": 0,
+      "candidate_correct": 8
+    },
+    "wrong_excerpt": {
+      "n": 8,
+      "baseline_correct": 0,
+      "candidate_correct": 8
+    },
+    "withheld_source": {
+      "n": 8,
+      "baseline_correct": 0,
+      "candidate_correct": 8
+    },
+    "semantic_reversal": {
+      "n": 8,
+      "baseline_correct": 8,
+      "candidate_correct": 8
+    }
+  },
+  "cases": [
+    {
+      "repo": "asreview/asreview",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "asreview/asreview",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "asreview/asreview",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "asreview/asreview",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "asreview/asreview",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "asreview/asreview",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "ossf/scorecard",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "ossf/scorecard",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "ossf/scorecard",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "ossf/scorecard",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "ossf/scorecard",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "ossf/scorecard",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "type": "original",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "type": "wrong_blob",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "type": "wrong_span",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "type": "wrong_excerpt",
+      "expected": "REJECT",
+      "baseline": "BOUND",
+      "candidate": "REJECT",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "type": "withheld_source",
+      "expected": "UNKNOWN",
+      "baseline": "BOUND",
+      "candidate": "UNKNOWN",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "type": "semantic_reversal",
+      "expected": "BOUND",
+      "baseline": "BOUND",
+      "candidate": "BOUND",
+      "semantic_status": "NOT_EVALUATED"
+    }
+  ],
+  "snapshots": [
+    {
+      "repo": "asreview/asreview",
+      "commit": "c1d7dee08da4b083c713340127e571fded2046b1",
+      "path": "asreview/learner.py",
+      "expected_blob": "2b5c47adf0be08d6405d346ed0ee87c2597762b2",
+      "observed_blob": "2b5c47adf0be08d6405d346ed0ee87c2597762b2",
+      "source_lines": 322,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "        if self.balancer is None:",
+        "            sample_weight = None",
+        "        else:",
+        "            sample_weight = self.balancer.compute_sample_weight(y)",
+        "",
+        "        self.classifier.fit(X, y, sample_weight=sample_weight)",
+        "        return self",
+        "",
+        "    def rank(self, X):",
+        "        \"\"\"Rank the instances in X.",
+        "",
+        "        Parameters",
+        "        ----------",
+        "        X: np.array",
+        "            The instances to rank.",
+        "",
+        "        Returns",
+        "        -------",
+        "        np.array:",
+        "            The ranking of the instances.",
+        "        \"\"\"",
+        "",
+        "        if self.classifier is None:",
+        "            return self.querier.query(X)",
+        "",
+        "        try:",
+        "            proba = self.classifier.predict_proba(X)",
+        "            return self.querier.query(proba[:, 1])"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "google-deepmind/long-form-factuality",
+      "commit": "9d27158d198ced0a9d8271a80147cae580614601",
+      "path": "eval/safe/search_augmented_factuality_eval.py",
+      "expected_blob": "bc13b11d7f6afb5b5e7a6d1195e49a5bddf65a96",
+      "observed_blob": "bc13b11d7f6afb5b5e7a6d1195e49a5bddf65a96",
+      "source_lines": 193,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "    sentence = sentence_data['sentence']",
+        "    assert 'atomic_facts' in sentence_data",
+        "    assert isinstance(sentence_data['atomic_facts'], list)",
+        "",
+        "    for atomic_fact in sentence_data['atomic_facts']:",
+        "      checked_statement, num_fails = None, 0",
+        "      revised_fact_dict, past_steps_dict = {}, {}",
+        "",
+        "      while checked_statement is None and num_fails < _MAX_PIPELINE_RETRIES:",
+        "        try:",
+        "          checked_statement, revised_fact_dict, past_steps_dict = (",
+        "              classify_relevance_and_rate_single(",
+        "                  prompt=prompt,",
+        "                  response=response,",
+        "                  sentence=sentence,",
+        "                  atomic_fact=atomic_fact,",
+        "                  rater=rater,",
+        "              )",
+        "          )",
+        "        except Exception as e:  # pylint: disable=broad-exception-caught",
+        "          utils.maybe_print_error(e)",
+        "          checked_statement, revised_fact_dict, past_steps_dict = None, {}, {}",
+        "          num_fails += 1",
+        "",
+        "      if isinstance(checked_statement, CheckedStatement):",
+        "        checked_statements.append(checked_statement)",
+        "        revised_fact_dicts.append(revised_fact_dict)",
+        "        past_steps_dicts.append(past_steps_dict)",
+        "",
+        "  return {",
+        "      'checked_statements': [item.data for item in checked_statements],",
+        "      'revised_fact_jsonified_all': revised_fact_dicts,",
+        "      'past_steps_jsonified_all': past_steps_dicts,",
+        "      **count_labels(checked_statements=checked_statements),",
+        "  }",
+        "",
+        "",
+        "def main(prompt: str, response: str, rater: modeling.Model) -> dict[str, Any]:",
+        "  atomic_facts = get_atomic_facts.main(response=response, model=rater)",
+        "  rating_result = classify_relevance_and_rate(",
+        "      prompt=prompt,",
+        "      response=response,"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "shmsw25/FActScore",
+      "commit": "f28272deffcf33efc1f1117d5479c10bb75221a9",
+      "path": "factscore/factscorer.py",
+      "expected_blob": "6793fe5dad835508a044e4673ee235fe108ac440",
+      "observed_blob": "6793fe5dad835508a044e4673ee235fe108ac440",
+      "source_lines": 367,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "    def register_knowledge_source(self, name=\"enwiki-20230401\", db_path=None, data_path=None):",
+        "        assert name not in self.retrieval, f\"{name} already registered\"",
+        "        if db_path is None:",
+        "            db_path = os.path.join(self.data_dir, f\"{name}.db\")",
+        "",
+        "        if data_path is None:",
+        "            data_path = os.path.join(self.data_dir, f\"{name}.jsonl\")",
+        "",
+        "        cache_path = os.path.join(self.cache_dir, f\"retrieval-{name}.json\")",
+        "        embed_cache_path = os.path.join(self.cache_dir, f\"retrieval-{name}.pkl\")",
+        "",
+        "        self.db[name] = DocDB(db_path=db_path, data_path=data_path)",
+        "        self.retrieval[name] = Retrieval(self.db[name], cache_path, embed_cache_path, batch_size=self.batch_size)",
+        "        if \"npm\" in self.model_name:",
+        "            cache_path = os.path.join(self.cache_dir, f\"bm25-{name}.json\")",
+        "            embed_cache_path = os.path.join(self.cache_dir, f\"bm25-{name}.pkl\")",
+        "            self.npm[name] = NPM(Retrieval(self.db[name], cache_path, embed_cache_path, \"bm25\"),"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "41bccc80779ba2d7c9ad32d93f3a02277439989f",
+      "path": "src/inspect_ai/_eval/evalset.py",
+      "expected_blob": "949b3dcc138794c8433d40f8f082a6b72c7f41db",
+      "observed_blob": "949b3dcc138794c8433d40f8f082a6b72c7f41db",
+      "source_lines": 2900,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "def eval_set(",
+        "    tasks: Tasks,",
+        "    log_dir: str | None = None,",
+        "    retry_attempts: int | None = None,",
+        "    retry_wait: float | None = None,",
+        "    retry_connections: float | None = None,",
+        "    retry_cleanup: bool | None = None,",
+        "    retry_immediate: bool | None = None,",
+        "    incomplete_action: IncompleteAction = \"retry\",",
+        "    incomplete_max: int | float | None = None,",
+        "    model: str | Model | list[str] | list[Model] | None | NotGiven = NOT_GIVEN,",
+        "    model_base_url: str | None = None,",
+        "    model_args: dict[str, Any] | str = dict(),",
+        "    model_roles: ModelRoles | None = None,",
+        "    task_args: dict[str, Any] | str = dict(),",
+        "    sandbox: SandboxEnvironmentType | None = None,",
+        "    sandbox_cleanup: bool | None = None,",
+        "    sandbox_prebuilt: bool | None = None,",
+        "    checkpoint: CheckpointConfig | bool | None = None,",
+        "    acp_server: bool | int | str | None = None,",
+        "    ctl_server: bool | str | None = None,",
+        "    solver: Solver | SolverSpec | Agent | Sequence[Solver] | None = None,",
+        "    scanner: \"Scanners | None\" = None,",
+        "    tags: list[str] | None = None,",
+        "    metadata: dict[str, Any] | None = None,",
+        "    trace: bool | None = None,",
+        "    display: DisplayType | None = None,",
+        "    approval: str | list[ApprovalPolicy] | ApprovalPolicyConfig | None = None,",
+        "    review: str | list[ReviewPolicy] | ReviewPolicyConfig | None = None,"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "commit": "9d994e6532876b42343fe778444d183e983cb7d3",
+      "path": "src/assertions/index.ts",
+      "expected_blob": "2112a40d217e8cd1c89d806c0d77c6b0621c167c",
+      "observed_blob": "2112a40d217e8cd1c89d806c0d77c6b0621c167c",
+      "source_lines": 962,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "export const MODEL_GRADED_ASSERTION_TYPES = new Set<AssertionType>([",
+        "  'agent-rubric',",
+        "  'answer-relevance',",
+        "  'context-faithfulness',",
+        "  'context-recall',",
+        "  'context-relevance',",
+        "  'factuality',",
+        "  'llm-rubric',",
+        "  'model-graded-closedqa',",
+        "  'model-graded-factuality',",
+        "  'search-rubric',",
+        "  'trajectory:goal-success',",
+        "]);",
+        "",
+        "const TRACE_AWARE_ASSERTION_TYPES = new Set<AssertionType>([",
+        "  'javascript',",
+        "  'python',",
+        "  'ruby',",
+        "  'trace-error-spans',",
+        "  'trace-span-count',",
+        "  'trace-span-duration',",
+        "  'trajectory:goal-success',",
+        "  'trajectory:step-count',",
+        "  'trajectory:tool-args-match',",
+        "  'trajectory:tool-sequence',",
+        "  'trajectory:tool-used',",
+        "]);",
+        "",
+        "export function assertionUsesTrace(assertion: AssertionOrSet): boolean {",
+        "  if (assertion.type === 'assert-set') {",
+        "    return assertion.assert.some(assertionUsesTrace);",
+        "  }",
+        "",
+        "  return TRACE_AWARE_ASSERTION_TYPES.has(getAssertionBaseType(assertion));",
+        "}"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "ossf/scorecard",
+      "commit": "315fcf486ec33d15721263037cf7d5394251e386",
+      "path": "checks/evaluation/dangerous_workflow.go",
+      "expected_blob": "17ee623924b16ec6f1cbdd1028cfb3a041f3696d",
+      "observed_blob": "17ee623924b16ec6f1cbdd1028cfb3a041f3696d",
+      "source_lines": 98,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "// DangerousWorkflow applies the score policy for the DangerousWorkflow check.",
+        "func DangerousWorkflow(name string,",
+        "\tfindings []finding.Finding, dl checker.DetailLogger,",
+        ") checker.CheckResult {",
+        "\texpectedProbes := []string{",
+        "\t\thasDangerousWorkflowScriptInjection.Probe,",
+        "\t\thasDangerousWorkflowUntrustedCheckout.Probe,",
+        "\t}",
+        "",
+        "\tif !finding.UniqueProbesEqual(findings, expectedProbes) {",
+        "\t\te := sce.WithMessage(sce.ErrScorecardInternal, \"invalid probe results\")",
+        "\t\treturn checker.CreateRuntimeErrorResult(name, e)",
+        "\t}",
+        "",
+        "\tif !hasWorkflows(findings) {",
+        "\t\treturn checker.CreateInconclusiveResult(name, \"no workflows found\")",
+        "\t}",
+        "",
+        "\t// Log all detected dangerous workflows",
+        "\tfor i := range findings {",
+        "\t\tf := &findings[i]",
+        "\t\tif f.Outcome == finding.OutcomeTrue {",
+        "\t\t\tif f.Location == nil {",
+        "\t\t\t\te := sce.WithMessage(sce.ErrScorecardInternal, \"invalid probe results\")",
+        "\t\t\t\treturn checker.CreateRuntimeErrorResult(name, e)",
+        "\t\t\t}",
+        "\t\t\tchecker.LogFinding(dl, f, checker.DetailWarn)",
+        "\t\t}",
+        "\t}",
+        "",
+        "\tif hasDWWithUntrustedCheckout(findings) || hasDWWithScriptInjection(findings) {",
+        "\t\treturn checker.CreateMinScoreResult(name,",
+        "\t\t\t\"dangerous workflow patterns detected\")",
+        "\t}",
+        "",
+        "\treturn checker.CreateMaxScoreResult(name,",
+        "\t\t\"no dangerous workflow patterns detected\")",
+        "}"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "hehao98/StarScout",
+      "commit": "a912ed5f3d8601ff35b747a13024aef20eaa7622",
+      "path": "scripts/local/sql/dagster/stg_all_repos_with_low_activity_stars.sql",
+      "expected_blob": "21306929b3b41e014887ae2bedd28b5c13986139",
+      "observed_blob": "21306929b3b41e014887ae2bedd28b5c13986139",
+      "source_lines": 43,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "  low_activity_users AS (",
+        "    -- First pass: identify low-activity users (only need actor, date, repo, org)",
+        "    SELECT",
+        "      actor_login AS actor",
+        "    FROM read_parquet('{parquet_glob}', hive_partitioning=true)",
+        "    WHERE created_at >= '{start_date}' AND created_at < '{end_date}'",
+        "    GROUP BY actor_login",
+        "    HAVING",
+        "      DATE(MIN(created_at)) = DATE(MAX(created_at))  -- single day activity",
+        "      AND COUNT(DISTINCT created_at) <= 2             -- max 2 actions",
+        "      AND COUNT(DISTINCT repo_name) <= 1              -- max 1 repo",
+        "      AND COUNT(DISTINCT org_login) <= 1              -- max 1 org",
+        "  ),",
+        "  stars AS (",
+        "    -- Second pass: only read star events with minimal columns",
+        "    SELECT",
+        "      actor_login AS actor,",
+        "      repo_name",
+        "    FROM read_parquet('{parquet_glob}', hive_partitioning=true)",
+        "    WHERE created_at >= '{start_date}' AND created_at < '{end_date}'",
+        "      AND is_star = true",
+        "  )",
+        "SELECT",
+        "  s.repo_name,",
+        "  COUNT(DISTINCT s.actor) AS n_stars,",
+        "  list(DISTINCT s.actor) FILTER (WHERE l.actor IS NOT NULL) AS low_activity_actors",
+        "FROM stars s",
+        "LEFT JOIN low_activity_users l ON s.actor = l.actor",
+        "GROUP BY s.repo_name",
+        "HAVING len(low_activity_actors) >= {min_stars_low_activity}",
+        "ORDER BY len(low_activity_actors) DESC"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    },
+    {
+      "repo": "gepa-ai/gepa",
+      "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+      "path": "src/gepa/strategies/acceptance.py",
+      "expected_blob": "e67d9c6a7379304262c13b3de1de4770e90e1ea9",
+      "observed_blob": "e67d9c6a7379304262c13b3de1de4770e90e1ea9",
+      "source_lines": 67,
+      "source_status": "FETCHED",
+      "error": null,
+      "span": [
+        "    \"\"\"Accept only if the sum of new subsample scores is strictly greater than the old sum.",
+        "",
+        "    This is the default acceptance criterion used by GEPA.",
+        "    \"\"\"",
+        "",
+        "    def should_accept(self, proposal: CandidateProposal, state: GEPAState) -> bool:",
+        "        old_sum = sum(proposal.subsample_scores_before or [])",
+        "        new_sum = sum(proposal.subsample_scores_after or [])",
+        "        return new_sum > old_sum",
+        "",
+        "",
+        "class ImprovementOrEqualAcceptance:",
+        "    \"\"\"Accept if the sum of new subsample scores is greater than or equal to the old sum.",
+        "",
+        "    Useful when you want to allow lateral moves that don't improve the score but",
+        "    may explore different regions of the solution space.",
+        "    \"\"\"",
+        "",
+        "    def should_accept(self, proposal: CandidateProposal, state: GEPAState) -> bool:",
+        "        old_sum = sum(proposal.subsample_scores_before or [])",
+        "        new_sum = sum(proposal.subsample_scores_after or [])",
+        "        return new_sum >= old_sum"
+      ],
+      "preconditions": {
+        "original_blob_match": true,
+        "sentinel_absent": true,
+        "multi_line_excerpt": true
+      }
+    }
+  ],
+  "decision": "QUALIFIED_SCOPED_CONTROLLED_ONLY",
+  "real_task_value": "NOT_TESTED",
+  "semantic_truth": "NOT_EVALUATED",
+  "general_release_metric": "NOT_ADMITTED",
+  "limitations": [
+    "Baseline is a syntax-only proxy, not executed DESF.",
+    "Controlled faults are constructed, not naturally observed.",
+    "Semantic reversal retains binding; binding does not prove claim truth.",
+    "Same eight prior observations; no independent generalization.",
+    "Connector SHA is reported by provider, not locally recomputed; snippets are not full blobs.",
+    "No wall-time or token/cost measurements available."
+  ]
+}
