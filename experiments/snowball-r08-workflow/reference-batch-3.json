@@ -1,0 +1,213 @@
+{
+  "frozen_commit": "1737f2b3f8cefc8cd27c54e905870233067fc49d",
+  "batch": 3,
+  "rows": [
+    {
+      "id": "T05",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 36,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/upload-artifact",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192625955,
+      "full_name": "actions/upload-artifact",
+      "commit": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "2a0ecf19e8d0087dd2e5d1785dcf764811e79fae",
+        "size": 3159,
+        "inputs": [
+          "name",
+          "path",
+          "if-no-files-found",
+          "retention-days",
+          "compression-level",
+          "overwrite",
+          "include-hidden-files"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "name": {
+            "line": 5,
+            "key": "name"
+          },
+          "path": {
+            "line": 8,
+            "key": "path"
+          },
+          "if-no-files-found": {
+            "line": 11,
+            "key": "if-no-files-found"
+          },
+          "retention-days": {
+            "line": 20,
+            "key": "retention-days"
+          },
+          "compression-level": {
+            "line": 26,
+            "key": "compression-level"
+          },
+          "overwrite": {
+            "line": 37,
+            "key": "overwrite"
+          },
+          "include-hidden-files": {
+            "line": 43,
+            "key": "include-hidden-files"
+          }
+        },
+        "using_anchor": {
+          "line": 68,
+          "key": "using"
+        }
+      },
+      "blob_sha": "2a0ecf19e8d0087dd2e5d1785dcf764811e79fae"
+    },
+    {
+      "id": "T06",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 62,
+        "used_ref": "v4"
+      },
+      "expected_repo": "actions/download-artifact",
+      "required_inputs": [
+        "name",
+        "path"
+      ],
+      "manifest": "action.yml",
+      "status": "FROZEN",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "pinned_manifest",
+          "status": "FETCHED"
+        }
+      ],
+      "repo_id": 192626254,
+      "full_name": "actions/download-artifact",
+      "commit": "d3f86a106a0bac45b974a628896c90dbdf5c8093",
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26",
+        "size": 2137,
+        "inputs": [
+          "name",
+          "artifact-ids",
+          "path",
+          "pattern",
+          "merge-multiple",
+          "github-token",
+          "repository",
+          "run-id"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "name": {
+            "line": 5,
+            "key": "name"
+          },
+          "artifact-ids": {
+            "line": 8,
+            "key": "artifact-ids"
+          },
+          "path": {
+            "line": 11,
+            "key": "path"
+          },
+          "pattern": {
+            "line": 14,
+            "key": "pattern"
+          },
+          "merge-multiple": {
+            "line": 17,
+            "key": "merge-multiple"
+          },
+          "github-token": {
+            "line": 23,
+            "key": "github-token"
+          },
+          "repository": {
+            "line": 28,
+            "key": "repository"
+          },
+          "run-id": {
+            "line": 33,
+            "key": "run-id"
+          }
+        },
+        "using_anchor": {
+          "line": 42,
+          "key": "using"
+        }
+      },
+      "blob_sha": "7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26"
+    },
+    {
+      "id": "T07",
+      "template": {
+        "repo": "actions/starter-workflows",
+        "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+        "path": "ci/python-publish.yml",
+        "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+        "line": 68,
+        "used_ref": "release/v1"
+      },
+      "expected_repo": "pypa/gh-action-pypi-publish",
+      "required_inputs": [
+        "packages-dir"
+      ],
+      "manifest": "action.yml",
+      "status": "BLOCKED_REFERENCE",
+      "attempts": [
+        {
+          "kind": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "kind": "resolve_used_ref",
+          "status": "UNKNOWN",
+          "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"
+        }
+      ],
+      "repo_id": 178055147,
+      "full_name": "pypa/gh-action-pypi-publish",
+      "reason": "used ref unresolved"
+    }
+  ],
+  "attempts": 8
+}
