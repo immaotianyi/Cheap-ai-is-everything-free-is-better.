@@ -1,0 +1,394 @@
+{
+  "contract": "9e3f5b181f9a24603ff3dfeb5999da3d1f91ecba",
+  "rows": [
+    {
+      "id": "PATCH",
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "repository",
+          "args": {
+            "query": "json patch rfc6902 language:JavaScript",
+            "per_page": 8,
+            "page": 1
+          },
+          "status": "FETCHED"
+        },
+        {
+          "ordinal": 2,
+          "kind": "code",
+          "args": {
+            "query": "language:JavaScript \"applyPatch\" \"operation\" \"move\"",
+            "per_page": 8
+          },
+          "status": "FETCHED"
+        }
+      ],
+      "repos": [
+        {
+          "name": "cujojs/jiff",
+          "id": "18996619",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "Palindrom/JSONPatcherProxy",
+          "id": "82815818",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "claytongulick/mongoose-json-patch",
+          "id": "183652043",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "alshakero/json-squash",
+          "id": "92656270",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "caohanyang/json_diff_rfc6902",
+          "id": "50999283",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "mrcranky/rfc6902-mongodb",
+          "id": "635938791",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "opspec-pkgs/json.patch",
+          "id": "120273867",
+          "description": null,
+          "stars": null
+        },
+        {
+          "name": "jpbnetley/test-json-patch",
+          "id": "480906102",
+          "description": null,
+          "stars": null
+        }
+      ],
+      "code": [
+        {
+          "name": "RobinBressan/json-git",
+          "id": 81203400,
+          "path": "src/applyPatch.js",
+          "sha": "3f1633f538599c3caf6888166e80b3dcaf657254",
+          "url": "https://github.com/RobinBressan/json-git/blob/ef4134c76730fbc930f8072cd915ef06598b1493/src/applyPatch.js",
+          "description": "A pure JS local Git to versionize any JSON"
+        },
+        {
+          "name": "steveukx/git-js",
+          "id": 11858025,
+          "path": "simple-git/src/git.mjs",
+          "sha": "f3e9fa387f4f5d6f4130c12614bf53bb9f1c18c6",
+          "url": "https://github.com/steveukx/git-js/blob/c6820e3b130686d792a866cfe925635255129eee/simple-git/src/git.mjs",
+          "description": "A light weight interface for running git commands in any node.js application."
+        },
+        {
+          "name": "swiftlang/swift-docc-render",
+          "id": 387532899,
+          "path": "src/utils/json-patch.js",
+          "sha": "00804f1ebe6ea137dd134f5464c5b8b4cac09d12",
+          "url": "https://github.com/swiftlang/swift-docc-render/blob/2b63cab97d090e61c28cc6c92e26df84a32b97c6/src/utils/json-patch.js",
+          "description": "Web renderer for Swift-DocC documentation."
+        },
+        {
+          "name": "mar10/fancytree",
+          "id": 8241100,
+          "path": "src/jquery.fancytree.js",
+          "sha": "5eef4462849e06dfbcad35fb0f38a83c6eb3b37e",
+          "url": "https://github.com/mar10/fancytree/blob/d8fd98dbf676868774f0247d5b4c9222e6391b25/src/jquery.fancytree.js",
+          "description": "JavaScript tree view / tree grid plugin with support for keyboard, inline editing, filtering, checkboxes, drag'n'drop, and lazy loading"
+        },
+        {
+          "name": "wanghetommy/ichartjs",
+          "id": 5609112,
+          "path": "src/index.mjs",
+          "sha": "07b99c8eb83a3756a7c1518a6c36c5c42b05a2e8",
+          "url": "https://github.com/wanghetommy/ichartjs/blob/e998adbc6d9be7734e555f982e07117a11e4d9c5/src/index.mjs",
+          "description": "An agent-first, JSON-driven visualization runtime for interactive charts, project views, and process diagrams with Canvas and SVG support."
+        },
+        {
+          "name": "cryptpad/chainpad",
+          "id": 14802646,
+          "path": "client/ChainPad.js",
+          "sha": "618864f9c490b9506614e8c391f06c89b956cc34",
+          "url": "https://github.com/cryptpad/chainpad/blob/782a6824a9715b2f51fcd051d9417bab869e359b/client/ChainPad.js",
+          "description": "Realtime Collaborative Editor Algorithm"
+        },
+        {
+          "name": "babamba2/superclaude-for-sap",
+          "id": 1209140359,
+          "path": "scripts/uat/uat-model.mjs",
+          "sha": "3648c924bc55e03d70523c8a7f3c3b4e2dc14067",
+          "url": "https://github.com/babamba2/superclaude-for-sap/blob/ff184acbef9ec2eabbfa7b1c63cb7240ab0f7c09/scripts/uat/uat-model.mjs",
+          "description": "SuperClaude for SAP — Claude Code plugin for SAP On-Premise S/4HANA ABAP development (24 agents, 14 skills, 150+ MCP tools)"
+        },
+        {
+          "name": "Garinmckayl/anima",
+          "id": 1414287839,
+          "path": "ani/src/patch.js",
+          "sha": "b9df5c904d4aab8966bff284dd51bbbdb8356707",
+          "url": "https://github.com/Garinmckayl/anima/blob/ae5e5f98050cef7a7fb4cfdee3b4e3cc104e6f8b/ani/src/patch.js",
+          "description": "Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.  https://pledgeswarm.com/p/anima-00f5"
+        }
+      ],
+      "valid": [
+        {
+          "name": "RobinBressan/json-git",
+          "id": 81203400,
+          "path": "src/applyPatch.js",
+          "sha": "3f1633f538599c3caf6888166e80b3dcaf657254",
+          "url": "https://github.com/RobinBressan/json-git/blob/ef4134c76730fbc930f8072cd915ef06598b1493/src/applyPatch.js",
+          "description": "A pure JS local Git to versionize any JSON",
+          "commit": "ef4134c76730fbc930f8072cd915ef06598b1493"
+        },
+        {
+          "name": "steveukx/git-js",
+          "id": 11858025,
+          "path": "simple-git/src/git.mjs",
+          "sha": "f3e9fa387f4f5d6f4130c12614bf53bb9f1c18c6",
+          "url": "https://github.com/steveukx/git-js/blob/c6820e3b130686d792a866cfe925635255129eee/simple-git/src/git.mjs",
+          "description": "A light weight interface for running git commands in any node.js application.",
+          "commit": "c6820e3b130686d792a866cfe925635255129eee"
+        },
+        {
+          "name": "swiftlang/swift-docc-render",
+          "id": 387532899,
+          "path": "src/utils/json-patch.js",
+          "sha": "00804f1ebe6ea137dd134f5464c5b8b4cac09d12",
+          "url": "https://github.com/swiftlang/swift-docc-render/blob/2b63cab97d090e61c28cc6c92e26df84a32b97c6/src/utils/json-patch.js",
+          "description": "Web renderer for Swift-DocC documentation.",
+          "commit": "2b63cab97d090e61c28cc6c92e26df84a32b97c6"
+        },
+        {
+          "name": "mar10/fancytree",
+          "id": 8241100,
+          "path": "src/jquery.fancytree.js",
+          "sha": "5eef4462849e06dfbcad35fb0f38a83c6eb3b37e",
+          "url": "https://github.com/mar10/fancytree/blob/d8fd98dbf676868774f0247d5b4c9222e6391b25/src/jquery.fancytree.js",
+          "description": "JavaScript tree view / tree grid plugin with support for keyboard, inline editing, filtering, checkboxes, drag'n'drop, and lazy loading",
+          "commit": "d8fd98dbf676868774f0247d5b4c9222e6391b25"
+        },
+        {
+          "name": "wanghetommy/ichartjs",
+          "id": 5609112,
+          "path": "src/index.mjs",
+          "sha": "07b99c8eb83a3756a7c1518a6c36c5c42b05a2e8",
+          "url": "https://github.com/wanghetommy/ichartjs/blob/e998adbc6d9be7734e555f982e07117a11e4d9c5/src/index.mjs",
+          "description": "An agent-first, JSON-driven visualization runtime for interactive charts, project views, and process diagrams with Canvas and SVG support.",
+          "commit": "e998adbc6d9be7734e555f982e07117a11e4d9c5"
+        },
+        {
+          "name": "cryptpad/chainpad",
+          "id": 14802646,
+          "path": "client/ChainPad.js",
+          "sha": "618864f9c490b9506614e8c391f06c89b956cc34",
+          "url": "https://github.com/cryptpad/chainpad/blob/782a6824a9715b2f51fcd051d9417bab869e359b/client/ChainPad.js",
+          "description": "Realtime Collaborative Editor Algorithm",
+          "commit": "782a6824a9715b2f51fcd051d9417bab869e359b"
+        },
+        {
+          "name": "babamba2/superclaude-for-sap",
+          "id": 1209140359,
+          "path": "scripts/uat/uat-model.mjs",
+          "sha": "3648c924bc55e03d70523c8a7f3c3b4e2dc14067",
+          "url": "https://github.com/babamba2/superclaude-for-sap/blob/ff184acbef9ec2eabbfa7b1c63cb7240ab0f7c09/scripts/uat/uat-model.mjs",
+          "description": "SuperClaude for SAP — Claude Code plugin for SAP On-Premise S/4HANA ABAP development (24 agents, 14 skills, 150+ MCP tools)",
+          "commit": "ff184acbef9ec2eabbfa7b1c63cb7240ab0f7c09"
+        },
+        {
+          "name": "Garinmckayl/anima",
+          "id": 1414287839,
+          "path": "ani/src/patch.js",
+          "sha": "b9df5c904d4aab8966bff284dd51bbbdb8356707",
+          "url": "https://github.com/Garinmckayl/anima/blob/ae5e5f98050cef7a7fb4cfdee3b4e3cc104e6f8b/ani/src/patch.js",
+          "description": "Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.  https://pledgeswarm.com/p/anima-00f5",
+          "commit": "ae5e5f98050cef7a7fb4cfdee3b4e3cc104e6f8b"
+        }
+      ],
+      "status": "ACQUIRED_UNREVIEWED"
+    },
+    {
+      "id": "JCS",
+      "trace": [
+        {
+          "ordinal": 1,
+          "kind": "repository",
+          "args": {
+            "query": "json canonicalization rfc8785 language:JavaScript",
+            "per_page": 8,
+            "page": 1
+          },
+          "status": "FETCHED"
+        },
+        {
+          "ordinal": 2,
+          "kind": "code",
+          "args": {
+            "query": "language:JavaScript \"JSON.stringify\" \"sort\" \"canonicalize\"",
+            "per_page": 8
+          },
+          "status": "FETCHED"
+        }
+      ],
+      "repos": [
+        {
+          "name": "hypersign-protocol/JCS",
+          "id": "636222574",
+          "description": null,
+          "stars": null
+        }
+      ],
+      "code": [
+        {
+          "name": "RubyLouvre/avalon.oniui",
+          "id": 18910239,
+          "path": "mocha/mocha.js",
+          "sha": "a3aedf07c586c435aa1be0cae50980a021b80921",
+          "url": "https://github.com/RubyLouvre/avalon.oniui/blob/a63f173012dde75755b2edb839edd2860e7d8640/mocha/mocha.js",
+          "description": "基于avalon的组件库"
+        },
+        {
+          "name": "AGProjects/sylkrtc.js",
+          "id": 41541238,
+          "path": "lib/zrtp.js",
+          "sha": "55f082fe6c70418726726e0cf992add92b007567",
+          "url": "https://github.com/AGProjects/sylkrtc.js/blob/8ef97deca59c5dfb13b5af66de0e087360cc05da/lib/zrtp.js",
+          "description": "JavaScript SylkRTC API library"
+        },
+        {
+          "name": "nguyenthedat123/agents-md-generator",
+          "id": 1332854064,
+          "path": "src/hash.js",
+          "sha": "6007d7c684b04629b85fd81890fbb7e8f7e516a3",
+          "url": "https://github.com/nguyenthedat123/agents-md-generator/blob/a6610ec1e1fc0f6f2490a0bbaad6944c09a78bd8/src/hash.js",
+          "description": null
+        },
+        {
+          "name": "eas4ai/sudus",
+          "id": 1329833296,
+          "path": "lib/canon.mjs",
+          "sha": "a044eff1366985d77265d024abfe2a4cb212b4cb",
+          "url": "https://github.com/eas4ai/sudus/blob/94bd2294e541ac884ba1e87cd8ec57ab1bc14841/lib/canon.mjs",
+          "description": "A way to keep AI-assisted development tied to what you actually agreed to build."
+        },
+        {
+          "name": "SheetJS/js-crc32",
+          "id": 20901220,
+          "path": "ctest/mocha.js",
+          "sha": "19edc87d975c69f1cb87bfd18f1bf0e400451e0f",
+          "url": "https://github.com/SheetJS/js-crc32/blob/01cafc98c3785ac15fd36c731e35b660add07898/ctest/mocha.js",
+          "description": ":cyclone: JS standard CRC-32 and CRC32C implementation"
+        },
+        {
+          "name": "mad-eye/meteor-mocha-web",
+          "id": 7124492,
+          "path": "mocha.js",
+          "sha": "3dcdae6c1bdc3efd8c3b62045c6f95118016b424",
+          "url": "https://github.com/mad-eye/meteor-mocha-web/blob/efc73a09e0a7d670cb168fb6f266f5b7da92f222/mocha.js",
+          "description": "easily and safely run mocha tests within the Meteor framework"
+        },
+        {
+          "name": "AndrewRao114/vault-activity-heatmap",
+          "id": 1291233408,
+          "path": "main.js",
+          "sha": "5bf05e2914092034066279368e937c9b0a173bd3",
+          "url": "https://github.com/AndrewRao114/vault-activity-heatmap/blob/a1d4f8d79d1c546490ffdcafc47021867c132689/main.js",
+          "description": "Cross-device Obsidian activity heatmap with mobile tasks, edit timelines, AI summaries, and customizable panel themes"
+        },
+        {
+          "name": "Brain2k-0005/Lumeo",
+          "id": 1167698644,
+          "path": "api/worker.js",
+          "sha": "5a1b861d2232fedc28b18b961dacfbb2a7eb99df",
+          "url": "https://github.com/Brain2k-0005/Lumeo/blob/d76d799590d8d4bb292d3775f4d7b54fdc29cabb/api/worker.js",
+          "description": "Modern, accessible Blazor UI the shadcn way: use it from NuGet or own the source via CLI + registry. Components, DataGrid, Scheduler, charts, AI chat primitives, first-party icon packs, themes, dark mode, RTL + i18n. Tailwind CSS v4, MCP server, dotnet new templates. MIT."
+        }
+      ],
+      "valid": [
+        {
+          "name": "RubyLouvre/avalon.oniui",
+          "id": 18910239,
+          "path": "mocha/mocha.js",
+          "sha": "a3aedf07c586c435aa1be0cae50980a021b80921",
+          "url": "https://github.com/RubyLouvre/avalon.oniui/blob/a63f173012dde75755b2edb839edd2860e7d8640/mocha/mocha.js",
+          "description": "基于avalon的组件库",
+          "commit": "a63f173012dde75755b2edb839edd2860e7d8640"
+        },
+        {
+          "name": "AGProjects/sylkrtc.js",
+          "id": 41541238,
+          "path": "lib/zrtp.js",
+          "sha": "55f082fe6c70418726726e0cf992add92b007567",
+          "url": "https://github.com/AGProjects/sylkrtc.js/blob/8ef97deca59c5dfb13b5af66de0e087360cc05da/lib/zrtp.js",
+          "description": "JavaScript SylkRTC API library",
+          "commit": "8ef97deca59c5dfb13b5af66de0e087360cc05da"
+        },
+        {
+          "name": "nguyenthedat123/agents-md-generator",
+          "id": 1332854064,
+          "path": "src/hash.js",
+          "sha": "6007d7c684b04629b85fd81890fbb7e8f7e516a3",
+          "url": "https://github.com/nguyenthedat123/agents-md-generator/blob/a6610ec1e1fc0f6f2490a0bbaad6944c09a78bd8/src/hash.js",
+          "description": null,
+          "commit": "a6610ec1e1fc0f6f2490a0bbaad6944c09a78bd8"
+        },
+        {
+          "name": "eas4ai/sudus",
+          "id": 1329833296,
+          "path": "lib/canon.mjs",
+          "sha": "a044eff1366985d77265d024abfe2a4cb212b4cb",
+          "url": "https://github.com/eas4ai/sudus/blob/94bd2294e541ac884ba1e87cd8ec57ab1bc14841/lib/canon.mjs",
+          "description": "A way to keep AI-assisted development tied to what you actually agreed to build.",
+          "commit": "94bd2294e541ac884ba1e87cd8ec57ab1bc14841"
+        },
+        {
+          "name": "SheetJS/js-crc32",
+          "id": 20901220,
+          "path": "ctest/mocha.js",
+          "sha": "19edc87d975c69f1cb87bfd18f1bf0e400451e0f",
+          "url": "https://github.com/SheetJS/js-crc32/blob/01cafc98c3785ac15fd36c731e35b660add07898/ctest/mocha.js",
+          "description": ":cyclone: JS standard CRC-32 and CRC32C implementation",
+          "commit": "01cafc98c3785ac15fd36c731e35b660add07898"
+        },
+        {
+          "name": "mad-eye/meteor-mocha-web",
+          "id": 7124492,
+          "path": "mocha.js",
+          "sha": "3dcdae6c1bdc3efd8c3b62045c6f95118016b424",
+          "url": "https://github.com/mad-eye/meteor-mocha-web/blob/efc73a09e0a7d670cb168fb6f266f5b7da92f222/mocha.js",
+          "description": "easily and safely run mocha tests within the Meteor framework",
+          "commit": "efc73a09e0a7d670cb168fb6f266f5b7da92f222"
+        },
+        {
+          "name": "AndrewRao114/vault-activity-heatmap",
+          "id": 1291233408,
+          "path": "main.js",
+          "sha": "5bf05e2914092034066279368e937c9b0a173bd3",
+          "url": "https://github.com/AndrewRao114/vault-activity-heatmap/blob/a1d4f8d79d1c546490ffdcafc47021867c132689/main.js",
+          "description": "Cross-device Obsidian activity heatmap with mobile tasks, edit timelines, AI summaries, and customizable panel themes",
+          "commit": "a1d4f8d79d1c546490ffdcafc47021867c132689"
+        },
+        {
+          "name": "Brain2k-0005/Lumeo",
+          "id": 1167698644,
+          "path": "api/worker.js",
+          "sha": "5a1b861d2232fedc28b18b961dacfbb2a7eb99df",
+          "url": "https://github.com/Brain2k-0005/Lumeo/blob/d76d799590d8d4bb292d3775f4d7b54fdc29cabb/api/worker.js",
+          "description": "Modern, accessible Blazor UI the shadcn way: use it from NuGet or own the source via CLI + registry. Components, DataGrid, Scheduler, charts, AI chat primitives, first-party icon packs, themes, dark mode, RTL + i18n. Tailwind CSS v4, MCP server, dotnet new templates. MIT.",
+          "commit": "d76d799590d8d4bb292d3775f4d7b54fdc29cabb"
+        }
+      ],
+      "status": "ACQUIRED_UNREVIEWED"
+    }
+  ],
+  "attempts": 4
+}

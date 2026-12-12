@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 97728d1d6e1f8842d0e1d33a35aa5f49a2de4f20. R11 two-family behavioral scope frozen before policy searches and held-out data values.
+Last verified parent: 9e3f5b181f9a24603ff3dfeb5999da3d1f91ecba. R11 actual two-channel discovery completed.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original subtree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. Preserve original 70% gate and frozen results, no inferred upstream execution/adoption permission.
@@ -35,3 +35,6 @@ Independently read T01 historical versus actual reviewed manifest pins; inspect 
 
 ## R11 two-family pilot freeze
 [Contract](experiments/snowball-r11-behavior/pilot-contract.json): PATCH + JCS, 108 enabled patch cases and 6 exact byte pairs, controlled negative/immutability tests, no upstream execution. Actual old DESF canonical function is diagnostic comparator only; no native patch baseline. Freeze before further source queries. Next exact action: execute fixed two-channel research per family and verify pinned source evidence, then freeze self-authored implementations and independent native evaluator before reading suite values. No whole-version promotion claim.
+
+## R11 discovery
+[Actual results](experiments/snowball-r11-behavior/discovery.json): [{"id":"PATCH","repo":8,"code":8,"valid":8,"trace":[{"kind":"repository","status":"FETCHED"},{"kind":"code","status":"FETCHED"}]},{"id":"JCS","repo":1,"code":8,"valid":8,"trace":[{"kind":"repository","status":"FETCHED"},{"kind":"code","status":"FETCHED"}]}]. Next: inspect first two valid code hits per family, canonical metadata and pinned bytes, no retry. Record unknown or actual useful mechanism. Do not infer channel credit from a small convenience sample.
