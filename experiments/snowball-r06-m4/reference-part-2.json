@@ -1,0 +1,162 @@
+{
+  "contract_commit": "ee24a8c1b9f62555e74b1dac561ea9f812d67c21",
+  "part": 2,
+  "rows": [
+    {
+      "id": "T06",
+      "group": "historical_alias",
+      "alias": "facebook/immutable-js",
+      "canonical": "immutable-js/immutable-js",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 21413198,
+      "expected_full_name": "immutable-js/immutable-js",
+      "commit": "bf1594dea87ad7684abc455216274bd946be7a70",
+      "blob_sha": "9f52f327f1e593ba40e91dfaaa0469ac16e766aa",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 21413198
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T07",
+      "group": "historical_alias",
+      "alias": "jkbrzt/httpie",
+      "canonical": "httpie/cli",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 3544424,
+      "expected_full_name": "httpie/cli",
+      "commit": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+      "blob_sha": "13a3503b410d48b181e7103fb3a93fa006b1d928",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 3544424
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T08",
+      "group": "historical_alias",
+      "alias": "sdispater/poetry",
+      "canonical": "python-poetry/poetry",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 123303402,
+      "expected_full_name": "python-poetry/poetry",
+      "commit": "3e3f1827b91d1c9b11be8fe6a8bcdb59732d2bfe",
+      "blob_sha": "62a8894c0f330db68c5a3d70a5f09cb16d13692c",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 123303402
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T09",
+      "group": "historical_alias",
+      "alias": "facebookincubator/create-react-app",
+      "canonical": "facebook/create-react-app",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "T10",
+      "group": "historical_alias",
+      "alias": "mypy-lang/mypy",
+      "canonical": "python/mypy",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "NOT_FOUND",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 7053637,
+      "expected_full_name": "python/mypy",
+      "commit": "f959c661e78f3c8eb72b309f280d651e19c4938f",
+      "blob_sha": "8040566b18eff8246f733484e960d6b4ccad4a25",
+      "alias_reference": {
+        "kind": "NOT_FOUND",
+        "observed_id": null
+      },
+      "expected": "HOLD_UNKNOWN"
+    }
+  ],
+  "attempts": 17
+}
