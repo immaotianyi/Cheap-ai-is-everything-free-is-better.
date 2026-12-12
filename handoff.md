@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: b6130e88c533639463f690ef075e1df7423bd6f1. R09 calibration C03 actual run committed.
+Last verified parent: b2292887735fa852027bdd130cf96b1a6a35e28e. R09 calibration C04 actual run committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -22,3 +22,6 @@ Last verified parent: b6130e88c533639463f690ef075e1df7423bd6f1. R09 calibration 
 
 ## R09 calibration C03
 {"id":"C03","attempts":9,"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"short":["gamegine/github-actions-docker-push","withoneai/google-artifact-registry-action"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"short":["elgohr/Publish-Docker-Github-Action","anchore/sbom-action"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"short":["modelcontextprotocol/registry","volta-cli/action"]}],"selected":"elgohr/Publish-Docker-Github-Action","reviewed":[{"repo":"gamegine/github-actions-docker-push","decision":"HOLD_UNKNOWN","reason":"pinned contract unknown"},{"repo":"elgohr/Publish-Docker-Github-Action","decision":"REVIEW_SOURCE_ONLY","reason":"DECLARED_INTERFACE_VERIFIED"}],"errors":[{"kind":"pinned_file","error":"NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"}]}. Next: C04 actual baseline empty credit, then independent judge. No eval labels read.
+
+## R09 calibration C04
+{"id":"C04","attempts":9,"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"short":["bots-house/ghcr-delete-image-action","zemuldo/docker-build-push"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"short":["calibreapp/image-actions","unifreq/openwrt_packit"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"short":["actions/runner-images","twitter-together/action"]}],"selected":null,"reviewed":[{"repo":"bots-house/ghcr-delete-image-action","decision":"HOLD_UNKNOWN","reason":"REQUIRED_INPUT_ABSENT"},{"repo":"calibreapp/image-actions","decision":"HOLD_UNKNOWN","reason":"REQUIRED_INPUT_ABSENT"}],"errors":[]}. All four calibration runs committed. Next: retrieve independent native calibration judge for this commit; freeze credit only if gates pass. No evaluation started.

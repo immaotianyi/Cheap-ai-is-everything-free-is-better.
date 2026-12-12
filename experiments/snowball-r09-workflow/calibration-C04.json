@@ -1,0 +1,822 @@
+{
+  "id": "C04",
+  "split": "calibration",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.5,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "bots-house/ghcr-delete-image-action",
+          "rank": 1,
+          "search_id": 368803835,
+          "url": "https://github.com/bots-house/ghcr-delete-image-action",
+          "source_pin": null
+        },
+        {
+          "repo": "zemuldo/docker-build-push",
+          "rank": 2,
+          "search_id": 216214407,
+          "url": "https://github.com/zemuldo/docker-build-push",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 7,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "calibreapp/image-actions",
+          "rank": 1,
+          "search_id": 181617728,
+          "url": "https://github.com/calibreapp/image-actions/blob/66830b91455640a2f36fd66cec124187d8edd297/action.yml",
+          "source_pin": {
+            "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+            "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "unifreq/openwrt_packit",
+          "rank": 2,
+          "search_id": 353717483,
+          "url": "https://github.com/unifreq/openwrt_packit/blob/f4de17e8bdb67572b30de53cf118255b0729fa61/action.yml",
+          "source_pin": {
+            "commit": "f4de17e8bdb67572b30de53cf118255b0729fa61",
+            "blob_sha": "a181ac80f0d05d3a3e204bedcb77d44c167c4a05",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 11584,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/runner-images",
+          "rank": 1,
+          "search_id": 190416463,
+          "url": "https://github.com/actions/runner-images",
+          "source_pin": null
+        },
+        {
+          "repo": "twitter-together/action",
+          "rank": 2,
+          "search_id": 171412223,
+          "url": "https://github.com/twitter-together/action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "bots-house/ghcr-delete-image-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/bots-house/ghcr-delete-image-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        368803835
+      ]
+    },
+    {
+      "repo": "zemuldo/docker-build-push",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/zemuldo/docker-build-push",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        216214407
+      ]
+    },
+    {
+      "repo": "calibreapp/image-actions",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/calibreapp/image-actions/blob/66830b91455640a2f36fd66cec124187d8edd297/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+            "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        181617728
+      ]
+    },
+    {
+      "repo": "unifreq/openwrt_packit",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/unifreq/openwrt_packit/blob/f4de17e8bdb67572b30de53cf118255b0729fa61/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "f4de17e8bdb67572b30de53cf118255b0729fa61",
+            "blob_sha": "a181ac80f0d05d3a3e204bedcb77d44c167c4a05",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        353717483
+      ]
+    },
+    {
+      "repo": "actions/runner-images",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/runner-images",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        190416463
+      ]
+    },
+    {
+      "repo": "twitter-together/action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/twitter-together/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        171412223
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "bots-house/ghcr-delete-image-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/bots-house/ghcr-delete-image-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        368803835
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 368803835,
+        "name": "bots-house/ghcr-delete-image-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 47,
+        "forks": 18,
+        "subscribers": 3,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "calibreapp/image-actions",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/calibreapp/image-actions/blob/66830b91455640a2f36fd66cec124187d8edd297/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+            "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        181617728
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 181617728,
+        "name": "calibreapp/image-actions",
+        "branch": "main",
+        "archived": false,
+        "stars": 1578,
+        "forks": 79,
+        "subscribers": 15,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "GPL-3.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "zemuldo/docker-build-push",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/zemuldo/docker-build-push",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        216214407
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 216214407,
+        "name": "zemuldo/docker-build-push",
+        "branch": "master",
+        "archived": false,
+        "stars": 7,
+        "forks": 3,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "bots-house/ghcr-delete-image-action",
+      "repo_id": 368803835,
+      "priority_interval": [
+        37.5,
+        62.5
+      ]
+    },
+    {
+      "repo": "calibreapp/image-actions",
+      "repo_id": 181617728,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "zemuldo/docker-build-push",
+      "repo_id": 216214407,
+      "priority_interval": [
+        0,
+        25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "bots-house/ghcr-delete-image-action",
+      "repo_id": 368803835,
+      "canonical_repo": "bots-house/ghcr-delete-image-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "images",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "846350b70fd5b69e9fa3a2bd5ddad51fdbb458c5",
+        "size": 832,
+        "inputs": [
+          "owner",
+          "name",
+          "token",
+          "tag",
+          "untagged-keep-latest",
+          "untagged-older-than"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "owner": {
+            "line": 13,
+            "key": "owner"
+          },
+          "name": {
+            "line": 18,
+            "key": "name"
+          },
+          "token": {
+            "line": 23,
+            "key": "token"
+          },
+          "tag": {
+            "line": 28,
+            "key": "tag"
+          },
+          "untagged-keep-latest": {
+            "line": 33,
+            "key": "untagged-keep-latest"
+          },
+          "untagged-older-than": {
+            "line": 38,
+            "key": "untagged-older-than"
+          }
+        },
+        "using_anchor": {
+          "line": 44,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "ac25b91022af18ef3742efda8b14aa66ae372f87",
+      "provenance": {
+        "id": "C04",
+        "alias": "bots-house/ghcr-delete-image-action",
+        "path": "action.yml",
+        "commit": "ac25b91022af18ef3742efda8b14aa66ae372f87",
+        "expected_repo_id": 368803835,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 368803835,
+        "full_name": "bots-house/ghcr-delete-image-action",
+        "blob_sha": "846350b70fd5b69e9fa3a2bd5ddad51fdbb458c5",
+        "size": 832,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    },
+    {
+      "repo": "calibreapp/image-actions",
+      "repo_id": 181617728,
+      "canonical_repo": "calibreapp/image-actions",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "GPL-3.0",
+      "required": [
+        {
+          "key": "images",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+        "size": 1448,
+        "inputs": [
+          "GITHUB_TOKEN",
+          "jpegQuality",
+          "jpegProgressive",
+          "pngQuality",
+          "webpQuality",
+          "avifQuality",
+          "ignorePaths",
+          "compressOnly",
+          "minAbsChange",
+          "minPctChange"
+        ],
+        "using": "docker",
+        "input_anchors": {
+          "GITHUB_TOKEN": {
+            "line": 6,
+            "key": "GITHUB_TOKEN"
+          },
+          "jpegQuality": {
+            "line": 10,
+            "key": "jpegQuality"
+          },
+          "jpegProgressive": {
+            "line": 15,
+            "key": "jpegProgressive"
+          },
+          "pngQuality": {
+            "line": 20,
+            "key": "pngQuality"
+          },
+          "webpQuality": {
+            "line": 25,
+            "key": "webpQuality"
+          },
+          "avifQuality": {
+            "line": 30,
+            "key": "avifQuality"
+          },
+          "ignorePaths": {
+            "line": 35,
+            "key": "ignorePaths"
+          },
+          "compressOnly": {
+            "line": 40,
+            "key": "compressOnly"
+          },
+          "minAbsChange": {
+            "line": 45,
+            "key": "minAbsChange"
+          },
+          "minPctChange": {
+            "line": 50,
+            "key": "minPctChange"
+          }
+        },
+        "using_anchor": {
+          "line": 60,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": {
+        "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+        "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+        "path": "action.yml"
+      },
+      "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+      "provenance": {
+        "id": "C04",
+        "alias": "calibreapp/image-actions",
+        "path": "action.yml",
+        "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+        "expected_repo_id": 181617728,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 181617728,
+        "full_name": "calibreapp/image-actions",
+        "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+        "size": 1448,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "container image tags action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:17.653Z",
+      "elapsed_ms": 1369,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "bots-house/ghcr-delete-image-action",
+            "rank": 1,
+            "search_id": 368803835,
+            "url": "https://github.com/bots-house/ghcr-delete-image-action",
+            "source_pin": null
+          },
+          {
+            "repo": "zemuldo/docker-build-push",
+            "rank": 2,
+            "search_id": 216214407,
+            "url": "https://github.com/zemuldo/docker-build-push",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"images\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:19.023Z",
+      "elapsed_ms": 2371,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 7,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "calibreapp/image-actions",
+            "rank": 1,
+            "search_id": 181617728,
+            "url": "https://github.com/calibreapp/image-actions/blob/66830b91455640a2f36fd66cec124187d8edd297/action.yml",
+            "source_pin": {
+              "commit": "66830b91455640a2f36fd66cec124187d8edd297",
+              "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "unifreq/openwrt_packit",
+            "rank": 2,
+            "search_id": 353717483,
+            "url": "https://github.com/unifreq/openwrt_packit/blob/f4de17e8bdb67572b30de53cf118255b0729fa61/action.yml",
+            "source_pin": {
+              "commit": "f4de17e8bdb67572b30de53cf118255b0729fa61",
+              "blob_sha": "a181ac80f0d05d3a3e204bedcb77d44c167c4a05",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 11584,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "images action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:21.395Z",
+      "elapsed_ms": 1274,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/runner-images",
+            "rank": 1,
+            "search_id": 190416463,
+            "url": "https://github.com/actions/runner-images",
+            "source_pin": null
+          },
+          {
+            "repo": "twitter-together/action",
+            "rank": 2,
+            "search_id": 171412223,
+            "url": "https://github.com/twitter-together/action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "bots-house/ghcr-delete-image-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:22.670Z",
+      "elapsed_ms": 1047,
+      "metadata": {
+        "id": 368803835,
+        "name": "bots-house/ghcr-delete-image-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 47,
+        "forks": 18,
+        "subscribers": 3,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "calibreapp/image-actions"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:23.718Z",
+      "elapsed_ms": 851,
+      "metadata": {
+        "id": 181617728,
+        "name": "calibreapp/image-actions",
+        "branch": "main",
+        "archived": false,
+        "stars": 1578,
+        "forks": 79,
+        "subscribers": 15,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "GPL-3.0"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "zemuldo/docker-build-push"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:24.569Z",
+      "elapsed_ms": 838,
+      "metadata": {
+        "id": 216214407,
+        "name": "zemuldo/docker-build-push",
+        "branch": "master",
+        "archived": false,
+        "stars": 7,
+        "forks": 3,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "bots-house/ghcr-delete-image-action",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:25.408Z",
+      "elapsed_ms": 1259,
+      "commit": "ac25b91022af18ef3742efda8b14aa66ae372f87"
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "bots-house/ghcr-delete-image-action",
+        "path": "action.yml",
+        "commit": "ac25b91022af18ef3742efda8b14aa66ae372f87"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:26.668Z",
+      "elapsed_ms": 662,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "846350b70fd5b69e9fa3a2bd5ddad51fdbb458c5",
+        "size": 832,
+        "inputs": [
+          "owner",
+          "name",
+          "token",
+          "tag",
+          "untagged-keep-latest",
+          "untagged-older-than"
+        ],
+        "using": "node20"
+      }
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "calibreapp/image-actions",
+        "path": "action.yml",
+        "commit": "66830b91455640a2f36fd66cec124187d8edd297"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:40:27.335Z",
+      "elapsed_ms": 742,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "17aca24e0ee886999d028b96ab626d4cbf4a1eba",
+        "size": 1448,
+        "inputs": [
+          "GITHUB_TOKEN",
+          "jpegQuality",
+          "jpegProgressive",
+          "pngQuality",
+          "webpQuality",
+          "avifQuality",
+          "ignorePaths",
+          "compressOnly",
+          "minAbsChange",
+          "minPctChange"
+        ],
+        "using": "docker"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91"
+}
