@@ -25,3 +25,7 @@ Initial promotion: >=70% strict wins, ties in denominator; meaningful gain, loss
 
 ## Evaluator qualification checkpoint
 [SEP-DECISION-001](evaluation/decisions/SEP-DECISION-001.json) closes the three-attempt locator metric experiment. [Current evaluation checkpoint](evaluation/CHECKPOINT.md): flat Outcome/Gate/Cost, external task relevance diagnostic, optional full-pool locator metric retired, original evidence gates retained. This is not M3 full-version completion; next real complete-version Snowball comparison remains open.
+
+
+## R02 real-task checkpoint
+See [R02 checkpoint](experiments/R02-CHECKPOINT.md). M0 native fixed baseline replay verified. M1 actual acquisition and bounded public source reads observed, missing metadata remains. M2 source identity evidence only. M3 scoped native paired experiment 5/8 strict wins and one UNKNOWN; no full-version promotion. M4 verified discrepancy and rejected correction under frozen gate. M5 open. Next: new independent capability/acceptance tasks and a bounded acquisition path with observable field availability; preserve Champion.

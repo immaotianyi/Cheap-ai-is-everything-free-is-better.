@@ -43,3 +43,7 @@ Report the exact commit, affected files, executable checks, test denominators, a
 
 ## Current evaluator checkpoint
 Before new evaluation work read [EVALUATION.md](EVALUATION.md) and [evaluation/CHECKPOINT.md](evaluation/CHECKPOINT.md). SEP-DECISION-001 closes the optional universal locator-audit metric after three evidence attempts; do not rename/retry the same family. Existing mandatory provenance and other safety/approval gates remain. Evaluation qualification is distinct from complete Snowball rounds. Freeze new hypotheses and real task references before testing; maintain a GitHub checkpoint at each material step.
+
+
+## Latest real-task checkpoint
+Read [experiments/R02-CHECKPOINT.md](experiments/R02-CHECKPOINT.md) before continuing. Original native replay succeeded on GitHub Actions (fixed 74f3b8a); first connector pilot failed because normalized results lacked community fields. Correction 01 ran actual core functions and bounded source reads: 5 wins/0 losses/3 ties, 62.5%, RETAIN_CHAMPION. Do not mistake identity-only evidence for capability or retune on these tasks. Preserve previous evidence and freeze new contracts.

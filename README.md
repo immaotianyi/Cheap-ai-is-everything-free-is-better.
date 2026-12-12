@@ -119,3 +119,7 @@ Do not commit credentials, private customer materials, confidential inputs, or u
 
 ## Evaluation development status
 See [lightweight evaluation protocol](EVALUATION.md) and [latest evaluation checkpoint](evaluation/CHECKPOINT.md). The first optional metric family completed three bounded evidence attempts and was retired as a universal full-candidate audit/scoring requirement; mandatory provenance remains. The real-task diagnostic does not promote a complete SIEVE version.
+
+
+## Native replay and real-task pilot
+See [Snowball R02 checkpoint](experiments/R02-CHECKPOINT.md). Historical native DESF/R01 replay now independently ran on GitHub Actions. Real package-identity pilot exposed missing search metadata; a native-core bounded correction improved 2/8 to 7/8 task passes, but 5/8 strict wins (62.5%) and one UNKNOWN did not pass the frozen gate. Champion unchanged; full preproduction not demonstrated.
