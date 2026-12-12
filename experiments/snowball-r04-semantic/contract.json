@@ -1,0 +1,62 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "parent": "fbd2f66d36faea7eba66496c64fd67509a4bb88f",
+  "champion": "DESF 0.3.1-preprod",
+  "hypothesis": "A bounded, label-blind real research agent reviewing the actual source function and alternatives can select more relevant evidence than native community ranking; deterministic gates enforce verifiable provenance, not semantic truth. Avoid relying on token-overlap as decision criterion.",
+  "scope": "agent-assisted read-only source-review workflow on fresh annotated code tasks. External labels, source selection, native ranking, evidence ledger and human review dossier. No autonomous model API/runtime, upstream execution, adoption or full-system readiness claim.",
+  "data": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "attribution": "CodeSearchNet Challenge, Husain et al. 2019; repository MIT license; source code licenses vary, no full code redistributed.",
+    "reference": "independent historical human 0–3 median relevance; not actual runtime behavior; same public corpus as prior trials, not blind independent corpus"
+  },
+  "sample": {
+    "count": 8,
+    "candidates_per_task": 3,
+    "rule": "Exclude every normalized query string (all languages) and every candidate URL used in EVAL-R02/R03 and Snowball-R03-CAPABILITY-01. Parse original CSV and aggregate valid ratings per URL. For each group keep first 3 unique valid pinned URLs with distinct repo, known median and span length <=80 lines. Eligible group must have both median >=2 and <2. Sort groups by query casefold then original query within each language; round-robin languages alphabetical, skipping query already selected in any language. Freeze exact tasks + separate reference before source reads. Never emit ratings to agent before agent choices are frozen. Preserve missing sources, no substitutions."
+  },
+  "acquisition": {
+    "dataset_reads": 1,
+    "connector_metadata_and_source_attempts": 48,
+    "per_task": "one public raw repo metadata GET and one full pinned source read per candidate; keep failures and source excerpts in ephemeral context only",
+    "allowed_endpoint": "GitHub public API and pinned file connector only",
+    "no_retries": true,
+    "redirects": "connector behavior not controllable; record observed errors; actual underlying HTTP unknown",
+    "source_max_excerpt_lines": 80,
+    "source_max_excerpt_chars": 12000,
+    "unknown_policy": "if source absent, excerpt over cap, invalid reported SHA or range -> UNKNOWN; no claim from unavailable source"
+  },
+  "methods": {
+    "baseline": "Actual original core.priority and review_queue, limit=1, rank using same shared metadata; maintained/adoption null, relevance=0. All source excerpts available but native community ranking does not consume them.",
+    "challenger": "Actual current research agent (no evaluator labels shown before freeze) reads all available pinned source spans, chooses at most one candidate based on implementation relevance, writes plain explanation, one or two concrete short literal anchors from chosen snippet, and explicit competing-candidate reasons. Never infer capability from stars/name alone. If none plausibly addresses query, abstain. No model API calls beyond actual agent context; agent review time/tokens unknown. No label-informed tuning or extra searches.",
+    "evidence_verification": "Native runner verifies selected baseline/challenger source from pinned GitHub API bytes, recomputes Git blob and excerpt SHA256, checks connector-reported blob and inclusive range, validates chosen short literal anchors in exact selected span. One read per distinct selected URL, max16. Missing/inaccessible -> UNKNOWN; observed mismatch -> critical veto. Retain metadata, hashes, locator, anchors under 80 chars, rationale, no full third-party code.",
+    "diagnostic_cross_audit": "Native rank preference vs semantic selection, shared source integrity checks and semantic alternative reasons, not independent arbitration."
+  },
+  "outcome": {
+    "PASS": "selected code span passes exact source verification and external median >=2",
+    "FAIL": "verified span has external median <2",
+    "UNKNOWN": "abstain or source unavailable; integrity failure veto",
+    "win": "PASS beats FAIL/UNKNOWN; FAIL vs UNKNOWN tie; no cost wins. All 8 denominator.",
+    "meaningful_gain": 2,
+    "strict_win_threshold": 0.7,
+    "no_losses": true,
+    "no_challenger_unknown": true,
+    "absolute": "Even scoped eligibility is not complete version promotion; no generalization or preproduction declaration."
+  },
+  "budget": {
+    "dataset_reads": 1,
+    "shared_connector_reads": 48,
+    "native_selected_source_reads": 16,
+    "timeout_seconds": 10,
+    "max_response_bytes": 1500000,
+    "retries": 0,
+    "upstream_code_execution": 0,
+    "new_dependencies": 0,
+    "cost": "actual connector attempts, actual native attempts, cached requests, native time; underlying HTTP, agent token/time, money, human effort UNKNOWN"
+  },
+  "critical": "Inherited mandatory capability/licence/security/integration all UNKNOWN for adoption; source support is not runtime proof. All adoption BLOCKED. No forged approval. Enforce budget, exact task pairs and immutable reference; preserve chain/digest.",
+  "stop": "one bounded semantic experiment, no posthoc tuning; compare and retain Champion if threshold insufficient. Record progress in GitHub; continue toward complete human-supervised preproduction only with appropriate fresh evidence and permission.",
+  "axes": "M0 original core regression; M1 actual bounded public metadata/source reads but curated pool; M2 verified pinned selected spans and semantic candidate reasons, not runtime capability; M3 independent reference, no complete version generalization; M4 real bounded correction; M5 human-review draft, actual approval open."
+}
