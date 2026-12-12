@@ -1,0 +1,193 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "sample_commit": "9871e28faff96b3c6f568f46b9e21eb9b8a7da22",
+  "part": 2,
+  "connector_attempts": 12,
+  "calls": [
+    {
+      "candidate": "T03-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T03-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T03-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T04-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T04-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T04-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T03",
+      "language": "JavaScript",
+      "query": "all permutations of a list",
+      "candidates": [
+        {
+          "id": "T03-C1",
+          "url": "https://github.com/cosmn/node-permutater/blob/9d057089047d7c36c835d18b3dd0b3306ff09117/index.js#L3-L63",
+          "repo": "cosmn/node-permutater",
+          "commit": "9d057089047d7c36c835d18b3dd0b3306ff09117",
+          "path": "index.js",
+          "lines": [
+            3,
+            63
+          ],
+          "stars": 0,
+          "forks": 0,
+          "subscribers": 0,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "b9893f37c45de71ac27d17a4e6fa9989eded1d70",
+          "line_count": 111
+        },
+        {
+          "id": "T03-C2",
+          "url": "https://github.com/observing/square/blob/0a801de3815526d0d5231976f666e97674312de2/plugins/minify.js#L266-L312",
+          "repo": "observing/square",
+          "commit": "0a801de3815526d0d5231976f666e97674312de2",
+          "path": "plugins/minify.js",
+          "lines": [
+            266,
+            312
+          ],
+          "stars": 56,
+          "forks": 7,
+          "subscribers": 7,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "a3a462233774abba0b16233d71f4c48cad36e8d5",
+          "line_count": 317
+        },
+        {
+          "id": "T03-C3",
+          "url": "https://github.com/veritone/veritone-sdk/blob/ebe4ad5774c487823925e4083cf34f0e7eef8063/packages/veritone-functional-permissions/util.js#L2-L21",
+          "repo": "veritone/veritone-sdk",
+          "commit": "ebe4ad5774c487823925e4083cf34f0e7eef8063",
+          "path": "packages/veritone-functional-permissions/util.js",
+          "lines": [
+            2,
+            21
+          ],
+          "stars": 19,
+          "forks": 6,
+          "subscribers": 49,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "b149379844781115d3af1d5a09b107492186e3d8",
+          "line_count": 98
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "language": "PHP",
+      "query": "convert decimal to hex",
+      "candidates": [
+        {
+          "id": "T04-C1",
+          "url": "https://github.com/titledk/silverstripe-calendar/blob/afba392d26f28d6e5c9a44765eab5a3a171cc850/code/libs/colorpool/Color.php#L93-L99",
+          "repo": "titledk/silverstripe-calendar",
+          "commit": "afba392d26f28d6e5c9a44765eab5a3a171cc850",
+          "path": "code/libs/colorpool/Color.php",
+          "lines": [
+            93,
+            99
+          ],
+          "stars": 30,
+          "forks": 24,
+          "subscribers": 7,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "7f1ec758a5ec31c5686b6ca7be5c2e4110196605",
+          "line_count": 497
+        },
+        {
+          "id": "T04-C2",
+          "url": "https://github.com/brick/math/blob/5f1fff59b3413c9dafa67b9c4571c1df1898fac2/src/Internal/Calculator.php#L649-L670",
+          "repo": "brick/math",
+          "commit": "5f1fff59b3413c9dafa67b9c4571c1df1898fac2",
+          "path": "src/Internal/Calculator.php",
+          "lines": [
+            649,
+            670
+          ],
+          "stars": 2183,
+          "forks": 104,
+          "subscribers": 22,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "80220e5dd08701b7b2527fc984d92af42fcb7275",
+          "line_count": 671
+        },
+        {
+          "id": "T04-C3",
+          "url": "https://github.com/ionux/phactor/blob/667064d3930e043fd78abed9a2324aee52466fa5/src/BC.php#L274-L283",
+          "repo": "ionux/phactor",
+          "commit": "667064d3930e043fd78abed9a2324aee52466fa5",
+          "path": "src/BC.php",
+          "lines": [
+            274,
+            283
+          ],
+          "stars": 53,
+          "forks": 12,
+          "subscribers": 10,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "35db30b3ad5a706090a2fbe2249a767bce1481de",
+          "line_count": 357
+        }
+      ]
+    }
+  ],
+  "scope": "Source contents presented ephemerally to label-blind reviewing agent; only metadata persisted. No labels read."
+}
