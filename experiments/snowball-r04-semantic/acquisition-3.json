@@ -1,0 +1,193 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "sample_commit": "9871e28faff96b3c6f568f46b9e21eb9b8a7da22",
+  "part": 3,
+  "connector_attempts": 12,
+  "calls": [
+    {
+      "candidate": "T05-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T05-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T05-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T06-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T06-C2",
+      "metadata": "UNKNOWN",
+      "source": "UNKNOWN"
+    },
+    {
+      "candidate": "T06-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T05",
+      "language": "Python",
+      "query": "buffered file reader read text",
+      "candidates": [
+        {
+          "id": "T05-C1",
+          "url": "https://github.com/saghul/evergreen/blob/22f22f45892f397c23c3e09e6ea1ad4c00b3add8/evergreen/io/stream.py#L96-L102",
+          "repo": "saghul/evergreen",
+          "commit": "22f22f45892f397c23c3e09e6ea1ad4c00b3add8",
+          "path": "evergreen/io/stream.py",
+          "lines": [
+            96,
+            102
+          ],
+          "stars": 111,
+          "forks": 10,
+          "subscribers": 11,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "27f1329f32fde7de3bca45741f3848d72fd21f14",
+          "line_count": 260
+        },
+        {
+          "id": "T05-C2",
+          "url": "https://github.com/internetarchive/warc/blob/8f05a000a23bbd6501217e37cfd862ffdf19da7f/warc/warc.py#L260-L263",
+          "repo": "internetarchive/warc",
+          "commit": "8f05a000a23bbd6501217e37cfd862ffdf19da7f",
+          "path": "warc/warc.py",
+          "lines": [
+            260,
+            263
+          ],
+          "stars": 251,
+          "forks": 114,
+          "subscribers": 21,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "0c762a6ff676af7a8f2f2bc9736b15e8da11d3ac",
+          "line_count": 393
+        },
+        {
+          "id": "T05-C3",
+          "url": "https://github.com/LionelAuroux/pyrser/blob/f153a97ef2b6bf915a1ed468c0252a9a59b754d5/pyrser/parsing/base.py#L314-L327",
+          "repo": "LionelAuroux/pyrser",
+          "commit": "f153a97ef2b6bf915a1ed468c0252a9a59b754d5",
+          "path": "pyrser/parsing/base.py",
+          "lines": [
+            314,
+            327
+          ],
+          "stars": 35,
+          "forks": 7,
+          "subscribers": 5,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "d321299bd2df39afabc3633ba6bad065e64e4b34",
+          "line_count": 595
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "language": "Ruby",
+      "query": "convert string to number",
+      "candidates": [
+        {
+          "id": "T06-C1",
+          "url": "https://github.com/uken/fluent-plugin-elasticsearch/blob/9f9e51ddd012acb36c7f9d7a16e00970004098bc/lib/fluent/plugin/out_elasticsearch.rb#L384-L387",
+          "repo": "uken/fluent-plugin-elasticsearch",
+          "commit": "9f9e51ddd012acb36c7f9d7a16e00970004098bc",
+          "path": "lib/fluent/plugin/out_elasticsearch.rb",
+          "lines": [
+            384,
+            387
+          ],
+          "stars": 895,
+          "forks": 307,
+          "subscribers": 79,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "bbbb3f819c02a911fa49d145324ce3c3c026e141",
+          "line_count": 753
+        },
+        {
+          "id": "T06-C2",
+          "url": "https://github.com/rubycoco/record/blob/f0b6b8f9edbff4f2cd31278029cd0135906bcab2/lib/record/field.rb#L56-L79",
+          "repo": "rubycoco/record",
+          "commit": "f0b6b8f9edbff4f2cd31278029cd0135906bcab2",
+          "path": "lib/record/field.rb",
+          "lines": [
+            56,
+            79
+          ],
+          "stars": null,
+          "forks": null,
+          "subscribers": null,
+          "maintained": null,
+          "adoption": null,
+          "archived": null,
+          "metadata_status": "UNKNOWN",
+          "metadata_error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+          "source_status": "UNKNOWN",
+          "source_error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+          "reported_blob": null,
+          "line_count": null
+        },
+        {
+          "id": "T06-C3",
+          "url": "https://github.com/khiemns54/takenoko/blob/5105f32fcf6b39c0e63e61935d372851de665b54/lib/takenoko/google_client.rb#L129-L132",
+          "repo": "khiemns54/takenoko",
+          "commit": "5105f32fcf6b39c0e63e61935d372851de665b54",
+          "path": "lib/takenoko/google_client.rb",
+          "lines": [
+            129,
+            132
+          ],
+          "stars": 0,
+          "forks": 1,
+          "subscribers": 2,
+          "maintained": null,
+          "adoption": null,
+          "archived": true,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "595222e7b898dcd56765ca7ee8966185ca4afc68",
+          "line_count": 134
+        }
+      ]
+    }
+  ],
+  "scope": "Source contents presented ephemerally to label-blind reviewing agent; only metadata persisted. No labels read."
+}
