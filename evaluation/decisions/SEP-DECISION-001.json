@@ -1,0 +1,187 @@
+{
+  "id": "SEP-DECISION-001",
+  "as_of_commit": "8d3c8cd4886e65a0c819968102e7cd6cd3880b7c",
+  "scope": "Evaluator qualification only, not full SIEVE Snowball R02",
+  "family": "SOURCE_LOCATOR_BINDING",
+  "attempts_consumed": 3,
+  "max_attempts": 3,
+  "attempts": [
+    {
+      "id": "EVAL-R01",
+      "result_commit": "50c88eb30ebd08cbd7e8af678f79a8fa57dee3b6",
+      "scope": "controlled full locator/quote binding",
+      "controlled_faults_detected": 24,
+      "originals_bound": 8,
+      "withheld_unknown": 8,
+      "semantic_reversals_bound": 8,
+      "decision": "QUALIFIED_SCOPED_CONTROLLED_ONLY"
+    },
+    {
+      "id": "EVAL-R02",
+      "result_commit": "3736a8e0b5578712682fced8cc6fa04bac6ae570",
+      "scope": "real historical external citations, reachability/bounds only",
+      "counts": {
+        "candidates": 12,
+        "reference_outcomes": {
+          "FAIL": 12
+        },
+        "baseline_locator": {
+          "BOUND": 12
+        },
+        "candidate_locator": {
+          "LOCATOR_RESOLVED": 12
+        },
+        "resolved_but_irrelevant": 12,
+        "natural_out_of_range": 0,
+        "ordinal_comparison": {
+          "TIE": 4
+        },
+        "binary_comparison": {
+          "TIE": 4
+        },
+        "baseline_task_outcomes": {
+          "FAIL": 4
+        },
+        "challenger_task_outcomes": {
+          "FAIL": 4
+        }
+      },
+      "cost": {
+        "dataset_read_attempts": 1,
+        "upstream_file_read_attempts": 12,
+        "upstream_success": 12,
+        "grader_llm_calls": 0,
+        "external_code_execution": 0,
+        "new_dependencies": 0,
+        "retries": 0,
+        "underlying_http_requests": "UNKNOWN",
+        "money": "UNKNOWN",
+        "tokens": "UNKNOWN",
+        "time": "UNKNOWN",
+        "human_effort": "UNKNOWN"
+      },
+      "decision": "INCONCLUSIVE_RETRY"
+    },
+    {
+      "id": "EVAL-R03",
+      "result_commit": "8d3c8cd4886e65a0c819968102e7cd6cd3880b7c",
+      "scope": "disjoint mixed-label historical external citations, reachability/bounds only",
+      "counts": {
+        "candidates": 12,
+        "reference_outcomes": {
+          "PASS": 7,
+          "FAIL": 5
+        },
+        "baseline_locator": {
+          "BOUND": 12
+        },
+        "candidate_locator": {
+          "LOCATOR_RESOLVED": 10,
+          "UNKNOWN": 2
+        },
+        "resolved_but_irrelevant": 5,
+        "natural_out_of_range": 0,
+        "ordinal_comparison": {
+          "TIE": 3,
+          "LOSS": 1
+        },
+        "binary_comparison": {
+          "TIE": 3,
+          "LOSS": 1
+        },
+        "baseline_task_outcomes": {
+          "PASS": 3,
+          "FAIL": 1
+        },
+        "challenger_task_outcomes": {
+          "PASS": 2,
+          "FAIL": 2
+        }
+      },
+      "cost": {
+        "dataset_read_attempts": 1,
+        "upstream_file_read_attempts": 12,
+        "upstream_success": 10,
+        "grader_llm_calls": 0,
+        "external_code_execution": 0,
+        "new_dependencies": 0,
+        "retries": 0,
+        "underlying_http_requests": "UNKNOWN",
+        "money": "UNKNOWN",
+        "tokens": "UNKNOWN",
+        "time": "UNKNOWN",
+        "human_effort": "UNKNOWN"
+      },
+      "decision": "RETIRE_OPTIONAL_UNIVERSAL_METRIC"
+    }
+  ],
+  "natural_source_audit": {
+    "attempts": 24,
+    "resolved": 22,
+    "unknown": 2,
+    "confirmed_out_of_range": 0,
+    "resolved_but_irrelevant": 17,
+    "scope": "two small convenience/stratified samples, not prevalence or full quote/blob validation"
+  },
+  "decision": "RETIRE_OPTIONAL_UNIVERSAL_METRIC",
+  "interpretation": "Do not mandate a separate full-candidate source-locator scoring/audit pass or keep tuning this family. Retain existing claim-level mandatory provenance and UNKNOWN handling. R01 established controlled narrow defect detection; R02/R03 did not test complete quote binding because external dataset lacked expected excerpts/blob hashes. This does not prove source checking is useless. Two 404 responses show inability to verify, not falsehood.",
+  "retained_gate": "Verify evidence actually relied on for conclusions, critical claims, and recommendations; retain opposing evidence when relevant, distinguish unresolved from rejected. No new full-pool verification mandate. No automatic adoption.",
+  "cheaper_alternative": {
+    "policy": "ON_DEMAND_PROVENANCE",
+    "status": "COUNTERFACTUAL_ONLY_NOT_GENERAL_VALIDATION",
+    "all_candidates": 12,
+    "selected": 4,
+    "unselected": 8,
+    "selected_resolved": 4,
+    "unselected_unknown": 2,
+    "possible_call_reduction": 8,
+    "note": "Same R03 snapshots; not separate live execution. Do not claim savings in tokens/time/money or safety; selective verification may omit unselected counterevidence and availability failures."
+  },
+  "evaluation_state": {
+    "outcome": "SCOPED_FEASIBILITY: external human relevance reference, R03 found one loss and no wins for keyword proxy. Both proxies fail on all four R02 tasks. Historical retrieval relevance is not actual deployment success.",
+    "gate": "Existing mandatory integrity, safety, permission, no-critical-regression gates unchanged; locator checker only scoped diagnostic.",
+    "cost": "Observable connector attempts and test counts only; actual HTTP calls, tokens, time, money, human effort unknown. No overall score."
+  },
+  "selector_decision": {
+    "baseline": "retain comparison proxy; no actual SIEVE promotion",
+    "r02": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "baseline_pass": 0,
+      "challenger_pass": 0
+    },
+    "r03": {
+      "wins": 0,
+      "losses": 1,
+      "ties": 3,
+      "baseline_pass": 3,
+      "challenger_pass": 2
+    },
+    "note": "No further lexical tuning on these development samples; neither is full system."
+  },
+  "reflection": [
+    {
+      "observation": "R01 all planted errors detected but all reversed claims still bound",
+      "change": "Separate provenance from semantic support and task utility."
+    },
+    {
+      "observation": "R02 first groups all Go and no positives",
+      "change": "R03 preregistered distinct-language mixed labels; diagnostic stratification explicitly disclosed, not representativeness."
+    },
+    {
+      "observation": "R03 keyword challenger loses 1/4; 2 source fetches 404",
+      "change": "Retain incumbent, preserve both failures and label evidence; do not conflate unknown source with false claim."
+    },
+    {
+      "observation": "All-pool audit 24 actual reads, zero confirmed natural out-of-range faults, no evidence of practical full-pool score benefit",
+      "change": "Stop this optional metric family at 3 attempts, keep evidence gate and consider bounded on-demand verification."
+    }
+  ],
+  "next": "Open a new, separately frozen evaluator hypothesis only when a concrete decision needs measurement; use naturally occurring outcome/acceptance artifacts and an independent reference; prefer minimal auditable task PASS/FAIL/UNKNOWN, critical gates and primary cost. For complete Snowball R02 freeze actual incumbent/challenger and real task reference before competition. Do not reuse these eight tasks as independent holdout or claim a completed full-system experiment.",
+  "actual_champion": "0.3.1-preprod",
+  "promotion": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "stop": "THREE_ATTEMPTS_EXHAUSTED"
+}

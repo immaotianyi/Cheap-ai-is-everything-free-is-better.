@@ -115,3 +115,7 @@ SIEVE 是一套面向技术研究与工程选型的自进化证据筛选引擎�
 当前版本是可供人工审阅的离线候选版本，不是通用生产系统。接下来以 [路线图](ROADMAP.md) 为基线逐步补齐真实检索、实质性证据、独立评测与人工介入闭环。所有升级均应记录可复现的证据，并遵循不退化及明确授权的门禁。
 
 Do not commit credentials, private customer materials, confidential inputs, or unlicensed third-party assets. No new software license is asserted by this documentation; verify rights before copying or redistributing upstream implementations.
+
+
+## Evaluation development status
+See [lightweight evaluation protocol](EVALUATION.md) and [latest evaluation checkpoint](evaluation/CHECKPOINT.md). The first optional metric family completed three bounded evidence attempts and was retired as a universal full-candidate audit/scoring requirement; mandatory provenance remains. The real-task diagnostic does not promote a complete SIEVE version.

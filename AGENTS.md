@@ -39,3 +39,7 @@ If the historical verification fails because source files have legitimately chan
 ## Finish each bounded task
 
 Report the exact commit, affected files, executable checks, test denominators, artifacts, comparison baseline, residual unknowns, and human action needed. End when the frozen gate passes or when budget/authorization prevents further progress. A blocked result with precise evidence is preferable to fabricated success. Update the handoff or a new versioned record when material facts change.
+
+
+## Current evaluator checkpoint
+Before new evaluation work read [EVALUATION.md](EVALUATION.md) and [evaluation/CHECKPOINT.md](evaluation/CHECKPOINT.md). SEP-DECISION-001 closes the optional universal locator-audit metric after three evidence attempts; do not rename/retry the same family. Existing mandatory provenance and other safety/approval gates remain. Evaluation qualification is distinct from complete Snowball rounds. Freeze new hypotheses and real task references before testing; maintain a GitHub checkpoint at each material step.
