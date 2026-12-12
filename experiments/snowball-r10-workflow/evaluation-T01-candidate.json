@@ -1,0 +1,1244 @@
+{
+  "id": "T01",
+  "split": "evaluation",
+  "context": "release",
+  "domain": "automation",
+  "policy": "candidate",
+  "stop_reason": "NO_DECLARED_MATCH",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0,
+    "code": 0
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "EgoLes05/Greet",
+          "rank": 1,
+          "search_id": 1142304710,
+          "url": "https://github.com/EgoLes05/Greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "Samyukta-Naik/Greet",
+          "rank": 2,
+          "search_id": 250208747,
+          "url": "https://github.com/Samyukta-Naik/Greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "Salfriel/greet",
+          "rank": 3,
+          "search_id": 436567225,
+          "url": "https://github.com/Salfriel/greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "DogonLin/greet",
+          "rank": 4,
+          "search_id": 18607920,
+          "url": "https://github.com/DogonLin/greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "maneeshrao3408/greet",
+          "rank": 5,
+          "search_id": 1082399471,
+          "url": "https://github.com/maneeshrao3408/greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "kodlipratika/greet",
+          "rank": 6,
+          "search_id": 1163877737,
+          "url": "https://github.com/kodlipratika/greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "kats2020/greet",
+          "rank": 7,
+          "search_id": 688390910,
+          "url": "https://github.com/kats2020/greet",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "abkux/greet",
+          "rank": 8,
+          "search_id": 754704228,
+          "url": "https://github.com/abkux/greet",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 3,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "thomasbnt/hello-to-news-contributions",
+          "rank": 2,
+          "search_id": 245332599,
+          "url": "https://github.com/thomasbnt/hello-to-news-contributions/blob/4611854090d8cafaf6f6c7b699b1d09a6da6931c/action.yml",
+          "source_pin": {
+            "commit": "4611854090d8cafaf6f6c7b699b1d09a6da6931c",
+            "blob_sha": "8f1578db4c1b533d3b973be215dd15611c0849cd",
+            "path": "action.yml"
+          },
+          "description": "Feel free to hello to new contributor for them first PR and Issue"
+        },
+        {
+          "repo": "gutku10/Vaccination-Portal",
+          "rank": 3,
+          "search_id": 205013412,
+          "url": "https://github.com/gutku10/Vaccination-Portal/blob/8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea/action.yml",
+          "source_pin": {
+            "commit": "8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea",
+            "blob_sha": "28ee6b2f11c73f3f3ef1e646618f768acdf7b788",
+            "path": "action.yml"
+          },
+          "description": "Vaccination Portal"
+        },
+        {
+          "repo": "tomdewildt/first-interaction",
+          "rank": 8,
+          "search_id": 1264868912,
+          "url": "https://github.com/tomdewildt/first-interaction/blob/cf83f7d1a702f0d0cf1f4a5082c195b701835e89/action.yml",
+          "source_pin": {
+            "commit": "cf83f7d1a702f0d0cf1f4a5082c195b701835e89",
+            "blob_sha": "40cc026941a2d33465fdfa748897543c2f19247a",
+            "path": "action.yml"
+          },
+          "description": "GitHub Action that welcomes new contributors when they open their first pull request or issue"
+        }
+      ],
+      "total_count": 148,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/first-interaction",
+          "rank": 1,
+          "search_id": 200271950,
+          "url": "https://github.com/actions/first-interaction",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "Toxic1239/Zenon_Crash",
+          "rank": 2,
+          "search_id": 830856033,
+          "url": "https://github.com/Toxic1239/Zenon_Crash",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "first-timers/app",
+          "rank": 3,
+          "search_id": 82415730,
+          "url": "https://github.com/first-timers/app",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "actions/stale",
+          "rank": 4,
+          "search_id": 200437066,
+          "url": "https://github.com/actions/stale",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "EddieHubCommunity/gh-action-community",
+          "rank": 5,
+          "search_id": 293007340,
+          "url": "https://github.com/EddieHubCommunity/gh-action-community",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "lavague-ai/LaVague",
+          "rank": 6,
+          "search_id": 763795053,
+          "url": "https://github.com/lavague-ai/LaVague",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "projecteru/redis-ctl",
+          "rank": 7,
+          "search_id": 28771413,
+          "url": "https://github.com/projecteru/redis-ctl",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "LOSTBOY1-TCH/C_Suit_v3",
+          "rank": 8,
+          "search_id": 903359293,
+          "url": "https://github.com/LOSTBOY1-TCH/C_Suit_v3",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "EgoLes05/Greet",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/EgoLes05/Greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1142304710
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "Samyukta-Naik/Greet",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Samyukta-Naik/Greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        250208747
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "Salfriel/greet",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/Salfriel/greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        436567225
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "DogonLin/greet",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/DogonLin/greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        18607920
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "maneeshrao3408/greet",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/maneeshrao3408/greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1082399471
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "kodlipratika/greet",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/kodlipratika/greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1163877737
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "kats2020/greet",
+      "first_index": 6,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/kats2020/greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        688390910
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "abkux/greet",
+      "first_index": 7,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/abkux/greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        754704228
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "thomasbnt/hello-to-news-contributions",
+      "first_index": 8,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/thomasbnt/hello-to-news-contributions/blob/4611854090d8cafaf6f6c7b699b1d09a6da6931c/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "4611854090d8cafaf6f6c7b699b1d09a6da6931c",
+            "blob_sha": "8f1578db4c1b533d3b973be215dd15611c0849cd",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        245332599
+      ],
+      "descriptions": [
+        "Feel free to hello to new contributor for them first PR and Issue"
+      ]
+    },
+    {
+      "repo": "gutku10/Vaccination-Portal",
+      "first_index": 9,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/gutku10/Vaccination-Portal/blob/8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea",
+            "blob_sha": "28ee6b2f11c73f3f3ef1e646618f768acdf7b788",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        205013412
+      ],
+      "descriptions": [
+        "Vaccination Portal"
+      ]
+    },
+    {
+      "repo": "tomdewildt/first-interaction",
+      "first_index": 10,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/tomdewildt/first-interaction/blob/cf83f7d1a702f0d0cf1f4a5082c195b701835e89/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "cf83f7d1a702f0d0cf1f4a5082c195b701835e89",
+            "blob_sha": "40cc026941a2d33465fdfa748897543c2f19247a",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1264868912
+      ],
+      "descriptions": [
+        "GitHub Action that welcomes new contributors when they open their first pull request or issue"
+      ]
+    },
+    {
+      "repo": "actions/first-interaction",
+      "first_index": 11,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/first-interaction",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        200271950
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "Toxic1239/Zenon_Crash",
+      "first_index": 12,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/Toxic1239/Zenon_Crash",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        830856033
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "first-timers/app",
+      "first_index": 13,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 3,
+          "url": "https://github.com/first-timers/app",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        82415730
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "actions/stale",
+      "first_index": 14,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 4,
+          "url": "https://github.com/actions/stale",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        200437066
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "EddieHubCommunity/gh-action-community",
+      "first_index": 15,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 5,
+          "url": "https://github.com/EddieHubCommunity/gh-action-community",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        293007340
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "lavague-ai/LaVague",
+      "first_index": 16,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 6,
+          "url": "https://github.com/lavague-ai/LaVague",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        763795053
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "projecteru/redis-ctl",
+      "first_index": 17,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 7,
+          "url": "https://github.com/projecteru/redis-ctl",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        28771413
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "LOSTBOY1-TCH/C_Suit_v3",
+      "first_index": 18,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 8,
+          "url": "https://github.com/LOSTBOY1-TCH/C_Suit_v3",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        903359293
+      ],
+      "descriptions": []
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "EgoLes05/Greet",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/EgoLes05/Greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1142304710
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1142304710,
+        "name": "EgoLes05/Greet",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "actions/first-interaction",
+      "first_index": 11,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/first-interaction",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        200271950
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 200271950,
+        "name": "actions/first-interaction",
+        "branch": "main",
+        "archived": false,
+        "stars": 902,
+        "forks": 390,
+        "subscribers": 71,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "Samyukta-Naik/Greet",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/Samyukta-Naik/Greet",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        250208747
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 250208747,
+        "name": "Samyukta-Naik/Greet",
+        "branch": "master",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "EgoLes05/Greet",
+      "repo_id": 1142304710,
+      "priority_interval": [
+        16.25,
+        41.25
+      ]
+    },
+    {
+      "repo": "actions/first-interaction",
+      "repo_id": 200271950,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "Samyukta-Naik/Greet",
+      "repo_id": 250208747,
+      "priority_interval": [
+        21.25,
+        46.25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "EgoLes05/Greet",
+      "repo_id": 1142304710,
+      "canonical_repo": "EgoLes05/Greet",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": null,
+      "required": [
+        {
+          "key": "repo-token",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "issue-message",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "pr-message",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "reason": "branch pin unavailable"
+    },
+    {
+      "repo": "actions/first-interaction",
+      "repo_id": 200271950,
+      "canonical_repo": "actions/first-interaction",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "repo-token",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "issue-message",
+          "status": "ABSENT",
+          "anchor": null
+        },
+        {
+          "key": "pr-message",
+          "status": "ABSENT",
+          "anchor": null
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "3c29e4b389f386da42fedfe1d9d7119fbf5052c3",
+        "size": 468,
+        "inputs": [
+          "issue_message",
+          "pr_message",
+          "repo_token"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "issue_message": {
+            "line": 6,
+            "key": "issue_message"
+          },
+          "pr_message": {
+            "line": 8,
+            "key": "pr_message"
+          },
+          "repo_token": {
+            "line": 10,
+            "key": "repo_token"
+          }
+        },
+        "using_anchor": {
+          "line": 16,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "First Interaction",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Greet first-time contributors when they open an issue or PR",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "FAILED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "a1db7729b356323c7988c20ed6f0d33fe31297be",
+      "provenance": {
+        "id": "T01",
+        "alias": "actions/first-interaction",
+        "path": "action.yml",
+        "commit": "a1db7729b356323c7988c20ed6f0d33fe31297be",
+        "expected_repo_id": 200271950,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 200271950,
+        "full_name": "actions/first-interaction",
+        "blob_sha": "3c29e4b389f386da42fedfe1d9d7119fbf5052c3",
+        "size": 468,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "First Interaction",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Greet first-time contributors when they open an issue or PR",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "REQUIRED_INPUT_ABSENT"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "first greet in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:36.777Z",
+      "elapsed_ms": 1112,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "EgoLes05/Greet",
+            "rank": 1,
+            "search_id": 1142304710,
+            "url": "https://github.com/EgoLes05/Greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "Samyukta-Naik/Greet",
+            "rank": 2,
+            "search_id": 250208747,
+            "url": "https://github.com/Samyukta-Naik/Greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "Salfriel/greet",
+            "rank": 3,
+            "search_id": 436567225,
+            "url": "https://github.com/Salfriel/greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "DogonLin/greet",
+            "rank": 4,
+            "search_id": 18607920,
+            "url": "https://github.com/DogonLin/greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "maneeshrao3408/greet",
+            "rank": 5,
+            "search_id": 1082399471,
+            "url": "https://github.com/maneeshrao3408/greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "kodlipratika/greet",
+            "rank": 6,
+            "search_id": 1163877737,
+            "url": "https://github.com/kodlipratika/greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "kats2020/greet",
+            "rank": 7,
+            "search_id": 688390910,
+            "url": "https://github.com/kats2020/greet",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "abkux/greet",
+            "rank": 8,
+            "search_id": 754704228,
+            "url": "https://github.com/abkux/greet",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"issue-message\" first",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:37.890Z",
+      "elapsed_ms": 1937,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 3,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "thomasbnt/hello-to-news-contributions",
+            "rank": 2,
+            "search_id": 245332599,
+            "url": "https://github.com/thomasbnt/hello-to-news-contributions/blob/4611854090d8cafaf6f6c7b699b1d09a6da6931c/action.yml",
+            "source_pin": {
+              "commit": "4611854090d8cafaf6f6c7b699b1d09a6da6931c",
+              "blob_sha": "8f1578db4c1b533d3b973be215dd15611c0849cd",
+              "path": "action.yml"
+            },
+            "description": "Feel free to hello to new contributor for them first PR and Issue"
+          },
+          {
+            "repo": "gutku10/Vaccination-Portal",
+            "rank": 3,
+            "search_id": 205013412,
+            "url": "https://github.com/gutku10/Vaccination-Portal/blob/8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea/action.yml",
+            "source_pin": {
+              "commit": "8ee03d3fec4409e054e1c5e9b01fe31e5f0d9aea",
+              "blob_sha": "28ee6b2f11c73f3f3ef1e646618f768acdf7b788",
+              "path": "action.yml"
+            },
+            "description": "Vaccination Portal"
+          },
+          {
+            "repo": "tomdewildt/first-interaction",
+            "rank": 8,
+            "search_id": 1264868912,
+            "url": "https://github.com/tomdewildt/first-interaction/blob/cf83f7d1a702f0d0cf1f4a5082c195b701835e89/action.yml",
+            "source_pin": {
+              "commit": "cf83f7d1a702f0d0cf1f4a5082c195b701835e89",
+              "blob_sha": "40cc026941a2d33465fdfa748897543c2f19247a",
+              "path": "action.yml"
+            },
+            "description": "GitHub Action that welcomes new contributors when they open their first pull request or issue"
+          }
+        ],
+        "total_count": 148,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "first \"issue-message\" in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:39.827Z",
+      "elapsed_ms": 1044,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/first-interaction",
+            "rank": 1,
+            "search_id": 200271950,
+            "url": "https://github.com/actions/first-interaction",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "Toxic1239/Zenon_Crash",
+            "rank": 2,
+            "search_id": 830856033,
+            "url": "https://github.com/Toxic1239/Zenon_Crash",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "first-timers/app",
+            "rank": 3,
+            "search_id": 82415730,
+            "url": "https://github.com/first-timers/app",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "actions/stale",
+            "rank": 4,
+            "search_id": 200437066,
+            "url": "https://github.com/actions/stale",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "EddieHubCommunity/gh-action-community",
+            "rank": 5,
+            "search_id": 293007340,
+            "url": "https://github.com/EddieHubCommunity/gh-action-community",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "lavague-ai/LaVague",
+            "rank": 6,
+            "search_id": 763795053,
+            "url": "https://github.com/lavague-ai/LaVague",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "projecteru/redis-ctl",
+            "rank": 7,
+            "search_id": 28771413,
+            "url": "https://github.com/projecteru/redis-ctl",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "LOSTBOY1-TCH/C_Suit_v3",
+            "rank": 8,
+            "search_id": 903359293,
+            "url": "https://github.com/LOSTBOY1-TCH/C_Suit_v3",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "EgoLes05/Greet"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:40.873Z",
+      "elapsed_ms": 1260,
+      "metadata": {
+        "id": 1142304710,
+        "name": "EgoLes05/Greet",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "actions/first-interaction"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:42.133Z",
+      "elapsed_ms": 1092,
+      "metadata": {
+        "id": 200271950,
+        "name": "actions/first-interaction",
+        "branch": "main",
+        "archived": false,
+        "stars": 902,
+        "forks": 390,
+        "subscribers": 71,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "Samyukta-Naik/Greet"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:43.225Z",
+      "elapsed_ms": 738,
+      "metadata": {
+        "id": 250208747,
+        "name": "Samyukta-Naik/Greet",
+        "branch": "master",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "EgoLes05/Greet",
+        "branch": "main"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T18:01:43.963Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
+      "elapsed_ms": 615
+    },
+    {
+      "ordinal": 8,
+      "kind": "branch",
+      "args": {
+        "repo": "actions/first-interaction",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:44.578Z",
+      "elapsed_ms": 1103,
+      "commit": "a1db7729b356323c7988c20ed6f0d33fe31297be"
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "actions/first-interaction",
+        "path": "action.yml",
+        "commit": "a1db7729b356323c7988c20ed6f0d33fe31297be"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:01:45.682Z",
+      "elapsed_ms": 582,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "3c29e4b389f386da42fedfe1d9d7119fbf5052c3",
+        "size": 468,
+        "inputs": [
+          "issue_message",
+          "pr_message",
+          "repo_token"
+        ],
+        "using": "node24",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "First Interaction",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Greet first-time contributors when they open an issue or PR",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "ee60156cf911dc986ed03fe4dd498b8b2482c430",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
