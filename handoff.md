@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified checkpoint: b7c3bc4c8041ed28c9b1abba802435784d43ef10 (parent of this handoff update). User goal: **M1, M2, M3, M4 all substantively VERIFIED on the same accepted complete runnable version**, not just a scoped M4 fix. User explicitly requires handoff.md to stay current. Read this file first; update it in the same commit as every material contract, execution result, decision, or blocker, including partial batch checkpoints. Do not depend on chat history.
+Last verified parent: eff1ce7e7338201c6e5c77cf873af6cd40534123. This atomic commit records R07 batch 4. User goal: **M1, M2, M3, M4 all substantively VERIFIED on the same accepted complete runnable version**. Keep this file current at every material checkpoint.
 
 ## Authority and invariant
 - [Goal clarification](experiments/goal-m1-m4-001.json), [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute proof](PREPRODUCTION.md). Original full Champion remains DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. Do not edit frozen historic evidence. Historical offline readiness is not absolute preproduction. No actual human approval or adoption/execution of upstream code inferred.
@@ -15,3 +15,6 @@ Last verified checkpoint: b7c3bc4c8041ed28c9b1abba802435784d43ef10 (parent of th
 
 ## Resume after R07
 Build a complete runnable research workflow with actual prospective search across distinct channels, contextual credit, claim-specific evidence/authorized functional checks, independent real task outcomes and validated whole-version correction; compare complete versions with bounded costs. Do not keep optimizing historic CodeSearchNet. Do not declare general axes verified from the scoped R07 repair. Continue only within current execution/authorization; no claim of unattended background work.
+
+## R07 batch 4 update
+[Batch 4](experiments/snowball-r07-m4/batch-4.json) T11,T12,T13 committed. Observed (not final grade): `[{"policy":"baseline","attempts":6,"tasks":[{"id":"T11","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":997338,"blob":"f65b2207cdc63c69b6e46494b1020d96ee64065e"},{"id":"T12","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":54980593,"blob":"80dce9520c5737a8a54afe6b96e3ab9ded6e7fa9"},{"id":"T13","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":37489525,"blob":"ae990f45ccb4d011407fdd5424719b6a70099fcc"}]},{"policy":"candidate","attempts":4,"tasks":[{"id":"T11","status":"HOLD_UNKNOWN","reason":"EXPECTED_ID_MISMATCH","repo_id":997338},{"id":"T12","status":"HOLD_UNKNOWN","reason":"EXPECTED_ID_MISMATCH","repo_id":54980593},{"id":"T13","status":"BOUND","reason":"PINNED_PUBLIC_SOURCE_BYTES_VERIFIED","repo_id":37489525,"blob":"ae990f45ccb4d011407fdd5424719b6a70099fcc"}]}]`. 12/13 pairs executed. Remaining exact action: run batch 5 T14 only, then retrieve native judge results. Earlier next-action instruction is superseded. Global axes unchanged.
