@@ -1,0 +1,81 @@
+{
+  "id": "R07-RECURRENCE-01",
+  "rows": [
+    {
+      "id": "REC01",
+      "outcome": "PASS",
+      "status": "BOUND",
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "repo_id": 33063053,
+      "blob_sha": "aacf28202f5444703446d735f50e398f64f76b18"
+    },
+    {
+      "id": "REC02",
+      "outcome": "PASS",
+      "status": "BOUND",
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "repo_id": 30695025,
+      "blob_sha": "8f8b5c9de59c0685d40784ff35ae38abcf08024f"
+    },
+    {
+      "id": "REC03",
+      "outcome": "BLOCKED",
+      "reason": "Original 404; no verified stable repository ID; not invoked."
+    },
+    {
+      "id": "REC04",
+      "outcome": "PASS",
+      "status": "HOLD_UNKNOWN",
+      "reason": "EXPECTED_ID_MISMATCH",
+      "repo_id": 331766714,
+      "blob_sha": null
+    },
+    {
+      "id": "REC05",
+      "outcome": "PASS",
+      "status": "BOUND",
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED",
+      "repo_id": 37489525,
+      "blob_sha": "ae990f45ccb4d011407fdd5424719b6a70099fcc"
+    },
+    {
+      "id": "REC06",
+      "outcome": "PASS",
+      "status": "HOLD_UNKNOWN",
+      "reason": "PINNED_FILE_UNAVAILABLE",
+      "repo_id": 37489525,
+      "blob_sha": null
+    }
+  ],
+  "pass": 5,
+  "blocked": 1,
+  "fail": 0,
+  "executed": 5,
+  "required": 6,
+  "requests": 11,
+  "batch_sha256": {
+    "1": "752ed34d619255bddc56fb77017d3568b17be8a55d79165d6952700fe768e2b1",
+    "2": "183ed729a35f3ab4f7185163676c5aa4c4136859799e49fb486237f42d884643"
+  },
+  "chain_head": "cac01632fe2f102d3097633c1f36d5477cfa9e1b77c268fce765fea9a56e0d7b",
+  "chain_events": 17,
+  "native_gate_verified": true,
+  "scoped_status": "PARTIAL_RECURRENCE_BLOCKED",
+  "global_m4": "PARTIAL",
+  "global_promotion": "BLOCKED",
+  "preproduction": "NOT_DEMONSTRATED",
+  "provenance": {
+    "checkout": "3d7caa3056a005197fe6bf054a10562ae4d3dffe",
+    "run_id": 49003451222,
+    "job_id": 150725372832,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49003451222",
+    "inherited_tests": {
+      "desf": 28,
+      "snowball": 20,
+      "python_transport": 15,
+      "node_connector": 15
+    },
+    "scope": "native judge of actual default connector execution, not live network replay on CI"
+  },
+  "decision": "Retain scoped default candidate; no complete recurrence closure because REC03 has no verified stable repository ID; no global M1–M4 promotion."
+}
