@@ -1,0 +1,171 @@
+{
+  "contract_commit": "ee24a8c1b9f62555e74b1dac561ea9f812d67c21",
+  "part": 1,
+  "rows": [
+    {
+      "id": "T01",
+      "group": "historical_alias",
+      "alias": "mitsuhiko/flask",
+      "canonical": "pallets/flask",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 596892,
+      "expected_full_name": "pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+      "blob_sha": "64f56cac4f9d60020a39b9c2f803b1846796cf6d",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 596892
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T02",
+      "group": "historical_alias",
+      "alias": "mitsuhiko/jinja2",
+      "canonical": "pallets/jinja",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 994551,
+      "expected_full_name": "pallets/jinja",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "blob_sha": "564d12a2b8ff6b49b7c22929a8b2b5abf07a9267",
+      "canonical_anchor": "R05 T17 frozen reference",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 994551
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T03",
+      "group": "historical_alias",
+      "alias": "mitsuhiko/click",
+      "canonical": "pallets/click",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 19103692,
+      "expected_full_name": "pallets/click",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "blob_sha": "bb688b25745d24bc7ada2373d5a3ba687bcd6a10",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 19103692
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T04",
+      "group": "historical_alias",
+      "alias": "bitly/nsq",
+      "canonical": "nsqio/nsq",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 4307108,
+      "expected_full_name": "nsqio/nsq",
+      "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648",
+      "blob_sha": "92ecdf71648b5c9db9f5f7cbc3e3f7dd421eccf8",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 4307108
+      },
+      "expected": "BOUND"
+    },
+    {
+      "id": "T05",
+      "group": "historical_alias",
+      "alias": "facebook/jest",
+      "canonical": "jestjs/jest",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "canonical_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "canonical_file",
+          "status": "FETCHED"
+        },
+        {
+          "label": "independent_alias_metadata",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "expected_repo_id": 15062869,
+      "expected_full_name": "jestjs/jest",
+      "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+      "blob_sha": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+      "alias_reference": {
+        "kind": "MOVED",
+        "observed_id": 15062869
+      },
+      "expected": "BOUND"
+    }
+  ],
+  "attempts": 17
+}
