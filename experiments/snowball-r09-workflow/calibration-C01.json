@@ -1,0 +1,947 @@
+{
+  "id": "C01",
+  "split": "calibration",
+  "context": "environment",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.5,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 1,
+      "valid": 1,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "ashtonian/go-ci-actions",
+          "rank": 1,
+          "search_id": 1424826160,
+          "url": "https://github.com/ashtonian/go-ci-actions",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 3,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/setup-go",
+          "rank": 2,
+          "search_id": 192624594,
+          "url": "https://github.com/actions/setup-go/blob/888c4b184ffecb18d88e26907e4f9a6e1c1468c4/action.yml",
+          "source_pin": {
+            "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+            "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "NVIDIA/aistore",
+          "rank": 4,
+          "search_id": 114185437,
+          "url": "https://github.com/NVIDIA/aistore/blob/33491bd54ed5e158b6873bc8d05190ca2a089b6e/action.yml",
+          "source_pin": {
+            "commit": "33491bd54ed5e158b6873bc8d05190ca2a089b6e",
+            "blob_sha": "de2cdc4ca15f8dc918129e89c75d1255400e74c6",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 5064,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "actions/go-versions",
+          "rank": 1,
+          "search_id": 269638312,
+          "url": "https://github.com/actions/go-versions",
+          "source_pin": null
+        },
+        {
+          "repo": "nektos/act",
+          "rank": 2,
+          "search_id": 163883279,
+          "url": "https://github.com/nektos/act",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ashtonian/go-ci-actions",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1424826160
+      ]
+    },
+    {
+      "repo": "actions/setup-go",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/actions/setup-go/blob/888c4b184ffecb18d88e26907e4f9a6e1c1468c4/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+            "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        192624594
+      ]
+    },
+    {
+      "repo": "NVIDIA/aistore",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/NVIDIA/aistore/blob/33491bd54ed5e158b6873bc8d05190ca2a089b6e/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "33491bd54ed5e158b6873bc8d05190ca2a089b6e",
+            "blob_sha": "de2cdc4ca15f8dc918129e89c75d1255400e74c6",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        114185437
+      ]
+    },
+    {
+      "repo": "actions/go-versions",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/actions/go-versions",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        269638312
+      ]
+    },
+    {
+      "repo": "nektos/act",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/nektos/act",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        163883279
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ashtonian/go-ci-actions",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1424826160
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1424826160,
+        "name": "ashtonian/go-ci-actions",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "actions/setup-go",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/actions/setup-go/blob/888c4b184ffecb18d88e26907e4f9a6e1c1468c4/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+            "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        192624594
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 192624594,
+        "name": "actions/setup-go",
+        "branch": "main",
+        "archived": false,
+        "stars": 1788,
+        "forks": 691,
+        "subscribers": 83,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "NVIDIA/aistore",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/NVIDIA/aistore/blob/33491bd54ed5e158b6873bc8d05190ca2a089b6e/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "33491bd54ed5e158b6873bc8d05190ca2a089b6e",
+            "blob_sha": "de2cdc4ca15f8dc918129e89c75d1255400e74c6",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        114185437
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 114185437,
+        "name": "NVIDIA/aistore",
+        "branch": "main",
+        "archived": false,
+        "stars": 1983,
+        "forks": 306,
+        "subscribers": 50,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "repo_id": 1424826160,
+      "priority_interval": [
+        0,
+        25
+      ]
+    },
+    {
+      "repo": "actions/setup-go",
+      "repo_id": 192624594,
+      "priority_interval": [
+        50,
+        75
+      ]
+    },
+    {
+      "repo": "NVIDIA/aistore",
+      "repo_id": 114185437,
+      "priority_interval": [
+        62.5,
+        87.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "ashtonian/go-ci-actions",
+      "repo_id": 1424826160,
+      "canonical_repo": "ashtonian/go-ci-actions",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "go-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 4,
+            "key": "go-version"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab07cb7d96804b65c74d37ffacd6759dcfea0f06",
+        "size": 5931,
+        "inputs": [
+          "go-version",
+          "go-version-file",
+          "check-latest",
+          "workload",
+          "cache-dependency-path",
+          "cache-mode",
+          "cache-key-prefix",
+          "seed-from-other-workloads",
+          "max-staleness-hours",
+          "build-cache-backend",
+          "module-proxy",
+          "test-input-mtimes"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "go-version": {
+            "line": 4,
+            "key": "go-version"
+          },
+          "go-version-file": {
+            "line": 7,
+            "key": "go-version-file"
+          },
+          "check-latest": {
+            "line": 10,
+            "key": "check-latest"
+          },
+          "workload": {
+            "line": 13,
+            "key": "workload"
+          },
+          "cache-dependency-path": {
+            "line": 16,
+            "key": "cache-dependency-path"
+          },
+          "cache-mode": {
+            "line": 21,
+            "key": "cache-mode"
+          },
+          "cache-key-prefix": {
+            "line": 24,
+            "key": "cache-key-prefix"
+          },
+          "seed-from-other-workloads": {
+            "line": 27,
+            "key": "seed-from-other-workloads"
+          },
+          "max-staleness-hours": {
+            "line": 30,
+            "key": "max-staleness-hours"
+          },
+          "build-cache-backend": {
+            "line": 33,
+            "key": "build-cache-backend"
+          },
+          "module-proxy": {
+            "line": 36,
+            "key": "module-proxy"
+          },
+          "test-input-mtimes": {
+            "line": 39,
+            "key": "test-input-mtimes"
+          }
+        },
+        "using_anchor": {
+          "line": 70,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": null,
+      "commit": "32a1eeec10ffbfb7cc876c349beaa1389645803b",
+      "provenance": {
+        "id": "C01",
+        "alias": "ashtonian/go-ci-actions",
+        "path": "action.yml",
+        "commit": "32a1eeec10ffbfb7cc876c349beaa1389645803b",
+        "expected_repo_id": 1424826160,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1424826160,
+        "full_name": "ashtonian/go-ci-actions",
+        "blob_sha": "ab07cb7d96804b65c74d37ffacd6759dcfea0f06",
+        "size": 5931,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    },
+    {
+      "repo": "actions/setup-go",
+      "repo_id": 192624594,
+      "canonical_repo": "actions/setup-go",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "go-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 5,
+            "key": "go-version"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+        "size": 2857,
+        "inputs": [
+          "go-version",
+          "go-version-file",
+          "check-latest",
+          "token",
+          "cache",
+          "cache-dependency-path",
+          "architecture",
+          "go-download-base-url"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "go-version": {
+            "line": 5,
+            "key": "go-version"
+          },
+          "go-version-file": {
+            "line": 7,
+            "key": "go-version-file"
+          },
+          "check-latest": {
+            "line": 9,
+            "key": "check-latest"
+          },
+          "token": {
+            "line": 12,
+            "key": "token"
+          },
+          "cache": {
+            "line": 15,
+            "key": "cache"
+          },
+          "cache-dependency-path": {
+            "line": 18,
+            "key": "cache-dependency-path"
+          },
+          "architecture": {
+            "line": 20,
+            "key": "architecture"
+          },
+          "go-download-base-url": {
+            "line": 22,
+            "key": "go-download-base-url"
+          }
+        },
+        "using_anchor": {
+          "line": 48,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+        "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+        "path": "action.yml"
+      },
+      "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+      "provenance": {
+        "id": "C01",
+        "alias": "actions/setup-go",
+        "path": "action.yml",
+        "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+        "expected_repo_id": 192624594,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 192624594,
+        "full_name": "actions/setup-go",
+        "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+        "size": 2857,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 1424826160,
+  "selected_dossier": {
+    "repo": "ashtonian/go-ci-actions",
+    "repo_id": 1424826160,
+    "canonical_repo": "ashtonian/go-ci-actions",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "go-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 4,
+          "key": "go-version"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "ab07cb7d96804b65c74d37ffacd6759dcfea0f06",
+      "size": 5931,
+      "inputs": [
+        "go-version",
+        "go-version-file",
+        "check-latest",
+        "workload",
+        "cache-dependency-path",
+        "cache-mode",
+        "cache-key-prefix",
+        "seed-from-other-workloads",
+        "max-staleness-hours",
+        "build-cache-backend",
+        "module-proxy",
+        "test-input-mtimes"
+      ],
+      "using": "composite",
+      "input_anchors": {
+        "go-version": {
+          "line": 4,
+          "key": "go-version"
+        },
+        "go-version-file": {
+          "line": 7,
+          "key": "go-version-file"
+        },
+        "check-latest": {
+          "line": 10,
+          "key": "check-latest"
+        },
+        "workload": {
+          "line": 13,
+          "key": "workload"
+        },
+        "cache-dependency-path": {
+          "line": 16,
+          "key": "cache-dependency-path"
+        },
+        "cache-mode": {
+          "line": 21,
+          "key": "cache-mode"
+        },
+        "cache-key-prefix": {
+          "line": 24,
+          "key": "cache-key-prefix"
+        },
+        "seed-from-other-workloads": {
+          "line": 27,
+          "key": "seed-from-other-workloads"
+        },
+        "max-staleness-hours": {
+          "line": 30,
+          "key": "max-staleness-hours"
+        },
+        "build-cache-backend": {
+          "line": 33,
+          "key": "build-cache-backend"
+        },
+        "module-proxy": {
+          "line": 36,
+          "key": "module-proxy"
+        },
+        "test-input-mtimes": {
+          "line": 39,
+          "key": "test-input-mtimes"
+        }
+      },
+      "using_anchor": {
+        "line": 70,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": null,
+    "commit": "32a1eeec10ffbfb7cc876c349beaa1389645803b",
+    "provenance": {
+      "id": "C01",
+      "alias": "ashtonian/go-ci-actions",
+      "path": "action.yml",
+      "commit": "32a1eeec10ffbfb7cc876c349beaa1389645803b",
+      "expected_repo_id": 1424826160,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 1424826160,
+      "full_name": "ashtonian/go-ci-actions",
+      "blob_sha": "ab07cb7d96804b65c74d37ffacd6759dcfea0f06",
+      "size": 5931,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "go toolchain setup action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:46.806Z",
+      "elapsed_ms": 694,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 1,
+        "valid": 1,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "ashtonian/go-ci-actions",
+            "rank": 1,
+            "search_id": 1424826160,
+            "url": "https://github.com/ashtonian/go-ci-actions",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"go-version\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:47.500Z",
+      "elapsed_ms": 871,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 3,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/setup-go",
+            "rank": 2,
+            "search_id": 192624594,
+            "url": "https://github.com/actions/setup-go/blob/888c4b184ffecb18d88e26907e4f9a6e1c1468c4/action.yml",
+            "source_pin": {
+              "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4",
+              "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "NVIDIA/aistore",
+            "rank": 4,
+            "search_id": 114185437,
+            "url": "https://github.com/NVIDIA/aistore/blob/33491bd54ed5e158b6873bc8d05190ca2a089b6e/action.yml",
+            "source_pin": {
+              "commit": "33491bd54ed5e158b6873bc8d05190ca2a089b6e",
+              "blob_sha": "de2cdc4ca15f8dc918129e89c75d1255400e74c6",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 5064,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "go-version action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:48.372Z",
+      "elapsed_ms": 1326,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "actions/go-versions",
+            "rank": 1,
+            "search_id": 269638312,
+            "url": "https://github.com/actions/go-versions",
+            "source_pin": null
+          },
+          {
+            "repo": "nektos/act",
+            "rank": 2,
+            "search_id": 163883279,
+            "url": "https://github.com/nektos/act",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "ashtonian/go-ci-actions"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:49.699Z",
+      "elapsed_ms": 896,
+      "metadata": {
+        "id": 1424826160,
+        "name": "ashtonian/go-ci-actions",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "actions/setup-go"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:50.596Z",
+      "elapsed_ms": 791,
+      "metadata": {
+        "id": 192624594,
+        "name": "actions/setup-go",
+        "branch": "main",
+        "archived": false,
+        "stars": 1788,
+        "forks": 691,
+        "subscribers": 83,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "NVIDIA/aistore"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:51.388Z",
+      "elapsed_ms": 860,
+      "metadata": {
+        "id": 114185437,
+        "name": "NVIDIA/aistore",
+        "branch": "main",
+        "archived": false,
+        "stars": 1983,
+        "forks": 306,
+        "subscribers": 50,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "ashtonian/go-ci-actions",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:52.249Z",
+      "elapsed_ms": 846,
+      "commit": "32a1eeec10ffbfb7cc876c349beaa1389645803b"
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "ashtonian/go-ci-actions",
+        "path": "action.yml",
+        "commit": "32a1eeec10ffbfb7cc876c349beaa1389645803b"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:53.096Z",
+      "elapsed_ms": 551,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab07cb7d96804b65c74d37ffacd6759dcfea0f06",
+        "size": 5931,
+        "inputs": [
+          "go-version",
+          "go-version-file",
+          "check-latest",
+          "workload",
+          "cache-dependency-path",
+          "cache-mode",
+          "cache-key-prefix",
+          "seed-from-other-workloads",
+          "max-staleness-hours",
+          "build-cache-backend",
+          "module-proxy",
+          "test-input-mtimes"
+        ],
+        "using": "composite"
+      }
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "actions/setup-go",
+        "path": "action.yml",
+        "commit": "888c4b184ffecb18d88e26907e4f9a6e1c1468c4"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:38:53.671Z",
+      "elapsed_ms": 871,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ea563c477fa25549d39c8dafb0a7c1649af926ea",
+        "size": 2857,
+        "inputs": [
+          "go-version",
+          "go-version-file",
+          "check-latest",
+          "token",
+          "cache",
+          "cache-dependency-path",
+          "architecture",
+          "go-download-base-url"
+        ],
+        "using": "node24"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91"
+}

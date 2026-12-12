@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: d7b81881f630df518c5f8907cd42616a89e0aa91. This atomic checkpoint freezes the R09 native judge and schedule.
+Last verified parent: b7ced056926c79b5f0e074cff2ea2e6370d87b18. R09 calibration C01 actual run committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -13,3 +13,6 @@ Last verified parent: d7b81881f630df518c5f8907cd42616a89e0aa91. This atomic chec
 
 ## R09 frozen schedule
 [Schedule](experiments/snowball-r09-workflow/schedule.json) binds module blob a16a696d3b8c757bc895a4f4f4839402b1ab525c and exact R08 task/reference blobs; [independent native judge](experiments/snowball-r09-workflow/evaluate.py) frozen. Next: actual calibration C01–C04 baseline with empty credit, each in own checkpoint. C04 triggers CI. Do not begin evaluation before independent calibration credit is frozen. Global axes unchanged.
+
+## R09 calibration C01
+{"id":"C01","attempts":9,"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":1,"short":["ashtonian/go-ci-actions"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"short":["actions/setup-go","NVIDIA/aistore"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"short":["actions/go-versions","nektos/act"]}],"selected":"ashtonian/go-ci-actions","reviewed":[{"repo":"ashtonian/go-ci-actions","decision":"REVIEW_SOURCE_ONLY","reason":"DECLARED_INTERFACE_VERIFIED"},{"repo":"actions/setup-go","decision":"REVIEW_SOURCE_ONLY","reason":"DECLARED_INTERFACE_VERIFIED"}],"errors":[]}. Next: C02, C03, C04 actual baseline empty credit. No eval labels read.
