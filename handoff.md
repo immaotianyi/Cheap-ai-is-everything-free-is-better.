@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 773026e666dcc0d8dee959d66162b620e7c0cf6b. R10 actual T05 baseline checkpoint.
+Last verified parent: 7dc0ae6cf90dd8fefe60f4e3af24aef4dfd796dd. R10 actual T05 candidate checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -59,3 +59,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 T05 baseline
 {"id":"T05","policy":"baseline","attempts":7,"third":"repo","selected":"ruby/setup-ruby","stop":null,"reviewed":[{"repo":"ruby/setup-ruby","reason":"DECLARED_INTERFACE_VERIFIED","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":3,"valid":3,"short":["gbicou/gh-action-jekyll","hunter123asdjkl/romam"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":6,"short":["ruby/setup-ruby","MerchantsBonding/rspec-action"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"valid":8,"short":["rails/rails","ruby/setup-ruby"]}],"errors":[]}. Next exact action: T05 candidate. Same frozen contract, no reference labels in policy, no promotion before judge.
+
+## R10 T05 candidate
+{"id":"T05","policy":"candidate","attempts":7,"third":"code","selected":"ruby/setup-ruby","stop":"UNIQUE_DECLARED_MATCH","reviewed":[{"repo":"ruby/setup-ruby","reason":"DECLARED_INTERFACE_AND_PURPOSE_MATCH","purpose":[true,true]},{"repo":"actions/setup-ruby","reason":"archive status unknown/ineligible","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"valid":8,"short":["ruby/setup-ruby","actions/setup-ruby","fastruby/setup","sylwiavargas/Ruby-CLI-Setup","mhartl/rails_tutorial_sublime_text","rubyworks/setup","ruby/setup-ruby-pkgs","gurgeous/teleport"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":2,"short":["ruby/setup-ruby","lewagon/wait-on-check-action"]},{"channel":"code","variant":1,"status":"FETCHED","returned":8,"valid":0,"short":[]}],"errors":[]}. Next exact action: T06 baseline. Same frozen contract, no reference labels in policy, no promotion before judge.

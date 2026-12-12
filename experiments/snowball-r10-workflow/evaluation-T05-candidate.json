@@ -1,0 +1,1092 @@
+{
+  "id": "T05",
+  "split": "evaluation",
+  "context": "environment",
+  "domain": "environment",
+  "policy": "candidate",
+  "stop_reason": "UNIQUE_DECLARED_MATCH",
+  "third_channel": "code",
+  "credit_used": {
+    "repo": 0,
+    "code": 0.16666666666666666
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "ruby/setup-ruby",
+          "rank": 1,
+          "search_id": 231208785,
+          "url": "https://github.com/ruby/setup-ruby",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "actions/setup-ruby",
+          "rank": 2,
+          "search_id": 193955944,
+          "url": "https://github.com/actions/setup-ruby",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "fastruby/setup",
+          "rank": 3,
+          "search_id": 22820085,
+          "url": "https://github.com/fastruby/setup",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "sylwiavargas/Ruby-CLI-Setup",
+          "rank": 4,
+          "search_id": 225485566,
+          "url": "https://github.com/sylwiavargas/Ruby-CLI-Setup",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "mhartl/rails_tutorial_sublime_text",
+          "rank": 5,
+          "search_id": 3920453,
+          "url": "https://github.com/mhartl/rails_tutorial_sublime_text",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "rubyworks/setup",
+          "rank": 6,
+          "search_id": 288911,
+          "url": "https://github.com/rubyworks/setup",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "ruby/setup-ruby-pkgs",
+          "rank": 7,
+          "search_id": 243428768,
+          "url": "https://github.com/ruby/setup-ruby-pkgs",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "gurgeous/teleport",
+          "rank": 8,
+          "search_id": 2054055,
+          "url": "https://github.com/gurgeous/teleport",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 2,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "ruby/setup-ruby",
+          "rank": 2,
+          "search_id": 231208785,
+          "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+          "source_pin": {
+            "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+            "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+            "path": "action.yml"
+          },
+          "description": "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds"
+        },
+        {
+          "repo": "lewagon/wait-on-check-action",
+          "rank": 3,
+          "search_id": 263061178,
+          "url": "https://github.com/lewagon/wait-on-check-action/blob/acaebe18e097aa5da1ff1207ab29a6cc4ec5078b/action.yml",
+          "source_pin": {
+            "commit": "acaebe18e097aa5da1ff1207ab29a6cc4ec5078b",
+            "blob_sha": "ee6d67301b2f34d1e293948b2ce763b8e37a3181",
+            "path": "action.yml"
+          },
+          "description": "Pause until a job in another workflow completes successfully."
+        }
+      ],
+      "total_count": 725,
+      "incomplete": false
+    },
+    {
+      "channel": "code",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 0,
+      "within_duplicates": 0,
+      "short": [],
+      "total_count": 1468,
+      "incomplete": false
+    }
+  ],
+  "pool": [
+    {
+      "repo": "ruby/setup-ruby",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ruby/setup-ruby",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+            "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        231208785
+      ],
+      "descriptions": [
+        "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds"
+      ]
+    },
+    {
+      "repo": "actions/setup-ruby",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/actions/setup-ruby",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        193955944
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "fastruby/setup",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/fastruby/setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        22820085
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "sylwiavargas/Ruby-CLI-Setup",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/sylwiavargas/Ruby-CLI-Setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        225485566
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "mhartl/rails_tutorial_sublime_text",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/mhartl/rails_tutorial_sublime_text",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        3920453
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "rubyworks/setup",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/rubyworks/setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        288911
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "ruby/setup-ruby-pkgs",
+      "first_index": 6,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/ruby/setup-ruby-pkgs",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        243428768
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "gurgeous/teleport",
+      "first_index": 7,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/gurgeous/teleport",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        2054055
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "lewagon/wait-on-check-action",
+      "first_index": 8,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/lewagon/wait-on-check-action/blob/acaebe18e097aa5da1ff1207ab29a6cc4ec5078b/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "acaebe18e097aa5da1ff1207ab29a6cc4ec5078b",
+            "blob_sha": "ee6d67301b2f34d1e293948b2ce763b8e37a3181",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        263061178
+      ],
+      "descriptions": [
+        "Pause until a job in another workflow completes successfully."
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "ruby/setup-ruby",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/ruby/setup-ruby",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+            "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        231208785
+      ],
+      "descriptions": [
+        "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds"
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 231208785,
+        "name": "ruby/setup-ruby",
+        "branch": "master",
+        "archived": false,
+        "stars": 1016,
+        "forks": 382,
+        "subscribers": 32,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "actions/setup-ruby",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/actions/setup-ruby",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        193955944
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 193955944,
+        "name": "actions/setup-ruby",
+        "branch": "main",
+        "archived": true,
+        "stars": 189,
+        "forks": 71,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "sylwiavargas/Ruby-CLI-Setup",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/sylwiavargas/Ruby-CLI-Setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        225485566
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 225485566,
+        "name": "sylwiavargas/Ruby-CLI-Setup",
+        "branch": "main",
+        "archived": false,
+        "stars": 10,
+        "forks": 75,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "ruby/setup-ruby",
+      "repo_id": 231208785,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "actions/setup-ruby",
+      "repo_id": 193955944,
+      "priority_interval": [
+        30,
+        55
+      ]
+    },
+    {
+      "repo": "sylwiavargas/Ruby-CLI-Setup",
+      "repo_id": 225485566,
+      "priority_interval": [
+        7.5,
+        32.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "ruby/setup-ruby",
+      "repo_id": 231208785,
+      "canonical_repo": "ruby/setup-ruby",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "ruby-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 8,
+            "key": "ruby-version"
+          }
+        },
+        {
+          "key": "bundler-cache",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 25,
+            "key": "bundler-cache"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "size": 3557,
+        "inputs": [
+          "ruby-version",
+          "rubygems",
+          "bundler",
+          "bundler-cache",
+          "working-directory",
+          "cache-version",
+          "self-hosted",
+          "windows-toolchain",
+          "token"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "ruby-version": {
+            "line": 8,
+            "key": "ruby-version"
+          },
+          "rubygems": {
+            "line": 11,
+            "key": "rubygems"
+          },
+          "bundler": {
+            "line": 18,
+            "key": "bundler"
+          },
+          "bundler-cache": {
+            "line": 25,
+            "key": "bundler-cache"
+          },
+          "working-directory": {
+            "line": 28,
+            "key": "working-directory"
+          },
+          "cache-version": {
+            "line": 30,
+            "key": "cache-version"
+          },
+          "self-hosted": {
+            "line": 34,
+            "key": "self-hosted"
+          },
+          "windows-toolchain": {
+            "line": 39,
+            "key": "windows-toolchain"
+          },
+          "token": {
+            "line": 47,
+            "key": "token"
+          }
+        },
+        "using_anchor": {
+          "line": 58,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Setup Ruby, JRuby and TruffleRuby",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Download a prebuilt Ruby and add it to the PATH in 5 seconds",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "path": "action.yml"
+      },
+      "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "provenance": {
+        "id": "T05",
+        "alias": "ruby/setup-ruby",
+        "path": "action.yml",
+        "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+        "expected_repo_id": 231208785,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 231208785,
+        "full_name": "ruby/setup-ruby",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "size": 3557,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "Setup Ruby, JRuby and TruffleRuby",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Download a prebuilt Ruby and add it to the PATH in 5 seconds",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+    },
+    {
+      "repo": "actions/setup-ruby",
+      "repo_id": 193955944,
+      "canonical_repo": "actions/setup-ruby",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "ruby-version",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "bundler-cache",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "reason": "archive status unknown/ineligible"
+    }
+  ],
+  "selected": 231208785,
+  "selected_dossier": {
+    "repo": "ruby/setup-ruby",
+    "repo_id": 231208785,
+    "canonical_repo": "ruby/setup-ruby",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "ruby-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 8,
+          "key": "ruby-version"
+        }
+      },
+      {
+        "key": "bundler-cache",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 25,
+          "key": "bundler-cache"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+      "size": 3557,
+      "inputs": [
+        "ruby-version",
+        "rubygems",
+        "bundler",
+        "bundler-cache",
+        "working-directory",
+        "cache-version",
+        "self-hosted",
+        "windows-toolchain",
+        "token"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "ruby-version": {
+          "line": 8,
+          "key": "ruby-version"
+        },
+        "rubygems": {
+          "line": 11,
+          "key": "rubygems"
+        },
+        "bundler": {
+          "line": 18,
+          "key": "bundler"
+        },
+        "bundler-cache": {
+          "line": 25,
+          "key": "bundler-cache"
+        },
+        "working-directory": {
+          "line": 28,
+          "key": "working-directory"
+        },
+        "cache-version": {
+          "line": 30,
+          "key": "cache-version"
+        },
+        "self-hosted": {
+          "line": 34,
+          "key": "self-hosted"
+        },
+        "windows-toolchain": {
+          "line": 39,
+          "key": "windows-toolchain"
+        },
+        "token": {
+          "line": 47,
+          "key": "token"
+        }
+      },
+      "using_anchor": {
+        "line": 58,
+        "key": "using"
+      },
+      "purpose_fields": [
+        {
+          "key": "name",
+          "value": "Setup Ruby, JRuby and TruffleRuby",
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "key": "description",
+          "value": "Download a prebuilt Ruby and add it to the PATH in 5 seconds",
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+      "path": "action.yml"
+    },
+    "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+    "provenance": {
+      "id": "T05",
+      "alias": "ruby/setup-ruby",
+      "path": "action.yml",
+      "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "expected_repo_id": 231208785,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 231208785,
+      "full_name": "ruby/setup-ruby",
+      "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+      "size": 3557,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "purpose": {
+      "status": "DECLARED_PURPOSE_MATCH",
+      "matches": [
+        true,
+        true
+      ],
+      "fields": [
+        {
+          "key": "name",
+          "value": "Setup Ruby, JRuby and TruffleRuby",
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "key": "description",
+          "value": "Download a prebuilt Ruby and add it to the PATH in 5 seconds",
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "ruby setup in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:34.651Z",
+      "elapsed_ms": 1056,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "ruby/setup-ruby",
+            "rank": 1,
+            "search_id": 231208785,
+            "url": "https://github.com/ruby/setup-ruby",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "actions/setup-ruby",
+            "rank": 2,
+            "search_id": 193955944,
+            "url": "https://github.com/actions/setup-ruby",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "fastruby/setup",
+            "rank": 3,
+            "search_id": 22820085,
+            "url": "https://github.com/fastruby/setup",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "sylwiavargas/Ruby-CLI-Setup",
+            "rank": 4,
+            "search_id": 225485566,
+            "url": "https://github.com/sylwiavargas/Ruby-CLI-Setup",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "mhartl/rails_tutorial_sublime_text",
+            "rank": 5,
+            "search_id": 3920453,
+            "url": "https://github.com/mhartl/rails_tutorial_sublime_text",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "rubyworks/setup",
+            "rank": 6,
+            "search_id": 288911,
+            "url": "https://github.com/rubyworks/setup",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "ruby/setup-ruby-pkgs",
+            "rank": 7,
+            "search_id": 243428768,
+            "url": "https://github.com/ruby/setup-ruby-pkgs",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "gurgeous/teleport",
+            "rank": 8,
+            "search_id": 2054055,
+            "url": "https://github.com/gurgeous/teleport",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"bundler-cache\" ruby",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:35.708Z",
+      "elapsed_ms": 1335,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 2,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "ruby/setup-ruby",
+            "rank": 2,
+            "search_id": 231208785,
+            "url": "https://github.com/ruby/setup-ruby/blob/d04e0ade5751d863a3a446549819cebffb0a6973/action.yml",
+            "source_pin": {
+              "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+              "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+              "path": "action.yml"
+            },
+            "description": "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds"
+          },
+          {
+            "repo": "lewagon/wait-on-check-action",
+            "rank": 3,
+            "search_id": 263061178,
+            "url": "https://github.com/lewagon/wait-on-check-action/blob/acaebe18e097aa5da1ff1207ab29a6cc4ec5078b/action.yml",
+            "source_pin": {
+              "commit": "acaebe18e097aa5da1ff1207ab29a6cc4ec5078b",
+              "blob_sha": "ee6d67301b2f34d1e293948b2ce763b8e37a3181",
+              "path": "action.yml"
+            },
+            "description": "Pause until a job in another workflow completes successfully."
+          }
+        ],
+        "total_count": 725,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml ruby setup in:file",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:37.043Z",
+      "elapsed_ms": 1606,
+      "search": {
+        "channel": "code",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 0,
+        "within_duplicates": 0,
+        "short": [],
+        "total_count": 1468,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "ruby/setup-ruby"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:38.650Z",
+      "elapsed_ms": 990,
+      "metadata": {
+        "id": 231208785,
+        "name": "ruby/setup-ruby",
+        "branch": "master",
+        "archived": false,
+        "stars": 1016,
+        "forks": 382,
+        "subscribers": 32,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "actions/setup-ruby"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:39.640Z",
+      "elapsed_ms": 763,
+      "metadata": {
+        "id": 193955944,
+        "name": "actions/setup-ruby",
+        "branch": "main",
+        "archived": true,
+        "stars": 189,
+        "forks": 71,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "sylwiavargas/Ruby-CLI-Setup"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:40.403Z",
+      "elapsed_ms": 760,
+      "metadata": {
+        "id": 225485566,
+        "name": "sylwiavargas/Ruby-CLI-Setup",
+        "branch": "main",
+        "archived": false,
+        "stars": 10,
+        "forks": 75,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "ruby/setup-ruby",
+        "path": "action.yml",
+        "commit": "d04e0ade5751d863a3a446549819cebffb0a6973"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:04:41.164Z",
+      "elapsed_ms": 710,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "ab758fba00a0f953b9dafd4b68c3e5bd063a2bde",
+        "size": 3557,
+        "inputs": [
+          "ruby-version",
+          "rubygems",
+          "bundler",
+          "bundler-cache",
+          "working-directory",
+          "cache-version",
+          "self-hosted",
+          "windows-toolchain",
+          "token"
+        ],
+        "using": "node24",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Setup Ruby, JRuby and TruffleRuby",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Download a prebuilt Ruby and add it to the PATH in 5 seconds",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "ee60156cf911dc986ed03fe4dd498b8b2482c430",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
