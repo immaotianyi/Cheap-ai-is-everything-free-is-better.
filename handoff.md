@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: b5c9e9accacebf75e462ea3855d591ec381e9e7f. R08 third reference setup regression batch 1 completed.
+Last verified parent: bd0170ed3104ea5617196f468df25e85ca66123b. R08 third reference setup regression batch 2 completed.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -39,3 +39,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## R08 reference regression batch 1
 [{"id":"C01","pass":true,"blob":"12b47b6973d9c4b17b6d2a2bb4279646af493b4f"},{"id":"C02","pass":true,"blob":"ef58e69919a94e6a823d333159fad95e2720c896"},{"id":"C03","pass":true,"blob":"3a0856d087970aff853a0b7c6152903391f054ea"},{"id":"C04","pass":true,"blob":"238c588060bdb939d6c3f446443f6eaf48084a5b"},{"id":"T01","pass":true,"blob":"bda521dd16ae7fae8985c8b08db799bd9e622df3"},{"id":"T02","pass":true,"blob":"1d72ba088efaf1889aa8f508725f43524fd8ffca"}]. Next exact action: remaining T03–T07 pinned files, no retry. If any regression fails, no scored promotion.
+
+## R08 reference regression batch 2
+[{"id":"T03","pass":true,"blob":"6ac9c265d6669673b2a485532160e0c6ad6c2c65","using":"composite"},{"id":"T04","pass":true,"blob":"e0045037137f6b570e46d6536c701f80350b8686","using":"node20"},{"id":"T05","pass":true,"blob":"2a0ecf19e8d0087dd2e5d1785dcf764811e79fae","using":"node20"},{"id":"T06","pass":true,"blob":"7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26","using":"node20"},{"id":"T07","pass":true,"blob":"f0b2c5066dd5e752990bc69b0109e84563bc8db1","using":"composite"}]. Next: combine frozen 11 references, freeze native judge and calibration schedule, then execute actual searches. Old failures remain immutable.

@@ -1,0 +1,432 @@
+{
+  "policy_commit": "b5c9e9accacebf75e462ea3855d591ec381e9e7f",
+  "module_blob": "f2b96850f15d931ef792d06ed2829296baed2bd4",
+  "rows": [
+    {
+      "id": "T03",
+      "repo": "sigstore/cosign-installer",
+      "commit": "59acb6260d9c0ba8f4a2f9d9b48431a222b68e20",
+      "expected_blob": "6ac9c265d6669673b2a485532160e0c6ad6c2c65",
+      "attempts": 1,
+      "pass": true,
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "6ac9c265d6669673b2a485532160e0c6ad6c2c65",
+        "size": 12056,
+        "inputs": [
+          "cosign-release",
+          "install-dir",
+          "use-sudo"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "cosign-release": {
+            "line": 10,
+            "key": "cosign-release"
+          },
+          "install-dir": {
+            "line": 14,
+            "key": "install-dir"
+          },
+          "use-sudo": {
+            "line": 18,
+            "key": "use-sudo"
+          }
+        },
+        "using_anchor": {
+          "line": 23,
+          "key": "using"
+        }
+      },
+      "status": "FROZEN"
+    },
+    {
+      "id": "T04",
+      "repo": "docker/build-push-action",
+      "commit": "0565240e2d4ab88bba5387d719585280857ece09",
+      "expected_blob": "e0045037137f6b570e46d6536c701f80350b8686",
+      "attempts": 1,
+      "pass": true,
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "e0045037137f6b570e46d6536c701f80350b8686",
+        "size": 3697,
+        "inputs": [
+          "add-hosts",
+          "allow",
+          "attests",
+          "build-args",
+          "build-contexts",
+          "builder",
+          "cache-from",
+          "cache-to",
+          "cgroup-parent",
+          "context",
+          "file",
+          "labels",
+          "load",
+          "network",
+          "no-cache",
+          "no-cache-filters",
+          "outputs",
+          "platforms",
+          "provenance",
+          "pull",
+          "push",
+          "sbom",
+          "secrets",
+          "secret-files",
+          "shm-size",
+          "ssh",
+          "tags",
+          "target",
+          "ulimit",
+          "github-token"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "add-hosts": {
+            "line": 10,
+            "key": "add-hosts"
+          },
+          "allow": {
+            "line": 13,
+            "key": "allow"
+          },
+          "attests": {
+            "line": 16,
+            "key": "attests"
+          },
+          "build-args": {
+            "line": 19,
+            "key": "build-args"
+          },
+          "build-contexts": {
+            "line": 22,
+            "key": "build-contexts"
+          },
+          "builder": {
+            "line": 25,
+            "key": "builder"
+          },
+          "cache-from": {
+            "line": 28,
+            "key": "cache-from"
+          },
+          "cache-to": {
+            "line": 31,
+            "key": "cache-to"
+          },
+          "cgroup-parent": {
+            "line": 34,
+            "key": "cgroup-parent"
+          },
+          "context": {
+            "line": 37,
+            "key": "context"
+          },
+          "file": {
+            "line": 40,
+            "key": "file"
+          },
+          "labels": {
+            "line": 43,
+            "key": "labels"
+          },
+          "load": {
+            "line": 46,
+            "key": "load"
+          },
+          "network": {
+            "line": 50,
+            "key": "network"
+          },
+          "no-cache": {
+            "line": 53,
+            "key": "no-cache"
+          },
+          "no-cache-filters": {
+            "line": 57,
+            "key": "no-cache-filters"
+          },
+          "outputs": {
+            "line": 60,
+            "key": "outputs"
+          },
+          "platforms": {
+            "line": 63,
+            "key": "platforms"
+          },
+          "provenance": {
+            "line": 66,
+            "key": "provenance"
+          },
+          "pull": {
+            "line": 69,
+            "key": "pull"
+          },
+          "push": {
+            "line": 73,
+            "key": "push"
+          },
+          "sbom": {
+            "line": 77,
+            "key": "sbom"
+          },
+          "secrets": {
+            "line": 80,
+            "key": "secrets"
+          },
+          "secret-files": {
+            "line": 83,
+            "key": "secret-files"
+          },
+          "shm-size": {
+            "line": 86,
+            "key": "shm-size"
+          },
+          "ssh": {
+            "line": 89,
+            "key": "ssh"
+          },
+          "tags": {
+            "line": 92,
+            "key": "tags"
+          },
+          "target": {
+            "line": 95,
+            "key": "target"
+          },
+          "ulimit": {
+            "line": 98,
+            "key": "ulimit"
+          },
+          "github-token": {
+            "line": 101,
+            "key": "github-token"
+          }
+        },
+        "using_anchor": {
+          "line": 115,
+          "key": "using"
+        }
+      },
+      "status": "FROZEN"
+    },
+    {
+      "id": "T05",
+      "repo": "actions/upload-artifact",
+      "commit": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "expected_blob": "2a0ecf19e8d0087dd2e5d1785dcf764811e79fae",
+      "attempts": 1,
+      "pass": true,
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "2a0ecf19e8d0087dd2e5d1785dcf764811e79fae",
+        "size": 3159,
+        "inputs": [
+          "name",
+          "path",
+          "if-no-files-found",
+          "retention-days",
+          "compression-level",
+          "overwrite",
+          "include-hidden-files"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "name": {
+            "line": 5,
+            "key": "name"
+          },
+          "path": {
+            "line": 8,
+            "key": "path"
+          },
+          "if-no-files-found": {
+            "line": 11,
+            "key": "if-no-files-found"
+          },
+          "retention-days": {
+            "line": 20,
+            "key": "retention-days"
+          },
+          "compression-level": {
+            "line": 26,
+            "key": "compression-level"
+          },
+          "overwrite": {
+            "line": 37,
+            "key": "overwrite"
+          },
+          "include-hidden-files": {
+            "line": 43,
+            "key": "include-hidden-files"
+          }
+        },
+        "using_anchor": {
+          "line": 68,
+          "key": "using"
+        }
+      },
+      "status": "FROZEN"
+    },
+    {
+      "id": "T06",
+      "repo": "actions/download-artifact",
+      "commit": "d3f86a106a0bac45b974a628896c90dbdf5c8093",
+      "expected_blob": "7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26",
+      "attempts": 1,
+      "pass": true,
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "7fc4fb55c7d0c7b198b1c7466e1efd7c7d05fb26",
+        "size": 2137,
+        "inputs": [
+          "name",
+          "artifact-ids",
+          "path",
+          "pattern",
+          "merge-multiple",
+          "github-token",
+          "repository",
+          "run-id"
+        ],
+        "using": "node20",
+        "input_anchors": {
+          "name": {
+            "line": 5,
+            "key": "name"
+          },
+          "artifact-ids": {
+            "line": 8,
+            "key": "artifact-ids"
+          },
+          "path": {
+            "line": 11,
+            "key": "path"
+          },
+          "pattern": {
+            "line": 14,
+            "key": "pattern"
+          },
+          "merge-multiple": {
+            "line": 17,
+            "key": "merge-multiple"
+          },
+          "github-token": {
+            "line": 23,
+            "key": "github-token"
+          },
+          "repository": {
+            "line": 28,
+            "key": "repository"
+          },
+          "run-id": {
+            "line": 33,
+            "key": "run-id"
+          }
+        },
+        "using_anchor": {
+          "line": 42,
+          "key": "using"
+        }
+      },
+      "status": "FROZEN"
+    },
+    {
+      "id": "T07",
+      "repo": "pypa/gh-action-pypi-publish",
+      "commit": "7245906fb61fa33a13554f9d5fb856fe61758086",
+      "expected_blob": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+      "attempts": 1,
+      "pass": true,
+      "evidence": {
+        "status": "DECLARED",
+        "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+        "size": 6501,
+        "inputs": [
+          "user",
+          "password",
+          "repository-url",
+          "repository_url",
+          "packages-dir",
+          "packages_dir",
+          "verify-metadata",
+          "verify_metadata",
+          "skip-existing",
+          "skip_existing",
+          "verbose",
+          "print-hash",
+          "print_hash",
+          "attestations"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "user": {
+            "line": 5,
+            "key": "user"
+          },
+          "password": {
+            "line": 9,
+            "key": "password"
+          },
+          "repository-url": {
+            "line": 12,
+            "key": "repository-url"
+          },
+          "repository_url": {
+            "line": 15,
+            "key": "repository_url"
+          },
+          "packages-dir": {
+            "line": 24,
+            "key": "packages-dir"
+          },
+          "packages_dir": {
+            "line": 28,
+            "key": "packages_dir"
+          },
+          "verify-metadata": {
+            "line": 37,
+            "key": "verify-metadata"
+          },
+          "verify_metadata": {
+            "line": 41,
+            "key": "verify_metadata"
+          },
+          "skip-existing": {
+            "line": 50,
+            "key": "skip-existing"
+          },
+          "skip_existing": {
+            "line": 56,
+            "key": "skip_existing"
+          },
+          "verbose": {
+            "line": 66,
+            "key": "verbose"
+          },
+          "print-hash": {
+            "line": 70,
+            "key": "print-hash"
+          },
+          "print_hash": {
+            "line": 74,
+            "key": "print_hash"
+          },
+          "attestations": {
+            "line": 83,
+            "key": "attestations"
+          }
+        },
+        "using_anchor": {
+          "line": 93,
+          "key": "using"
+        }
+      },
+      "status": "FROZEN"
+    }
+  ],
+  "attempts": 5
+}
