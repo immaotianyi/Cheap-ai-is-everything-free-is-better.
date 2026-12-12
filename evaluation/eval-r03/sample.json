@@ -1,0 +1,195 @@
+{
+  "id": "EVAL-R03",
+  "contract_commit": "20beac213fdb44fa037f927907304f531f0ce1f2",
+  "source": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "observed_blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "records": 4006
+  },
+  "selection_rule": "Use same CSV parser, median and original row order as R02. Exclude all Go groups and any R02 URLs. For each group (language, query), consider first 3 unique URLs. Select the first group per language in file order whose first three have at least one median >=2 and at least one median <2, and all three medians known. Take first four qualifying distinct languages in original group order. If fewer than four, keep available groups, record incomplete and do not replace. Label-stratified diagnostic, not natural prevalence or blind corpus-level holdout; selectors receive no ratings as ranking inputs. Freeze exact sample before fetching targets.",
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Java",
+      "query": "create cookie",
+      "candidates": [
+        {
+          "url": "https://github.com/apache/spark/blob/25ee0474f47d9c30d6f553a7892d9549f91071cf/sql/hive-thriftserver/src/main/java/org/apache/hive/service/cli/thrift/ThriftHttpServlet.java#L281-L296",
+          "first_record_index": 168,
+          "ratings": [
+            {
+              "record_index": 168,
+              "rating": 2
+            }
+          ],
+          "reference_median": 2
+        },
+        {
+          "url": "https://github.com/undertow-io/undertow/blob/87de0b856a7a4ba8faf5b659537b9af07b763263/core/src/main/java/io/undertow/util/Cookies.java#L326-L344",
+          "first_record_index": 309,
+          "ratings": [
+            {
+              "record_index": 309,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        },
+        {
+          "url": "https://github.com/streamsets/datacollector/blob/ea63245ea14d59d5229248387f0628f46131eae5/sso/src/main/java/com/streamsets/lib/security/http/AuthenticationResourceHandler.java#L45-L61",
+          "first_record_index": 683,
+          "ratings": [
+            {
+              "record_index": 683,
+              "rating": 3
+            }
+          ],
+          "reference_median": 3
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "language": "JavaScript",
+      "query": "read text file line by line",
+      "candidates": [
+        {
+          "url": "https://github.com/ota-meshi/eslint-plugin-lodash-template/blob/9ff820d58da1eea47f12a87939e62a23cc07561d/lib/rules/script-indent.js#L209-L222",
+          "first_record_index": 980,
+          "ratings": [
+            {
+              "record_index": 980,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        },
+        {
+          "url": "https://github.com/pwhelan/node-X11-desktop-entry/blob/f793baed231717a340fcb324696ca1197c5a7551/lib/desktop-entry.js#L73-L125",
+          "first_record_index": 1073,
+          "ratings": [
+            {
+              "record_index": 1073,
+              "rating": 3
+            }
+          ],
+          "reference_median": 3
+        },
+        {
+          "url": "https://github.com/samsonjs/batteries/blob/48ca583338a89a9ec344cda7011da92dfc2f6d03/lib/fs/index.js#L106-L111",
+          "first_record_index": 1081,
+          "ratings": [
+            {
+              "record_index": 1081,
+              "rating": 2
+            }
+          ],
+          "reference_median": 2
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "language": "PHP",
+      "query": "string to date",
+      "candidates": [
+        {
+          "url": "https://github.com/ruxon/framework/blob/d6c9a48df41c8564ee1b0455cd09fbe789e6b086/src/Helpers/DateHelper.class.php#L12-L16",
+          "first_record_index": 1304,
+          "ratings": [
+            {
+              "record_index": 1304,
+              "rating": 2
+            }
+          ],
+          "reference_median": 2
+        },
+        {
+          "url": "https://github.com/agentmedia/phine-framework/blob/0b5e24515897bf8e5124ab21b61823987e944959/src/Database/Mysql/Date.php#L43-L49",
+          "first_record_index": 1400,
+          "ratings": [
+            {
+              "record_index": 1400,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        },
+        {
+          "url": "https://github.com/alexdebril/feed-io/blob/e805f342879bcf63daa7b1e0b338f8bc69740aaf/src/FeedIo/Rule/DateTimeBuilder.php#L146-L157",
+          "first_record_index": 1495,
+          "ratings": [
+            {
+              "record_index": 1495,
+              "rating": 3
+            }
+          ],
+          "reference_median": 3
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "language": "Python",
+      "query": "sorting multiple arrays based on another arrays sorted order",
+      "candidates": [
+        {
+          "url": "https://github.com/JoseAntFer/pyny3d/blob/fb81684935a24f7e50c975cb4383c81a63ab56df/pyny3d/utils.py#L8-L33",
+          "first_record_index": 1613,
+          "ratings": [
+            {
+              "record_index": 1613,
+              "rating": 2
+            },
+            {
+              "record_index": 2045,
+              "rating": 2
+            },
+            {
+              "record_index": 2880,
+              "rating": 3
+            }
+          ],
+          "reference_median": 2
+        },
+        {
+          "url": "https://github.com/google/prettytensor/blob/75daa0b11252590f548da5647addc0ea610c4c45/prettytensor/tutorial/data_utils.py#L82-L89",
+          "first_record_index": 1706,
+          "ratings": [
+            {
+              "record_index": 1706,
+              "rating": 1
+            },
+            {
+              "record_index": 3590,
+              "rating": 2
+            }
+          ],
+          "reference_median": 1.5
+        },
+        {
+          "url": "https://github.com/pandas-dev/pandas/blob/9feb3ad92cc0397a04b665803a49299ee7aa1037/pandas/core/indexes/multi.py#L292-L350",
+          "first_record_index": 1794,
+          "ratings": [
+            {
+              "record_index": 1794,
+              "rating": 0
+            },
+            {
+              "record_index": 3424,
+              "rating": 1
+            }
+          ],
+          "reference_median": 0.5
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "source_reads_before_freeze": 0,
+  "dataset_read_attempts": 1,
+  "excluded_r02_urls": 12
+}
