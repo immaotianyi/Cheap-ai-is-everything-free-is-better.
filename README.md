@@ -18,6 +18,12 @@ Popularity is a useful starting point, not proof of quality. A GitHub star canno
 
 The design centers on **Inflection**: observe a discrepancy, identify a testable cause, compare corrective candidates, validate the improvement and encode the accepted change in rules, code, tests or governed knowledge. The process must terminate under a frozen goal and finite budget. Self-improvement is an architectural objective, not a claim of demonstrated autonomous learning.
 
+## Current method — whole-version Snowball
+
+Every round evolves the **complete incumbent**, not separate modules in sequence. The incumbent seeks external mechanisms, papers, evidence and counterexamples, constructs a complete challenger, and compares both against the same frozen external evaluation. Keep the incumbent on insufficient wins, critical regressions or missing evidence. A rejected challenger contributes verified failures rather than an automatic upgrade. Channel credit and even methodological assumptions are Inflection inputs.
+
+See [SNOWBALL.md](SNOWBALL.md) and [R01](experiments/snowball-r01/README.md). R01 executed two bounded synthetic comparisons (36/60 wins, retain; 58/60, simulation eligibility only), plus 20 boundary tests. Actual champion 0.3.1-preprod remains unchanged; real preproduction is not demonstrated.
+
 ## Project status
 
 | Item | Verified baseline / boundary |
@@ -79,7 +85,9 @@ Use a new or empty output directory. Preserve run1 as historical evidence. The v
 |---|---|
 | [AGENTS.md](AGENTS.md) | Mandatory working conventions for incoming development agents |
 | [Handoff](desf-preprod/handoff.md) | High-fidelity project context, user goals, decisions, source evidence, failure history and next steps |
-| [Roadmap](ROADMAP.md) | Staged development toward the user-defined preproduction gate |
+| [Snowball Protocol](SNOWBALL.md) | Complete-version competition and channel credit |
+| [R01 experiment](experiments/snowball-r01/README.md) | Reproducible synthetic replay, not a release |
+| [Roadmap](ROADMAP.md) | Whole-version capability coverage and acceptance gate |
 | [Frozen contract](desf-preprod/contract.json) | Exact current scope, limits and acceptance checks |
 | [Core implementation](desf-preprod/desf/core.py) / [CLI](desf-preprod/desf/__main__.py) | Executable offline selection and review |
 | [Tests](desf-preprod/tests/test_core.py) / [Frozen cases](desf-preprod/fixtures/frozen_cases.json) | Existing regression evidence |

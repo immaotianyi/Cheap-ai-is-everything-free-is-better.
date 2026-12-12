@@ -9,6 +9,10 @@ Read [the complete handoff](desf-preprod/handoff.md), [the roadmap](ROADMAP.md),
 - Selection applies to external candidates, internal actions, and selection methods themselves. Inflection means a real discrepancy, testable root-cause hypothesis, competing improvements, validation, and internalization into future behavior.
 - Set finite limits before research. The original run stopped at two recorded iterations and one meta-update. A new task requires a new contract and budget, not an unbounded continuation.
 
+## Governing protocol: whole-version snowball
+
+Read [SNOWBALL.md](SNOWBALL.md). It supersedes the previous serial interpretation of M1–M5. Every round carries the complete champion and reports every capability axis, even when changes target a single observed problem. Use a frozen common evaluator; incumbent and challenger cross-audits are diagnostic, not self-judging release verdicts. The initial paired-task promotion threshold is 70% strict wins with ties in the denominator, meaningful gain, bounded losses, critical vetoes and independent evidence. Preserve the champion on failure or uncertainty; use verified losses for Inflection. Do not adopt a simulated winner as an operational baseline. Rate channels by contextual evidence and real costs; preserve useful counterexamples, exploration, scope, recheck and actual approval. Treat the user's methodological assumptions and our defaults as falsifiable hypotheses. Stop on absolute preproduction acceptance, evidence-based falsification of a registered premise, or explicit bounded inconclusive handoff. Never hide a budget stop as success.
+
 ## Engineering rules
 
 1. Freeze the task, candidate requirements, evidence denominator, evaluation metrics, negative cases, budget, and acceptance criteria before running the experiment.
