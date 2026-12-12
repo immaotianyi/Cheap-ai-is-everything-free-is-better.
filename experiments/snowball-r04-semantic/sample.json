@@ -1,0 +1,171 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "contract_commit": "6d55fa7ec1a7177bca4fdb4a09157b54171f37aa",
+  "dataset_blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+  "dataset_read_attempts": 1,
+  "dataset_records": 4006,
+  "excluded_queries": 13,
+  "excluded_urls": 48,
+  "filters": {
+    "prior_query_or_url": 538,
+    "invalid_or_long_locator": 73,
+    "unknown_rating": 0,
+    "valid_rows": 3395
+  },
+  "eligible_groups": 191,
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "encode url",
+      "candidates": [
+        {
+          "id": "T01-C1",
+          "url": "https://github.com/hoisie/web/blob/a498c022b2c0babab2bf9c0400754190b24c8c39/helpers.go#L47-L57"
+        },
+        {
+          "id": "T01-C2",
+          "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/oauthserver/oauth/external/handler.go#L339-L341"
+        },
+        {
+          "id": "T01-C3",
+          "url": "https://github.com/segmentio/objconv/blob/7a1d7b8e6f3551b30751e6b2ea6bae500883870e/adapters/net/url/encode.go#L10-L13"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "language": "Java",
+      "query": "confusion matrix",
+      "candidates": [
+        {
+          "id": "T02-C1",
+          "url": "https://github.com/qsardb/qsardb-common/blob/6c5e8e79294bf2b634fb9c1debd5c0b081cc83e1/statistics/src/main/java/org/qsardb/statistics/ClassificationStatistics.java#L68-L81"
+        },
+        {
+          "id": "T02-C2",
+          "url": "https://github.com/ixa-ehu/ixa-pipe-ml/blob/c817fa1e40e96ed15fc79d22c3a7c25f1a40d172/src/main/java/eus/ixa/ixa/pipe/ml/eval/DetailedEvaluationListener.java#L379-L402"
+        },
+        {
+          "id": "T02-C3",
+          "url": "https://github.com/jdmp/java-data-mining-package/blob/74e4516b0b7ba8931b71d54d44332e120f675ca9/jdmp-core/src/main/java/org/jdmp/core/algorithm/classification/mlp/MultiLayerNetwork.java#L250-L266"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "language": "JavaScript",
+      "query": "all permutations of a list",
+      "candidates": [
+        {
+          "id": "T03-C1",
+          "url": "https://github.com/cosmn/node-permutater/blob/9d057089047d7c36c835d18b3dd0b3306ff09117/index.js#L3-L63"
+        },
+        {
+          "id": "T03-C2",
+          "url": "https://github.com/observing/square/blob/0a801de3815526d0d5231976f666e97674312de2/plugins/minify.js#L266-L312"
+        },
+        {
+          "id": "T03-C3",
+          "url": "https://github.com/veritone/veritone-sdk/blob/ebe4ad5774c487823925e4083cf34f0e7eef8063/packages/veritone-functional-permissions/util.js#L2-L21"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "language": "PHP",
+      "query": "convert decimal to hex",
+      "candidates": [
+        {
+          "id": "T04-C1",
+          "url": "https://github.com/titledk/silverstripe-calendar/blob/afba392d26f28d6e5c9a44765eab5a3a171cc850/code/libs/colorpool/Color.php#L93-L99"
+        },
+        {
+          "id": "T04-C2",
+          "url": "https://github.com/brick/math/blob/5f1fff59b3413c9dafa67b9c4571c1df1898fac2/src/Internal/Calculator.php#L649-L670"
+        },
+        {
+          "id": "T04-C3",
+          "url": "https://github.com/ionux/phactor/blob/667064d3930e043fd78abed9a2324aee52466fa5/src/BC.php#L274-L283"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "language": "Python",
+      "query": "buffered file reader read text",
+      "candidates": [
+        {
+          "id": "T05-C1",
+          "url": "https://github.com/saghul/evergreen/blob/22f22f45892f397c23c3e09e6ea1ad4c00b3add8/evergreen/io/stream.py#L96-L102"
+        },
+        {
+          "id": "T05-C2",
+          "url": "https://github.com/internetarchive/warc/blob/8f05a000a23bbd6501217e37cfd862ffdf19da7f/warc/warc.py#L260-L263"
+        },
+        {
+          "id": "T05-C3",
+          "url": "https://github.com/LionelAuroux/pyrser/blob/f153a97ef2b6bf915a1ed468c0252a9a59b754d5/pyrser/parsing/base.py#L314-L327"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "language": "Ruby",
+      "query": "convert string to number",
+      "candidates": [
+        {
+          "id": "T06-C1",
+          "url": "https://github.com/uken/fluent-plugin-elasticsearch/blob/9f9e51ddd012acb36c7f9d7a16e00970004098bc/lib/fluent/plugin/out_elasticsearch.rb#L384-L387"
+        },
+        {
+          "id": "T06-C2",
+          "url": "https://github.com/rubycoco/record/blob/f0b6b8f9edbff4f2cd31278029cd0135906bcab2/lib/record/field.rb#L56-L79"
+        },
+        {
+          "id": "T06-C3",
+          "url": "https://github.com/khiemns54/takenoko/blob/5105f32fcf6b39c0e63e61935d372851de665b54/lib/takenoko/google_client.rb#L129-L132"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "language": "Go",
+      "query": "filter array",
+      "candidates": [
+        {
+          "id": "T07-C1",
+          "url": "https://github.com/koron/go-dproxy/blob/fd990aff3734271e213a87f118319cf104bb2dd6/set.go#L90-L101"
+        },
+        {
+          "id": "T07-C2",
+          "url": "https://github.com/asaskevich/govalidator/blob/f61b66f89f4a311bef65f13e575bcf1a2ffadda6/arrays.go#L39-L47"
+        },
+        {
+          "id": "T07-C3",
+          "url": "https://github.com/rsc/pdf/blob/c47d69cf462f804ff58ca63c61a8fb2aed76587e/read.go#L793-L819"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "language": "Java",
+      "query": "convert html to pdf",
+      "candidates": [
+        {
+          "id": "T08-C1",
+          "url": "https://github.com/ukase/ukase/blob/30f69cd2f950e15308b19a0ba788eb309933a4f4/core/src/main/java/com/github/ukase/service/PdfRenderer.java#L43-L59"
+        },
+        {
+          "id": "T08-C2",
+          "url": "https://github.com/alkacon/opencms-core/blob/bc104acc75d2277df5864da939a1f2de5fdee504/src-modules/org/opencms/workplace/tools/searchindex/A_CmsEditSearchIndexDialog.java#L325-L336"
+        },
+        {
+          "id": "T08-C3",
+          "url": "https://github.com/nguyenq/tess4j/blob/cfcd4a8a44042f150b4aaf7bdf5ffc485a2236e1/src/main/java/net/sourceforge/tess4j/util/PdfUtilities.java#L39-L50"
+        }
+      ]
+    }
+  ],
+  "source_reads_before_freeze": 0
+}
