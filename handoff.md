@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 1737f2b3f8cefc8cd27c54e905870233067fc49d. R08 reference batch 1 recorded; 10 controlled workflow self-tests passed.
+Last verified parent: 06645dc52336e60fcd1071e13397bf868feb2a78. R08 reference batch 2 recorded.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -21,3 +21,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## R08 reference batch 1
 [{"id":"C01","status":"FROZEN","repo":"actions/setup-go","commit":"7b8cf10d4e4a01d4992d18a89f4d7dc5a3e6d6f4","required":["go-version"],"inputs":7,"using":"node16","errors":[]},{"id":"C02","status":"FROZEN","repo":"actions/setup-node","commit":"49933ea5288caeca8642d1e84afbd3f7d6820020","required":["node-version","cache"],"inputs":12,"using":"node20","errors":[]},{"id":"C03","status":"FROZEN","repo":"docker/login-action","commit":"343f7c4344506bcbf9b4de18042ae17996df046d","required":["registry","username","password"],"inputs":5,"using":"node20","errors":[]},{"id":"C04","status":"FROZEN","repo":"docker/metadata-action","commit":"96383f45573cb7f253c731d3b3ab81c87ef81934","required":["images"],"inputs":9,"using":"node20","errors":[]}]. Next: reference batch 2 T01–T04, then batch 3 T05–T07. No policy searches run. Preserve any blocked reference.
+
+## R08 reference batch 2
+[{"id":"T01","status":"FROZEN","repo":"actions/setup-python","commit":"3542bca2639a428e1796aaa6a2ffef0c0f575566","required":["python-version"],"inputs":5,"using":"node16","errors":[]},{"id":"T02","status":"FROZEN","repo":"actions/setup-java","commit":"cf277c60eb25467037889841efdb72551f06f6c3","required":["java-version","distribution","server-id","settings-path"],"inputs":20,"using":"node20","errors":[]},{"id":"T03","status":"FROZEN","repo":"sigstore/cosign-installer","commit":"59acb6260d9c0ba8f4a2f9d9b48431a222b68e20","required":["cosign-release"],"inputs":3,"using":"composite","errors":[]},{"id":"T04","status":"FROZEN","repo":"docker/build-push-action","commit":"0565240e2d4ab88bba5387d719585280857ece09","required":["context","push","tags","labels","cache-from","cache-to"],"inputs":30,"using":"node20","errors":[]}]. Next: reference batch 3 T05–T07. No policy searches run. Preserve any blocked reference.
