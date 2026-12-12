@@ -1,0 +1,46 @@
+{
+  "id": "EVAL-R02",
+  "parent": "50c88eb30ebd08cbd7e8af678f79a8fa57dee3b6",
+  "protocol": "SEP v0.1",
+  "hypothesis_family": "SOURCE_LOCATOR_BINDING",
+  "attempt": 2,
+  "max_attempts": 3,
+  "scope": "narrow locator reachability/bounds on naturally authored external code-search candidates; independently labelled relevance is a separate task outcome. No claim of complete excerpt/blob validation: CSV does not contain those fields. No full-system Snowball competition.",
+  "data": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "source": "https://github.com/github/CodeSearchNet/tree/106e827405c968597da938f6b373d30183918869",
+    "reference": "published human relevance judgments 0–3; labels are external, not produced by SIEVE. Dataset selected before reading actual rows."
+  },
+  "sampling": {
+    "rule": "Parse RFC4180 CSV. Retain only nonempty language, query and URL; valid label is integer 0–3, invalid/missing label remains UNKNOWN. For each distinct (language, query), take first 3 unique URLs in original file order; take first 4 such groups with at least 3 unique URLs in original file order. No selection by label, locator validity, reachability, repo, or score. Aggregate multiple valid ratings for same (language, query, URL) by median; conflicting labels remain visible. Freeze sampled rows before target source reads. No substitute rows for failures.",
+    "max_tasks": 4,
+    "urls_per_task": 3,
+    "total": 12,
+    "small_sample": "development feasibility only, not generalization or holdout from the full corpus"
+  },
+  "methods": {
+    "baseline_locator": "Syntax-only URL parses pinned GitHub repo/commit/path/inclusive line range; mark BOUND on syntax alone (proxy).",
+    "candidate_locator": "Same syntax + retrieve file at the cited commit and verify requested lines are within actual source bounds. Source unavailable -> UNKNOWN, no fake failure; malformed/out-of-range -> REJECT. No excerpt or expected blob present, so never claim full BOUND; report LOCATOR_RESOLVED only. Exact remote file identity is connector reported.",
+    "baseline_selection": "First URL in original sample order. This is a cheap order proxy, not a complete SIEVE version.",
+    "challenger_selection": "Choose highest count of distinct query tokens also present in URL path tokens, lower original row index breaks ties. No labels used for choice, no source fetch needed. Evaluate both with external median labels. Do not tune rules after seeing results.",
+    "relevance_reference": "Relevance >=2 yields PASS, <2 FAIL, no valid rating UNKNOWN. Report all 4 tasks, strict relevance-label wins/losses/ties; binary outcome separately. The threshold is a proposed local convention, not a calibrated SIEVE release gate."
+  },
+  "budget": {
+    "external_dataset_read_attempts": 1,
+    "upstream_file_read_attempts": 12,
+    "grader_llm_calls": 0,
+    "external_code_execution": 0,
+    "new_dependencies": 0,
+    "retries": 0,
+    "measurement_cost": "count observable connector calls including failures; underlying HTTP/pagination, tokens, money and human effort UNKNOWN. Prior metadata discovery separate setup, not counted as task calls.",
+    "target_source_bytes": "No full third-party code copied into public project; store URLs, reference IDs/labels, reported blob hashes, line counts, dispositions and errors only."
+  },
+  "decision": {
+    "locator": "At least one natural syntax-accepted but demonstrably out-of-range locator, no false rejection of verified in-range, <=12 reads: narrow practical marginal benefit. Source access failures only show inability to validate, not proof of false claim. If none, record INCONCLUSIVE/RETRY, not success. No full excerpt binding or truth inference.",
+    "outcome": "Record ability of independently labelled flat outcome to discriminate predeclared selectors, cost of acquiring external reference, and counterexamples (e.g. valid locator but irrelevant). Even if discriminating, this is feasibility for this retrieval task, not broad metric adoption. If data retrieval is blocked, stop without substituting results."
+  },
+  "critical": "Prior frozen inputs and results unchanged. All UNKNOWN in denominator. No actual Champion promotion; actual preproduction not demonstrated. No broad external search completeness claim."
+}
