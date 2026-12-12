@@ -1,0 +1,17 @@
+{
+  "id": "INFLECTION-R12-KNOWN-SOURCE-ROUTE-001",
+  "state": "SCOPED_COMPETITION_PASSED_PENDING_RECURRENCE",
+  "expected": "Known trusted exact source locator may bypass redundant discovery without sacrificing task-specific E4 evidence.",
+  "observed": {
+    "calibration": "Both routes 4/4; direct 4 calls vs search route 8.",
+    "matched": "7/7 wins, both 7/7 PASS, 1668 records per policy, actual acquisition 14 vs 7 and measured source+data requests 21 vs 14.",
+    "failures": "Initial batch calibration orchestration exceeded tool call limit; preserved UNKNOWN attempted overhead, recovered via bounded per-task commits."
+  },
+  "hypotheses": [
+    "In known official source context, search returns a location already supplied by the task and adds one external call without improving source selection.",
+    "Direct retrieval may fail if locator, version, identity or source proof is stale, missing or incorrect; search and safe UNKNOWN remain necessary.",
+    "Benefit may vanish against a direct/cache baseline or tasks with no known locator. Do not generalize."
+  ],
+  "decision": "Candidate scoped eligible only. Freeze recurrence on original observed overhead + genuinely new actual artifacts; qualify fallback, invalid pins, absent/unknown evidence and no credit leakage before default internalization. Never mutate historical Champion or hashes.",
+  "next": "Run bounded independent recurrence, then if verified make known-official-runtime route choice executable default for that scope only. Subsequent new research must test broader source discovery without known doc hints and credible control."
+}

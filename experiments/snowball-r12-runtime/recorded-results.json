@@ -1,0 +1,866 @@
+{
+  "id": "R12-COMPLETE-RUNTIME-REVIEW-01",
+  "node_version": "v24.22.3",
+  "calibration": {
+    "ledger": {
+      "direct": {
+        "good": 4,
+        "unknown": 0,
+        "attempts": 4
+      },
+      "code": {
+        "good": 4,
+        "unknown": 0,
+        "attempts": 8
+      }
+    },
+    "choice": "direct"
+  },
+  "pairs": [
+    {
+      "id": "U01",
+      "domain": "url",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "URL",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 987,
+            "comments": 146,
+            "passed": 987,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/url.md",
+            "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+            "line": 20,
+            "heading": "## URL strings and URL objects"
+          },
+          "untested_alternatives": [
+            "url.parse"
+          ]
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "URL",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 987,
+            "comments": 146,
+            "passed": 987,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/url.md",
+            "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+            "line": 20,
+            "heading": "## URL strings and URL objects"
+          },
+          "untested_alternatives": [
+            "url.parse"
+          ]
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    },
+    {
+      "id": "U02",
+      "domain": "url",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "domainToASCII",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 87,
+            "comments": 6,
+            "passed": 87,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/url.md",
+            "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+            "line": 1083,
+            "heading": "### `url.domainToASCII(domain)`"
+          },
+          "untested_alternatives": [
+            "URL"
+          ]
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "domainToASCII",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 87,
+            "comments": 6,
+            "passed": 87,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/url.md",
+            "blob_sha": "475bae16be1d2d0e9825e39263c355b87fef1756",
+            "line": 1083,
+            "heading": "### `url.domainToASCII(domain)`"
+          },
+          "untested_alternatives": [
+            "URL"
+          ]
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    },
+    {
+      "id": "M01",
+      "domain": "mime",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "MIMEType",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 77,
+            "comments": 21,
+            "passed": 77,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/util.md",
+            "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+            "line": 1090,
+            "heading": "## Class: `util.MIMEType`"
+          },
+          "untested_alternatives": []
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "MIMEType",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 77,
+            "comments": 21,
+            "passed": 77,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/util.md",
+            "blob_sha": "309428eebdec514c75d02e1be5c88c959decc8fb",
+            "line": 1090,
+            "heading": "## Class: `util.MIMEType`"
+          },
+          "untested_alternatives": []
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    },
+    {
+      "id": "H01",
+      "domain": "hmac",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "createHmac",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 174,
+            "comments": 0,
+            "passed": 174,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 3303,
+            "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+          },
+          "untested_alternatives": [
+            "subtle.verify"
+          ]
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "createHmac",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 174,
+            "comments": 0,
+            "passed": 174,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 3303,
+            "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+          },
+          "untested_alternatives": [
+            "subtle.verify"
+          ]
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    },
+    {
+      "id": "H02",
+      "domain": "hmac",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "createHmac",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 174,
+            "comments": 0,
+            "passed": 174,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 3303,
+            "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+          },
+          "untested_alternatives": [
+            "subtle.verify"
+          ]
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "createHmac",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 174,
+            "comments": 0,
+            "passed": 174,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 3303,
+            "heading": "### `crypto.createHmac(algorithm, key[, options])`"
+          },
+          "untested_alternatives": [
+            "subtle.verify"
+          ]
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    },
+    {
+      "id": "K01",
+      "domain": "hkdf",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "hkdfSync",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 86,
+            "comments": 0,
+            "passed": 86,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 4289,
+            "heading": "### `crypto.hkdfSync(digest, ikm, salt, info, keylen)`"
+          },
+          "untested_alternatives": [
+            "subtle.deriveBits"
+          ]
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "hkdfSync",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 86,
+            "comments": 0,
+            "passed": 86,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 4289,
+            "heading": "### `crypto.hkdfSync(digest, ikm, salt, info, keylen)`"
+          },
+          "untested_alternatives": [
+            "subtle.deriveBits"
+          ]
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    },
+    {
+      "id": "K02",
+      "domain": "hkdf",
+      "arms": {
+        "baseline": {
+          "outcome": "PASS",
+          "api": "hkdfSync",
+          "route": "code",
+          "acquisition": 2,
+          "data_requests": 1,
+          "total": 3,
+          "behavior": {
+            "status": "PASS",
+            "count": 83,
+            "comments": 0,
+            "passed": 83,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 4289,
+            "heading": "### `crypto.hkdfSync(digest, ikm, salt, info, keylen)`"
+          },
+          "untested_alternatives": [
+            "subtle.deriveBits"
+          ]
+        },
+        "candidate": {
+          "outcome": "PASS",
+          "api": "hkdfSync",
+          "route": "direct",
+          "acquisition": 1,
+          "data_requests": 1,
+          "total": 2,
+          "behavior": {
+            "status": "PASS",
+            "count": 83,
+            "comments": 0,
+            "passed": 83,
+            "failures": []
+          },
+          "claims": {
+            "source_binding": "VERIFIED",
+            "declared_interface": "VERIFIED",
+            "capability": "VERIFIED",
+            "licence": "UNKNOWN",
+            "security": "UNKNOWN",
+            "integration": "UNKNOWN"
+          },
+          "adoption": "BLOCKED",
+          "human_approval": "NOT_GIVEN",
+          "source": {
+            "repo": "nodejs/node",
+            "repo_id": 27193779,
+            "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+            "path": "doc/api/crypto.md",
+            "blob_sha": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+            "line": 4289,
+            "heading": "### `crypto.hkdfSync(digest, ikm, salt, info, keylen)`"
+          },
+          "untested_alternatives": [
+            "subtle.deriveBits"
+          ]
+        }
+      },
+      "comparison": "WIN",
+      "cross_audit": {
+        "both_source_and_budget_verified": true,
+        "same_data_pin": true,
+        "selected_api_same": true,
+        "candidate_new_false_acceptance": false
+      }
+    }
+  ],
+  "wins": 7,
+  "losses": 0,
+  "ties": 0,
+  "win_rate": 1,
+  "baseline_pass": 7,
+  "candidate_pass": 7,
+  "costs": {
+    "baseline": {
+      "acquisition": 14,
+      "data": 7,
+      "total": 21
+    },
+    "candidate": {
+      "acquisition": 7,
+      "data": 7,
+      "total": 14
+    }
+  },
+  "source_audit_reads": [
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/url.md",
+      "expected_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+      "status": "BOUND",
+      "actual_blob": "475bae16be1d2d0e9825e39263c355b87fef1756",
+      "size": 57474
+    },
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/util.md",
+      "expected_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+      "status": "BOUND",
+      "actual_blob": "309428eebdec514c75d02e1be5c88c959decc8fb",
+      "size": 103258
+    },
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/crypto.md",
+      "expected_blob": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+      "status": "BOUND",
+      "actual_blob": "eafee87cd532de20409fbf9df46ce4fa190650bb",
+      "size": 197047
+    },
+    {
+      "tag": "independent_source_audit",
+      "repo": "nodejs/node",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "path": "doc/api/webcrypto.md",
+      "expected_blob": "18d17aab78a084dc3191576fbec059db8bb7f026",
+      "status": "BOUND",
+      "actual_blob": "18d17aab78a084dc3191576fbec059db8bb7f026",
+      "size": 47279
+    }
+  ],
+  "data_reads": [
+    {
+      "tag": "U01:baseline",
+      "repo": "web-platform-tests/wpt",
+      "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+      "path": "url/resources/urltestdata.json",
+      "expected_blob": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+      "status": "BOUND",
+      "actual_blob": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+      "size": 252360
+    },
+    {
+      "tag": "U01:candidate",
+      "repo": "web-platform-tests/wpt",
+      "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+      "path": "url/resources/urltestdata.json",
+      "expected_blob": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+      "status": "BOUND",
+      "actual_blob": "9ad1e77fa7706dbe233ad3796f9a78c250e601d4",
+      "size": 252360
+    },
+    {
+      "tag": "U02:baseline",
+      "repo": "web-platform-tests/wpt",
+      "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+      "path": "url/resources/toascii.json",
+      "expected_blob": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+      "status": "BOUND",
+      "actual_blob": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+      "size": 9101
+    },
+    {
+      "tag": "U02:candidate",
+      "repo": "web-platform-tests/wpt",
+      "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+      "path": "url/resources/toascii.json",
+      "expected_blob": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+      "status": "BOUND",
+      "actual_blob": "14a48d0ad13fec1b461eb1a1c23c48e4fd6ced9b",
+      "size": 9101
+    },
+    {
+      "tag": "M01:baseline",
+      "repo": "web-platform-tests/wpt",
+      "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+      "path": "mimesniff/mime-types/resources/mime-types.json",
+      "expected_blob": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+      "status": "BOUND",
+      "actual_blob": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+      "size": 14133
+    },
+    {
+      "tag": "M01:candidate",
+      "repo": "web-platform-tests/wpt",
+      "commit": "3d7a5a5ccb0373abe7072dab20be08072ac99753",
+      "path": "mimesniff/mime-types/resources/mime-types.json",
+      "expected_blob": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+      "status": "BOUND",
+      "actual_blob": "ea5c1a680cffb92b7d25a81c60e4b0986f6999ce",
+      "size": 14133
+    },
+    {
+      "tag": "H01:baseline",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hmac_sha256_test.json",
+      "expected_blob": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+      "status": "BOUND",
+      "actual_blob": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+      "size": 69111
+    },
+    {
+      "tag": "H01:candidate",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hmac_sha256_test.json",
+      "expected_blob": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+      "status": "BOUND",
+      "actual_blob": "19181195d1bfa01ded2ca5620f0aedd0e50dc31f",
+      "size": 69111
+    },
+    {
+      "tag": "H02:baseline",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hmac_sha512_test.json",
+      "expected_blob": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+      "status": "BOUND",
+      "actual_blob": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+      "size": 88023
+    },
+    {
+      "tag": "H02:candidate",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hmac_sha512_test.json",
+      "expected_blob": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+      "status": "BOUND",
+      "actual_blob": "a56fe183738b5bb19d09eb8c36c5f3f7c6218fc7",
+      "size": 88023
+    },
+    {
+      "tag": "K01:baseline",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hkdf_sha256_test.json",
+      "expected_blob": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+      "status": "BOUND",
+      "actual_blob": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+      "size": 92505
+    },
+    {
+      "tag": "K01:candidate",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hkdf_sha256_test.json",
+      "expected_blob": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+      "status": "BOUND",
+      "actual_blob": "5486a4d9d12c0b6f08c2dcc9edf10266a5ca806d",
+      "size": 92505
+    },
+    {
+      "tag": "K02:baseline",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hkdf_sha512_test.json",
+      "expected_blob": "5af15a6bab856552e766c70b085629d66ab8b27a",
+      "status": "BOUND",
+      "actual_blob": "5af15a6bab856552e766c70b085629d66ab8b27a",
+      "size": 141660
+    },
+    {
+      "tag": "K02:candidate",
+      "repo": "C2SP/wycheproof",
+      "commit": "c0cfeee0654850a5f407628a00381e6e685227cd",
+      "path": "testvectors_v1/hkdf_sha512_test.json",
+      "expected_blob": "5af15a6bab856552e766c70b085629d66ab8b27a",
+      "status": "BOUND",
+      "actual_blob": "5af15a6bab856552e766c70b085629d66ab8b27a",
+      "size": 141660
+    }
+  ],
+  "chain_head": "f4bb336f6a2a7e70b3930bdc282fc951cb4a01818b7fb8cc3ce6e74221967807",
+  "chain_events": 32,
+  "native_gate_verified": true,
+  "decision": "SCOPED_ELIGIBLE_PENDING_RECURRENCE",
+  "global_promotion": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "upstream_execution": 0,
+  "provenance": {
+    "checkout": "b0977b3949df6b750613002dfd758c581c3ef2ce",
+    "run_id": 49011063212,
+    "job_id": 150750188741,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49011063212",
+    "contract_blob": "58610262bc6e40c5176fc4a82b463adb6353004e",
+    "schedule_blob": "4cccd59703c6b985fabbd8a06551972e039a3de9",
+    "credit_blob": "86ec0af9786cb2123be5b564a934810d05868dc4",
+    "evaluation_blob": "076a712e41210e331829a81175652cf808b1d647",
+    "inherited_native_tests": 63
+  },
+  "derived": {
+    "behavior_records_per_policy": 1668,
+    "paired_behavior_executions": 3336,
+    "source_request_reduction": 0.5,
+    "end_to_end_measured_request_reduction": 0.3333333333333333,
+    "calibration_requests": 12,
+    "calibration_independent_audit": 4,
+    "evaluation_source_requests": 21,
+    "evaluation_data_requests": 14,
+    "evaluation_independent_audit": 4,
+    "setup_prior_to_policy": "9 discovery metadata/list calls including one 404; seven data schema reads; three official doc metadata/ref/list reads; six directory/schema/harness reads. Initial interrupted calibration attempted request count UNKNOWN. These are setup costs, not policy cost savings."
+  },
+  "limitations": [
+    "Known official runtime source paths supplied identically to both policies. Fixed search-first control is historical scoped envelope, not the actual global DESF Champion and not the strongest direct or cached source baseline.",
+    "Two surfaces share GitHub; all seven use one known official runtime documentation context. Seven artifacts across related URL, MIME, HMAC and HKDF families, not independent general-research population.",
+    "Installed Node v24.22.3 tested; official declaration docs pinned v22.11.0. No claim exact release behavior, full WPT suite, production security, real authenticated origin, license/integration or upstream adoption. HMAC/HKDF tests use public vectors only.",
+    "Both arms selected same APIs and passed same independently pinned data; all strict wins are predeclared cost wins, no claim of quality improvement. Calibration plus audit/setup costs do not disappear; no monetary/token/latency/human savings inferred.",
+    "Source and gate review independently recomputed from actual pinned data; cross_audit field is deterministic common adjudication, not two autonomous agents conducting reciprocal semantic audits.",
+    "Candidate only eligible for this bounded context pending executable default and recurrence. Global M1-M4 joint acceptance still absent."
+  ]
+}

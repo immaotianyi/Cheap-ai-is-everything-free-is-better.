@@ -1,0 +1,30 @@
+{
+  "id": "M1-M4-CHECKPOINT-R12",
+  "based_on": "b0977b3949df6b750613002dfd758c581c3ef2ce",
+  "goal": "GOAL-M1-M4-001",
+  "global_champion": "DESF 0.3.1-preprod",
+  "M0": "VERIFIED_HISTORICAL_NATIVE",
+  "M1": "PARTIAL_SCOPED_ROUTE_CREDIT_VERIFIED",
+  "M2": "PARTIAL_WITH_SCOPED_E4_RUNTIME",
+  "M3": "PARTIAL_SCOPED_COMPETITION_PASSED",
+  "M4": "PARTIAL_PENDING_SCOPED_RECURRENCE",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "r12": {
+    "decision": "SCOPED_ELIGIBLE_PENDING_RECURRENCE",
+    "pairs": 7,
+    "wins": 7,
+    "losses": 0,
+    "baseline_pass": 7,
+    "candidate_pass": 7,
+    "records_per_policy": 1668,
+    "baseline_measured_requests": 21,
+    "candidate_measured_requests": 14,
+    "judge_run": 49011063212
+  },
+  "remaining": [
+    "fresh recurrence and executable internalization in bounded known-source scope",
+    "prospective general research tasks with unknown source discovery and independent reviewed credit",
+    "accepted complete version spanning general scope, independent comparisons and actual recurrence; no aggregation of scoped pilots"
+  ]
+}
