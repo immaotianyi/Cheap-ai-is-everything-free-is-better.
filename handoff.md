@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: e19e4aadbfb9cba100c593b0cd2c065e8fd96173. R09 actual evaluation T03 candidate committed.
+Last verified parent: 08afe21da905d11621f8b87d446e176dca4245d1. R09 actual evaluation T04 baseline committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -46,3 +46,6 @@ Last verified parent: e19e4aadbfb9cba100c593b0cd2c065e8fd96173. R09 actual evalu
 
 ## R09 evaluation T03 candidate
 {"id":"T03","policy":"candidate","attempts":7,"third":"code","selected":"sigstore/cosign-installer","reviewed":[{"repo":"sigstore/cosign-installer","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":[]},{"channel":"code","variant":0,"status":"FETCHED","short":["sheeki03/tirith","sigstore/cosign-installer"]},{"channel":"code","variant":1,"status":"FETCHED","short":["sigstore/cosign-installer","seal-community/cli-action"]}],"errors":[]}. No grading yet. Next: T04–T07 pairs. Same frozen module and ledger.
+
+## R09 evaluation T04 baseline
+{"id":"T04","policy":"baseline","attempts":7,"third":"repo","selected":"docker/build-push-action","reviewed":[{"repo":"docker/build-push-action","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["docker/build-push-action","mr-smithers-excellent/docker-build-push"]},{"channel":"code","variant":0,"status":"FETCHED","short":["docker/build-push-action"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["kdzwinel/Context","anthropics/claude-code-action"]}],"errors":[]}. No grading yet. Next: T04 candidate, remaining T05–T07 pairs. Same frozen module and ledger.

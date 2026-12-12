@@ -1,0 +1,1103 @@
+{
+  "id": "T04",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "docker/build-push-action",
+          "rank": 1,
+          "search_id": 241092383,
+          "url": "https://github.com/docker/build-push-action",
+          "source_pin": null
+        },
+        {
+          "repo": "mr-smithers-excellent/docker-build-push",
+          "rank": 2,
+          "search_id": 215693159,
+          "url": "https://github.com/mr-smithers-excellent/docker-build-push",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 1,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "docker/build-push-action",
+          "rank": 5,
+          "search_id": 241092383,
+          "url": "https://github.com/docker/build-push-action/blob/eba3c53f41943132941a77df39c073d0610f72e0/action.yml",
+          "source_pin": {
+            "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+            "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 3916,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "kdzwinel/Context",
+          "rank": 1,
+          "search_id": 4228613,
+          "url": "https://github.com/kdzwinel/Context",
+          "source_pin": null
+        },
+        {
+          "repo": "anthropics/claude-code-action",
+          "rank": 2,
+          "search_id": 986421638,
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "docker/build-push-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/docker/build-push-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/docker/build-push-action/blob/eba3c53f41943132941a77df39c073d0610f72e0/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+            "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        241092383
+      ]
+    },
+    {
+      "repo": "mr-smithers-excellent/docker-build-push",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/mr-smithers-excellent/docker-build-push",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        215693159
+      ]
+    },
+    {
+      "repo": "kdzwinel/Context",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/kdzwinel/Context",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        4228613
+      ]
+    },
+    {
+      "repo": "anthropics/claude-code-action",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/anthropics/claude-code-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        986421638
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "docker/build-push-action",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/docker/build-push-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/docker/build-push-action/blob/eba3c53f41943132941a77df39c073d0610f72e0/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+            "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        241092383
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 241092383,
+        "name": "docker/build-push-action",
+        "branch": "master",
+        "archived": false,
+        "stars": 5452,
+        "forks": 735,
+        "subscribers": 42,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "mr-smithers-excellent/docker-build-push",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/mr-smithers-excellent/docker-build-push",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        215693159
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 215693159,
+        "name": "mr-smithers-excellent/docker-build-push",
+        "branch": "master",
+        "archived": false,
+        "stars": 319,
+        "forks": 66,
+        "subscribers": 3,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "kdzwinel/Context",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/kdzwinel/Context",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        4228613
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 4228613,
+        "name": "kdzwinel/Context",
+        "branch": "master",
+        "archived": true,
+        "stars": 172,
+        "forks": 47,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null,
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "docker/build-push-action",
+      "repo_id": 241092383,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "mr-smithers-excellent/docker-build-push",
+      "repo_id": 215693159,
+      "priority_interval": [
+        37.5,
+        62.5
+      ]
+    },
+    {
+      "repo": "kdzwinel/Context",
+      "repo_id": 4228613,
+      "priority_interval": [
+        0,
+        25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "docker/build-push-action",
+      "repo_id": 241092383,
+      "canonical_repo": "docker/build-push-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "Apache-2.0",
+      "required": [
+        {
+          "key": "context",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 43,
+            "key": "context"
+          }
+        },
+        {
+          "key": "push",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 79,
+            "key": "push"
+          }
+        },
+        {
+          "key": "tags",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 101,
+            "key": "tags"
+          }
+        },
+        {
+          "key": "labels",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 49,
+            "key": "labels"
+          }
+        },
+        {
+          "key": "cache-from",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 31,
+            "key": "cache-from"
+          }
+        },
+        {
+          "key": "cache-to",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 34,
+            "key": "cache-to"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+        "size": 4028,
+        "inputs": [
+          "add-hosts",
+          "allow",
+          "annotations",
+          "attests",
+          "build-args",
+          "build-contexts",
+          "builder",
+          "cache-from",
+          "cache-to",
+          "call",
+          "cgroup-parent",
+          "context",
+          "file",
+          "labels",
+          "load",
+          "network",
+          "no-cache",
+          "no-cache-filters",
+          "outputs",
+          "platforms",
+          "provenance",
+          "pull",
+          "push",
+          "sbom",
+          "secrets",
+          "secret-envs",
+          "secret-files",
+          "shm-size",
+          "ssh",
+          "tags",
+          "target",
+          "ulimit",
+          "github-token"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "add-hosts": {
+            "line": 10,
+            "key": "add-hosts"
+          },
+          "allow": {
+            "line": 13,
+            "key": "allow"
+          },
+          "annotations": {
+            "line": 16,
+            "key": "annotations"
+          },
+          "attests": {
+            "line": 19,
+            "key": "attests"
+          },
+          "build-args": {
+            "line": 22,
+            "key": "build-args"
+          },
+          "build-contexts": {
+            "line": 25,
+            "key": "build-contexts"
+          },
+          "builder": {
+            "line": 28,
+            "key": "builder"
+          },
+          "cache-from": {
+            "line": 31,
+            "key": "cache-from"
+          },
+          "cache-to": {
+            "line": 34,
+            "key": "cache-to"
+          },
+          "call": {
+            "line": 37,
+            "key": "call"
+          },
+          "cgroup-parent": {
+            "line": 40,
+            "key": "cgroup-parent"
+          },
+          "context": {
+            "line": 43,
+            "key": "context"
+          },
+          "file": {
+            "line": 46,
+            "key": "file"
+          },
+          "labels": {
+            "line": 49,
+            "key": "labels"
+          },
+          "load": {
+            "line": 52,
+            "key": "load"
+          },
+          "network": {
+            "line": 56,
+            "key": "network"
+          },
+          "no-cache": {
+            "line": 59,
+            "key": "no-cache"
+          },
+          "no-cache-filters": {
+            "line": 63,
+            "key": "no-cache-filters"
+          },
+          "outputs": {
+            "line": 66,
+            "key": "outputs"
+          },
+          "platforms": {
+            "line": 69,
+            "key": "platforms"
+          },
+          "provenance": {
+            "line": 72,
+            "key": "provenance"
+          },
+          "pull": {
+            "line": 75,
+            "key": "pull"
+          },
+          "push": {
+            "line": 79,
+            "key": "push"
+          },
+          "sbom": {
+            "line": 83,
+            "key": "sbom"
+          },
+          "secrets": {
+            "line": 86,
+            "key": "secrets"
+          },
+          "secret-envs": {
+            "line": 89,
+            "key": "secret-envs"
+          },
+          "secret-files": {
+            "line": 92,
+            "key": "secret-files"
+          },
+          "shm-size": {
+            "line": 95,
+            "key": "shm-size"
+          },
+          "ssh": {
+            "line": 98,
+            "key": "ssh"
+          },
+          "tags": {
+            "line": 101,
+            "key": "tags"
+          },
+          "target": {
+            "line": 104,
+            "key": "target"
+          },
+          "ulimit": {
+            "line": 107,
+            "key": "ulimit"
+          },
+          "github-token": {
+            "line": 110,
+            "key": "github-token"
+          }
+        },
+        "using_anchor": {
+          "line": 124,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+        "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+        "path": "action.yml"
+      },
+      "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+      "provenance": {
+        "id": "T04",
+        "alias": "docker/build-push-action",
+        "path": "action.yml",
+        "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+        "expected_repo_id": 241092383,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 241092383,
+        "full_name": "docker/build-push-action",
+        "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+        "size": 4028,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 241092383,
+  "selected_dossier": {
+    "repo": "docker/build-push-action",
+    "repo_id": 241092383,
+    "canonical_repo": "docker/build-push-action",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "Apache-2.0",
+    "required": [
+      {
+        "key": "context",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 43,
+          "key": "context"
+        }
+      },
+      {
+        "key": "push",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 79,
+          "key": "push"
+        }
+      },
+      {
+        "key": "tags",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 101,
+          "key": "tags"
+        }
+      },
+      {
+        "key": "labels",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 49,
+          "key": "labels"
+        }
+      },
+      {
+        "key": "cache-from",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 31,
+          "key": "cache-from"
+        }
+      },
+      {
+        "key": "cache-to",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 34,
+          "key": "cache-to"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+      "size": 4028,
+      "inputs": [
+        "add-hosts",
+        "allow",
+        "annotations",
+        "attests",
+        "build-args",
+        "build-contexts",
+        "builder",
+        "cache-from",
+        "cache-to",
+        "call",
+        "cgroup-parent",
+        "context",
+        "file",
+        "labels",
+        "load",
+        "network",
+        "no-cache",
+        "no-cache-filters",
+        "outputs",
+        "platforms",
+        "provenance",
+        "pull",
+        "push",
+        "sbom",
+        "secrets",
+        "secret-envs",
+        "secret-files",
+        "shm-size",
+        "ssh",
+        "tags",
+        "target",
+        "ulimit",
+        "github-token"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "add-hosts": {
+          "line": 10,
+          "key": "add-hosts"
+        },
+        "allow": {
+          "line": 13,
+          "key": "allow"
+        },
+        "annotations": {
+          "line": 16,
+          "key": "annotations"
+        },
+        "attests": {
+          "line": 19,
+          "key": "attests"
+        },
+        "build-args": {
+          "line": 22,
+          "key": "build-args"
+        },
+        "build-contexts": {
+          "line": 25,
+          "key": "build-contexts"
+        },
+        "builder": {
+          "line": 28,
+          "key": "builder"
+        },
+        "cache-from": {
+          "line": 31,
+          "key": "cache-from"
+        },
+        "cache-to": {
+          "line": 34,
+          "key": "cache-to"
+        },
+        "call": {
+          "line": 37,
+          "key": "call"
+        },
+        "cgroup-parent": {
+          "line": 40,
+          "key": "cgroup-parent"
+        },
+        "context": {
+          "line": 43,
+          "key": "context"
+        },
+        "file": {
+          "line": 46,
+          "key": "file"
+        },
+        "labels": {
+          "line": 49,
+          "key": "labels"
+        },
+        "load": {
+          "line": 52,
+          "key": "load"
+        },
+        "network": {
+          "line": 56,
+          "key": "network"
+        },
+        "no-cache": {
+          "line": 59,
+          "key": "no-cache"
+        },
+        "no-cache-filters": {
+          "line": 63,
+          "key": "no-cache-filters"
+        },
+        "outputs": {
+          "line": 66,
+          "key": "outputs"
+        },
+        "platforms": {
+          "line": 69,
+          "key": "platforms"
+        },
+        "provenance": {
+          "line": 72,
+          "key": "provenance"
+        },
+        "pull": {
+          "line": 75,
+          "key": "pull"
+        },
+        "push": {
+          "line": 79,
+          "key": "push"
+        },
+        "sbom": {
+          "line": 83,
+          "key": "sbom"
+        },
+        "secrets": {
+          "line": 86,
+          "key": "secrets"
+        },
+        "secret-envs": {
+          "line": 89,
+          "key": "secret-envs"
+        },
+        "secret-files": {
+          "line": 92,
+          "key": "secret-files"
+        },
+        "shm-size": {
+          "line": 95,
+          "key": "shm-size"
+        },
+        "ssh": {
+          "line": 98,
+          "key": "ssh"
+        },
+        "tags": {
+          "line": 101,
+          "key": "tags"
+        },
+        "target": {
+          "line": 104,
+          "key": "target"
+        },
+        "ulimit": {
+          "line": 107,
+          "key": "ulimit"
+        },
+        "github-token": {
+          "line": 110,
+          "key": "github-token"
+        }
+      },
+      "using_anchor": {
+        "line": 124,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+      "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+      "path": "action.yml"
+    },
+    "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+    "provenance": {
+      "id": "T04",
+      "alias": "docker/build-push-action",
+      "path": "action.yml",
+      "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+      "expected_repo_id": 241092383,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 241092383,
+      "full_name": "docker/build-push-action",
+      "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+      "size": 4028,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "docker build push action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:44:54.832Z",
+      "elapsed_ms": 888,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "docker/build-push-action",
+            "rank": 1,
+            "search_id": 241092383,
+            "url": "https://github.com/docker/build-push-action",
+            "source_pin": null
+          },
+          {
+            "repo": "mr-smithers-excellent/docker-build-push",
+            "rank": 2,
+            "search_id": 215693159,
+            "url": "https://github.com/mr-smithers-excellent/docker-build-push",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"context\" \"push\" \"tags\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:44:55.720Z",
+      "elapsed_ms": 2215,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 1,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "docker/build-push-action",
+            "rank": 5,
+            "search_id": 241092383,
+            "url": "https://github.com/docker/build-push-action/blob/eba3c53f41943132941a77df39c073d0610f72e0/action.yml",
+            "source_pin": {
+              "commit": "eba3c53f41943132941a77df39c073d0610f72e0",
+              "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 3916,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "context action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:44:57.935Z",
+      "elapsed_ms": 1614,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "kdzwinel/Context",
+            "rank": 1,
+            "search_id": 4228613,
+            "url": "https://github.com/kdzwinel/Context",
+            "source_pin": null
+          },
+          {
+            "repo": "anthropics/claude-code-action",
+            "rank": 2,
+            "search_id": 986421638,
+            "url": "https://github.com/anthropics/claude-code-action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "docker/build-push-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:44:59.550Z",
+      "elapsed_ms": 733,
+      "metadata": {
+        "id": 241092383,
+        "name": "docker/build-push-action",
+        "branch": "master",
+        "archived": false,
+        "stars": 5452,
+        "forks": 735,
+        "subscribers": 42,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "Apache-2.0"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "mr-smithers-excellent/docker-build-push"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:45:00.283Z",
+      "elapsed_ms": 733,
+      "metadata": {
+        "id": 215693159,
+        "name": "mr-smithers-excellent/docker-build-push",
+        "branch": "master",
+        "archived": false,
+        "stars": 319,
+        "forks": 66,
+        "subscribers": 3,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "kdzwinel/Context"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:45:01.017Z",
+      "elapsed_ms": 1025,
+      "metadata": {
+        "id": 4228613,
+        "name": "kdzwinel/Context",
+        "branch": "master",
+        "archived": true,
+        "stars": 172,
+        "forks": 47,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": null
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "docker/build-push-action",
+        "path": "action.yml",
+        "commit": "eba3c53f41943132941a77df39c073d0610f72e0"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:45:02.043Z",
+      "elapsed_ms": 921,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "7a1a94d46f66694384cb558b6f164027cdc3b667",
+        "size": 4028,
+        "inputs": [
+          "add-hosts",
+          "allow",
+          "annotations",
+          "attests",
+          "build-args",
+          "build-contexts",
+          "builder",
+          "cache-from",
+          "cache-to",
+          "call",
+          "cgroup-parent",
+          "context",
+          "file",
+          "labels",
+          "load",
+          "network",
+          "no-cache",
+          "no-cache-filters",
+          "outputs",
+          "platforms",
+          "provenance",
+          "pull",
+          "push",
+          "sbom",
+          "secrets",
+          "secret-envs",
+          "secret-files",
+          "shm-size",
+          "ssh",
+          "tags",
+          "target",
+          "ulimit",
+          "github-token"
+        ],
+        "using": "node24"
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}
