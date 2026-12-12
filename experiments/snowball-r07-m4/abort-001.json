@@ -1,0 +1,10 @@
+{
+  "id": "R07-RUN-ABORT-001",
+  "frozen_commit": "64b1aae99c36db7f660297ebacc5c31725e6d96a",
+  "status": "ABORTED_TOOL_CALL_LIMIT",
+  "cause": "Single Code Mode script exceeded maximum tool calls after freezing code and tasks. No complete policy report committed. Some real calls may have occurred; exact count and dispositions unavailable. Do not infer zero cost or task results.",
+  "attempts": "UNKNOWN",
+  "valid_pairs": 0,
+  "decision": "NO_RESULT",
+  "next": "Fresh bounded execution R07-BATCHED-02 with same frozen tasks, policies and evaluator, no request retry within each batch; earlier aborted attempts remain separate unknown cost."
+}

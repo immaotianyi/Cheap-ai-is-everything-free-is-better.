@@ -1,0 +1,40 @@
+{
+  "id": "R07-BATCHED-02",
+  "frozen_commit": "64b1aae99c36db7f660297ebacc5c31725e6d96a",
+  "policy_order": [
+    "baseline",
+    "candidate"
+  ],
+  "batches": [
+    [
+      "T01",
+      "T02",
+      "T03"
+    ],
+    [
+      "T04",
+      "T05",
+      "T06"
+    ],
+    [
+      "T07",
+      "T08",
+      "T10"
+    ],
+    [
+      "T11",
+      "T12",
+      "T13"
+    ],
+    [
+      "T14"
+    ]
+  ],
+  "per_task_limit": 3,
+  "per_policy_limit": 39,
+  "all_pairs": 13,
+  "strict_wins_min": 10,
+  "prior_aborted_cost": "UNKNOWN",
+  "retries": 0,
+  "rule": "Commit each completed batch with both policy traces; no change to code, task membership or scoring. A missing batch or unexpected failure blocks promotion. No live comparison results observed before this schedule."
+}
