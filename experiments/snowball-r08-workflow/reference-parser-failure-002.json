@@ -1,0 +1,83 @@
+{
+  "id": "R08-REFERENCE-PARSER-FAILURE-002",
+  "parent": "2e67ebf02d319938a730d0b157c6701e1f623905",
+  "reference": "experiments/snowball-r08-workflow/reference-repair-result.json",
+  "actual": "Exact release/v1 branch resolved; pinned action.yml bytes and blob hash f0b2c5066dd5e752990bc69b0109e84563bc8db1 verified; simple parser returned UNKNOWN.",
+  "diagnostic_read": {
+    "repository": "pypa/gh-action-pypi-publish",
+    "commit": "7245906fb61fa33a13554f9d5fb856fe61758086",
+    "path": "action.yml",
+    "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+    "attempts": 1,
+    "observed": "inputs includes packages-dir at line 24; runs.using composite at 93; runs.steps starts 94 and indentationless sequence at 95. Parser incorrectly interpreted sequence entry as immediate mapping key."
+  },
+  "hypothesis": "Support only indentless sequence belonging to composite runs.steps without treating nested contents as inputs.",
+  "alternatives": [
+    "Retain UNKNOWN",
+    "Use complete YAML library (new dependency; not needed for this narrow structural check)",
+    "Minimal scoped parser correction with controlled negative tests and re-read all previously frozen references"
+  ],
+  "decision": "Third bounded reference setup qualification. Both complete policies receive identical shared parser before any live search; original failure preserved; no metric/sample/threshold changes.",
+  "tests": [
+    {
+      "name": "simple inputs and runs",
+      "pass": true
+    },
+    {
+      "name": "duplicate input rejected",
+      "pass": true
+    },
+    {
+      "name": "aliases rejected",
+      "pass": true
+    },
+    {
+      "name": "nested keys not input",
+      "pass": true
+    },
+    {
+      "name": "composite indentless steps",
+      "pass": true
+    },
+    {
+      "name": "indentless input list rejected",
+      "pass": true
+    },
+    {
+      "name": "runs sequence without steps rejected",
+      "pass": true
+    },
+    {
+      "name": "noncomposite indentless steps rejected",
+      "pass": true
+    },
+    {
+      "name": "GitHub exact host",
+      "pass": true
+    },
+    {
+      "name": "unsafe redirect",
+      "pass": true
+    },
+    {
+      "name": "zero is metric",
+      "pass": true
+    },
+    {
+      "name": "pre-call budget and dedup",
+      "pass": true
+    },
+    {
+      "name": "context preference",
+      "pass": true
+    },
+    {
+      "name": "required unknown remains unknown",
+      "pass": true
+    }
+  ],
+  "regression": {
+    "max_attempts": 11,
+    "rule": "Re-read exact previously pinned 10 positive reference manifests and T07 exact pinned file, verify full byte blob; compare all prior parsed fields and anchors, require exact equality for old 10; require T07 declared packages-dir and using composite with same blob. No retries or substitute. If any mismatch or failure, stop reference setup qualification and mark R08 blocked; no scored promotion."
+  }
+}

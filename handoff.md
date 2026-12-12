@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 90f045efb06d26cf31468f704668d0def234e008. R08 bounded reference repair completed.
+Last verified parent: 2e67ebf02d319938a730d0b157c6701e1f623905. R08 parser failure diagnosed and shared parser correction frozen before live search.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -33,3 +33,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## R08 reference repair result
 {"id":"T07","status":"BLOCKED_REFERENCE","commit":"7245906fb61fa33a13554f9d5fb856fe61758086","reason":"Error: manifest not proven","attempts":[{"kind":"branches_collection","status":"FETCHED","returned":17,"exact_matches":1},{"kind":"pinned_manifest","status":"FETCHED"}]}. Original setup failure remains immutable. BLOCKED_REFERENCE; do not execute scored competition or invent reference.
+
+## R08 third reference setup qualification
+[Failure and frozen regression](experiments/snowball-r08-workflow/reference-parser-failure-002.json). Source actually contains valid indentless composite runs.steps sequence. 14 controlled self-tests pass, including four new checks. Both policies use same shared parser correction, no task or outcome change. Next exact action: reread all 11 exact pinned references (max 11 calls, no retry); old 10 must reproduce exact fields/anchors, T07 must bind same Blob and required declaration. If any failure, stop reference setup. No policies yet.

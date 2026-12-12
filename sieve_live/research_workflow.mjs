@@ -35,15 +35,21 @@ function parseAction(text){
   const indent=Math.min(...active.map(x=>x.s.match(/^ */)[0].length));
   if(indent<1)return null;
   const immediate=active.filter(x=>x.s.match(/^ */)[0].length===indent);
-  const keys={},anchors={};
+  const keys={},anchors={};let previous=null,indentlessSteps=false;
   for(const {s,i} of immediate){
+   // YAML permits an indentless block sequence as the value of runs.steps.
+   // Ignore only that sequence's entries; never treat them as input keys.
+   if(/^-(?:\s|$)/.test(s.trim())){
+    if(name!=="runs"||previous!=="steps"||!/^(?:#.*)?$/.test(keys.steps))return null;
+    indentlessSteps=true;continue;
+   }
    const m=s.trim().match(/^([A-Za-z0-9_-]+|'[A-Za-z0-9_-]+'|"[A-Za-z0-9_-]+"):\s*(.*)$/);
    if(!m)return null;
    const key=m[1].replace(/^['"]|['"]$/g,"");
    if(Object.hasOwn(keys,key)||key==="__proto__"||key==="constructor")return null;
-   keys[key]=m[2];anchors[key]={line:i,key};
+   keys[key]=m[2];anchors[key]={line:i,key};previous=key;
   }
-  blocks[name]={keys,anchors};
+  blocks[name]={keys,anchors,indentlessSteps};
  }
  const inputs=Object.keys(blocks.inputs.keys);
  // Each declared input must be a block mapping, not an alias/inline scalar.
@@ -51,7 +57,7 @@ function parseAction(text){
  const u=blocks.runs.keys.using;
  if(typeof u!=="string")return null;
  const using=u.match(/^['"]?([A-Za-z0-9_-]+)['"]?\s*(?:#.*)?$/)?.[1];
- if(!using)return null;
+ if(!using||(blocks.runs.indentlessSteps&&using!=="composite"))return null;
  return {inputs,using,input_anchors:blocks.inputs.anchors,using_anchor:blocks.runs.anchors.using};
 }
 function readManifest(obj){
@@ -239,6 +245,10 @@ async function selfTest(){
  check("duplicate input rejected",parseAction("inputs:\n  x:\n  x:\nruns:\n  using: node20\n")===null);
  check("aliases rejected",parseAction("inputs:\n  x: *other\nruns:\n  using: node20\n")===null);
  check("nested keys not input",!good.inputs.includes("description"));
+ check("composite indentless steps",parseAction("inputs:\n  packages-dir: # alias\n    description: x\nruns:\n  using: composite\n  steps:\n  - name: x\n    run: echo x\n")?.inputs.join()==="packages-dir");
+ check("indentless input list rejected",parseAction("inputs:\n  x:\n  - name: bad\nruns:\n  using: composite\n")===null);
+ check("runs sequence without steps rejected",parseAction("inputs:\n  x:\nruns:\n  using: composite\n  - name: bad\n")===null);
+ check("noncomposite indentless steps rejected",parseAction("inputs:\n  x:\nruns:\n  using: node20\n  steps:\n  - name: bad\n")===null);
  check("GitHub exact host",fromURL("https://github.com/o/r/blob/main/action.yml")==="o/r"&&fromURL("https://github.com.evil.example/o/r")===null);
  check("unsafe redirect",redirectID("https://evil.example/repositories/1")===null&&redirectID("https://api.github.com/repositories/1")===1);
  check("zero is metric",metric(0)===0&&metric(undefined)===null);
