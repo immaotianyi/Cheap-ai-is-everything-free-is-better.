@@ -1,0 +1,50 @@
+{
+  "id": "SNOWBALL-R03-CAPABILITY-01",
+  "parent": "3da6cbac38b7b355828784244dceb8aa1a63a99b",
+  "champion": "DESF 0.3.1-preprod",
+  "goal": "Substantively demonstrate user-defined initial preproduction before declaring success; preserve failed rounds and actual champion; no indefinite background execution",
+  "hypothesis": "For a fixed real source-review pool, evidence-content relevance before native community tie-break improves useful shortlist choices compared with native community priority alone. No generic claim of code execution or production suitability.",
+  "scope": "bounded real code-review evidence shortlist; curated historical candidate pool, live repository metadata and pinned file reads, native core, generated review dossier, bidirectional diagnostic audit, externally labelled retrieval relevance. NOT open-ended live discovery, independent full-version deployment, or human pilot.",
+  "data": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "license_reference": "https://github.com/github/CodeSearchNet/blob/106e827405c968597da938f6b373d30183918869/LICENSE",
+    "attribution": "CodeSearchNet Challenge, Husain et al. 2019; original source licenses vary; no upstream source code redistributed or executed.",
+    "limitations": "Historical human 0–3 relevance, not runtime correctness. Fresh groups from same already seen public dataset, not independent corpus or blind holdout."
+  },
+  "sample": {
+    "count": 8,
+    "candidates_per_task": 3,
+    "rule": "Exclude all prior EVAL-R02/R03 (language,query) groups and URLs. Parse CSV; aggregate valid integer 0–3 labels per exact URL by median. In original order keep first three valid distinct pinned URLs from distinct repositories in each group (invalid URLs, unknown labels excluded by prespecified eligibility). Group eligible if at least one median >=2 and one <2. Sort groups in each language by query ascending casefold, then original query; take round-robin in language alphabetical order until 8 groups. Record all eligibility filters and actual sampling; no replacement after freeze. Label-stratified diagnostic, not real prevalence. Separate task inputs (query + URLs, no labels) from evaluator reference (IDs+ratings)."
+  },
+  "budget": {
+    "dataset_reads": 1,
+    "metadata_and_source_api_attempts": 48,
+    "timeout_seconds": 10,
+    "max_response_bytes": 1500000,
+    "retries": 0,
+    "external_code_execution": 0,
+    "new_dependencies": 0,
+    "measurement": "One shared acquisition pass, identical source and metadata opportunities; logical cost 6 maximum per task each, actual deduplicated calls reported; no claim of separate live cost savings. All failures count."
+  },
+  "selection": {
+    "baseline": "Native DESF priority and review_queue(limit=1), fixed weights/quotas, relevance 0, effective maintenance/adoption null. Raw API stars/forks/subscribers if observed; UNKNOWN if missing. One repository per candidate.",
+    "challenger": "same native priorities and mandatory gates, but select highest BM25 score of query against exact source span, only verified full blob and valid span eligible. Split camelCase/snake_case, lowercase ASCII alphanumeric, fixed stop words, k1=1.2 b=.75, IDF log(1+(N-df+.5)/(df+.5)); no labels, embeddings or training. Tie by native queue order. If all sources unavailable or best score zero -> abstain UNKNOWN. Never treat score as semantic evidence.",
+    "cross_audit": "each policy audits other choice against its own deterministic ranking preference and shared source integrity; diagnostic only, no use of labels."
+  },
+  "outcome": {
+    "PASS": "chosen snippet source bytes verified against provider blob SHA, span in bounds, human median relevance >=2",
+    "FAIL": "source verified but external median <2",
+    "UNKNOWN": "abstained, source unavailable, invalid label; integrity mismatch critical veto",
+    "win": "PASS over FAIL or UNKNOWN; FAIL vs UNKNOWN tie; all 8 frozen tasks denominator. No cost wins. Meaningful gain >=2 task passes; strict >=70%; no losses or critical regression; no UNKNOWN in challenger; complete pairs; no actual champion promotion from this scoped experiment."
+  },
+  "gate": {
+    "all_required_claims": "capability/licence/security/integration UNKNOWN for adoption; separate source observation and evaluation outcome; all adoption BLOCKED",
+    "human": "not given; no forged receipt, no external upstream execution or installation",
+    "hash_chain": "core.chain and validate_chain over request and dossier events; digest artifact; tamper test"
+  },
+  "stop": "one bounded experiment; if insufficient retain champion and preserve all evidence; no tuning or replacement tasks after seeing labels/results; preproduction NOT_DEMONSTRATED absent full independent evidence and actual human scope approval",
+  "axes": "M0 native baseline and regression; M1 actual bounded metadata/source acquisition, curated pool caveat; M2 pinned code span not runtime; M3 external human relevance paired; M4 comparison, cross-audit, failure and decision; M5 draft-only review dossier, actual human acceptance open."
+}
