@@ -1,0 +1,317 @@
+{
+  "execution_id": "R07-BATCHED-02",
+  "frozen_commit": "64b1aae99c36db7f660297ebacc5c31725e6d96a",
+  "task_ids": [
+    "T04",
+    "T05",
+    "T06"
+  ],
+  "baseline": {
+    "policy": "baseline",
+    "tasks": [
+      {
+        "id": "T04",
+        "alias": "bitly/nsq",
+        "path": "README.md",
+        "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648",
+        "expected_repo_id": 4307108,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "reason": "REDIRECT_UNHANDLED"
+      },
+      {
+        "id": "T05",
+        "alias": "facebook/jest",
+        "path": "README.md",
+        "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+        "expected_repo_id": 15062869,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "reason": "REDIRECT_UNHANDLED"
+      },
+      {
+        "id": "T06",
+        "alias": "facebook/immutable-js",
+        "path": "README.md",
+        "commit": "bf1594dea87ad7684abc455216274bd946be7a70",
+        "expected_repo_id": 21413198,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "reason": "REDIRECT_UNHANDLED"
+      }
+    ],
+    "trace": [
+      {
+        "task": "T04",
+        "ordinal": 1,
+        "kind": "metadata_by_name",
+        "args": {
+          "repo": "bitly/nsq"
+        },
+        "status": "FETCHED",
+        "redirect": {
+          "target": "https://api.github.com/repositories/4307108",
+          "validated_id": 4307108
+        }
+      },
+      {
+        "task": "T05",
+        "ordinal": 1,
+        "kind": "metadata_by_name",
+        "args": {
+          "repo": "facebook/jest"
+        },
+        "status": "FETCHED",
+        "redirect": {
+          "target": "https://api.github.com/repositories/15062869",
+          "validated_id": 15062869
+        }
+      },
+      {
+        "task": "T06",
+        "ordinal": 1,
+        "kind": "metadata_by_name",
+        "args": {
+          "repo": "facebook/immutable-js"
+        },
+        "status": "FETCHED",
+        "redirect": {
+          "target": "https://api.github.com/repositories/21413198",
+          "validated_id": 21413198
+        }
+      }
+    ],
+    "limit": 9,
+    "attempts": 3,
+    "human_approval": "NOT_GIVEN",
+    "scope": "bounded connector public provenance review; actual source reads; no third-party execution or adoption",
+    "executed_source_match": true,
+    "module_blob": "02cd2fcca2ffe0585c41f0a8504cd666771e1b0f"
+  },
+  "candidate": {
+    "policy": "candidate",
+    "tasks": [
+      {
+        "id": "T04",
+        "alias": "bitly/nsq",
+        "path": "README.md",
+        "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648",
+        "expected_repo_id": 4307108,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 4307108,
+        "full_name": "nsqio/nsq",
+        "blob_sha": "92ecdf71648b5c9db9f5f7cbc3e3f7dd421eccf8",
+        "size": 7617,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      {
+        "id": "T05",
+        "alias": "facebook/jest",
+        "path": "README.md",
+        "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51",
+        "expected_repo_id": 15062869,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 15062869,
+        "full_name": "jestjs/jest",
+        "blob_sha": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+        "size": 12794,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      {
+        "id": "T06",
+        "alias": "facebook/immutable-js",
+        "path": "README.md",
+        "commit": "bf1594dea87ad7684abc455216274bd946be7a70",
+        "expected_repo_id": 21413198,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 21413198,
+        "full_name": "immutable-js/immutable-js",
+        "blob_sha": "9f52f327f1e593ba40e91dfaaa0469ac16e766aa",
+        "size": 28291,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      }
+    ],
+    "trace": [
+      {
+        "task": "T04",
+        "ordinal": 1,
+        "kind": "metadata_by_name",
+        "args": {
+          "repo": "bitly/nsq"
+        },
+        "status": "FETCHED",
+        "redirect": {
+          "target": "https://api.github.com/repositories/4307108",
+          "validated_id": 4307108
+        }
+      },
+      {
+        "task": "T04",
+        "ordinal": 2,
+        "kind": "metadata_by_id",
+        "args": {
+          "id": 4307108
+        },
+        "status": "FETCHED",
+        "metadata": {
+          "id": 4307108,
+          "full_name": "nsqio/nsq",
+          "visibility": "public"
+        }
+      },
+      {
+        "task": "T04",
+        "ordinal": 3,
+        "kind": "pinned_file",
+        "args": {
+          "repo": "nsqio/nsq",
+          "path": "README.md",
+          "commit": "85cf10c09c6c3c86160d6f0eb156f62d0efc1648"
+        },
+        "status": "FETCHED",
+        "source": {
+          "provider_blob": "92ecdf71648b5c9db9f5f7cbc3e3f7dd421eccf8",
+          "computed_blob": "92ecdf71648b5c9db9f5f7cbc3e3f7dd421eccf8",
+          "byte_count": 7617
+        }
+      },
+      {
+        "task": "T05",
+        "ordinal": 1,
+        "kind": "metadata_by_name",
+        "args": {
+          "repo": "facebook/jest"
+        },
+        "status": "FETCHED",
+        "redirect": {
+          "target": "https://api.github.com/repositories/15062869",
+          "validated_id": 15062869
+        }
+      },
+      {
+        "task": "T05",
+        "ordinal": 2,
+        "kind": "metadata_by_id",
+        "args": {
+          "id": 15062869
+        },
+        "status": "FETCHED",
+        "metadata": {
+          "id": 15062869,
+          "full_name": "jestjs/jest",
+          "visibility": "public"
+        }
+      },
+      {
+        "task": "T05",
+        "ordinal": 3,
+        "kind": "pinned_file",
+        "args": {
+          "repo": "jestjs/jest",
+          "path": "README.md",
+          "commit": "a47fa649a8f20e79f7740d59941e2388cfe89a51"
+        },
+        "status": "FETCHED",
+        "source": {
+          "provider_blob": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+          "computed_blob": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+          "byte_count": 12794
+        }
+      },
+      {
+        "task": "T06",
+        "ordinal": 1,
+        "kind": "metadata_by_name",
+        "args": {
+          "repo": "facebook/immutable-js"
+        },
+        "status": "FETCHED",
+        "redirect": {
+          "target": "https://api.github.com/repositories/21413198",
+          "validated_id": 21413198
+        }
+      },
+      {
+        "task": "T06",
+        "ordinal": 2,
+        "kind": "metadata_by_id",
+        "args": {
+          "id": 21413198
+        },
+        "status": "FETCHED",
+        "metadata": {
+          "id": 21413198,
+          "full_name": "immutable-js/immutable-js",
+          "visibility": "public"
+        }
+      },
+      {
+        "task": "T06",
+        "ordinal": 3,
+        "kind": "pinned_file",
+        "args": {
+          "repo": "immutable-js/immutable-js",
+          "path": "README.md",
+          "commit": "bf1594dea87ad7684abc455216274bd946be7a70"
+        },
+        "status": "FETCHED",
+        "source": {
+          "provider_blob": "9f52f327f1e593ba40e91dfaaa0469ac16e766aa",
+          "computed_blob": "9f52f327f1e593ba40e91dfaaa0469ac16e766aa",
+          "byte_count": 28291
+        }
+      }
+    ],
+    "limit": 9,
+    "attempts": 9,
+    "human_approval": "NOT_GIVEN",
+    "scope": "bounded connector public provenance review; actual source reads; no third-party execution or adoption",
+    "executed_source_match": true,
+    "module_blob": "02cd2fcca2ffe0585c41f0a8504cd666771e1b0f"
+  }
+}
