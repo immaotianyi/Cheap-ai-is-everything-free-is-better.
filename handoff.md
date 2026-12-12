@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: f11d6be052d861651254479820f542f9515dce24. This atomic checkpoint freezes R09 after R08 provider failure and successful code-search feasibility probe. Update with every material checkpoint.
+Last verified parent: d7b81881f630df518c5f8907cd42616a89e0aa91. This atomic checkpoint freezes the R09 native judge and schedule.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -10,3 +10,6 @@ Last verified parent: f11d6be052d861651254479820f542f9515dce24. This atomic chec
 ## Active R09
 [Contract](experiments/snowball-r09-workflow/contract.json) · [complete executable module](sieve_live/research_workflow_r09.mjs). Same 4 calibration + 7 unexecuted eval tasks and exact frozen reference, two distinct GitHub retrieval endpoints (not two providers), budgeted actual separate execution; native community baseline vs contextual credit candidate. Code hits require root action.yml, stable ID and fixed source pin+blob; common R07 identity and byte gates. 16 controlled self-tests passed prior to acquisition. No R09 policy searches yet.
 **Next exact action:** freeze native independent judge and schedule (bound exact module blob, R08 reference/task blobs). Execute calibration C01–C04 with empty credit, one distinct discovery per channel first and both reviewed if budget permits. Independently grade, freeze calibration ledger before evaluation. Then execute both policies for all seven pairs separately, each result plus handoff atomically. >=5/7 strict wins, >=2 gain, no losses, all challenger PASS, no critical regressions. Scoped eligibility only; if fails retain global Champion and record Inflection. No changing sample or thresholds. Real code transport: raw GitHub fetch https://api.github.com/search/code?q=encoded&per_page=8. No Parallel retries.
+
+## R09 frozen schedule
+[Schedule](experiments/snowball-r09-workflow/schedule.json) binds module blob a16a696d3b8c757bc895a4f4f4839402b1ab525c and exact R08 task/reference blobs; [independent native judge](experiments/snowball-r09-workflow/evaluate.py) frozen. Next: actual calibration C01–C04 baseline with empty credit, each in own checkpoint. C04 triggers CI. Do not begin evaluation before independent calibration credit is frozen. Global axes unchanged.

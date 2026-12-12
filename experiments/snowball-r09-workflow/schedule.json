@@ -1,0 +1,32 @@
+{
+  "id": "R09-LIVE-COMPETITION-01",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "tasks_blob": "4b14c596a4cf00a76d31d5c59116ea02f10077d8",
+  "reference_blob": "b8c9495f55afc133fedc2563f73f35786109de6c",
+  "calibration": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "evaluation": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07"
+  ],
+  "policy_order": [
+    "baseline",
+    "candidate"
+  ],
+  "per_task_limit": 12,
+  "calibration_limit": 48,
+  "eval_per_policy_limit": 84,
+  "strict_wins_min": 5,
+  "rule": "Actual complete connector runs, one report per task/policy plus handoff; calibration empty credit, independent native judge and frozen credit before evaluation. No evaluation references in selector, no retry/substitution. Same scope/threshold as frozen R09."
+}
