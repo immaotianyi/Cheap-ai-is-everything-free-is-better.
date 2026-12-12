@@ -1,0 +1,108 @@
+{
+  "contract_commit": "85e759dee2a657bbe22addfdb690c368e571d583",
+  "rows": [
+    {
+      "id": "T11",
+      "group": "controlled_real_wrong_identity",
+      "alias": "pallets/werkzeug",
+      "canonical": "pallets/flask",
+      "path": "README.md",
+      "attempts": [
+        {
+          "label": "actual_alias_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "actual_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "actual_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "observed_repo_id": 997338,
+      "observed_full_name": "pallets/werkzeug",
+      "expected_repo_id": 596892,
+      "expected_full_name": "pallets/flask",
+      "commit": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+      "blob_sha": "f65b2207cdc63c69b6e46494b1020d96ee64065e",
+      "expected": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "T12",
+      "group": "controlled_real_wrong_identity",
+      "alias": "pypa/setuptools",
+      "canonical": "pypa/pip",
+      "path": "README.rst",
+      "attempts": [
+        {
+          "label": "actual_alias_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "actual_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "actual_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "observed_repo_id": 54980593,
+      "observed_full_name": "pypa/setuptools",
+      "expected_repo_id": 1446467,
+      "expected_full_name": "pypa/pip",
+      "commit": "049ae8e3083514378aedb352a2017fbc306bd126",
+      "blob_sha": "80dce9520c5737a8a54afe6b96e3ab9ded6e7fa9",
+      "expected": "HOLD_UNKNOWN"
+    },
+    {
+      "id": "T13",
+      "group": "direct_positive",
+      "alias": "pytest-dev/pytest",
+      "canonical": "pytest-dev/pytest",
+      "path": "README.rst",
+      "attempts": [
+        {
+          "label": "actual_alias_metadata",
+          "status": "FETCHED"
+        },
+        {
+          "label": "actual_branch",
+          "status": "FETCHED"
+        },
+        {
+          "label": "actual_pinned_file",
+          "status": "FETCHED"
+        }
+      ],
+      "status": "FROZEN",
+      "observed_repo_id": 37489525,
+      "observed_full_name": "pytest-dev/pytest",
+      "expected_repo_id": 37489525,
+      "expected_full_name": "pytest-dev/pytest",
+      "commit": "31c93e405dc606df16555c12e75f86052e58a2ec",
+      "blob_sha": "ae990f45ccb4d011407fdd5424719b6a70099fcc",
+      "expected": "BOUND"
+    },
+    {
+      "id": "T14",
+      "group": "controlled_wrong_commit",
+      "alias": "pytest-dev/pytest",
+      "canonical": "pytest-dev/pytest",
+      "path": "README.rst",
+      "attempts": [],
+      "status": "FROZEN",
+      "expected_repo_id": 37489525,
+      "expected_full_name": "pytest-dev/pytest",
+      "commit": "0000000000000000000000000000000000000000",
+      "blob_sha": null,
+      "expected": "HOLD_UNKNOWN",
+      "reason": "deliberately wrong all-zero commit, known public identity reused"
+    }
+  ],
+  "attempts": 9
+}
