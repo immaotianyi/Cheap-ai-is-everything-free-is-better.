@@ -1,0 +1,102 @@
+{
+  "contexts": {
+    "environment": {
+      "repo": {
+        "calls": 4,
+        "returned": 25,
+        "exposures": 7,
+        "duplicates": 0,
+        "good": 0,
+        "bad": 1,
+        "unknown": 6,
+        "reviewed": 1
+      },
+      "code": {
+        "calls": 2,
+        "returned": 16,
+        "exposures": 4,
+        "duplicates": 0,
+        "good": 1,
+        "bad": 1,
+        "unknown": 2,
+        "reviewed": 2
+      }
+    },
+    "release": {
+      "repo": {
+        "calls": 4,
+        "returned": 32,
+        "exposures": 8,
+        "duplicates": 0,
+        "good": 0,
+        "bad": 1,
+        "unknown": 7,
+        "reviewed": 1
+      },
+      "code": {
+        "calls": 2,
+        "returned": 16,
+        "exposures": 4,
+        "duplicates": 0,
+        "good": 0,
+        "bad": 2,
+        "unknown": 2,
+        "reviewed": 2
+      }
+    }
+  },
+  "method": "equal fractional attribution among channels for distinct reviewed repository per task; unknown/unreviewed preserved; score=(good+1)/(calls+2); descriptive convenience calibration only",
+  "calibration_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "calibration_judge": {
+    "run": 49005213870,
+    "job": 150731075087,
+    "checkout": "6cc4511c309dbc28e5d1db496a731f0928f9b522",
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49005213870",
+    "native_parity": true,
+    "attempts": 36,
+    "outcomes": [
+      {
+        "id": "C01",
+        "outcome": "FAIL"
+      },
+      {
+        "id": "C02",
+        "outcome": "UNKNOWN"
+      },
+      {
+        "id": "C03",
+        "outcome": "FAIL"
+      },
+      {
+        "id": "C04",
+        "outcome": "UNKNOWN"
+      }
+    ],
+    "tests": {
+      "desf": 28,
+      "snowball": 20,
+      "python_transport": 15,
+      "research_workflow": 16
+    }
+  },
+  "limitations": [
+    "Only 4 calibration tasks; sparse, selected/reviewed candidates; no global reputation or blacklist.",
+    "Release code score exceeds repo solely via smoothing and different call counts; both have zero qualified results. This is an unvalidated allocation prior, not proof of channel quality.",
+    "No evaluation data consumed by makeLedger: refs filtered to calibration only."
+  ],
+  "scores": {
+    "environment": {
+      "repo": 0.16666666666666666,
+      "code": 0.5
+    },
+    "release": {
+      "repo": 0.16666666666666666,
+      "code": 0.25
+    }
+  }
+}

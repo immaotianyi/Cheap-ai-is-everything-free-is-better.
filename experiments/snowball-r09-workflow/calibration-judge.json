@@ -1,0 +1,79 @@
+{
+  "calibration_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04"
+  ],
+  "contexts": {
+    "environment": {
+      "repo": {
+        "calls": 4,
+        "returned": 25,
+        "exposures": 7,
+        "duplicates": 0,
+        "good": 0,
+        "bad": 1,
+        "unknown": 6,
+        "reviewed": 1
+      },
+      "code": {
+        "calls": 2,
+        "returned": 16,
+        "exposures": 4,
+        "duplicates": 0,
+        "good": 1,
+        "bad": 1,
+        "unknown": 2,
+        "reviewed": 2
+      }
+    },
+    "release": {
+      "repo": {
+        "calls": 4,
+        "returned": 32,
+        "exposures": 8,
+        "duplicates": 0,
+        "good": 0,
+        "bad": 1,
+        "unknown": 7,
+        "reviewed": 1
+      },
+      "code": {
+        "calls": 2,
+        "returned": 16,
+        "exposures": 4,
+        "duplicates": 0,
+        "good": 0,
+        "bad": 2,
+        "unknown": 2,
+        "reviewed": 2
+      }
+    }
+  },
+  "attempts": 36,
+  "outcomes": [
+    {
+      "id": "C01",
+      "outcome": "FAIL"
+    },
+    {
+      "id": "C02",
+      "outcome": "UNKNOWN"
+    },
+    {
+      "id": "C03",
+      "outcome": "FAIL"
+    },
+    {
+      "id": "C04",
+      "outcome": "UNKNOWN"
+    }
+  ],
+  "provenance": {
+    "run": 49005213870,
+    "job": 150731075087,
+    "checkout": "6cc4511c309dbc28e5d1db496a731f0928f9b522"
+  },
+  "exact_js_native_parity": true
+}

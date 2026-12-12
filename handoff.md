@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: b2292887735fa852027bdd130cf96b1a6a35e28e. R09 calibration C04 actual run committed.
+Last verified parent: 6cc4511c309dbc28e5d1db496a731f0928f9b522. This atomic checkpoint freezes independently verified R09 calibration ledger.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -25,3 +25,6 @@ Last verified parent: b2292887735fa852027bdd130cf96b1a6a35e28e. R09 calibration 
 
 ## R09 calibration C04
 {"id":"C04","attempts":9,"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"short":["bots-house/ghcr-delete-image-action","zemuldo/docker-build-push"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"short":["calibreapp/image-actions","unifreq/openwrt_packit"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"short":["actions/runner-images","twitter-together/action"]}],"selected":null,"reviewed":[{"repo":"bots-house/ghcr-delete-image-action","decision":"HOLD_UNKNOWN","reason":"REQUIRED_INPUT_ABSENT"},{"repo":"calibreapp/image-actions","decision":"HOLD_UNKNOWN","reason":"REQUIRED_INPUT_ABSENT"}],"errors":[]}. All four calibration runs committed. Next: retrieve independent native calibration judge for this commit; freeze credit only if gates pass. No evaluation started.
+
+## R09 calibration completed
+[Credit ledger](experiments/snowball-r09-workflow/credit-ledger.json) frozen before evaluation; [native calibration judge](https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49005213870) passed with 28+20+15 Python tests and 16 Node tests. 36 actual requests; 2 FAIL + 2 UNKNOWN selected task outcomes. One correct code candidate in environment, no qualified release candidates. Scores {"environment":{"repo":0.16666666666666666,"code":0.5},"release":{"repo":0.16666666666666666,"code":0.25}}. Candidate allocates third call to code in both contexts under frozen formula; release preference reflects prior, not empirical superiority. Next exact action: execute all seven eval tasks, baseline then candidate separately, passing only abstract task and this frozen ledger. Save each report+handoff. No evaluation feedback or labels until final independent judge.
