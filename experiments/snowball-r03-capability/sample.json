@@ -1,0 +1,191 @@
+{
+  "id": "SNOWBALL-R03-CAPABILITY-01",
+  "contract_commit": "8aa5e3e8a9daced53368376dd1fbdfb3deace840",
+  "dataset_blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+  "source": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "license_reference": "https://github.com/github/CodeSearchNet/blob/106e827405c968597da938f6b373d30183918869/LICENSE",
+    "attribution": "CodeSearchNet Challenge, Husain et al. 2019; original source licenses vary; no upstream source code redistributed or executed."
+  },
+  "dataset_records": 4006,
+  "dataset_read_attempts": 1,
+  "excluded_prior_groups": 8,
+  "excluded_prior_urls": 24,
+  "filters": {
+    "prior_groups_or_urls": 55,
+    "invalid_locator_or_missing_group": 0,
+    "unknown_rating_rows": 0,
+    "valid_rows": 3951
+  },
+  "groups": {
+    "all": 565,
+    "eligible": 220,
+    "short": 163,
+    "unmixed": 182,
+    "by_language": {
+      "Go": 11,
+      "Java": 45,
+      "JavaScript": 40,
+      "PHP": 34,
+      "Python": 58,
+      "Ruby": 32
+    }
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "binomial distribution",
+      "candidates": [
+        {
+          "id": "T01-C1",
+          "url": "https://github.com/qorio/maestro/blob/b3594982be16e2aeff0215d8d4a4d03fd563bdfb/pkg/yaml/yaml.go#L563-L585"
+        },
+        {
+          "id": "T01-C2",
+          "url": "https://github.com/leesper/go_rng/blob/5344a9259b21627d94279721ab1f27eb029194e7/binomial.go#L51-L65"
+        },
+        {
+          "id": "T01-C3",
+          "url": "https://github.com/openshift/origin/blob/00a7323a2f454c2ca26ab58e1f487dc81e30e19c/pkg/security/mcs/label.go#L202-L204"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "language": "Java",
+      "query": "binomial distribution",
+      "candidates": [
+        {
+          "id": "T02-C1",
+          "url": "https://github.com/GerdHolz/TOVAL/blob/036922cdfd710fa53b18e5dbe1e07f226f731fde/src/de/invation/code/toval/math/MathUtils.java#L30-L42"
+        },
+        {
+          "id": "T02-C2",
+          "url": "https://github.com/datumbox/datumbox-framework/blob/909dff0476e80834f05ecdde0624dd2390e9b0ca/datumbox-framework-core/src/main/java/com/datumbox/framework/core/statistics/distributions/DiscreteDistributions.java#L76-L96"
+        },
+        {
+          "id": "T02-C3",
+          "url": "https://github.com/kiegroup/jbpm/blob/c3473c728aa382ebbea01e380c5e754a96647b82/jbpm-bpmn2-emfextmodel/src/main/java/bpsim/impl/DocumentRootImpl.java#L267-L269"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "language": "JavaScript",
+      "query": "aes encryption",
+      "candidates": [
+        {
+          "id": "T03-C1",
+          "url": "https://github.com/bikerp/dsp-w215-hnap/blob/c87bb2b0e8d88712669c385f2ceb1ffa89686968/js/AES.js#L78-L91"
+        },
+        {
+          "id": "T03-C2",
+          "url": "https://github.com/scbd/aspnet-formsauthentication-js/blob/48a61cca9a725e52abcf0b3208fd0f1158a8706d/formsauthentication.js#L6-L20"
+        },
+        {
+          "id": "T03-C3",
+          "url": "https://github.com/xiamidaxia/xiami/blob/6fcee92c493c12bf8fd67c7068e67fa6a72a306b/meteor/oauth-encryption/encrypt.js#L32-L47"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "language": "PHP",
+      "query": "connect to sql",
+      "candidates": [
+        {
+          "id": "T04-C1",
+          "url": "https://github.com/angel-project/core/blob/c806d175a6825afc243cd680b81d651412cb83d7/src/sql/sql.php#L80-L91"
+        },
+        {
+          "id": "T04-C2",
+          "url": "https://github.com/qq1060656096/brief-db/blob/19f693cc107cd6db677aa8385502310526395c7b/src/Database/Query/ConnectionFactor.php#L131-L146"
+        },
+        {
+          "id": "T04-C3",
+          "url": "https://github.com/codeigniter4/CodeIgniter4/blob/a31039291ff627150b0e3304d191b2a51b16271d/system/Database/Postgre/Connection.php#L81-L116"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "language": "Python",
+      "query": "aes encryption",
+      "candidates": [
+        {
+          "id": "T05-C1",
+          "url": "https://github.com/etingof/pysnmp/blob/cde062dd42f67dfd2d7686286a322d40e9c3a4b7/pysnmp/proto/secmod/rfc3414/priv/des.py#L108-L130"
+        },
+        {
+          "id": "T05-C2",
+          "url": "https://github.com/kalefranz/auxlib/blob/6ff2d6b57d128d0b9ed8f01ad83572e938da064f/auxlib/crypt.py#L77-L97"
+        },
+        {
+          "id": "T05-C3",
+          "url": "https://github.com/raymontag/kppy/blob/a43f1fff7d49da1da4b3d8628a1b3ebbaf47f43a/kppy/database.py#L861-L871"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "language": "Ruby",
+      "query": "aes encryption",
+      "candidates": [
+        {
+          "id": "T06-C1",
+          "url": "https://github.com/zaru/webpush/blob/6aed6657a40bf40dbdf2ff617c3370507ae3fd64/lib/webpush/encryption.rb#L61-L73"
+        },
+        {
+          "id": "T06-C2",
+          "url": "https://github.com/scepticulous/crypto-toolbox/blob/cdbe371109e497db2c2af5c1fe0f359612f44816/lib/crypto-toolbox/ciphers/aes.rb#L12-L15"
+        },
+        {
+          "id": "T06-C3",
+          "url": "https://github.com/ThoughtWorksStudios/oauth2_provider/blob/d54702f194edd05389968cf8947465860abccc5d/tools/jruby-1.5.1/lib/ruby/gems/1.8/gems/activesupport-2.3.4/lib/active_support/message_encryptor.rb#L20-L33"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "language": "Go",
+      "query": "convert a date string into yyyymmdd",
+      "candidates": [
+        {
+          "id": "T07-C1",
+          "url": "https://github.com/grokify/gotilla/blob/a89420864b4d1cc22c57bcc025cc960a91372b37/time/timeutil/timeutil.go#L276-L283"
+        },
+        {
+          "id": "T07-C2",
+          "url": "https://github.com/jpfielding/gorets/blob/1fe0f2d805aec564b6a18e24909e0f544a71e0a3/pkg/util/metadata_conversion.go#L17-L31"
+        },
+        {
+          "id": "T07-C3",
+          "url": "https://github.com/control-center/serviced/blob/7028f598e6a224b4d421e09cb9b582ad7d000304/cli/api/logs.go#L511-L616"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "language": "Java",
+      "query": "concatenate several file remove header lines",
+      "candidates": [
+        {
+          "id": "T08-C1",
+          "url": "https://github.com/knightliao/disconf/blob/d413cbce9334fe38a5a24982ce4db3a6ed8e98ea/disconf-web/src/main/java/com/baidu/disconf/web/common/comparator/FileComparator.java#L38-L47"
+        },
+        {
+          "id": "T08-C2",
+          "url": "https://github.com/hypfvieh/java-utils/blob/407c32d6b485596d4d2b644f5f7fc7a02d0169c6/src/main/java/com/github/hypfvieh/util/SystemUtil.java#L129-L151"
+        },
+        {
+          "id": "T08-C3",
+          "url": "https://github.com/btaz/data-util/blob/f01de64854c456a88a31ffbe8bac6d605151b496/src/main/java/com/btaz/util/files/FileCat.java#L18-L44"
+        }
+      ]
+    }
+  ],
+  "source_reads_before_freeze": 0
+}

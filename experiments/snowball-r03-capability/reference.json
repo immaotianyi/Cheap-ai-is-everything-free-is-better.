@@ -1,0 +1,344 @@
+{
+  "id": "SNOWBALL-R03-CAPABILITY-01",
+  "contract_commit": "8aa5e3e8a9daced53368376dd1fbdfb3deace840",
+  "dataset_blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+  "scope": "external historical annotation median; no semantic or runtime inference",
+  "tasks": [
+    {
+      "id": "T01",
+      "ratings": {
+        "T01-C1": 0,
+        "T01-C2": 2,
+        "T01-C3": 0
+      },
+      "provenance": [
+        {
+          "id": "T01-C1",
+          "first_record_index": 39,
+          "ratings": [
+            {
+              "record_index": 39,
+              "rating": 0
+            }
+          ]
+        },
+        {
+          "id": "T01-C2",
+          "first_record_index": 88,
+          "ratings": [
+            {
+              "record_index": 88,
+              "rating": 2
+            }
+          ]
+        },
+        {
+          "id": "T01-C3",
+          "first_record_index": 139,
+          "ratings": [
+            {
+              "record_index": 139,
+              "rating": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "ratings": {
+        "T02-C1": 3,
+        "T02-C2": 3,
+        "T02-C3": 1
+      },
+      "provenance": [
+        {
+          "id": "T02-C1",
+          "first_record_index": 325,
+          "ratings": [
+            {
+              "record_index": 325,
+              "rating": 3
+            }
+          ]
+        },
+        {
+          "id": "T02-C2",
+          "first_record_index": 406,
+          "ratings": [
+            {
+              "record_index": 406,
+              "rating": 3
+            }
+          ]
+        },
+        {
+          "id": "T02-C3",
+          "first_record_index": 527,
+          "ratings": [
+            {
+              "record_index": 527,
+              "rating": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "ratings": {
+        "T03-C1": 3,
+        "T03-C2": 0,
+        "T03-C3": 1
+      },
+      "provenance": [
+        {
+          "id": "T03-C1",
+          "first_record_index": 1228,
+          "ratings": [
+            {
+              "record_index": 1228,
+              "rating": 3
+            }
+          ]
+        },
+        {
+          "id": "T03-C2",
+          "first_record_index": 1265,
+          "ratings": [
+            {
+              "record_index": 1265,
+              "rating": 0
+            }
+          ]
+        },
+        {
+          "id": "T03-C3",
+          "first_record_index": 1294,
+          "ratings": [
+            {
+              "record_index": 1294,
+              "rating": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "ratings": {
+        "T04-C1": 3,
+        "T04-C2": 1,
+        "T04-C3": 3
+      },
+      "provenance": [
+        {
+          "id": "T04-C1",
+          "first_record_index": 1330,
+          "ratings": [
+            {
+              "record_index": 1330,
+              "rating": 3
+            }
+          ]
+        },
+        {
+          "id": "T04-C2",
+          "first_record_index": 1544,
+          "ratings": [
+            {
+              "record_index": 1544,
+              "rating": 1
+            }
+          ]
+        },
+        {
+          "id": "T04-C3",
+          "first_record_index": 1552,
+          "ratings": [
+            {
+              "record_index": 1552,
+              "rating": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "ratings": {
+        "T05-C1": 0,
+        "T05-C2": 3,
+        "T05-C3": 2.5
+      },
+      "provenance": [
+        {
+          "id": "T05-C1",
+          "first_record_index": 1627,
+          "ratings": [
+            {
+              "record_index": 1627,
+              "rating": 0
+            }
+          ]
+        },
+        {
+          "id": "T05-C2",
+          "first_record_index": 1639,
+          "ratings": [
+            {
+              "record_index": 1639,
+              "rating": 3
+            },
+            {
+              "record_index": 3197,
+              "rating": 3
+            }
+          ]
+        },
+        {
+          "id": "T05-C3",
+          "first_record_index": 1704,
+          "ratings": [
+            {
+              "record_index": 1704,
+              "rating": 2
+            },
+            {
+              "record_index": 1810,
+              "rating": 2
+            },
+            {
+              "record_index": 1879,
+              "rating": 3
+            },
+            {
+              "record_index": 3577,
+              "rating": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "ratings": {
+        "T06-C1": 2,
+        "T06-C2": 0,
+        "T06-C3": 2
+      },
+      "provenance": [
+        {
+          "id": "T06-C1",
+          "first_record_index": 3821,
+          "ratings": [
+            {
+              "record_index": 3821,
+              "rating": 2
+            }
+          ]
+        },
+        {
+          "id": "T06-C2",
+          "first_record_index": 3864,
+          "ratings": [
+            {
+              "record_index": 3864,
+              "rating": 0
+            }
+          ]
+        },
+        {
+          "id": "T06-C3",
+          "first_record_index": 3963,
+          "ratings": [
+            {
+              "record_index": 3963,
+              "rating": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "ratings": {
+        "T07-C1": 2,
+        "T07-C2": 1,
+        "T07-C3": 0
+      },
+      "provenance": [
+        {
+          "id": "T07-C1",
+          "first_record_index": 44,
+          "ratings": [
+            {
+              "record_index": 44,
+              "rating": 2
+            }
+          ]
+        },
+        {
+          "id": "T07-C2",
+          "first_record_index": 137,
+          "ratings": [
+            {
+              "record_index": 137,
+              "rating": 1
+            }
+          ]
+        },
+        {
+          "id": "T07-C3",
+          "first_record_index": 152,
+          "ratings": [
+            {
+              "record_index": 152,
+              "rating": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "ratings": {
+        "T08-C1": 0,
+        "T08-C2": 0,
+        "T08-C3": 2
+      },
+      "provenance": [
+        {
+          "id": "T08-C1",
+          "first_record_index": 257,
+          "ratings": [
+            {
+              "record_index": 257,
+              "rating": 0
+            }
+          ]
+        },
+        {
+          "id": "T08-C2",
+          "first_record_index": 373,
+          "ratings": [
+            {
+              "record_index": 373,
+              "rating": 0
+            }
+          ]
+        },
+        {
+          "id": "T08-C3",
+          "first_record_index": 381,
+          "ratings": [
+            {
+              "record_index": 381,
+              "rating": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
