@@ -1,0 +1,193 @@
+{
+  "id": "SNOWBALL-R04-SEMANTIC-01",
+  "sample_commit": "9871e28faff96b3c6f568f46b9e21eb9b8a7da22",
+  "part": 4,
+  "connector_attempts": 12,
+  "calls": [
+    {
+      "candidate": "T07-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T07-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T07-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T08-C1",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T08-C2",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    },
+    {
+      "candidate": "T08-C3",
+      "metadata": "FETCHED",
+      "source": "SOURCE_READ"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T07",
+      "language": "Go",
+      "query": "filter array",
+      "candidates": [
+        {
+          "id": "T07-C1",
+          "url": "https://github.com/koron/go-dproxy/blob/fd990aff3734271e213a87f118319cf104bb2dd6/set.go#L90-L101",
+          "repo": "koron/go-dproxy",
+          "commit": "fd990aff3734271e213a87f118319cf104bb2dd6",
+          "path": "set.go",
+          "lines": [
+            90,
+            101
+          ],
+          "stars": 176,
+          "forks": 8,
+          "subscribers": 4,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "15e8bb40e1d8c0fc4089860ab8ff2e6983c23ec0",
+          "line_count": 193
+        },
+        {
+          "id": "T07-C2",
+          "url": "https://github.com/asaskevich/govalidator/blob/f61b66f89f4a311bef65f13e575bcf1a2ffadda6/arrays.go#L39-L47",
+          "repo": "asaskevich/govalidator",
+          "commit": "f61b66f89f4a311bef65f13e575bcf1a2ffadda6",
+          "path": "arrays.go",
+          "lines": [
+            39,
+            47
+          ],
+          "stars": 6197,
+          "forks": 578,
+          "subscribers": 85,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "5bace2654d3bc561584ae68269de882778b208f2",
+          "line_count": 58
+        },
+        {
+          "id": "T07-C3",
+          "url": "https://github.com/rsc/pdf/blob/c47d69cf462f804ff58ca63c61a8fb2aed76587e/read.go#L793-L819",
+          "repo": "rsc/pdf",
+          "commit": "c47d69cf462f804ff58ca63c61a8fb2aed76587e",
+          "path": "read.go",
+          "lines": [
+            793,
+            819
+          ],
+          "stars": 534,
+          "forks": 444,
+          "subscribers": 2,
+          "maintained": null,
+          "adoption": null,
+          "archived": true,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "32a7c807fc6d38596f26b225cac2e0422031533d",
+          "line_count": 1079
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "language": "Java",
+      "query": "convert html to pdf",
+      "candidates": [
+        {
+          "id": "T08-C1",
+          "url": "https://github.com/ukase/ukase/blob/30f69cd2f950e15308b19a0ba788eb309933a4f4/core/src/main/java/com/github/ukase/service/PdfRenderer.java#L43-L59",
+          "repo": "ukase/ukase",
+          "commit": "30f69cd2f950e15308b19a0ba788eb309933a4f4",
+          "path": "core/src/main/java/com/github/ukase/service/PdfRenderer.java",
+          "lines": [
+            43,
+            59
+          ],
+          "stars": 2,
+          "forks": 2,
+          "subscribers": 3,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "dfa435f7de69539c3f01e243a7ca82d434ec7c64",
+          "line_count": 60
+        },
+        {
+          "id": "T08-C2",
+          "url": "https://github.com/alkacon/opencms-core/blob/bc104acc75d2277df5864da939a1f2de5fdee504/src-modules/org/opencms/workplace/tools/searchindex/A_CmsEditSearchIndexDialog.java#L325-L336",
+          "repo": "alkacon/opencms-core",
+          "commit": "bc104acc75d2277df5864da939a1f2de5fdee504",
+          "path": "src-modules/org/opencms/workplace/tools/searchindex/A_CmsEditSearchIndexDialog.java",
+          "lines": [
+            325,
+            336
+          ],
+          "stars": 577,
+          "forks": 742,
+          "subscribers": 92,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "02b2cf382f3e7ff4f035f80e3db23e52abd95c2f",
+          "line_count": 364
+        },
+        {
+          "id": "T08-C3",
+          "url": "https://github.com/nguyenq/tess4j/blob/cfcd4a8a44042f150b4aaf7bdf5ffc485a2236e1/src/main/java/net/sourceforge/tess4j/util/PdfUtilities.java#L39-L50",
+          "repo": "nguyenq/tess4j",
+          "commit": "cfcd4a8a44042f150b4aaf7bdf5ffc485a2236e1",
+          "path": "src/main/java/net/sourceforge/tess4j/util/PdfUtilities.java",
+          "lines": [
+            39,
+            50
+          ],
+          "stars": 1756,
+          "forks": 377,
+          "subscribers": 80,
+          "maintained": null,
+          "adoption": null,
+          "archived": false,
+          "metadata_status": "FETCHED",
+          "metadata_error": null,
+          "source_status": "SOURCE_READ",
+          "source_error": null,
+          "reported_blob": "a5635cf04bd436aad0b6e77da74e76cbeaf80f01",
+          "line_count": 163
+        }
+      ]
+    }
+  ],
+  "scope": "Source contents presented ephemerally to label-blind reviewing agent; only metadata persisted. No labels read."
+}
