@@ -1,0 +1,181 @@
+{
+  "id": "EVAL-R02",
+  "contract_commit": "f4019ad1876530483bea0b00877c0736ee37721e",
+  "source": {
+    "repository": "github/CodeSearchNet",
+    "commit": "106e827405c968597da938f6b373d30183918869",
+    "path": "resources/annotationStore.csv",
+    "blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "source": "https://github.com/github/CodeSearchNet/tree/106e827405c968597da938f6b373d30183918869",
+    "reference": "published human relevance judgments 0–3; labels are external, not produced by SIEVE. Dataset selected before reading actual rows.",
+    "observed_blob": "98beff4e3dca397ca4f7084e584874de4e6c7bcf",
+    "records": 4006,
+    "blank_excluded": 0,
+    "groups": 573
+  },
+  "selection_rule": "Parse RFC4180 CSV. Retain only nonempty language, query and URL; valid label is integer 0–3, invalid/missing label remains UNKNOWN. For each distinct (language, query), take first 3 unique URLs in original file order; take first 4 such groups with at least 3 unique URLs in original file order. No selection by label, locator validity, reachability, repo, or score. Aggregate multiple valid ratings for same (language, query, URL) by median; conflicting labels remain visible. Freeze sampled rows before target source reads. No substitute rows for failures.",
+  "tasks": [
+    {
+      "id": "T01",
+      "language": "Go",
+      "query": "heatmap from 3d coordinates",
+      "candidates": [
+        {
+          "url": "https://github.com/twpayne/go-geom/blob/e21b3afba225b21d05fbcbeb8ece2c79c96554c5/xy/cga.go#L231-L248",
+          "first_record_index": 3,
+          "ratings": [
+            {
+              "record_index": 3,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        },
+        {
+          "url": "https://github.com/go-gl/gl/blob/bf2b1f2f34d7f6a60a99a830f65dcd6afb0c6587/v3.1/gles2/package.go#L9402-L9404",
+          "first_record_index": 19,
+          "ratings": [
+            {
+              "record_index": 19,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        },
+        {
+          "url": "https://github.com/cloudfoundry/bosh-utils/blob/757f0ce2bf30bab7848e17679ca54f74e574facb/httpclient/socksify.go#L25-L107",
+          "first_record_index": 34,
+          "ratings": [
+            {
+              "record_index": 34,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "language": "Go",
+      "query": "extract data from html content",
+      "candidates": [
+        {
+          "url": "https://github.com/urandom/readeef/blob/63b79a7bde3f3da1f4b6b3224235c346a34906f0/content/repo/logging/extract.go#L27-L35",
+          "first_record_index": 6,
+          "ratings": [
+            {
+              "record_index": 6,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        },
+        {
+          "url": "https://github.com/kataras/iris/blob/6aafc0b9d5e97d0c52e325d8c4b4d23d61eb3f9d/context/context.go#L2767-L2770",
+          "first_record_index": 33,
+          "ratings": [
+            {
+              "record_index": 33,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        },
+        {
+          "url": "https://github.com/aymerick/douceur/blob/f9e29746e1161076eae141dd235f5d98b546ec3e/inliner/inliner.go#L93-L102",
+          "first_record_index": 36,
+          "ratings": [
+            {
+              "record_index": 36,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "language": "Go",
+      "query": "get current process id",
+      "candidates": [
+        {
+          "url": "https://github.com/go-vgo/robotgo/blob/d643b9ffe5a44c524740136edc428be68ddbecae/examples/window/main.go#L30-L52",
+          "first_record_index": 7,
+          "ratings": [
+            {
+              "record_index": 7,
+              "rating": 0
+            }
+          ],
+          "reference_median": 0
+        },
+        {
+          "url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/runtime/v2/runhcs/service.go#L178-L183",
+          "first_record_index": 72,
+          "ratings": [
+            {
+              "record_index": 72,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        },
+        {
+          "url": "https://github.com/containerd/containerd/blob/a17c8095716415cebb1157a27db5fccace56b0fc/windows/task.go#L404-L410",
+          "first_record_index": 94,
+          "ratings": [
+            {
+              "record_index": 94,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "language": "Go",
+      "query": "get inner html",
+      "candidates": [
+        {
+          "url": "https://github.com/labstack/echo/blob/5d2c33ad5dbb78540a56dd08d09d91f991bc3156/context.go#L402-L404",
+          "first_record_index": 8,
+          "ratings": [
+            {
+              "record_index": 8,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        },
+        {
+          "url": "https://github.com/yosssi/ace/blob/2b21b56204aee785bf8d500c3f9dcbe3ed7d4515/helper_method_content.go#L16-L39",
+          "first_record_index": 76,
+          "ratings": [
+            {
+              "record_index": 76,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        },
+        {
+          "url": "https://github.com/zorkian/go-datadog-api/blob/fcf4c3b6edfd28f3bf01965725f290489b10d1ec/datadog-accessors.go#L18618-L18623",
+          "first_record_index": 99,
+          "ratings": [
+            {
+              "record_index": 99,
+              "rating": 1
+            }
+          ],
+          "reference_median": 1
+        }
+      ]
+    }
+  ],
+  "source_reads_before_freeze": 0,
+  "dataset_read_attempts": 1
+}
