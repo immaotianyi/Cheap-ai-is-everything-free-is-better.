@@ -1,0 +1,1162 @@
+{
+  "id": "T04",
+  "split": "evaluation",
+  "context": "environment",
+  "domain": "environment",
+  "policy": "candidate",
+  "stop_reason": "UNIQUE_DECLARED_MATCH",
+  "third_channel": "code",
+  "credit_used": {
+    "repo": 0,
+    "code": 0.16666666666666666
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "pnpm/setup",
+          "rank": 1,
+          "search_id": 1235693694,
+          "url": "https://github.com/pnpm/setup",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "denoland/setup-deno",
+          "rank": 2,
+          "search_id": 356423100,
+          "url": "https://github.com/denoland/setup-deno",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "denolib/setup-deno",
+          "rank": 3,
+          "search_id": 207953583,
+          "url": "https://github.com/denolib/setup-deno",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "denolib/deno-action",
+          "rank": 4,
+          "search_id": 202554115,
+          "url": "https://github.com/denolib/deno-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "benwis/air-metal-stack",
+          "rank": 5,
+          "search_id": 497668556,
+          "url": "https://github.com/benwis/air-metal-stack",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "adl-lang/local-setup",
+          "rank": 6,
+          "search_id": 649590931,
+          "url": "https://github.com/adl-lang/local-setup",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "garronej/my_dummy_npm_and_deno_module",
+          "rank": 7,
+          "search_id": 256091869,
+          "url": "https://github.com/garronej/my_dummy_npm_and_deno_module",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "jurassicjs/denomono",
+          "rank": 8,
+          "search_id": 776884876,
+          "url": "https://github.com/jurassicjs/denomono",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 3,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "denoland/setup-deno",
+          "rank": 3,
+          "search_id": 356423100,
+          "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+          "source_pin": {
+            "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+            "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+            "path": "action.yml"
+          },
+          "description": "Set up your GitHub Actions workflow with a specific version of Deno"
+        },
+        {
+          "repo": "withastro/action",
+          "rank": 4,
+          "search_id": 522328696,
+          "url": "https://github.com/withastro/action/blob/bd28e16573aa2391ed4f0a362ea3d8ef82f32854/action.yml",
+          "source_pin": {
+            "commit": "bd28e16573aa2391ed4f0a362ea3d8ef82f32854",
+            "blob_sha": "8d22fd671109ff481f18b7e3ea4c34b9f945412f",
+            "path": "action.yml"
+          },
+          "description": "A GitHub Action that deploys your Astro project to GitHub Pages"
+        },
+        {
+          "repo": "zuke-build/zuke",
+          "rank": 7,
+          "search_id": 1257097658,
+          "url": "https://github.com/zuke-build/zuke/blob/a0c032f679aaf34ab114c549ffbc90542944b780/action.yml",
+          "source_pin": {
+            "commit": "a0c032f679aaf34ab114c549ffbc90542944b780",
+            "blob_sha": "def35e62655aff7946837aee4c136d2a341f2bdb",
+            "path": "action.yml"
+          },
+          "description": "🥷 A code-first, strongly-typed build automation system."
+        }
+      ],
+      "total_count": 278,
+      "incomplete": false
+    },
+    {
+      "channel": "code",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 2,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "denoland/setup-deno",
+          "rank": 6,
+          "search_id": 356423100,
+          "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+          "source_pin": {
+            "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+            "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+            "path": "action.yml"
+          },
+          "description": "Set up your GitHub Actions workflow with a specific version of Deno"
+        },
+        {
+          "repo": "withastro/action",
+          "rank": 7,
+          "search_id": 522328696,
+          "url": "https://github.com/withastro/action/blob/bd28e16573aa2391ed4f0a362ea3d8ef82f32854/action.yml",
+          "source_pin": {
+            "commit": "bd28e16573aa2391ed4f0a362ea3d8ef82f32854",
+            "blob_sha": "8d22fd671109ff481f18b7e3ea4c34b9f945412f",
+            "path": "action.yml"
+          },
+          "description": "A GitHub Action that deploys your Astro project to GitHub Pages"
+        }
+      ],
+      "total_count": 473,
+      "incomplete": false
+    }
+  ],
+  "pool": [
+    {
+      "repo": "pnpm/setup",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/pnpm/setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1235693694
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "denoland/setup-deno",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/denoland/setup-deno",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+            "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 6,
+          "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+            "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        356423100
+      ],
+      "descriptions": [
+        "Set up your GitHub Actions workflow with a specific version of Deno"
+      ]
+    },
+    {
+      "repo": "denolib/setup-deno",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/denolib/setup-deno",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        207953583
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "denolib/deno-action",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/denolib/deno-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        202554115
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "benwis/air-metal-stack",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/benwis/air-metal-stack",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        497668556
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "adl-lang/local-setup",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/adl-lang/local-setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        649590931
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "garronej/my_dummy_npm_and_deno_module",
+      "first_index": 6,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/garronej/my_dummy_npm_and_deno_module",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        256091869
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "jurassicjs/denomono",
+      "first_index": 7,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/jurassicjs/denomono",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        776884876
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "withastro/action",
+      "first_index": 8,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/withastro/action/blob/bd28e16573aa2391ed4f0a362ea3d8ef82f32854/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "bd28e16573aa2391ed4f0a362ea3d8ef82f32854",
+            "blob_sha": "8d22fd671109ff481f18b7e3ea4c34b9f945412f",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 7,
+          "url": "https://github.com/withastro/action/blob/bd28e16573aa2391ed4f0a362ea3d8ef82f32854/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "bd28e16573aa2391ed4f0a362ea3d8ef82f32854",
+            "blob_sha": "8d22fd671109ff481f18b7e3ea4c34b9f945412f",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        522328696
+      ],
+      "descriptions": [
+        "A GitHub Action that deploys your Astro project to GitHub Pages"
+      ]
+    },
+    {
+      "repo": "zuke-build/zuke",
+      "first_index": 9,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/zuke-build/zuke/blob/a0c032f679aaf34ab114c549ffbc90542944b780/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "a0c032f679aaf34ab114c549ffbc90542944b780",
+            "blob_sha": "def35e62655aff7946837aee4c136d2a341f2bdb",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1257097658
+      ],
+      "descriptions": [
+        "🥷 A code-first, strongly-typed build automation system."
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "denoland/setup-deno",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/denoland/setup-deno",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+            "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 6,
+          "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+            "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        356423100
+      ],
+      "descriptions": [
+        "Set up your GitHub Actions workflow with a specific version of Deno"
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 356423100,
+        "name": "denoland/setup-deno",
+        "branch": "main",
+        "archived": false,
+        "stars": 334,
+        "forks": 63,
+        "subscribers": 16,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "denolib/setup-deno",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/denolib/setup-deno",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        207953583
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 207953583,
+        "name": "denolib/setup-deno",
+        "branch": "master",
+        "archived": true,
+        "stars": 179,
+        "forks": 16,
+        "subscribers": 4,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "pnpm/setup",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/pnpm/setup",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1235693694
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1235693694,
+        "name": "pnpm/setup",
+        "branch": "main",
+        "archived": false,
+        "stars": 177,
+        "forks": 36,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "denoland/setup-deno",
+      "repo_id": 356423100,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "denolib/setup-deno",
+      "repo_id": 207953583,
+      "priority_interval": [
+        30,
+        55
+      ]
+    },
+    {
+      "repo": "pnpm/setup",
+      "repo_id": 1235693694,
+      "priority_interval": [
+        7.5,
+        32.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "denoland/setup-deno",
+      "repo_id": 356423100,
+      "canonical_repo": "denoland/setup-deno",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "deno-version",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 8,
+            "key": "deno-version"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+        "size": 1191,
+        "inputs": [
+          "deno-version",
+          "deno-version-file",
+          "deno-binary-name",
+          "cache",
+          "cache-hash"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "deno-version": {
+            "line": 8,
+            "key": "deno-version"
+          },
+          "deno-version-file": {
+            "line": 11,
+            "key": "deno-version-file"
+          },
+          "deno-binary-name": {
+            "line": 13,
+            "key": "deno-binary-name"
+          },
+          "cache": {
+            "line": 16,
+            "key": "cache"
+          },
+          "cache-hash": {
+            "line": 19,
+            "key": "cache-hash"
+          }
+        },
+        "using_anchor": {
+          "line": 29,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Setup Deno",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Setup Deno by installing, downloading, and adding it to the path.",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+        "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+        "path": "action.yml"
+      },
+      "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+      "provenance": {
+        "id": "T04",
+        "alias": "denoland/setup-deno",
+        "path": "action.yml",
+        "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+        "expected_repo_id": 356423100,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 356423100,
+        "full_name": "denoland/setup-deno",
+        "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+        "size": 1191,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "Setup Deno",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Setup Deno by installing, downloading, and adding it to the path.",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+    },
+    {
+      "repo": "denolib/setup-deno",
+      "repo_id": 207953583,
+      "canonical_repo": "denolib/setup-deno",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "deno-version",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "reason": "archive status unknown/ineligible"
+    }
+  ],
+  "selected": 356423100,
+  "selected_dossier": {
+    "repo": "denoland/setup-deno",
+    "repo_id": 356423100,
+    "canonical_repo": "denoland/setup-deno",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "deno-version",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 8,
+          "key": "deno-version"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+      "size": 1191,
+      "inputs": [
+        "deno-version",
+        "deno-version-file",
+        "deno-binary-name",
+        "cache",
+        "cache-hash"
+      ],
+      "using": "node24",
+      "input_anchors": {
+        "deno-version": {
+          "line": 8,
+          "key": "deno-version"
+        },
+        "deno-version-file": {
+          "line": 11,
+          "key": "deno-version-file"
+        },
+        "deno-binary-name": {
+          "line": 13,
+          "key": "deno-binary-name"
+        },
+        "cache": {
+          "line": 16,
+          "key": "cache"
+        },
+        "cache-hash": {
+          "line": 19,
+          "key": "cache-hash"
+        }
+      },
+      "using_anchor": {
+        "line": 29,
+        "key": "using"
+      },
+      "purpose_fields": [
+        {
+          "key": "name",
+          "value": "Setup Deno",
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "key": "description",
+          "value": "Setup Deno by installing, downloading, and adding it to the path.",
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+      "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+      "path": "action.yml"
+    },
+    "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+    "provenance": {
+      "id": "T04",
+      "alias": "denoland/setup-deno",
+      "path": "action.yml",
+      "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+      "expected_repo_id": 356423100,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 356423100,
+      "full_name": "denoland/setup-deno",
+      "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+      "size": 1191,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "purpose": {
+      "status": "DECLARED_PURPOSE_MATCH",
+      "matches": [
+        true,
+        true
+      ],
+      "fields": [
+        {
+          "key": "name",
+          "value": "Setup Deno",
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "key": "description",
+          "value": "Setup Deno by installing, downloading, and adding it to the path.",
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "deno setup in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:52.559Z",
+      "elapsed_ms": 1104,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "pnpm/setup",
+            "rank": 1,
+            "search_id": 1235693694,
+            "url": "https://github.com/pnpm/setup",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "denoland/setup-deno",
+            "rank": 2,
+            "search_id": 356423100,
+            "url": "https://github.com/denoland/setup-deno",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "denolib/setup-deno",
+            "rank": 3,
+            "search_id": 207953583,
+            "url": "https://github.com/denolib/setup-deno",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "denolib/deno-action",
+            "rank": 4,
+            "search_id": 202554115,
+            "url": "https://github.com/denolib/deno-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "benwis/air-metal-stack",
+            "rank": 5,
+            "search_id": 497668556,
+            "url": "https://github.com/benwis/air-metal-stack",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "adl-lang/local-setup",
+            "rank": 6,
+            "search_id": 649590931,
+            "url": "https://github.com/adl-lang/local-setup",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "garronej/my_dummy_npm_and_deno_module",
+            "rank": 7,
+            "search_id": 256091869,
+            "url": "https://github.com/garronej/my_dummy_npm_and_deno_module",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "jurassicjs/denomono",
+            "rank": 8,
+            "search_id": 776884876,
+            "url": "https://github.com/jurassicjs/denomono",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"deno-version\" deno",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:53.663Z",
+      "elapsed_ms": 1108,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 3,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "denoland/setup-deno",
+            "rank": 3,
+            "search_id": 356423100,
+            "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+            "source_pin": {
+              "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+              "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+              "path": "action.yml"
+            },
+            "description": "Set up your GitHub Actions workflow with a specific version of Deno"
+          },
+          {
+            "repo": "withastro/action",
+            "rank": 4,
+            "search_id": 522328696,
+            "url": "https://github.com/withastro/action/blob/bd28e16573aa2391ed4f0a362ea3d8ef82f32854/action.yml",
+            "source_pin": {
+              "commit": "bd28e16573aa2391ed4f0a362ea3d8ef82f32854",
+              "blob_sha": "8d22fd671109ff481f18b7e3ea4c34b9f945412f",
+              "path": "action.yml"
+            },
+            "description": "A GitHub Action that deploys your Astro project to GitHub Pages"
+          },
+          {
+            "repo": "zuke-build/zuke",
+            "rank": 7,
+            "search_id": 1257097658,
+            "url": "https://github.com/zuke-build/zuke/blob/a0c032f679aaf34ab114c549ffbc90542944b780/action.yml",
+            "source_pin": {
+              "commit": "a0c032f679aaf34ab114c549ffbc90542944b780",
+              "blob_sha": "def35e62655aff7946837aee4c136d2a341f2bdb",
+              "path": "action.yml"
+            },
+            "description": "🥷 A code-first, strongly-typed build automation system."
+          }
+        ],
+        "total_count": 278,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml deno setup in:file",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:54.772Z",
+      "elapsed_ms": 1353,
+      "search": {
+        "channel": "code",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 2,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "denoland/setup-deno",
+            "rank": 6,
+            "search_id": 356423100,
+            "url": "https://github.com/denoland/setup-deno/blob/22d081ff2d3a40755e97629de92e3bcbfa7cf2ed/action.yml",
+            "source_pin": {
+              "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+              "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+              "path": "action.yml"
+            },
+            "description": "Set up your GitHub Actions workflow with a specific version of Deno"
+          },
+          {
+            "repo": "withastro/action",
+            "rank": 7,
+            "search_id": 522328696,
+            "url": "https://github.com/withastro/action/blob/bd28e16573aa2391ed4f0a362ea3d8ef82f32854/action.yml",
+            "source_pin": {
+              "commit": "bd28e16573aa2391ed4f0a362ea3d8ef82f32854",
+              "blob_sha": "8d22fd671109ff481f18b7e3ea4c34b9f945412f",
+              "path": "action.yml"
+            },
+            "description": "A GitHub Action that deploys your Astro project to GitHub Pages"
+          }
+        ],
+        "total_count": 473,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "denoland/setup-deno"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:56.127Z",
+      "elapsed_ms": 869,
+      "metadata": {
+        "id": 356423100,
+        "name": "denoland/setup-deno",
+        "branch": "main",
+        "archived": false,
+        "stars": 334,
+        "forks": 63,
+        "subscribers": 16,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "denolib/setup-deno"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:56.996Z",
+      "elapsed_ms": 857,
+      "metadata": {
+        "id": 207953583,
+        "name": "denolib/setup-deno",
+        "branch": "master",
+        "archived": true,
+        "stars": 179,
+        "forks": 16,
+        "subscribers": 4,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "pnpm/setup"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:57.853Z",
+      "elapsed_ms": 778,
+      "metadata": {
+        "id": 1235693694,
+        "name": "pnpm/setup",
+        "branch": "main",
+        "archived": false,
+        "stars": 177,
+        "forks": 36,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "denoland/setup-deno",
+        "path": "action.yml",
+        "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:03:58.634Z",
+      "elapsed_ms": 598,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "92d8ac5c10daf81d05f9c06ada875eeeec594fcc",
+        "size": 1191,
+        "inputs": [
+          "deno-version",
+          "deno-version-file",
+          "deno-binary-name",
+          "cache",
+          "cache-hash"
+        ],
+        "using": "node24",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Setup Deno",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Setup Deno by installing, downloading, and adding it to the path.",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "ee60156cf911dc986ed03fe4dd498b8b2482c430",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}

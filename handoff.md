@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: ecc4d9872e85cce84c17dbe7134aa5a1e75447e1. R10 actual T04 baseline checkpoint.
+Last verified parent: f2f610b1a453818be48b72ad31557af1464aceee. R10 actual T04 candidate checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -53,3 +53,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 T04 baseline
 {"id":"T04","policy":"baseline","attempts":7,"third":"repo","selected":"denoland/setup-deno","stop":null,"reviewed":[{"repo":"denoland/setup-deno","reason":"DECLARED_INTERFACE_VERIFIED","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"valid":8,"short":["pnpm/setup","ske-ci/setup-js"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":5,"short":["denoland/setup-deno","withastro/action"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"valid":8,"short":["denoland/setup-deno","denolib/awesome-deno"]}],"errors":[]}. Next exact action: T04 candidate. Same frozen contract, no reference labels in policy, no promotion before judge.
+
+## R10 T04 candidate
+{"id":"T04","policy":"candidate","attempts":7,"third":"code","selected":"denoland/setup-deno","stop":"UNIQUE_DECLARED_MATCH","reviewed":[{"repo":"denoland/setup-deno","reason":"DECLARED_INTERFACE_AND_PURPOSE_MATCH","purpose":[true,true]},{"repo":"denolib/setup-deno","reason":"archive status unknown/ineligible","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"valid":8,"short":["pnpm/setup","denoland/setup-deno","denolib/setup-deno","denolib/deno-action","benwis/air-metal-stack","adl-lang/local-setup","garronej/my_dummy_npm_and_deno_module","jurassicjs/denomono"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":3,"short":["denoland/setup-deno","withastro/action","zuke-build/zuke"]},{"channel":"code","variant":1,"status":"FETCHED","returned":8,"valid":2,"short":["denoland/setup-deno","withastro/action"]}],"errors":[]}. Next exact action: T05 baseline. Same frozen contract, no reference labels in policy, no promotion before judge.
