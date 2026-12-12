@@ -1,0 +1,13 @@
+{
+  "id": "R08-REFERENCE-REPAIR-01",
+  "prior_failure": "R08-REFERENCE-SETUP-FAILURE-001",
+  "task": "T07",
+  "expected_repo": "pypa/gh-action-pypi-publish",
+  "required_ref": "release/v1",
+  "expected_repo_id": 178055147,
+  "reference_method": "One raw public GET of /repos/pypa/gh-action-pypi-publish/branches?per_page=100; exactly one entry whose name equals release/v1 and 40 hex commit SHA. No pagination or fallback. Then one pinned root action.yml byte read and unchanged manifest parser. Preserve failure if no exact match. New reference attempt, not silent retry of original endpoint.",
+  "budget": 2,
+  "no_policy_attempts_before_repair": true,
+  "thresholds_unchanged": true,
+  "scope": "Reference setup repair only. Not a competed challenger or M4 closure."
+}

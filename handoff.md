@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: 4b581e146c0cc26a5f1b0436a43505c599c16f7a. R08 reference batch 3 recorded.
+Last verified parent: 6caf6ac5e148d948e61f9ed145adc3e1bfae8c91. R08 original reference setup blocked before any policy execution.
 
 ## Current objective and invariants
 [Goal M1–M4](experiments/goal-m1-m4-001.json): all four VERIFIED on the same accepted complete executable research version. [Snowball](SNOWBALL.md), [SEP](EVALUATION.md), [absolute gate](PREPRODUCTION.md). Global Champion DESF 0.3.1-preprod, original tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native replay verified; M1 PARTIAL, M2 PARTIAL_E2_ONLY, M3 BLOCKED, M4 PARTIAL. M5 NOT_GIVEN, absolute NOT_DEMONSTRATED. Preserve historical evidence and frozen 70% relative gate; no inferred upstream execution/adoption permission.
@@ -27,3 +27,6 @@ Move beyond isolated transport fixes. Freeze a whole runnable prospective resear
 
 ## R08 reference batch 3
 [{"id":"T05","status":"FROZEN","repo":"actions/upload-artifact","commit":"ea165f8d65b6e75b540449e92b4886f43607fa02","required":["name","path"],"inputs":7,"using":"node20","errors":[]},{"id":"T06","status":"FROZEN","repo":"actions/download-artifact","commit":"d3f86a106a0bac45b974a628896c90dbdf5c8093","required":["name","path"],"inputs":8,"using":"node20","errors":[]},{"id":"T07","status":"BLOCKED_REFERENCE","repo":"pypa/gh-action-pypi-publish","required":["packages-dir"],"reason":"used ref unresolved","errors":[{"kind":"resolve_used_ref","status":"UNKNOWN","error":"INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"}]}]. Next: freeze combined reference, native independent judge and calibration schedule before actual policy execution. No policy searches run. Preserve any blocked reference.
+
+## R08 reference repair
+[Original failure](experiments/snowball-r08-workflow/reference-setup-failure-001.json): 10/11 references, 28 attempts; T07 encoded slash rejected. [New bounded repair plan](experiments/snowball-r08-workflow/reference-repair-plan.json) frozen, max 2 calls (branches collection exact name, then pinned manifest). No tasks removed, no policy results observed. Next exact action: execute repair, persist result; only continue frozen original task population if reference becomes independently verified.

@@ -1,0 +1,41 @@
+{
+  "id": "R08-REFERENCE-SETUP-FAILURE-001",
+  "frozen_commit": "1737f2b3f8cefc8cd27c54e905870233067fc49d",
+  "reference_attempts": 28,
+  "frozen": 10,
+  "blocked": {
+    "id": "T07",
+    "template": {
+      "repo": "actions/starter-workflows",
+      "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+      "path": "ci/python-publish.yml",
+      "blob": "82f8dbd960d2ee51c15733a17ca612a00645c862",
+      "line": 68,
+      "used_ref": "release/v1"
+    },
+    "expected_repo": "pypa/gh-action-pypi-publish",
+    "required_inputs": [
+      "packages-dir"
+    ],
+    "manifest": "action.yml",
+    "status": "BLOCKED_REFERENCE",
+    "attempts": [
+      {
+        "kind": "canonical_metadata",
+        "status": "FETCHED"
+      },
+      {
+        "kind": "resolve_used_ref",
+        "status": "UNKNOWN",
+        "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"
+      }
+    ],
+    "repo_id": 178055147,
+    "full_name": "pypa/gh-action-pypi-publish",
+    "reason": "used ref unresolved"
+  },
+  "policy_attempts": 0,
+  "decision": "BLOCKED_REFERENCE",
+  "cause_hypothesis": "Encoded slash in branch name rejected by connector URL validation. No observed policy outcome.",
+  "correction": "New bounded setup attempt, use documented branches collection with per_page=100 and match exact release/v1 name. Do not alter original task, ref, canonical repo ID, sample, module, or scoring."
+}
