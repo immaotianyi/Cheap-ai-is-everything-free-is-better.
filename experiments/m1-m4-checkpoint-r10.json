@@ -1,0 +1,38 @@
+{
+  "id": "M1-M4-CHECKPOINT-R10",
+  "based_on": "43274e3d1deadf7403ff6a288574b8381d89926f",
+  "goal": "GOAL-M1-M4-001",
+  "global_champion": "DESF 0.3.1-preprod",
+  "M0": "VERIFIED_HISTORICAL_NATIVE",
+  "M1": "PARTIAL",
+  "M2": "PARTIAL_E2_ONLY",
+  "M3": "BLOCKED",
+  "M4": "PARTIAL",
+  "M5": "NOT_GIVEN",
+  "absolute_preproduction": "NOT_DEMONSTRATED",
+  "r10": {
+    "decision": "RETAIN_CHAMPION",
+    "pairs": 7,
+    "wins": 0,
+    "losses": 2,
+    "baseline_pass": 5,
+    "candidate_pass": 3,
+    "actual_requests": 108,
+    "judge_run": 49007856112,
+    "headroom": {
+      "n": 7,
+      "baseline_pass": 5,
+      "maximum_possible_strict_outcome_wins": 2,
+      "maximum_possible_strict_win_rate": 0.2857142857142857,
+      "required_wins": 5,
+      "gate_reachable": false,
+      "reason": "With PASS as the highest ordinal outcome, a baseline PASS cannot be a strict win. No cost-based win was frozen for R10. With five baseline PASS, every possible challenger has at most two strict wins, even if it passes all seven. The original result remains unchanged; the new candidate also has two actual losses and a new false selection. Do not infer global approach falsified."
+    }
+  },
+  "remaining": [
+    "validated contextual channel credit in a complete accepted version",
+    "task-specific purpose/capability evidence and independent appropriate functional tests",
+    "prospective whole-version competition with a reachable and evidence-qualified evaluation",
+    "accepted correction, executable integration and recurrence"
+  ]
+}

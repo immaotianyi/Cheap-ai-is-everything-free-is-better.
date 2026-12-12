@@ -1,0 +1,1350 @@
+{
+  "id": "SNOWBALL-R10-INTENT-AND-STOP-01",
+  "pairs": [
+    {
+      "id": "T01",
+      "domain": "automation",
+      "expected": "actions/first-interaction",
+      "baseline": "UNKNOWN",
+      "challenger": "UNKNOWN",
+      "comparison": "TIE",
+      "baseline_selected": null,
+      "challenger_selected": null,
+      "baseline_reviewed": [
+        {
+          "repo": "actions/stale",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        },
+        {
+          "repo": "JJ/issue-greeting-action",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "EgoLes05/Greet",
+          "reason": "branch pin unavailable"
+        },
+        {
+          "repo": "actions/first-interaction",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        }
+      ],
+      "challenger_stop": "NO_DECLARED_MATCH"
+    },
+    {
+      "id": "T02",
+      "domain": "automation",
+      "expected": "actions/labeler",
+      "baseline": "FAIL",
+      "challenger": "FAIL",
+      "comparison": "TIE",
+      "baseline_selected": "koderover/zadig",
+      "challenger_selected": "TimonVS/pr-labeler-action",
+      "baseline_reviewed": [
+        {
+          "repo": "koderover/zadig",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "TimonVS/pr-labeler-action",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        },
+        {
+          "repo": "CodelyTV/pr-size-labeler",
+          "reason": "REQUIRED_INPUT_ABSENT"
+        }
+      ],
+      "challenger_stop": "UNIQUE_DECLARED_MATCH"
+    },
+    {
+      "id": "T03",
+      "domain": "automation",
+      "expected": "actions/stale",
+      "baseline": "PASS",
+      "challenger": "FAIL",
+      "comparison": "LOSS",
+      "baseline_selected": "actions/stale",
+      "challenger_selected": "aws-actions/stale-issue-cleanup",
+      "baseline_reviewed": [
+        {
+          "repo": "actions/stale",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "aws-actions/stale-issue-cleanup",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        },
+        {
+          "repo": "actions/stale",
+          "reason": "PURPOSE_UNPROVEN"
+        }
+      ],
+      "challenger_stop": "UNIQUE_DECLARED_MATCH"
+    },
+    {
+      "id": "T04",
+      "domain": "environment",
+      "expected": "denoland/setup-deno",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": "denoland/setup-deno",
+      "challenger_selected": "denoland/setup-deno",
+      "baseline_reviewed": [
+        {
+          "repo": "denoland/setup-deno",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "denoland/setup-deno",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        },
+        {
+          "repo": "denolib/setup-deno",
+          "reason": "archive status unknown/ineligible"
+        }
+      ],
+      "challenger_stop": "UNIQUE_DECLARED_MATCH"
+    },
+    {
+      "id": "T05",
+      "domain": "environment",
+      "expected": "ruby/setup-ruby",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": "ruby/setup-ruby",
+      "challenger_selected": "ruby/setup-ruby",
+      "baseline_reviewed": [
+        {
+          "repo": "ruby/setup-ruby",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "ruby/setup-ruby",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        },
+        {
+          "repo": "actions/setup-ruby",
+          "reason": "archive status unknown/ineligible"
+        }
+      ],
+      "challenger_stop": "UNIQUE_DECLARED_MATCH"
+    },
+    {
+      "id": "T06",
+      "domain": "environment",
+      "expected": "erlef/setup-beam",
+      "baseline": "PASS",
+      "challenger": "PASS",
+      "comparison": "TIE",
+      "baseline_selected": "erlef/setup-beam",
+      "challenger_selected": "erlef/setup-beam",
+      "baseline_reviewed": [
+        {
+          "repo": "erlef/setup-beam",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "erlef/setup-beam",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        },
+        {
+          "repo": "actions/setup-elixir",
+          "reason": "archive status unknown/ineligible"
+        }
+      ],
+      "challenger_stop": "UNIQUE_DECLARED_MATCH"
+    },
+    {
+      "id": "T07",
+      "domain": "security",
+      "expected": "anchore/scan-action",
+      "baseline": "PASS",
+      "challenger": "UNKNOWN",
+      "comparison": "LOSS",
+      "baseline_selected": "anchore/scan-action",
+      "challenger_selected": null,
+      "baseline_reviewed": [
+        {
+          "repo": "anchore/scan-action",
+          "reason": "DECLARED_INTERFACE_VERIFIED"
+        }
+      ],
+      "challenger_reviewed": [
+        {
+          "repo": "step-security/anchore-scan-action",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        },
+        {
+          "repo": "anchore/scan-action",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+        }
+      ],
+      "challenger_stop": "AMBIGUOUS_DECLARED_MATCH"
+    }
+  ],
+  "wins": 0,
+  "losses": 2,
+  "ties": 5,
+  "win_rate": 0,
+  "baseline_pass": 5,
+  "challenger_pass": 3,
+  "new_false_selections": 1,
+  "cost": {
+    "baseline": 51,
+    "candidate": 57,
+    "actual_policy_requests": 108,
+    "template_tree": 1,
+    "template_files": 12,
+    "reference_setup": 17,
+    "known_research_requests_total": 138,
+    "not_measured": [
+      "all connector infrastructure overhead",
+      "underlying HTTP requests",
+      "money",
+      "tokens",
+      "human effort"
+    ]
+  },
+  "chain_head": "c770c65cd2ed6259f833129e35a9cbf4e368a5c24428572b99eb07311c8fd9ec",
+  "chain_events": 115,
+  "native_gate_verified": true,
+  "decision": "RETAIN_CHAMPION",
+  "global_promotion": "BLOCKED",
+  "preproduction": "NOT_DEMONSTRATED",
+  "human_approval": "NOT_GIVEN",
+  "provenance": {
+    "checkout": "43274e3d1deadf7403ff6a288574b8381d89926f",
+    "run_id": 49007856112,
+    "job_id": 150739590524,
+    "url": "https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded/actions/runs/49007856112",
+    "native_tests": {
+      "desf": 28,
+      "snowball": 20,
+      "python_transport": 15,
+      "r09_node": 16,
+      "r10_node": 19
+    },
+    "scope": "Native independent deterministic adjudication of actual connector traces; not independent native network replay or third-party runtime execution."
+  },
+  "outcome_counts": {
+    "baseline": {
+      "PASS": 5,
+      "FAIL": 1,
+      "UNKNOWN": 1
+    },
+    "candidate": {
+      "PASS": 3,
+      "FAIL": 2,
+      "UNKNOWN": 2
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "T01",
+      "policy": "baseline",
+      "expected": "actions/first-interaction",
+      "expected_reference_commit": "3c71ce730280171fd1cfb57c00c774f8998586f7",
+      "expected_blob": "a500057efc94907242783e5734b5bea9fc76b892",
+      "expected_inputs": [
+        "repo-token",
+        "issue-message",
+        "pr-message"
+      ],
+      "correct_in_pool": false,
+      "correct_metadata_attempted": false,
+      "correct_in_queue": false,
+      "correct_reviewed": false,
+      "selected": null,
+      "queue": [
+        {
+          "repo": "actions/stale",
+          "repo_id": 200437066
+        },
+        {
+          "repo": "JJ/issue-greeting-action",
+          "repo_id": 216794606
+        },
+        {
+          "repo": "fastai/.github",
+          "repo_id": 285620193
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "actions/stale",
+          "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+          "blob": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+          "reason": "REQUIRED_INPUT_ABSENT",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 5,
+                "key": "repo-token"
+              }
+            },
+            {
+              "key": "issue-message",
+              "status": "ABSENT",
+              "anchor": null
+            },
+            {
+              "key": "pr-message",
+              "status": "ABSENT",
+              "anchor": null
+            }
+          ],
+          "purpose": null,
+          "manifest_inputs": [
+            "repo-token",
+            "stale-issue-message",
+            "stale-pr-message",
+            "close-issue-message",
+            "close-pr-message",
+            "days-before-stale",
+            "days-before-issue-stale",
+            "days-before-pr-stale",
+            "days-before-close",
+            "days-before-issue-close",
+            "days-before-pr-close",
+            "stale-issue-label",
+            "close-issue-label",
+            "exempt-issue-labels",
+            "close-issue-reason",
+            "stale-pr-label",
+            "close-pr-label",
+            "exempt-pr-labels",
+            "exempt-milestones",
+            "exempt-issue-milestones",
+            "exempt-pr-milestones",
+            "exempt-all-milestones",
+            "exempt-all-issue-milestones",
+            "exempt-all-pr-milestones",
+            "only-labels",
+            "any-of-labels",
+            "any-of-issue-labels",
+            "any-of-pr-labels",
+            "only-issue-labels",
+            "only-pr-labels",
+            "operations-per-run",
+            "remove-stale-when-updated",
+            "remove-issue-stale-when-updated",
+            "remove-pr-stale-when-updated",
+            "debug-only",
+            "ascending",
+            "sort-by",
+            "delete-branch",
+            "start-date",
+            "exempt-assignees",
+            "exempt-issue-assignees",
+            "exempt-pr-assignees",
+            "exempt-all-assignees",
+            "exempt-all-issue-assignees",
+            "exempt-all-pr-assignees",
+            "exempt-draft-pr",
+            "enable-statistics",
+            "labels-to-add-when-unstale",
+            "labels-to-remove-when-stale",
+            "labels-to-remove-when-unstale",
+            "ignore-updates",
+            "ignore-issue-updates",
+            "ignore-pr-updates",
+            "include-only-assigned",
+            "exempt-issue-types",
+            "only-issue-types"
+          ]
+        },
+        {
+          "repo": "JJ/issue-greeting-action",
+          "commit": "8905edea6889c8aa1d4d331aaafa036d8b4426d9",
+          "blob": "512cf7204c99df84444bcd62202afe827cab4c89",
+          "reason": "REQUIRED_INPUT_ABSENT",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 8,
+                "key": "repo-token"
+              }
+            },
+            {
+              "key": "issue-message",
+              "status": "ABSENT",
+              "anchor": null
+            },
+            {
+              "key": "pr-message",
+              "status": "ABSENT",
+              "anchor": null
+            }
+          ],
+          "purpose": null,
+          "manifest_inputs": [
+            "repo-token",
+            "greeting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "policy": "candidate",
+      "expected": "actions/first-interaction",
+      "expected_reference_commit": "3c71ce730280171fd1cfb57c00c774f8998586f7",
+      "expected_blob": "a500057efc94907242783e5734b5bea9fc76b892",
+      "expected_inputs": [
+        "repo-token",
+        "issue-message",
+        "pr-message"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": true,
+      "correct_in_queue": true,
+      "correct_reviewed": true,
+      "selected": null,
+      "queue": [
+        {
+          "repo": "EgoLes05/Greet",
+          "repo_id": 1142304710
+        },
+        {
+          "repo": "actions/first-interaction",
+          "repo_id": 200271950
+        },
+        {
+          "repo": "Samyukta-Naik/Greet",
+          "repo_id": 250208747
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "EgoLes05/Greet",
+          "commit": null,
+          "blob": null,
+          "reason": "branch pin unavailable",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "UNKNOWN"
+            },
+            {
+              "key": "issue-message",
+              "status": "UNKNOWN"
+            },
+            {
+              "key": "pr-message",
+              "status": "UNKNOWN"
+            }
+          ],
+          "purpose": null,
+          "manifest_inputs": null
+        },
+        {
+          "repo": "actions/first-interaction",
+          "commit": "a1db7729b356323c7988c20ed6f0d33fe31297be",
+          "blob": "3c29e4b389f386da42fedfe1d9d7119fbf5052c3",
+          "reason": "REQUIRED_INPUT_ABSENT",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "ABSENT",
+              "anchor": null
+            },
+            {
+              "key": "issue-message",
+              "status": "ABSENT",
+              "anchor": null
+            },
+            {
+              "key": "pr-message",
+              "status": "ABSENT",
+              "anchor": null
+            }
+          ],
+          "purpose": {
+            "status": "DECLARED_PURPOSE_MATCH",
+            "matches": [
+              true,
+              true
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "First Interaction",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Greet first-time contributors when they open an issue or PR",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "issue_message",
+            "pr_message",
+            "repo_token"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "policy": "baseline",
+      "expected": "actions/labeler",
+      "expected_reference_commit": "ac9175f8a1f3625fd0d4fb234536d26811351594",
+      "expected_blob": "3a944394a7f50cdb24614ba114730557d147aec0",
+      "expected_inputs": [
+        "repo-token"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": true,
+      "correct_in_queue": true,
+      "correct_reviewed": false,
+      "selected": "koderover/zadig",
+      "queue": [
+        {
+          "repo": "koderover/zadig",
+          "repo_id": 366764229
+        },
+        {
+          "repo": "actions/labeler",
+          "repo_id": 177139928
+        },
+        {
+          "repo": "pascalgn/size-label-action",
+          "repo_id": 167853969
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "koderover/zadig",
+          "commit": "402c2940ca882676c66ab60d2512155725886304",
+          "blob": "16e71a8d1dd33264bc7bdfbaea98da014868c339",
+          "reason": "DECLARED_INTERFACE_VERIFIED",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 5,
+                "key": "repo-token"
+              }
+            }
+          ],
+          "purpose": null,
+          "manifest_inputs": [
+            "repo-token",
+            "configuration-path",
+            "sync-labels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "policy": "candidate",
+      "expected": "actions/labeler",
+      "expected_reference_commit": "ac9175f8a1f3625fd0d4fb234536d26811351594",
+      "expected_blob": "3a944394a7f50cdb24614ba114730557d147aec0",
+      "expected_inputs": [
+        "repo-token"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": false,
+      "correct_in_queue": false,
+      "correct_reviewed": false,
+      "selected": "TimonVS/pr-labeler-action",
+      "queue": [
+        {
+          "repo": "TimonVS/pr-labeler-action",
+          "repo_id": 179831567
+        },
+        {
+          "repo": "CodelyTV/pr-size-labeler",
+          "repo_id": 243538828
+        },
+        {
+          "repo": "Decathlon/pull-request-labeler-action",
+          "repo_id": 192929672
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "TimonVS/pr-labeler-action",
+          "commit": "506f1ec19ca600842057ce5e242cc08de33dd869",
+          "blob": "6bb62ca30233ec563abe8751da78d7faaed738fb",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 5,
+                "key": "repo-token"
+              }
+            }
+          ],
+          "purpose": {
+            "status": "DECLARED_PURPOSE_MATCH",
+            "matches": [
+              true,
+              true
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "PR Labeler",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Automatically labels your PRs based on branch name patterns like feature/* or fix/*.",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "repo-token",
+            "configuration-path"
+          ]
+        },
+        {
+          "repo": "CodelyTV/pr-size-labeler",
+          "commit": "19c335e7695ba922de938806dd129f0a9b992644",
+          "blob": "9668b48b5621089781b7bb1861d316015ffc01ad",
+          "reason": "REQUIRED_INPUT_ABSENT",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "ABSENT",
+              "anchor": null
+            }
+          ],
+          "purpose": {
+            "status": "DECLARED_PURPOSE_MATCH",
+            "matches": [
+              true,
+              true
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "Pull Request size labeler",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Label a PR based on the amount of changes",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "GITHUB_TOKEN",
+            "xs_label",
+            "xs_max_size",
+            "s_label",
+            "s_max_size",
+            "m_label",
+            "m_max_size",
+            "l_label",
+            "l_max_size",
+            "xl_label",
+            "fail_if_xl",
+            "message_if_xl",
+            "github_api_url",
+            "files_to_ignore",
+            "ignore_line_deletions",
+            "ignore_file_deletions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "policy": "baseline",
+      "expected": "actions/stale",
+      "expected_reference_commit": "f7176fd3007623b69d27091f9b9d4ab7995f0a06",
+      "expected_blob": "ded635269df73a75595fd439a9af421306b5353a",
+      "expected_inputs": [
+        "repo-token",
+        "stale-issue-message",
+        "stale-pr-message",
+        "stale-issue-label",
+        "stale-pr-label"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": true,
+      "correct_in_queue": true,
+      "correct_reviewed": true,
+      "selected": "actions/stale",
+      "queue": [
+        {
+          "repo": "actions/stale",
+          "repo_id": 200437066
+        },
+        {
+          "repo": "Sonia-corporation/stale",
+          "repo_id": 419885038
+        },
+        {
+          "repo": "Create-action/stale",
+          "repo_id": 746691848
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "actions/stale",
+          "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+          "blob": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+          "reason": "DECLARED_INTERFACE_VERIFIED",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 5,
+                "key": "repo-token"
+              }
+            },
+            {
+              "key": "stale-issue-message",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 9,
+                "key": "stale-issue-message"
+              }
+            },
+            {
+              "key": "stale-pr-message",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 12,
+                "key": "stale-pr-message"
+              }
+            },
+            {
+              "key": "stale-issue-label",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 41,
+                "key": "stale-issue-label"
+              }
+            },
+            {
+              "key": "stale-pr-label",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 56,
+                "key": "stale-pr-label"
+              }
+            }
+          ],
+          "purpose": null,
+          "manifest_inputs": [
+            "repo-token",
+            "stale-issue-message",
+            "stale-pr-message",
+            "close-issue-message",
+            "close-pr-message",
+            "days-before-stale",
+            "days-before-issue-stale",
+            "days-before-pr-stale",
+            "days-before-close",
+            "days-before-issue-close",
+            "days-before-pr-close",
+            "stale-issue-label",
+            "close-issue-label",
+            "exempt-issue-labels",
+            "close-issue-reason",
+            "stale-pr-label",
+            "close-pr-label",
+            "exempt-pr-labels",
+            "exempt-milestones",
+            "exempt-issue-milestones",
+            "exempt-pr-milestones",
+            "exempt-all-milestones",
+            "exempt-all-issue-milestones",
+            "exempt-all-pr-milestones",
+            "only-labels",
+            "any-of-labels",
+            "any-of-issue-labels",
+            "any-of-pr-labels",
+            "only-issue-labels",
+            "only-pr-labels",
+            "operations-per-run",
+            "remove-stale-when-updated",
+            "remove-issue-stale-when-updated",
+            "remove-pr-stale-when-updated",
+            "debug-only",
+            "ascending",
+            "sort-by",
+            "delete-branch",
+            "start-date",
+            "exempt-assignees",
+            "exempt-issue-assignees",
+            "exempt-pr-assignees",
+            "exempt-all-assignees",
+            "exempt-all-issue-assignees",
+            "exempt-all-pr-assignees",
+            "exempt-draft-pr",
+            "enable-statistics",
+            "labels-to-add-when-unstale",
+            "labels-to-remove-when-stale",
+            "labels-to-remove-when-unstale",
+            "ignore-updates",
+            "ignore-issue-updates",
+            "ignore-pr-updates",
+            "include-only-assigned",
+            "exempt-issue-types",
+            "only-issue-types"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "policy": "candidate",
+      "expected": "actions/stale",
+      "expected_reference_commit": "f7176fd3007623b69d27091f9b9d4ab7995f0a06",
+      "expected_blob": "ded635269df73a75595fd439a9af421306b5353a",
+      "expected_inputs": [
+        "repo-token",
+        "stale-issue-message",
+        "stale-pr-message",
+        "stale-issue-label",
+        "stale-pr-label"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": true,
+      "correct_in_queue": true,
+      "correct_reviewed": true,
+      "selected": "aws-actions/stale-issue-cleanup",
+      "queue": [
+        {
+          "repo": "aws-actions/stale-issue-cleanup",
+          "repo_id": 250377255
+        },
+        {
+          "repo": "actions/stale",
+          "repo_id": 200437066
+        },
+        {
+          "repo": "probot/stale",
+          "repo_id": 84828848
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "aws-actions/stale-issue-cleanup",
+          "commit": "0604f2edf84a3a66bc0dfb4a30eb07814cbdf440",
+          "blob": "dd36025e67780fcdef723397c0bed2a80f9c1959",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 7,
+                "key": "repo-token"
+              }
+            },
+            {
+              "key": "stale-issue-message",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 13,
+                "key": "stale-issue-message"
+              }
+            },
+            {
+              "key": "stale-pr-message",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 15,
+                "key": "stale-pr-message"
+              }
+            },
+            {
+              "key": "stale-issue-label",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 23,
+                "key": "stale-issue-label"
+              }
+            },
+            {
+              "key": "stale-pr-label",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 28,
+                "key": "stale-pr-label"
+              }
+            }
+          ],
+          "purpose": {
+            "status": "DECLARED_PURPOSE_MATCH",
+            "matches": [
+              true,
+              true
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "'Stale Issue Cleanup' Action for GitHub Actions",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Close issues and pull requests with no recent activity",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "repo-token",
+            "issue-types",
+            "stale-issue-message",
+            "stale-pr-message",
+            "days-before-stale",
+            "days-before-close",
+            "stale-issue-label",
+            "exempt-issue-labels",
+            "stale-pr-label",
+            "exempt-pr-labels",
+            "ancient-issue-message",
+            "ancient-pr-message",
+            "days-before-ancient",
+            "response-requested-label",
+            "closed-for-staleness-label",
+            "minimum-upvotes-to-exempt",
+            "loglevel",
+            "dry-run",
+            "use-created-date-for-ancient"
+          ]
+        },
+        {
+          "repo": "actions/stale",
+          "commit": "6238f13463b150810b59a13e67ef5ebee7d09418",
+          "blob": "8ed1d3690ca241db8b39885b1c843f22a1e45e27",
+          "reason": "PURPOSE_UNPROVEN",
+          "required": [
+            {
+              "key": "repo-token",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 5,
+                "key": "repo-token"
+              }
+            },
+            {
+              "key": "stale-issue-message",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 9,
+                "key": "stale-issue-message"
+              }
+            },
+            {
+              "key": "stale-pr-message",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 12,
+                "key": "stale-pr-message"
+              }
+            },
+            {
+              "key": "stale-issue-label",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 41,
+                "key": "stale-issue-label"
+              }
+            },
+            {
+              "key": "stale-pr-label",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 56,
+                "key": "stale-pr-label"
+              }
+            }
+          ],
+          "purpose": {
+            "status": "UNKNOWN",
+            "matches": [
+              true,
+              false
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "Close Stale Issues",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Close issues and pull requests with no recent activity",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "repo-token",
+            "stale-issue-message",
+            "stale-pr-message",
+            "close-issue-message",
+            "close-pr-message",
+            "days-before-stale",
+            "days-before-issue-stale",
+            "days-before-pr-stale",
+            "days-before-close",
+            "days-before-issue-close",
+            "days-before-pr-close",
+            "stale-issue-label",
+            "close-issue-label",
+            "exempt-issue-labels",
+            "close-issue-reason",
+            "stale-pr-label",
+            "close-pr-label",
+            "exempt-pr-labels",
+            "exempt-milestones",
+            "exempt-issue-milestones",
+            "exempt-pr-milestones",
+            "exempt-all-milestones",
+            "exempt-all-issue-milestones",
+            "exempt-all-pr-milestones",
+            "only-labels",
+            "any-of-labels",
+            "any-of-issue-labels",
+            "any-of-pr-labels",
+            "only-issue-labels",
+            "only-pr-labels",
+            "operations-per-run",
+            "remove-stale-when-updated",
+            "remove-issue-stale-when-updated",
+            "remove-pr-stale-when-updated",
+            "debug-only",
+            "ascending",
+            "sort-by",
+            "delete-branch",
+            "start-date",
+            "exempt-assignees",
+            "exempt-issue-assignees",
+            "exempt-pr-assignees",
+            "exempt-all-assignees",
+            "exempt-all-issue-assignees",
+            "exempt-all-pr-assignees",
+            "exempt-draft-pr",
+            "enable-statistics",
+            "labels-to-add-when-unstale",
+            "labels-to-remove-when-stale",
+            "labels-to-remove-when-unstale",
+            "ignore-updates",
+            "ignore-issue-updates",
+            "ignore-pr-updates",
+            "include-only-assigned",
+            "exempt-issue-types",
+            "only-issue-types"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "policy": "baseline",
+      "expected": "anchore/scan-action",
+      "expected_reference_commit": "d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7",
+      "expected_blob": "81d34a62e69674dbf5422c513b55e8cd82fabc1f",
+      "expected_inputs": [
+        "image",
+        "fail-build",
+        "severity-cutoff"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": true,
+      "correct_in_queue": true,
+      "correct_reviewed": true,
+      "selected": "anchore/scan-action",
+      "queue": [
+        {
+          "repo": "anchore/scan-action",
+          "repo_id": 212692077
+        },
+        {
+          "repo": "lfreleng-actions/grype-scan-action",
+          "repo_id": 1340049234
+        },
+        {
+          "repo": "modeseven-lfreleng-actions/grype-scan-action",
+          "repo_id": 1340049552
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "anchore/scan-action",
+          "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+          "blob": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+          "reason": "DECLARED_INTERFACE_VERIFIED",
+          "required": [
+            {
+              "key": "image",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 7,
+                "key": "image"
+              }
+            },
+            {
+              "key": "fail-build",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 16,
+                "key": "fail-build"
+              }
+            },
+            {
+              "key": "severity-cutoff",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 27,
+                "key": "severity-cutoff"
+              }
+            }
+          ],
+          "purpose": null,
+          "manifest_inputs": [
+            "image",
+            "path",
+            "sbom",
+            "fail-build",
+            "output-format",
+            "output-file",
+            "severity-cutoff",
+            "only-fixed",
+            "add-cpes-if-none",
+            "by-cve",
+            "grype-version",
+            "vex",
+            "config",
+            "cache-db"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "policy": "candidate",
+      "expected": "anchore/scan-action",
+      "expected_reference_commit": "d5aa5b6cb9414b0c7771438046ff5bcfa2854ed7",
+      "expected_blob": "81d34a62e69674dbf5422c513b55e8cd82fabc1f",
+      "expected_inputs": [
+        "image",
+        "fail-build",
+        "severity-cutoff"
+      ],
+      "correct_in_pool": true,
+      "correct_metadata_attempted": true,
+      "correct_in_queue": true,
+      "correct_reviewed": true,
+      "selected": null,
+      "queue": [
+        {
+          "repo": "step-security/anchore-scan-action",
+          "repo_id": 1409871114
+        },
+        {
+          "repo": "anchore/scan-action",
+          "repo_id": 212692077
+        },
+        {
+          "repo": "TomTonic/grype_me",
+          "repo_id": 1145182779
+        }
+      ],
+      "reviewed": [
+        {
+          "repo": "step-security/anchore-scan-action",
+          "commit": "d2950d083d01276c1d5cd9b4d536897c3612fc40",
+          "blob": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH",
+          "required": [
+            {
+              "key": "image",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 7,
+                "key": "image"
+              }
+            },
+            {
+              "key": "fail-build",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 16,
+                "key": "fail-build"
+              }
+            },
+            {
+              "key": "severity-cutoff",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 27,
+                "key": "severity-cutoff"
+              }
+            }
+          ],
+          "purpose": {
+            "status": "DECLARED_PURPOSE_MATCH",
+            "matches": [
+              true,
+              true
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "Anchore Container Scan",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Scan docker containers with Grype for vulnerabilities",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "image",
+            "path",
+            "sbom",
+            "fail-build",
+            "output-format",
+            "output-file",
+            "severity-cutoff",
+            "only-fixed",
+            "add-cpes-if-none",
+            "by-cve",
+            "grype-version",
+            "vex",
+            "config",
+            "cache-db"
+          ]
+        },
+        {
+          "repo": "anchore/scan-action",
+          "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+          "blob": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+          "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH",
+          "required": [
+            {
+              "key": "image",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 7,
+                "key": "image"
+              }
+            },
+            {
+              "key": "fail-build",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 16,
+                "key": "fail-build"
+              }
+            },
+            {
+              "key": "severity-cutoff",
+              "status": "PRESENT",
+              "anchor": {
+                "line": 27,
+                "key": "severity-cutoff"
+              }
+            }
+          ],
+          "purpose": {
+            "status": "DECLARED_PURPOSE_MATCH",
+            "matches": [
+              true,
+              true
+            ],
+            "fields": [
+              {
+                "key": "name",
+                "value": "Anchore Container Scan",
+                "start_line": 1,
+                "end_line": 1
+              },
+              {
+                "key": "description",
+                "value": "Scan docker containers with Grype for vulnerabilities",
+                "start_line": 2,
+                "end_line": 2
+              }
+            ]
+          },
+          "manifest_inputs": [
+            "image",
+            "path",
+            "sbom",
+            "fail-build",
+            "output-format",
+            "output-file",
+            "severity-cutoff",
+            "only-fixed",
+            "add-cpes-if-none",
+            "by-cve",
+            "grype-version",
+            "vex",
+            "config",
+            "cache-db"
+          ]
+        }
+      ]
+    }
+  ],
+  "headroom": {
+    "n": 7,
+    "baseline_pass": 5,
+    "maximum_possible_strict_outcome_wins": 2,
+    "maximum_possible_strict_win_rate": 0.2857142857142857,
+    "required_wins": 5,
+    "gate_reachable": false,
+    "reason": "With PASS as the highest ordinal outcome, a baseline PASS cannot be a strict win. No cost-based win was frozen for R10. With five baseline PASS, every possible challenger has at most two strict wins, even if it passes all seven. The original result remains unchanged; the new candidate also has two actual losses and a new false selection. Do not infer global approach falsified."
+  },
+  "limitations": [
+    "Seven new identities and source workflow files but same official template corpus; author saw reference while deriving task purpose terms, not blinded.",
+    "Exact reconstruction task is not proof of general project suitability. Legitimate alternatives can fail exact reference. Current candidate default-branch contract is compared to older pinned template use; version selection is not solved.",
+    "Purpose declaration matching is lexical and may miss plural/synonym or distinguish neither compatible forks nor alternative implementations. No proof of runtime behavior, security, licence compatibility or integration.",
+    "Historical R09 credit is a warm prior only; changed query strategy has no prospective channel-specific qualification.",
+    "No selected-source independent re-read audit triggered because scoped promotion failed. No actual upstream execution or adoption permitted."
+  ],
+  "promotion": "RETAIN_CHAMPION"
+}
