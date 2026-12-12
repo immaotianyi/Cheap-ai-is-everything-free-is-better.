@@ -1,0 +1,1614 @@
+{
+  "id": "T07",
+  "split": "evaluation",
+  "context": "release",
+  "domain": "security",
+  "policy": "candidate",
+  "stop_reason": "AMBIGUOUS_DECLARED_MATCH",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0,
+    "code": 0
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "anchore/anchore",
+          "rank": 1,
+          "search_id": 61152815,
+          "url": "https://github.com/anchore/anchore",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "anchore/anchore-engine",
+          "rank": 2,
+          "search_id": 102645710,
+          "url": "https://github.com/anchore/anchore-engine",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "anchore/scan-action",
+          "rank": 3,
+          "search_id": 212692077,
+          "url": "https://github.com/anchore/scan-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "jenkinsci/anchore-container-scanner-plugin",
+          "rank": 4,
+          "search_id": 69772267,
+          "url": "https://github.com/jenkinsci/anchore-container-scanner-plugin",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "anchore/harbor-scanner-adapter",
+          "rank": 5,
+          "search_id": 214296862,
+          "url": "https://github.com/anchore/harbor-scanner-adapter",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "stelligent/aws-anchore-engine-scanner",
+          "rank": 6,
+          "search_id": 218666574,
+          "url": "https://github.com/stelligent/aws-anchore-engine-scanner",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "Btodhunter/ci-demos",
+          "rank": 7,
+          "search_id": 171584031,
+          "url": "https://github.com/Btodhunter/ci-demos",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "jsotiro/docker-multiscan",
+          "rank": 8,
+          "search_id": 348264212,
+          "url": "https://github.com/jsotiro/docker-multiscan",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 5,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "anchore/scan-action",
+          "rank": 1,
+          "search_id": 212692077,
+          "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+          "source_pin": {
+            "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+            "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+            "path": "action.yml"
+          },
+          "description": "Anchore container analysis and scan provided as a GitHub Action"
+        },
+        {
+          "repo": "schubergphilis/mcvs-docker-action",
+          "rank": 4,
+          "search_id": 726045468,
+          "url": "https://github.com/schubergphilis/mcvs-docker-action/blob/48deb02baf2342dbb079e1bfd4ffa9b48109f727/action.yml",
+          "source_pin": {
+            "commit": "48deb02baf2342dbb079e1bfd4ffa9b48109f727",
+            "blob_sha": "aa51dfe9cb49d1e9e61d8c76f446e3bc03895ac5",
+            "path": "action.yml"
+          },
+          "description": "Mission Critical Vulnerability Scanner (MCVS) Docker Action. Build a lean docker image without high and critical vulnerabilities and push it to the GitHub packages."
+        },
+        {
+          "repo": "schubergphilis/mcvs-golang-action",
+          "rank": 6,
+          "search_id": 726045629,
+          "url": "https://github.com/schubergphilis/mcvs-golang-action/blob/f49506232ac98be4d82c6aa8531ebf0ce71c96cb/action.yml",
+          "source_pin": {
+            "commit": "f49506232ac98be4d82c6aa8531ebf0ce71c96cb",
+            "blob_sha": "8ff961a86b969d401647576514e3ac39a9ca1d81",
+            "path": "action.yml"
+          },
+          "description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities."
+        },
+        {
+          "repo": "schubergphilis/mcvs-python-action",
+          "rank": 7,
+          "search_id": 737990381,
+          "url": "https://github.com/schubergphilis/mcvs-python-action/blob/f5d405e9a80569b83690316376025b633cc1acf8/action.yml",
+          "source_pin": {
+            "commit": "f5d405e9a80569b83690316376025b633cc1acf8",
+            "blob_sha": "f624974bebb014ecb22d52c6b36b0971adb8562c",
+            "path": "action.yml"
+          },
+          "description": "Mission Critical Vulnerability Scanner (MCVS) Python Action. Create Python code without high and critical vulnerabilities."
+        },
+        {
+          "repo": "TomTonic/grype_me",
+          "rank": 8,
+          "search_id": 1145182779,
+          "url": "https://github.com/TomTonic/grype_me/blob/62c8fd5879933c0d126ecb2b52a43040833f10f7/action.yml",
+          "source_pin": {
+            "commit": "62c8fd5879933c0d126ecb2b52a43040833f10f7",
+            "blob_sha": "ee72e31dfb4798a016252ae625ab401599e2baa9",
+            "path": "action.yml"
+          },
+          "description": "A GitHub Action to run the grype vulnerability scanner against your code repository and create a badge"
+        }
+      ],
+      "total_count": 115,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "anchore/scan-action",
+          "rank": 1,
+          "search_id": 212692077,
+          "url": "https://github.com/anchore/scan-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "COMP09034-25/comp09034-25-classroom-build-pipeline-catalog-service",
+          "rank": 2,
+          "search_id": 1068527970,
+          "url": "https://github.com/COMP09034-25/comp09034-25-classroom-build-pipeline-catalog-service",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "11notes/action-docker-readme",
+          "rank": 3,
+          "search_id": 934653134,
+          "url": "https://github.com/11notes/action-docker-readme",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "Tradeshift/scan-action",
+          "rank": 4,
+          "search_id": 378087482,
+          "url": "https://github.com/Tradeshift/scan-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "chronograph-pe/anchore-notify",
+          "rank": 5,
+          "search_id": 722234647,
+          "url": "https://github.com/chronograph-pe/anchore-notify",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "ASLDnT/DevSecOps-docker-repo",
+          "rank": 6,
+          "search_id": 1013104017,
+          "url": "https://github.com/ASLDnT/DevSecOps-docker-repo",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "step-security/anchore-scan-action",
+          "rank": 7,
+          "search_id": 1409871114,
+          "url": "https://github.com/step-security/anchore-scan-action",
+          "source_pin": null,
+          "description": null
+        },
+        {
+          "repo": "jabidahscreationssystems/action-docker-readme",
+          "rank": 8,
+          "search_id": 935563750,
+          "url": "https://github.com/jabidahscreationssystems/action-docker-readme",
+          "source_pin": null,
+          "description": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "anchore/anchore",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/anchore/anchore",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        61152815
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "anchore/anchore-engine",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/anchore/anchore-engine",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        102645710
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "anchore/scan-action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/anchore/scan-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+            "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/anchore/scan-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        212692077
+      ],
+      "descriptions": [
+        "Anchore container analysis and scan provided as a GitHub Action"
+      ]
+    },
+    {
+      "repo": "jenkinsci/anchore-container-scanner-plugin",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/jenkinsci/anchore-container-scanner-plugin",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        69772267
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "anchore/harbor-scanner-adapter",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/anchore/harbor-scanner-adapter",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        214296862
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "stelligent/aws-anchore-engine-scanner",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/stelligent/aws-anchore-engine-scanner",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        218666574
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "Btodhunter/ci-demos",
+      "first_index": 6,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/Btodhunter/ci-demos",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        171584031
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "jsotiro/docker-multiscan",
+      "first_index": 7,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/jsotiro/docker-multiscan",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        348264212
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "schubergphilis/mcvs-docker-action",
+      "first_index": 8,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/schubergphilis/mcvs-docker-action/blob/48deb02baf2342dbb079e1bfd4ffa9b48109f727/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "48deb02baf2342dbb079e1bfd4ffa9b48109f727",
+            "blob_sha": "aa51dfe9cb49d1e9e61d8c76f446e3bc03895ac5",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        726045468
+      ],
+      "descriptions": [
+        "Mission Critical Vulnerability Scanner (MCVS) Docker Action. Build a lean docker image without high and critical vulnerabilities and push it to the GitHub packages."
+      ]
+    },
+    {
+      "repo": "schubergphilis/mcvs-golang-action",
+      "first_index": 9,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 6,
+          "url": "https://github.com/schubergphilis/mcvs-golang-action/blob/f49506232ac98be4d82c6aa8531ebf0ce71c96cb/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "f49506232ac98be4d82c6aa8531ebf0ce71c96cb",
+            "blob_sha": "8ff961a86b969d401647576514e3ac39a9ca1d81",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        726045629
+      ],
+      "descriptions": [
+        "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities."
+      ]
+    },
+    {
+      "repo": "schubergphilis/mcvs-python-action",
+      "first_index": 10,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 7,
+          "url": "https://github.com/schubergphilis/mcvs-python-action/blob/f5d405e9a80569b83690316376025b633cc1acf8/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "f5d405e9a80569b83690316376025b633cc1acf8",
+            "blob_sha": "f624974bebb014ecb22d52c6b36b0971adb8562c",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        737990381
+      ],
+      "descriptions": [
+        "Mission Critical Vulnerability Scanner (MCVS) Python Action. Create Python code without high and critical vulnerabilities."
+      ]
+    },
+    {
+      "repo": "TomTonic/grype_me",
+      "first_index": 11,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/TomTonic/grype_me/blob/62c8fd5879933c0d126ecb2b52a43040833f10f7/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "62c8fd5879933c0d126ecb2b52a43040833f10f7",
+            "blob_sha": "ee72e31dfb4798a016252ae625ab401599e2baa9",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1145182779
+      ],
+      "descriptions": [
+        "A GitHub Action to run the grype vulnerability scanner against your code repository and create a badge"
+      ]
+    },
+    {
+      "repo": "COMP09034-25/comp09034-25-classroom-build-pipeline-catalog-service",
+      "first_index": 12,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/COMP09034-25/comp09034-25-classroom-build-pipeline-catalog-service",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1068527970
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "11notes/action-docker-readme",
+      "first_index": 13,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 3,
+          "url": "https://github.com/11notes/action-docker-readme",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        934653134
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "Tradeshift/scan-action",
+      "first_index": 14,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 4,
+          "url": "https://github.com/Tradeshift/scan-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        378087482
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "chronograph-pe/anchore-notify",
+      "first_index": 15,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 5,
+          "url": "https://github.com/chronograph-pe/anchore-notify",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        722234647
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "ASLDnT/DevSecOps-docker-repo",
+      "first_index": 16,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 6,
+          "url": "https://github.com/ASLDnT/DevSecOps-docker-repo",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1013104017
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "step-security/anchore-scan-action",
+      "first_index": 17,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 7,
+          "url": "https://github.com/step-security/anchore-scan-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1409871114
+      ],
+      "descriptions": []
+    },
+    {
+      "repo": "jabidahscreationssystems/action-docker-readme",
+      "first_index": 18,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 8,
+          "url": "https://github.com/jabidahscreationssystems/action-docker-readme",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        935563750
+      ],
+      "descriptions": []
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "step-security/anchore-scan-action",
+      "first_index": 17,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 7,
+          "url": "https://github.com/step-security/anchore-scan-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1409871114
+      ],
+      "descriptions": [],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1409871114,
+        "name": "step-security/anchore-scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 1,
+        "forks": 1,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "anchore/scan-action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 3,
+          "url": "https://github.com/anchore/scan-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        },
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+            "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/anchore/scan-action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        212692077
+      ],
+      "descriptions": [
+        "Anchore container analysis and scan provided as a GitHub Action"
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 212692077,
+        "name": "anchore/scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 293,
+        "forks": 95,
+        "subscribers": 11,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "TomTonic/grype_me",
+      "first_index": 11,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 8,
+          "url": "https://github.com/TomTonic/grype_me/blob/62c8fd5879933c0d126ecb2b52a43040833f10f7/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "62c8fd5879933c0d126ecb2b52a43040833f10f7",
+            "blob_sha": "ee72e31dfb4798a016252ae625ab401599e2baa9",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        1145182779
+      ],
+      "descriptions": [
+        "A GitHub Action to run the grype vulnerability scanner against your code repository and create a badge"
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1145182779,
+        "name": "TomTonic/grype_me",
+        "branch": "main",
+        "archived": false,
+        "stars": 1,
+        "forks": 1,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "BSD-3-Clause",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "step-security/anchore-scan-action",
+      "repo_id": 1409871114,
+      "priority_interval": [
+        18.75,
+        43.75
+      ]
+    },
+    {
+      "repo": "anchore/scan-action",
+      "repo_id": 212692077,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "TomTonic/grype_me",
+      "repo_id": 1145182779,
+      "priority_interval": [
+        18.75,
+        43.75
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "step-security/anchore-scan-action",
+      "repo_id": 1409871114,
+      "canonical_repo": "step-security/anchore-scan-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "image",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 7,
+            "key": "image"
+          }
+        },
+        {
+          "key": "fail-build",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 16,
+            "key": "fail-build"
+          }
+        },
+        {
+          "key": "severity-cutoff",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 27,
+            "key": "severity-cutoff"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "output-file",
+          "severity-cutoff",
+          "only-fixed",
+          "add-cpes-if-none",
+          "by-cve",
+          "grype-version",
+          "vex",
+          "config",
+          "cache-db"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "image": {
+            "line": 7,
+            "key": "image"
+          },
+          "path": {
+            "line": 10,
+            "key": "path"
+          },
+          "sbom": {
+            "line": 13,
+            "key": "sbom"
+          },
+          "fail-build": {
+            "line": 16,
+            "key": "fail-build"
+          },
+          "output-format": {
+            "line": 20,
+            "key": "output-format"
+          },
+          "output-file": {
+            "line": 24,
+            "key": "output-file"
+          },
+          "severity-cutoff": {
+            "line": 27,
+            "key": "severity-cutoff"
+          },
+          "only-fixed": {
+            "line": 31,
+            "key": "only-fixed"
+          },
+          "add-cpes-if-none": {
+            "line": 35,
+            "key": "add-cpes-if-none"
+          },
+          "by-cve": {
+            "line": 39,
+            "key": "by-cve"
+          },
+          "grype-version": {
+            "line": 43,
+            "key": "grype-version"
+          },
+          "vex": {
+            "line": 46,
+            "key": "vex"
+          },
+          "config": {
+            "line": 49,
+            "key": "config"
+          },
+          "cache-db": {
+            "line": 52,
+            "key": "cache-db"
+          }
+        },
+        "using_anchor": {
+          "line": 65,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Anchore Container Scan",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Scan docker containers with Grype for vulnerabilities",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": null,
+      "commit": "d2950d083d01276c1d5cd9b4d536897c3612fc40",
+      "provenance": {
+        "id": "T07",
+        "alias": "step-security/anchore-scan-action",
+        "path": "action.yml",
+        "commit": "d2950d083d01276c1d5cd9b4d536897c3612fc40",
+        "expected_repo_id": 1409871114,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1409871114,
+        "full_name": "step-security/anchore-scan-action",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "Anchore Container Scan",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Scan docker containers with Grype for vulnerabilities",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+    },
+    {
+      "repo": "anchore/scan-action",
+      "repo_id": 212692077,
+      "canonical_repo": "anchore/scan-action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "image",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 7,
+            "key": "image"
+          }
+        },
+        {
+          "key": "fail-build",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 16,
+            "key": "fail-build"
+          }
+        },
+        {
+          "key": "severity-cutoff",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 27,
+            "key": "severity-cutoff"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "output-file",
+          "severity-cutoff",
+          "only-fixed",
+          "add-cpes-if-none",
+          "by-cve",
+          "grype-version",
+          "vex",
+          "config",
+          "cache-db"
+        ],
+        "using": "node24",
+        "input_anchors": {
+          "image": {
+            "line": 7,
+            "key": "image"
+          },
+          "path": {
+            "line": 10,
+            "key": "path"
+          },
+          "sbom": {
+            "line": 13,
+            "key": "sbom"
+          },
+          "fail-build": {
+            "line": 16,
+            "key": "fail-build"
+          },
+          "output-format": {
+            "line": 20,
+            "key": "output-format"
+          },
+          "output-file": {
+            "line": 24,
+            "key": "output-file"
+          },
+          "severity-cutoff": {
+            "line": 27,
+            "key": "severity-cutoff"
+          },
+          "only-fixed": {
+            "line": 31,
+            "key": "only-fixed"
+          },
+          "add-cpes-if-none": {
+            "line": 35,
+            "key": "add-cpes-if-none"
+          },
+          "by-cve": {
+            "line": 39,
+            "key": "by-cve"
+          },
+          "grype-version": {
+            "line": 43,
+            "key": "grype-version"
+          },
+          "vex": {
+            "line": 46,
+            "key": "vex"
+          },
+          "config": {
+            "line": 49,
+            "key": "config"
+          },
+          "cache-db": {
+            "line": 52,
+            "key": "cache-db"
+          }
+        },
+        "using_anchor": {
+          "line": 65,
+          "key": "using"
+        },
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Anchore Container Scan",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Scan docker containers with Grype for vulnerabilities",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "path": "action.yml"
+      },
+      "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+      "provenance": {
+        "id": "T07",
+        "alias": "anchore/scan-action",
+        "path": "action.yml",
+        "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+        "expected_repo_id": 212692077,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 212692077,
+        "full_name": "anchore/scan-action",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "purpose": {
+        "status": "DECLARED_PURPOSE_MATCH",
+        "matches": [
+          true,
+          true
+        ],
+        "fields": [
+          {
+            "key": "name",
+            "value": "Anchore Container Scan",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Scan docker containers with Grype for vulnerabilities",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      },
+      "reason": "DECLARED_INTERFACE_AND_PURPOSE_MATCH"
+    }
+  ],
+  "selected": null,
+  "selected_dossier": null,
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "anchore scan in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:04.061Z",
+      "elapsed_ms": 1491,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "anchore/anchore",
+            "rank": 1,
+            "search_id": 61152815,
+            "url": "https://github.com/anchore/anchore",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "anchore/anchore-engine",
+            "rank": 2,
+            "search_id": 102645710,
+            "url": "https://github.com/anchore/anchore-engine",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "anchore/scan-action",
+            "rank": 3,
+            "search_id": 212692077,
+            "url": "https://github.com/anchore/scan-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "jenkinsci/anchore-container-scanner-plugin",
+            "rank": 4,
+            "search_id": 69772267,
+            "url": "https://github.com/jenkinsci/anchore-container-scanner-plugin",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "anchore/harbor-scanner-adapter",
+            "rank": 5,
+            "search_id": 214296862,
+            "url": "https://github.com/anchore/harbor-scanner-adapter",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "stelligent/aws-anchore-engine-scanner",
+            "rank": 6,
+            "search_id": 218666574,
+            "url": "https://github.com/stelligent/aws-anchore-engine-scanner",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "Btodhunter/ci-demos",
+            "rank": 7,
+            "search_id": 171584031,
+            "url": "https://github.com/Btodhunter/ci-demos",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "jsotiro/docker-multiscan",
+            "rank": 8,
+            "search_id": 348264212,
+            "url": "https://github.com/jsotiro/docker-multiscan",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"severity-cutoff\" anchore",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:05.552Z",
+      "elapsed_ms": 840,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 5,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "anchore/scan-action",
+            "rank": 1,
+            "search_id": 212692077,
+            "url": "https://github.com/anchore/scan-action/blob/7058a8e365191c5c31e800c90dbae057a8e546bb/action.yml",
+            "source_pin": {
+              "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb",
+              "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+              "path": "action.yml"
+            },
+            "description": "Anchore container analysis and scan provided as a GitHub Action"
+          },
+          {
+            "repo": "schubergphilis/mcvs-docker-action",
+            "rank": 4,
+            "search_id": 726045468,
+            "url": "https://github.com/schubergphilis/mcvs-docker-action/blob/48deb02baf2342dbb079e1bfd4ffa9b48109f727/action.yml",
+            "source_pin": {
+              "commit": "48deb02baf2342dbb079e1bfd4ffa9b48109f727",
+              "blob_sha": "aa51dfe9cb49d1e9e61d8c76f446e3bc03895ac5",
+              "path": "action.yml"
+            },
+            "description": "Mission Critical Vulnerability Scanner (MCVS) Docker Action. Build a lean docker image without high and critical vulnerabilities and push it to the GitHub packages."
+          },
+          {
+            "repo": "schubergphilis/mcvs-golang-action",
+            "rank": 6,
+            "search_id": 726045629,
+            "url": "https://github.com/schubergphilis/mcvs-golang-action/blob/f49506232ac98be4d82c6aa8531ebf0ce71c96cb/action.yml",
+            "source_pin": {
+              "commit": "f49506232ac98be4d82c6aa8531ebf0ce71c96cb",
+              "blob_sha": "8ff961a86b969d401647576514e3ac39a9ca1d81",
+              "path": "action.yml"
+            },
+            "description": "Mission Critical Vulnerability Scanner (MCVS) Golang Action. Create Golang code without high and critical vulnerabilities."
+          },
+          {
+            "repo": "schubergphilis/mcvs-python-action",
+            "rank": 7,
+            "search_id": 737990381,
+            "url": "https://github.com/schubergphilis/mcvs-python-action/blob/f5d405e9a80569b83690316376025b633cc1acf8/action.yml",
+            "source_pin": {
+              "commit": "f5d405e9a80569b83690316376025b633cc1acf8",
+              "blob_sha": "f624974bebb014ecb22d52c6b36b0971adb8562c",
+              "path": "action.yml"
+            },
+            "description": "Mission Critical Vulnerability Scanner (MCVS) Python Action. Create Python code without high and critical vulnerabilities."
+          },
+          {
+            "repo": "TomTonic/grype_me",
+            "rank": 8,
+            "search_id": 1145182779,
+            "url": "https://github.com/TomTonic/grype_me/blob/62c8fd5879933c0d126ecb2b52a43040833f10f7/action.yml",
+            "source_pin": {
+              "commit": "62c8fd5879933c0d126ecb2b52a43040833f10f7",
+              "blob_sha": "ee72e31dfb4798a016252ae625ab401599e2baa9",
+              "path": "action.yml"
+            },
+            "description": "A GitHub Action to run the grype vulnerability scanner against your code repository and create a badge"
+          }
+        ],
+        "total_count": 115,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "anchore \"severity-cutoff\" in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:06.392Z",
+      "elapsed_ms": 1123,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "anchore/scan-action",
+            "rank": 1,
+            "search_id": 212692077,
+            "url": "https://github.com/anchore/scan-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "COMP09034-25/comp09034-25-classroom-build-pipeline-catalog-service",
+            "rank": 2,
+            "search_id": 1068527970,
+            "url": "https://github.com/COMP09034-25/comp09034-25-classroom-build-pipeline-catalog-service",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "11notes/action-docker-readme",
+            "rank": 3,
+            "search_id": 934653134,
+            "url": "https://github.com/11notes/action-docker-readme",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "Tradeshift/scan-action",
+            "rank": 4,
+            "search_id": 378087482,
+            "url": "https://github.com/Tradeshift/scan-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "chronograph-pe/anchore-notify",
+            "rank": 5,
+            "search_id": 722234647,
+            "url": "https://github.com/chronograph-pe/anchore-notify",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "ASLDnT/DevSecOps-docker-repo",
+            "rank": 6,
+            "search_id": 1013104017,
+            "url": "https://github.com/ASLDnT/DevSecOps-docker-repo",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "step-security/anchore-scan-action",
+            "rank": 7,
+            "search_id": 1409871114,
+            "url": "https://github.com/step-security/anchore-scan-action",
+            "source_pin": null,
+            "description": null
+          },
+          {
+            "repo": "jabidahscreationssystems/action-docker-readme",
+            "rank": 8,
+            "search_id": 935563750,
+            "url": "https://github.com/jabidahscreationssystems/action-docker-readme",
+            "source_pin": null,
+            "description": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "step-security/anchore-scan-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:07.517Z",
+      "elapsed_ms": 918,
+      "metadata": {
+        "id": 1409871114,
+        "name": "step-security/anchore-scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 1,
+        "forks": 1,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "anchore/scan-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:08.435Z",
+      "elapsed_ms": 965,
+      "metadata": {
+        "id": 212692077,
+        "name": "anchore/scan-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 293,
+        "forks": 95,
+        "subscribers": 11,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "TomTonic/grype_me"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:09.400Z",
+      "elapsed_ms": 764,
+      "metadata": {
+        "id": 1145182779,
+        "name": "TomTonic/grype_me",
+        "branch": "main",
+        "archived": false,
+        "stars": 1,
+        "forks": 1,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "BSD-3-Clause"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "step-security/anchore-scan-action",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:10.164Z",
+      "elapsed_ms": 899,
+      "commit": "d2950d083d01276c1d5cd9b4d536897c3612fc40"
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "step-security/anchore-scan-action",
+        "path": "action.yml",
+        "commit": "d2950d083d01276c1d5cd9b4d536897c3612fc40"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:11.065Z",
+      "elapsed_ms": 626,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "output-file",
+          "severity-cutoff",
+          "only-fixed",
+          "add-cpes-if-none",
+          "by-cve",
+          "grype-version",
+          "vex",
+          "config",
+          "cache-db"
+        ],
+        "using": "node24",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Anchore Container Scan",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Scan docker containers with Grype for vulnerabilities",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "anchore/scan-action",
+        "path": "action.yml",
+        "commit": "7058a8e365191c5c31e800c90dbae057a8e546bb"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T18:06:11.696Z",
+      "elapsed_ms": 663,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "5fdd0142a64c8ff03bbd2f3828d72d536c403562",
+        "size": 2817,
+        "inputs": [
+          "image",
+          "path",
+          "sbom",
+          "fail-build",
+          "output-format",
+          "output-file",
+          "severity-cutoff",
+          "only-fixed",
+          "add-cpes-if-none",
+          "by-cve",
+          "grype-version",
+          "vex",
+          "config",
+          "cache-db"
+        ],
+        "using": "node24",
+        "purpose_fields": [
+          {
+            "key": "name",
+            "value": "Anchore Container Scan",
+            "start_line": 1,
+            "end_line": 1
+          },
+          {
+            "key": "description",
+            "value": "Scan docker containers with Grype for vulnerabilities",
+            "start_line": 2,
+            "end_line": 2
+          }
+        ]
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "UNKNOWN",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "ee60156cf911dc986ed03fe4dd498b8b2482c430",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "25443c35f516aa1e7cf81123087a1276fbd7f23d",
+  "ledger_blob": "a7475c92156a341834eb63db87d5c323288ef46b"
+}
