@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: a9e7a2d3fa425046c7a4e41ae25241918ba69b96. This atomic checkpoint archives the final native R09 adjudication, failure diagnostics and next research decision. Update with every material checkpoint.
+Last verified parent: db32bf72b01ff0d88a89416b66228d42d8981b22. R10 new task sampling and evaluator reflection frozen before reading new workflow files.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -14,3 +14,6 @@ Last verified parent: a9e7a2d3fa425046c7a4e41ae25241918ba69b96. This atomic chec
 
 ## Next exact action
 Freeze R10 complete version competition on **new** independent task acceptance artifacts (not merely the seven already exposed R09 tasks). Use R09 failures for recurrence/regression only. Investigate purpose-aware queries, actual task-purpose evidence beyond input names, conservative channel-credit learning and stopping on sufficient comparative evidence. Keep same complete workflow, original gates, budget and explicit upstream execution authorization boundary. Evaluate task purpose and counterevidence plus actual approved functional tests where required, preserve independent labels, compare full versions. If no validated improvement retain incumbent; no unsupported global M1–M4 or preproduction claim. Continue bounded execution only within current turn, handoff always atomic.
+
+## Active R10 setup
+[Sampling contract](experiments/snowball-r10-workflow/sampling-plan.json) freezes 12 previously unexamined official workflow files, first seven eligible new root action identities, explicit reconstruction scope and PASS > UNKNOWN > FAIL. Read files in order, record exclusions and independently pin references before policy execution. Preserve original evaluation results and no unauthorized upstream execution. Current axes unchanged.

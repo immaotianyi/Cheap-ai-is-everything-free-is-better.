@@ -1,0 +1,39 @@
+{
+  "id": "R10-NEW-TASK-SAMPLING-01",
+  "parent": "db32bf72b01ff0d88a89416b66228d42d8981b22",
+  "external_source": {
+    "repo": "actions/starter-workflows",
+    "commit": "e3c451d60f119b71caebf13c98ac45da6e15b4b7",
+    "tree_read_attempts": 1
+  },
+  "files": [
+    "automation/greetings.yml",
+    "automation/label.yml",
+    "automation/stale.yml",
+    "ci/dart.yml",
+    "ci/deno.yml",
+    "ci/ruby.yml",
+    "ci/elixir.yml",
+    "ci/erlang.yml",
+    "code-scanning/anchore.yml",
+    "code-scanning/dependency-review.yml",
+    "code-scanning/codacy.yml",
+    "code-scanning/trivy.yml"
+  ],
+  "selection": "Read these fixed files in listed order. Within each select first root owner/repo@ref external action step with at least one explicit with key, distinct repository not in any R08/R09 reference, with a task-purpose recoverable from surrounding step name/inputs. At most one per file. First seven eligible become new evaluation population. Preserve excluded candidates and reason; no search result or current manifest success used for eligibility. If fewer than seven or reference cannot be verified, record blocker rather than silently substitute. Same official template corpus as prior, new files and disjoint action identities; not a general benchmark.",
+  "measure_reflection": "R09 reference identity is valid only for explicit reconstruction task, not generic suitability. R10 task explicitly asks reconstruction of component used in real source step from visible surrounding context, not generic alternatives. Frozen grade PASS exact stable ID + declared inputs, UNKNOWN safe abstention, FAIL wrong selected ID or missing verified requirement. Pair ordering PASS > UNKNOWN > FAIL; no new false selection and no loss, strict wins >=5/7. Never rescore R09. Separately record manifest-declared purpose evidence (not runtime proof). No upstream code execution. E2 scope only.",
+  "candidate_hypotheses": [
+    "Purpose terms in both retrieval channels rather than generic input keys",
+    "Pinned manifest top-level name/description as separate evidence for intended operation and target",
+    "Review competing candidates before selecting; ambiguous or unsupported purpose -> UNKNOWN",
+    "Use historical independent calibration only as warm prior; no positive evidence -> no preference; no channel blacklist"
+  ],
+  "budget": {
+    "template_reads": 12,
+    "reference_reads_max": 21,
+    "per_task_connector_calls": 12,
+    "per_policy_max": 84,
+    "upstream_execution": 0
+  },
+  "prohibition": "No changing cohort or query after observing evaluation results. Reuse R09 failures solely as regression/dev. Existing global Champion and axes unchanged."
+}
