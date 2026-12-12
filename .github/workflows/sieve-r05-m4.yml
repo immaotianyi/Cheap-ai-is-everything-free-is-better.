@@ -1,0 +1,38 @@
+name: SIEVE R05 M4 paired native review
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'experiments/snowball-r05-m4/tasks.json'
+permissions:
+  contents: read
+jobs:
+  review:
+    strategy:
+      fail-fast: false
+      matrix:
+        policy: [baseline, candidate]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Run inherited and new controlled tests, then independent live review
+        shell: bash
+        env:
+          POLICY: ${{ matrix.policy }}
+        run: |
+          set -euo pipefail
+          git init pilot
+          cd pilot
+          git fetch --depth=1 https://github.com/immaotianyi/Self-improving-evidence-driven-selection-engine-for-AI-assisted-research-verification-and-bounded.git "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 --version
+          cd desf-preprod
+          python3 -B -m desf verify --run results/run1
+          python3 -B -m unittest discover -s tests -v
+          cd ../experiments/snowball-r01
+          PYTHONPATH=../../desf-preprod python3 -B -m unittest -v test_protocol
+          cd ../..
+          PYTHONPATH=desf-preprod:. python3 -B -m unittest discover -s sieve_live/tests -v
+          PYTHONPATH=desf-preprod:. python3 -B -m sieve_live.review review experiments/snowball-r05-m4/tasks.json --policy "$POLICY" --out "$RUNNER_TEMP/sieve-review.json"
+          PYTHONPATH=desf-preprod:. python3 -B -m sieve_live.review verify "$RUNNER_TEMP/sieve-review.json"

@@ -1,0 +1,126 @@
+{
+  "id": "SNOWBALL-R05-M4-REDIRECT-01",
+  "contract_commit": "194493f0209f32e9114001aa3c112a1d1818fc42",
+  "tasks": [
+    {
+      "id": "T01",
+      "alias": "twitter/bootstrap",
+      "path": "README.md",
+      "commit": "f58a7c1f093535118a1217dfe11d20b737e80b16"
+    },
+    {
+      "id": "T02",
+      "alias": "docker/docker",
+      "path": "README.md",
+      "commit": "a4ae44fe9affabc51c6a1be596e6b10f37716f2d"
+    },
+    {
+      "id": "T03",
+      "alias": "google/protobuf",
+      "path": "README.md",
+      "commit": "1fac2d32e3a90300ec59c4e55b2d12f9bda2f127"
+    },
+    {
+      "id": "T04",
+      "alias": "GoogleCloudPlatform/kubernetes",
+      "path": "README.md",
+      "commit": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+    },
+    {
+      "id": "T05",
+      "alias": "ncw/rclone",
+      "path": "README.md",
+      "commit": "ef60470c51e7256375de14f0cf7276f2b32e230a"
+    },
+    {
+      "id": "T06",
+      "alias": "rg3/youtube-dl",
+      "path": "README.md",
+      "commit": "41b8560994f9c9a6d1591cd48e0b5d768634b100"
+    },
+    {
+      "id": "T07",
+      "alias": "rust-lang-nursery/rustfmt",
+      "path": "README.md",
+      "commit": "67706332f83a02db1eeadcca78d633bf0d83d1b0"
+    },
+    {
+      "id": "T08",
+      "alias": "rust-lang-nursery/rust-clippy",
+      "path": "README.md",
+      "commit": "2cb133510de0d30dd5cd92079e485cb56e73bde9"
+    },
+    {
+      "id": "T09",
+      "alias": "rust-lang-nursery/futures-rs",
+      "path": "README.md",
+      "commit": "831a78e179bccc8792934550dc2797eec9c7d74b"
+    },
+    {
+      "id": "T10",
+      "alias": "GoogleCloudPlatform/google-cloud-go",
+      "path": "README.md",
+      "commit": "e9bcb06e31db83589c3f4d96bffea8c4d881be83"
+    },
+    {
+      "id": "T11",
+      "alias": "elasticsearch/elasticsearch",
+      "path": "README.asciidoc",
+      "commit": "06ed6bf48724e05623644c861e2b13b6969874be"
+    },
+    {
+      "id": "T12",
+      "alias": "elasticsearch/kibana",
+      "path": "README.md",
+      "commit": "33d87b20d26fd6ff1651de81605841a8539fad6b"
+    },
+    {
+      "id": "T13",
+      "alias": "kennethreitz/requests",
+      "path": "README.md",
+      "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a"
+    },
+    {
+      "id": "T14",
+      "alias": "ambv/black",
+      "path": "README.md",
+      "commit": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1"
+    },
+    {
+      "id": "T15",
+      "alias": "encode/uvicorn",
+      "path": "README.md",
+      "commit": "e6a0beeff64f1ebb94f68d98069b1e8d37045827"
+    },
+    {
+      "id": "T16",
+      "alias": "encode/starlette",
+      "path": "README.md",
+      "commit": "3b1f01ec1e1900837158b08651377a41d25e9817"
+    },
+    {
+      "id": "T17",
+      "alias": "pallets/jinja",
+      "path": "README.md",
+      "commit": "5ef70112a1ff19c05324ff889dd30405b1002044"
+    },
+    {
+      "id": "T18",
+      "alias": "pypa/pip",
+      "path": "README.rst",
+      "commit": "16e24adacc627af2b19354326d59210716d76c5c"
+    },
+    {
+      "id": "T19",
+      "alias": "pallets/jinja",
+      "path": "README.md",
+      "commit": "0000000000000000000000000000000000000000"
+    },
+    {
+      "id": "T20",
+      "alias": "pypa/pip",
+      "path": "SIEVE_M4_NONEXISTENT_FILE_6F9D4A.txt",
+      "commit": "16e24adacc627af2b19354326d59210716d76c5c"
+    }
+  ]
+}
