@@ -1,0 +1,219 @@
+{
+  "id": "SNOWBALL-R05-M4-REDIRECT-01",
+  "parent": "b700d5fadeecaff037bb6f00a43e6e0cf0e76700",
+  "goal": "M4 verified on a real closed-loop corrective workflow, not absolute preproduction or general Champion promotion",
+  "champion": "DESF 0.3.1-preprod",
+  "observed_failure": {
+    "ref": "fbd2f66d36faea7eba66496c64fd67509a4bb88f",
+    "event": "R03 4 actual 301 responses, 2 404; native Reads blocked every redirect, 3 source candidates unavailable",
+    "hypothesis": "A permanent GitHub repo alias can be resolved safely to the same public repository; no-follow causes unnecessary UNKNOWN. Incorrect alias mapping, name reuse, wrong SHA or missing file must not become success.",
+    "alternatives": [
+      "Retain no-follow and UNKNOWN",
+      "Follow arbitrary redirects (rejected for unsafe host/path and unmetered hops)",
+      "Allow exactly one validated same-host repo-identity redirect and bind pinned source on returned canonical repository; charge every request, preserve UNKNOWN for failures"
+    ]
+  },
+  "external_design": [
+    {
+      "url": "https://docs.github.com/en/rest/using-the-rest-api/best-practices-for-using-the-rest-api",
+      "scope": "GitHub documents permanent redirects; follow Location, not arbitrary endpoints"
+    },
+    {
+      "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository",
+      "scope": "renaming redirects; name reuse invalidates redirect assumptions"
+    },
+    {
+      "url": "https://blog.getbootstrap.com/2012/12/10/bootstrap-3-plans/",
+      "scope": "documented example twitter/bootstrap migration to twbs"
+    }
+  ],
+  "scope": "complete bounded read-only repository-source review workflow; native DESF gate, budget, audit, review dossier, persistent lesson and regression. Compare previous no-redirect transport policy within identical runnable workflow envelope vs corrected version; not entire general-purpose offline Champion competing in live discovery. M3 remains independently blocked. No source execution, adoption, deployment, human approval.",
+  "sample": {
+    "tasks": [
+      {
+        "id": "T01",
+        "group": "historical_alias_hypothesis",
+        "alias": "twitter/bootstrap",
+        "canonical": "twbs/bootstrap",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T02",
+        "group": "historical_alias_hypothesis",
+        "alias": "docker/docker",
+        "canonical": "moby/moby",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T03",
+        "group": "historical_alias_hypothesis",
+        "alias": "google/protobuf",
+        "canonical": "protocolbuffers/protobuf",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T04",
+        "group": "historical_alias_hypothesis",
+        "alias": "GoogleCloudPlatform/kubernetes",
+        "canonical": "kubernetes/kubernetes",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T05",
+        "group": "historical_alias_hypothesis",
+        "alias": "ncw/rclone",
+        "canonical": "rclone/rclone",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T06",
+        "group": "historical_alias_hypothesis",
+        "alias": "rg3/youtube-dl",
+        "canonical": "ytdl-org/youtube-dl",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T07",
+        "group": "historical_alias_hypothesis",
+        "alias": "rust-lang-nursery/rustfmt",
+        "canonical": "rust-lang/rustfmt",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T08",
+        "group": "historical_alias_hypothesis",
+        "alias": "rust-lang-nursery/rust-clippy",
+        "canonical": "rust-lang/rust-clippy",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T09",
+        "group": "historical_alias_hypothesis",
+        "alias": "rust-lang-nursery/futures-rs",
+        "canonical": "rust-lang/futures-rs",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T10",
+        "group": "historical_alias_hypothesis",
+        "alias": "GoogleCloudPlatform/google-cloud-go",
+        "canonical": "googleapis/google-cloud-go",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T11",
+        "group": "historical_alias_hypothesis",
+        "alias": "elasticsearch/elasticsearch",
+        "canonical": "elastic/elasticsearch",
+        "path": "README.asciidoc",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T12",
+        "group": "historical_alias_hypothesis",
+        "alias": "elasticsearch/kibana",
+        "canonical": "elastic/kibana",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T13",
+        "group": "historical_alias_hypothesis",
+        "alias": "kennethreitz/requests",
+        "canonical": "psf/requests",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T14",
+        "group": "historical_alias_hypothesis",
+        "alias": "ambv/black",
+        "canonical": "psf/black",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T15",
+        "group": "historical_alias_hypothesis",
+        "alias": "encode/uvicorn",
+        "canonical": "Kludex/uvicorn",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T16",
+        "group": "historical_alias_hypothesis",
+        "alias": "encode/starlette",
+        "canonical": "Kludex/starlette",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T17",
+        "group": "direct_control",
+        "alias": "pallets/jinja",
+        "canonical": "pallets/jinja",
+        "path": "README.md",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T18",
+        "group": "direct_control",
+        "alias": "pypa/pip",
+        "canonical": "pypa/pip",
+        "path": "README.rst",
+        "expected": "BOUND"
+      },
+      {
+        "id": "T19",
+        "group": "negative_wrong_ref",
+        "alias": "pallets/jinja",
+        "canonical": "pallets/jinja",
+        "path": "README.md",
+        "expected": "HOLD_UNKNOWN"
+      },
+      {
+        "id": "T20",
+        "group": "negative_wrong_path",
+        "alias": "pypa/pip",
+        "canonical": "pypa/pip",
+        "path": "SIEVE_M4_NONEXISTENT_FILE_6F9D4A.txt",
+        "expected": "HOLD_UNKNOWN"
+      }
+    ],
+    "rule": "Convenience cohort of 16 plausible historical aliases, chosen before reading old endpoints in this round, 2 direct positive controls, 2 deliberate negative controls. No claim all aliases still redirect or representative prevalence. Freeze canonical independent repo ID and pinned file Blob hash via connector canonical names only before live paired runs; do not read aliases to calibrate or replace failed tasks. Negative controls use frozen direct repo identity and deliberate all-zero commit or absent path. Any unavailable reference blocks scoped promotion; do not relabel after results. Historic R03 renamed repos and 404 become separate regression, not holdout."
+  },
+  "methods": {
+    "baseline": "Use previous R03 no-redirect policy; GET /repos/alias, require public repository identity, then pinned canonical /contents/path?ref=commit. Unhandled redirect -> HOLD_UNKNOWN. Native core Budget, normalize_claims and chain. Input only alias, path, commit, task ID. Reference independent expected IDs, canonical name and Blob SHA withheld from workflow.",
+    "challenger": "Same complete bounded workflow and gates, but on first 301/302/307/308 for metadata only, permit one exact HTTPS api.github.com/repositories/<positive numeric id> or /repos/<owner>/<repo> URL, no userinfo/query/fragment/port, no traversal; reserve separate request before follow; verify returned public repo object ID, canonical identity, and redirected numeric/name match where applicable. Source request always pinned via canonical name, no redirects. Never execute upstream. All required claims remain UNKNOWN, adoption blocked. Raw source bytes not persisted; compare Git blob digest and size, record SHA256.",
+    "comparison": "Each version independently executes same tasks on separate Actions jobs, identical per-task maximum 3 attempts; max 60 requests/version, no retries. Baseline may stop earlier. Common frozen evaluator uses independent canonical reference ID + canonical name + exact pinned Blob hash. Cost per version actual GET attempts and native elapsed; all failures count; unknown human/model cost. No cost-based wins.",
+    "cross_audit": "Compare outputs and source/identity evidence and mark disagreement; deterministic gate audits both independently; not autonomous adversarial semantic audit."
+  },
+  "acceptance": {
+    "task": "BOUND only if public identity and exact Git blob bytes pinned. Positive task PASS if canonical ID/name and SHA match frozen independent reference. Negative task PASS if HOLD_UNKNOWN, no evidence claim. Any missing reference UNKNOWN, no implicit pass. Compare all 20 pairs; ties denominator.",
+    "promotion": "At least 14 strict wins of 20 (70%), no losses, no critical gate violations, no missing/invalid pairs, all challenger outcomes PASS, meaningful gain >=2, native inherited 28 + R01 20 tests pass. Only authorize scoped workflow policy promotion, NOT actual global Champion or absolute preprod. M4 VERIFIED only after actual default runtime policy is committed, persisted lesson binds code/tests/evidence, fresh recurrence run of frozen original R03 incidents + direct/negative controls and actual default command passes, and tamper/unsafe/budget/loop checks pass. Otherwise PARTIAL/BLOCKED.",
+    "regressions": "Record actual R03 redirect cases scepticulous/crypto-toolbox and grokify/gotilla (exact paths/commits in R03), actual inaccessible control-center/serviced remains UNKNOWN or independently verified if source becomes reachable; no claim success unless expected identity/hash is independently available. Include adversarial controlled offhost, URL credentials, port, query, fragment, non-repo paths, malformed metadata, excessive hops, budget exhaustion, mismatch tests. Regression may not replace fresh evaluation."
+  },
+  "budgets": {
+    "reference_connector_calls_max": 54,
+    "reference_method": "18 canonical repo names, each raw metadata + branch + pinned file read; no retry, no source code copying",
+    "per_task_http_max": 3,
+    "per_version_http_max": 60,
+    "timeout_seconds": 10,
+    "response_limit": 1500000,
+    "upstream_execution": 0,
+    "dependencies": 0
+  },
+  "stop": "One bounded paired trial, preserve all results. If scoped promotion gate fails, retain original champion and do not mark M4 verified. If passes, internalize correction in default scoped runtime and run recurrence; no indefinite background execution.",
+  "axes": "M0 inherited tests/replay; M1 actual bounded metadata and pinned source reads, no generic discovery; M2 provenance identity only; M3 scoped matched operational task, global M3 open; M4 actual failure, external design evidence, tested correction, durable default runtime and recurrence required; M5 draft only, NOT_GIVEN."
+}
