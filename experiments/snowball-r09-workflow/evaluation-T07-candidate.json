@@ -1,0 +1,884 @@
+{
+  "id": "T07",
+  "split": "evaluation",
+  "context": "release",
+  "policy": "candidate",
+  "third_channel": "code",
+  "credit_used": {
+    "repo": 0.16666666666666666,
+    "code": 0.25
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "tomchen/example_pypi_package",
+          "rank": 1,
+          "search_id": 323190592,
+          "url": "https://github.com/tomchen/example_pypi_package",
+          "source_pin": null
+        },
+        {
+          "repo": "JRubics/poetry-publish",
+          "rank": 2,
+          "search_id": 259671473,
+          "url": "https://github.com/JRubics/poetry-publish",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 4,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "pypa/gh-action-pypi-publish",
+          "rank": 1,
+          "search_id": 178055147,
+          "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+          "source_pin": {
+            "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+            "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "aio-libs/create-release",
+          "rank": 4,
+          "search_id": 323676902,
+          "url": "https://github.com/aio-libs/create-release/blob/893e0eecd84b140a0ab4eda6ee22de982cfbb6d2/action.yml",
+          "source_pin": {
+            "commit": "893e0eecd84b140a0ab4eda6ee22de982cfbb6d2",
+            "blob_sha": "0adc13e2647eb4d68992bc0fe9157f2877c9a3bd",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 126,
+      "incomplete": false
+    },
+    {
+      "channel": "code",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 3,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "pypa/gh-action-pypi-publish",
+          "rank": 2,
+          "search_id": 178055147,
+          "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+          "source_pin": {
+            "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+            "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "thevickypedia/pypi-publisher",
+          "rank": 5,
+          "search_id": 802373619,
+          "url": "https://github.com/thevickypedia/pypi-publisher/blob/aa4ababc7bbfb2511259a6f65c01969de83f8f20/action.yml",
+          "source_pin": {
+            "commit": "aa4ababc7bbfb2511259a6f65c01969de83f8f20",
+            "blob_sha": "e622cc5cdb39751050fff08b04d134522475e233",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 105,
+      "incomplete": false
+    }
+  ],
+  "pool": [
+    {
+      "repo": "tomchen/example_pypi_package",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/tomchen/example_pypi_package",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        323190592
+      ]
+    },
+    {
+      "repo": "JRubics/poetry-publish",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/JRubics/poetry-publish",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        259671473
+      ]
+    },
+    {
+      "repo": "pypa/gh-action-pypi-publish",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+            "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+            "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        178055147
+      ]
+    },
+    {
+      "repo": "aio-libs/create-release",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/aio-libs/create-release/blob/893e0eecd84b140a0ab4eda6ee22de982cfbb6d2/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "893e0eecd84b140a0ab4eda6ee22de982cfbb6d2",
+            "blob_sha": "0adc13e2647eb4d68992bc0fe9157f2877c9a3bd",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        323676902
+      ]
+    },
+    {
+      "repo": "thevickypedia/pypi-publisher",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 5,
+          "url": "https://github.com/thevickypedia/pypi-publisher/blob/aa4ababc7bbfb2511259a6f65c01969de83f8f20/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "aa4ababc7bbfb2511259a6f65c01969de83f8f20",
+            "blob_sha": "e622cc5cdb39751050fff08b04d134522475e233",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        802373619
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "pypa/gh-action-pypi-publish",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+            "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+            "path": "action.yml"
+          }
+        },
+        {
+          "channel": "code",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+          "query_ordinal": 3,
+          "source_pin": {
+            "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+            "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        178055147
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 178055147,
+        "name": "pypa/gh-action-pypi-publish",
+        "branch": "unstable/v1",
+        "archived": false,
+        "stars": 1194,
+        "forks": 126,
+        "subscribers": 10,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "BSD-3-Clause",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "tomchen/example_pypi_package",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/tomchen/example_pypi_package",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        323190592
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 323190592,
+        "name": "tomchen/example_pypi_package",
+        "branch": "main",
+        "archived": false,
+        "stars": 67,
+        "forks": 21,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "JRubics/poetry-publish",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/JRubics/poetry-publish",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        259671473
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 259671473,
+        "name": "JRubics/poetry-publish",
+        "branch": "master",
+        "archived": false,
+        "stars": 145,
+        "forks": 15,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "BSD-3-Clause",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "pypa/gh-action-pypi-publish",
+      "repo_id": 178055147,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "tomchen/example_pypi_package",
+      "repo_id": 323190592,
+      "priority_interval": [
+        10,
+        35
+      ]
+    },
+    {
+      "repo": "JRubics/poetry-publish",
+      "repo_id": 259671473,
+      "priority_interval": [
+        27.5,
+        52.5
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "pypa/gh-action-pypi-publish",
+      "repo_id": 178055147,
+      "canonical_repo": "pypa/gh-action-pypi-publish",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "BSD-3-Clause",
+      "required": [
+        {
+          "key": "packages-dir",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 24,
+            "key": "packages-dir"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+        "size": 6501,
+        "inputs": [
+          "user",
+          "password",
+          "repository-url",
+          "repository_url",
+          "packages-dir",
+          "packages_dir",
+          "verify-metadata",
+          "verify_metadata",
+          "skip-existing",
+          "skip_existing",
+          "verbose",
+          "print-hash",
+          "print_hash",
+          "attestations"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "user": {
+            "line": 5,
+            "key": "user"
+          },
+          "password": {
+            "line": 9,
+            "key": "password"
+          },
+          "repository-url": {
+            "line": 12,
+            "key": "repository-url"
+          },
+          "repository_url": {
+            "line": 15,
+            "key": "repository_url"
+          },
+          "packages-dir": {
+            "line": 24,
+            "key": "packages-dir"
+          },
+          "packages_dir": {
+            "line": 28,
+            "key": "packages_dir"
+          },
+          "verify-metadata": {
+            "line": 37,
+            "key": "verify-metadata"
+          },
+          "verify_metadata": {
+            "line": 41,
+            "key": "verify_metadata"
+          },
+          "skip-existing": {
+            "line": 50,
+            "key": "skip-existing"
+          },
+          "skip_existing": {
+            "line": 56,
+            "key": "skip_existing"
+          },
+          "verbose": {
+            "line": 66,
+            "key": "verbose"
+          },
+          "print-hash": {
+            "line": 70,
+            "key": "print-hash"
+          },
+          "print_hash": {
+            "line": 74,
+            "key": "print_hash"
+          },
+          "attestations": {
+            "line": 83,
+            "key": "attestations"
+          }
+        },
+        "using_anchor": {
+          "line": 93,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+        "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+        "path": "action.yml"
+      },
+      "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+      "provenance": {
+        "id": "T07",
+        "alias": "pypa/gh-action-pypi-publish",
+        "path": "action.yml",
+        "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+        "expected_repo_id": 178055147,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 178055147,
+        "full_name": "pypa/gh-action-pypi-publish",
+        "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+        "size": 6501,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 178055147,
+  "selected_dossier": {
+    "repo": "pypa/gh-action-pypi-publish",
+    "repo_id": 178055147,
+    "canonical_repo": "pypa/gh-action-pypi-publish",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "BSD-3-Clause",
+    "required": [
+      {
+        "key": "packages-dir",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 24,
+          "key": "packages-dir"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+      "size": 6501,
+      "inputs": [
+        "user",
+        "password",
+        "repository-url",
+        "repository_url",
+        "packages-dir",
+        "packages_dir",
+        "verify-metadata",
+        "verify_metadata",
+        "skip-existing",
+        "skip_existing",
+        "verbose",
+        "print-hash",
+        "print_hash",
+        "attestations"
+      ],
+      "using": "composite",
+      "input_anchors": {
+        "user": {
+          "line": 5,
+          "key": "user"
+        },
+        "password": {
+          "line": 9,
+          "key": "password"
+        },
+        "repository-url": {
+          "line": 12,
+          "key": "repository-url"
+        },
+        "repository_url": {
+          "line": 15,
+          "key": "repository_url"
+        },
+        "packages-dir": {
+          "line": 24,
+          "key": "packages-dir"
+        },
+        "packages_dir": {
+          "line": 28,
+          "key": "packages_dir"
+        },
+        "verify-metadata": {
+          "line": 37,
+          "key": "verify-metadata"
+        },
+        "verify_metadata": {
+          "line": 41,
+          "key": "verify_metadata"
+        },
+        "skip-existing": {
+          "line": 50,
+          "key": "skip-existing"
+        },
+        "skip_existing": {
+          "line": 56,
+          "key": "skip_existing"
+        },
+        "verbose": {
+          "line": 66,
+          "key": "verbose"
+        },
+        "print-hash": {
+          "line": 70,
+          "key": "print-hash"
+        },
+        "print_hash": {
+          "line": 74,
+          "key": "print_hash"
+        },
+        "attestations": {
+          "line": 83,
+          "key": "attestations"
+        }
+      },
+      "using_anchor": {
+        "line": 93,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+      "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+      "path": "action.yml"
+    },
+    "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+    "provenance": {
+      "id": "T07",
+      "alias": "pypa/gh-action-pypi-publish",
+      "path": "action.yml",
+      "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+      "expected_repo_id": 178055147,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 178055147,
+      "full_name": "pypa/gh-action-pypi-publish",
+      "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+      "size": 6501,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "python package pypi action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:48:54.755Z",
+      "elapsed_ms": 1045,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "tomchen/example_pypi_package",
+            "rank": 1,
+            "search_id": 323190592,
+            "url": "https://github.com/tomchen/example_pypi_package",
+            "source_pin": null
+          },
+          {
+            "repo": "JRubics/poetry-publish",
+            "rank": 2,
+            "search_id": 259671473,
+            "url": "https://github.com/JRubics/poetry-publish",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"packages-dir\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:48:55.801Z",
+      "elapsed_ms": 941,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 4,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "pypa/gh-action-pypi-publish",
+            "rank": 1,
+            "search_id": 178055147,
+            "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+            "source_pin": {
+              "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+              "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "aio-libs/create-release",
+            "rank": 4,
+            "search_id": 323676902,
+            "url": "https://github.com/aio-libs/create-release/blob/893e0eecd84b140a0ab4eda6ee22de982cfbb6d2/action.yml",
+            "source_pin": {
+              "commit": "893e0eecd84b140a0ab4eda6ee22de982cfbb6d2",
+              "blob_sha": "0adc13e2647eb4d68992bc0fe9157f2877c9a3bd",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 126,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"packages-dir\" python package in:file",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:48:56.742Z",
+      "elapsed_ms": 1529,
+      "search": {
+        "channel": "code",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 3,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "pypa/gh-action-pypi-publish",
+            "rank": 2,
+            "search_id": 178055147,
+            "url": "https://github.com/pypa/gh-action-pypi-publish/blob/291acab77c1c711c0667da4695ad2f428dcf00f3/action.yml",
+            "source_pin": {
+              "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3",
+              "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "thevickypedia/pypi-publisher",
+            "rank": 5,
+            "search_id": 802373619,
+            "url": "https://github.com/thevickypedia/pypi-publisher/blob/aa4ababc7bbfb2511259a6f65c01969de83f8f20/action.yml",
+            "source_pin": {
+              "commit": "aa4ababc7bbfb2511259a6f65c01969de83f8f20",
+              "blob_sha": "e622cc5cdb39751050fff08b04d134522475e233",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 105,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "pypa/gh-action-pypi-publish"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:48:58.271Z",
+      "elapsed_ms": 844,
+      "metadata": {
+        "id": 178055147,
+        "name": "pypa/gh-action-pypi-publish",
+        "branch": "unstable/v1",
+        "archived": false,
+        "stars": 1194,
+        "forks": 126,
+        "subscribers": 10,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "BSD-3-Clause"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "tomchen/example_pypi_package"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:48:59.116Z",
+      "elapsed_ms": 798,
+      "metadata": {
+        "id": 323190592,
+        "name": "tomchen/example_pypi_package",
+        "branch": "main",
+        "archived": false,
+        "stars": 67,
+        "forks": 21,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "JRubics/poetry-publish"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:48:59.914Z",
+      "elapsed_ms": 787,
+      "metadata": {
+        "id": 259671473,
+        "name": "JRubics/poetry-publish",
+        "branch": "master",
+        "archived": false,
+        "stars": 145,
+        "forks": 15,
+        "subscribers": 1,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "BSD-3-Clause"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "pypa/gh-action-pypi-publish",
+        "path": "action.yml",
+        "commit": "291acab77c1c711c0667da4695ad2f428dcf00f3"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:49:00.703Z",
+      "elapsed_ms": 1244,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "f0b2c5066dd5e752990bc69b0109e84563bc8db1",
+        "size": 6501,
+        "inputs": [
+          "user",
+          "password",
+          "repository-url",
+          "repository_url",
+          "packages-dir",
+          "packages_dir",
+          "verify-metadata",
+          "verify_metadata",
+          "skip-existing",
+          "skip_existing",
+          "verbose",
+          "print-hash",
+          "print_hash",
+          "attestations"
+        ],
+        "using": "composite"
+      }
+    }
+  ],
+  "attempts": 7,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91",
+  "ledger_commit": "79f3fd6ea5293689817f201bf7b45ef4cfa0fe0e"
+}

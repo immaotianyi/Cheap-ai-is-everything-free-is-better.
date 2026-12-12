@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: afea1c9814ee1a8024671b5983db9c70c31b0aa2. R09 actual evaluation T07 baseline committed.
+Last verified parent: 5f63aa2b6ab9def763258850f61c1712692738b8. R09 actual evaluation T07 candidate committed.
 
 ## Goal and status
 [Goal](experiments/goal-m1-m4-001.json): M1–M4 all substantively VERIFIED on same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native verified; M1 PARTIAL; M2 PARTIAL_E2_ONLY; M3 BLOCKED; M4 PARTIAL; M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption.
@@ -67,3 +67,6 @@ Last verified parent: afea1c9814ee1a8024671b5983db9c70c31b0aa2. R09 actual evalu
 
 ## R09 evaluation T07 baseline
 {"id":"T07","policy":"baseline","attempts":7,"third":"repo","selected":"pypa/gh-action-pypi-publish","reviewed":[{"repo":"pypa/gh-action-pypi-publish","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["tomchen/example_pypi_package","JRubics/poetry-publish"]},{"channel":"code","variant":0,"status":"FETCHED","short":["pypa/gh-action-pypi-publish","aio-libs/create-release"]},{"channel":"repo","variant":1,"status":"FETCHED","short":["Vencord/Vesktop","wp-cli/handbook"]}],"errors":[]}. No grading yet. Next: T07 candidate; retrieve final native judge. Same frozen module and ledger.
+
+## R09 evaluation T07 candidate
+{"id":"T07","policy":"candidate","attempts":7,"third":"code","selected":"pypa/gh-action-pypi-publish","reviewed":[{"repo":"pypa/gh-action-pypi-publish","reason":"DECLARED_INTERFACE_VERIFIED"}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","short":["tomchen/example_pypi_package","JRubics/poetry-publish"]},{"channel":"code","variant":0,"status":"FETCHED","short":["pypa/gh-action-pypi-publish","aio-libs/create-release"]},{"channel":"code","variant":1,"status":"FETCHED","short":["pypa/gh-action-pypi-publish","thevickypedia/pypi-publisher"]}],"errors":[]}. All 14 evaluation reports committed, 7 complete pairs, no grading yet. Next exact action: retrieve independent native CI judge for this commit; preserve final outcome, failure analysis and handoff. No global promotion before verified gate.
