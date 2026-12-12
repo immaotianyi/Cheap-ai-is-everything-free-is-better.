@@ -1,0 +1,71 @@
+{
+  "id": "R12-RECURRENCE-01",
+  "plan_commit": "994fa36635da384f46c19b981f53399bf736e866",
+  "attempts": 3,
+  "rows": [
+    {
+      "id": "R02",
+      "path": "url/resources/urltestdata-javascript-only.json",
+      "expected_blob": "367da42d12d2b3c7e123fd4279648a53b9de93a0",
+      "status": "BOUND_DATA",
+      "attempts": 1,
+      "actual_blob": "367da42d12d2b3c7e123fd4279648a53b9de93a0",
+      "size": 1757,
+      "count": 3,
+      "schema": {
+        "kind": "array",
+        "total": 4,
+        "counts": {
+          "comment": 1,
+          "record": 3,
+          "keys:base,hash,host,hostname,href,input,origin,password,pathname,port,protocol,search,username": 3
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "path": "testvectors_v1/hmac_sha384_test.json",
+      "expected_blob": "3ba4fbac6744df6ef62c6d0a205cc7466a8a7cbc",
+      "status": "BOUND_DATA",
+      "attempts": 1,
+      "actual_blob": "3ba4fbac6744df6ef62c6d0a205cc7466a8a7cbc",
+      "size": 78567,
+      "count": 174,
+      "schema": {
+        "kind": "groups",
+        "algorithm": "HMACSHA384",
+        "numberOfTests": 174,
+        "counts": {
+          "group_keys:keySize,source,tagSize,tests,type": 6,
+          "record": 174,
+          "result:valid": 66,
+          "keys:comment,flags,key,msg,result,tag,tcId": 174,
+          "result:invalid": 108
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "path": "testvectors_v1/hkdf_sha384_test.json",
+      "expected_blob": "9e623ead3bf5320e1149123ecdc326d1228a4d08",
+      "status": "BOUND_DATA",
+      "attempts": 1,
+      "actual_blob": "9e623ead3bf5320e1149123ecdc326d1228a4d08",
+      "size": 116155,
+      "count": 83,
+      "schema": {
+        "kind": "groups",
+        "algorithm": "HKDF-SHA-384",
+        "numberOfTests": 83,
+        "counts": {
+          "group_keys:keySize,source,tests,type": 4,
+          "record": 83,
+          "result:valid": 80,
+          "keys:comment,flags,ikm,info,okm,result,salt,size,tcId": 83,
+          "result:invalid": 3
+        }
+      }
+    }
+  ],
+  "status": "FEASIBLE"
+}
