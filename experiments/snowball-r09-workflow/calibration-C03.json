@@ -1,0 +1,1006 @@
+{
+  "id": "C03",
+  "split": "calibration",
+  "context": "release",
+  "policy": "baseline",
+  "third_channel": "repo",
+  "credit_used": {
+    "repo": 0.5,
+    "code": 0.5
+  },
+  "searches": [
+    {
+      "channel": "repo",
+      "variant": 0,
+      "ordinal": 1,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "gamegine/github-actions-docker-push",
+          "rank": 1,
+          "search_id": 1239891655,
+          "url": "https://github.com/gamegine/github-actions-docker-push",
+          "source_pin": null
+        },
+        {
+          "repo": "withoneai/google-artifact-registry-action",
+          "rank": 2,
+          "search_id": 679316029,
+          "url": "https://github.com/withoneai/google-artifact-registry-action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    },
+    {
+      "channel": "code",
+      "variant": 0,
+      "ordinal": 2,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 3,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "elgohr/Publish-Docker-Github-Action",
+          "rank": 4,
+          "search_id": 172209713,
+          "url": "https://github.com/elgohr/Publish-Docker-Github-Action/blob/7cfd73b31d25f55a6350e9389bee785cbc6cbd92/action.yml",
+          "source_pin": {
+            "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+            "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+            "path": "action.yml"
+          }
+        },
+        {
+          "repo": "anchore/sbom-action",
+          "rank": 5,
+          "search_id": 399925381,
+          "url": "https://github.com/anchore/sbom-action/blob/d7dec03ec83c2f8d006fc6d215bb790e6ed7cadf/action.yml",
+          "source_pin": {
+            "commit": "d7dec03ec83c2f8d006fc6d215bb790e6ed7cadf",
+            "blob_sha": "78d49619904fc1e02a194202740d214bb589c2d7",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "total_count": 4400,
+      "incomplete": false
+    },
+    {
+      "channel": "repo",
+      "variant": 1,
+      "ordinal": 3,
+      "status": "FETCHED",
+      "returned": 8,
+      "valid": 8,
+      "within_duplicates": 0,
+      "short": [
+        {
+          "repo": "modelcontextprotocol/registry",
+          "rank": 1,
+          "search_id": 927890076,
+          "url": "https://github.com/modelcontextprotocol/registry",
+          "source_pin": null
+        },
+        {
+          "repo": "volta-cli/action",
+          "rank": 2,
+          "search_id": 215644717,
+          "url": "https://github.com/volta-cli/action",
+          "source_pin": null
+        }
+      ],
+      "total_count": null,
+      "incomplete": null
+    }
+  ],
+  "pool": [
+    {
+      "repo": "gamegine/github-actions-docker-push",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/gamegine/github-actions-docker-push",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1239891655
+      ]
+    },
+    {
+      "repo": "withoneai/google-artifact-registry-action",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/withoneai/google-artifact-registry-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        679316029
+      ]
+    },
+    {
+      "repo": "elgohr/Publish-Docker-Github-Action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/elgohr/Publish-Docker-Github-Action/blob/7cfd73b31d25f55a6350e9389bee785cbc6cbd92/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+            "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        172209713
+      ]
+    },
+    {
+      "repo": "anchore/sbom-action",
+      "first_index": 3,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 5,
+          "url": "https://github.com/anchore/sbom-action/blob/d7dec03ec83c2f8d006fc6d215bb790e6ed7cadf/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "d7dec03ec83c2f8d006fc6d215bb790e6ed7cadf",
+            "blob_sha": "78d49619904fc1e02a194202740d214bb589c2d7",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        399925381
+      ]
+    },
+    {
+      "repo": "modelcontextprotocol/registry",
+      "first_index": 4,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 1,
+          "url": "https://github.com/modelcontextprotocol/registry",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        927890076
+      ]
+    },
+    {
+      "repo": "volta-cli/action",
+      "first_index": 5,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 1,
+          "rank": 2,
+          "url": "https://github.com/volta-cli/action",
+          "query_ordinal": 3,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        215644717
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "repo": "gamegine/github-actions-docker-push",
+      "first_index": 0,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 1,
+          "url": "https://github.com/gamegine/github-actions-docker-push",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        1239891655
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 1239891655,
+        "name": "gamegine/github-actions-docker-push",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "elgohr/Publish-Docker-Github-Action",
+      "first_index": 2,
+      "appearances": [
+        {
+          "channel": "code",
+          "variant": 0,
+          "rank": 4,
+          "url": "https://github.com/elgohr/Publish-Docker-Github-Action/blob/7cfd73b31d25f55a6350e9389bee785cbc6cbd92/action.yml",
+          "query_ordinal": 2,
+          "source_pin": {
+            "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+            "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+            "path": "action.yml"
+          }
+        }
+      ],
+      "search_ids": [
+        172209713
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 172209713,
+        "name": "elgohr/Publish-Docker-Github-Action",
+        "branch": "main",
+        "archived": false,
+        "stars": 799,
+        "forks": 202,
+        "subscribers": 12,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    },
+    {
+      "repo": "withoneai/google-artifact-registry-action",
+      "first_index": 1,
+      "appearances": [
+        {
+          "channel": "repo",
+          "variant": 0,
+          "rank": 2,
+          "url": "https://github.com/withoneai/google-artifact-registry-action",
+          "query_ordinal": 1,
+          "source_pin": null
+        }
+      ],
+      "search_ids": [
+        679316029
+      ],
+      "metadata": {
+        "status": "FETCHED",
+        "id": 679316029,
+        "name": "withoneai/google-artifact-registry-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "GPL-3.0",
+        "identity_anchor": "SEARCH_STABLE_ID"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "repo": "gamegine/github-actions-docker-push",
+      "repo_id": 1239891655,
+      "priority_interval": [
+        16.25,
+        41.25
+      ]
+    },
+    {
+      "repo": "elgohr/Publish-Docker-Github-Action",
+      "repo_id": 172209713,
+      "priority_interval": [
+        75,
+        100
+      ]
+    },
+    {
+      "repo": "withoneai/google-artifact-registry-action",
+      "repo_id": 679316029,
+      "priority_interval": [
+        21.25,
+        46.25
+      ]
+    }
+  ],
+  "reviewed": [
+    {
+      "repo": "gamegine/github-actions-docker-push",
+      "repo_id": 1239891655,
+      "canonical_repo": "gamegine/github-actions-docker-push",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "registry",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "username",
+          "status": "UNKNOWN"
+        },
+        {
+          "key": "password",
+          "status": "UNKNOWN"
+        }
+      ],
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      },
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "HOLD_UNKNOWN",
+      "source_pin": null,
+      "commit": "a6f548b1bff74109616fbd4dd48d7c16bf0afb73",
+      "provenance": {
+        "id": "C03",
+        "alias": "gamegine/github-actions-docker-push",
+        "path": "action.yml",
+        "commit": "a6f548b1bff74109616fbd4dd48d7c16bf0afb73",
+        "expected_repo_id": 1239891655,
+        "status": "HOLD_UNKNOWN",
+        "decision": "HOLD_UNKNOWN",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 1239891655,
+        "full_name": "gamegine/github-actions-docker-push",
+        "reason": "PINNED_FILE_UNAVAILABLE"
+      },
+      "reason": "pinned contract unknown"
+    },
+    {
+      "repo": "elgohr/Publish-Docker-Github-Action",
+      "repo_id": 172209713,
+      "canonical_repo": "elgohr/Publish-Docker-Github-Action",
+      "identity_anchor": "SEARCH_STABLE_ID",
+      "declared_license": "MIT",
+      "required": [
+        {
+          "key": "registry",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 17,
+            "key": "registry"
+          }
+        },
+        {
+          "key": "username",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 11,
+            "key": "username"
+          }
+        },
+        {
+          "key": "password",
+          "status": "PRESENT",
+          "anchor": {
+            "line": 14,
+            "key": "password"
+          }
+        }
+      ],
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+        "size": 3420,
+        "inputs": [
+          "name",
+          "username",
+          "password",
+          "registry",
+          "snapshot",
+          "default_branch",
+          "dockerfile",
+          "workdir",
+          "context",
+          "buildargs",
+          "buildoptions",
+          "cache",
+          "tags",
+          "tag_names",
+          "tag_semver",
+          "no_push",
+          "platforms"
+        ],
+        "using": "composite",
+        "input_anchors": {
+          "name": {
+            "line": 8,
+            "key": "name"
+          },
+          "username": {
+            "line": 11,
+            "key": "username"
+          },
+          "password": {
+            "line": 14,
+            "key": "password"
+          },
+          "registry": {
+            "line": 17,
+            "key": "registry"
+          },
+          "snapshot": {
+            "line": 20,
+            "key": "snapshot"
+          },
+          "default_branch": {
+            "line": 23,
+            "key": "default_branch"
+          },
+          "dockerfile": {
+            "line": 26,
+            "key": "dockerfile"
+          },
+          "workdir": {
+            "line": 29,
+            "key": "workdir"
+          },
+          "context": {
+            "line": 32,
+            "key": "context"
+          },
+          "buildargs": {
+            "line": 35,
+            "key": "buildargs"
+          },
+          "buildoptions": {
+            "line": 38,
+            "key": "buildoptions"
+          },
+          "cache": {
+            "line": 41,
+            "key": "cache"
+          },
+          "tags": {
+            "line": 44,
+            "key": "tags"
+          },
+          "tag_names": {
+            "line": 47,
+            "key": "tag_names"
+          },
+          "tag_semver": {
+            "line": 50,
+            "key": "tag_semver"
+          },
+          "no_push": {
+            "line": 53,
+            "key": "no_push"
+          },
+          "platforms": {
+            "line": 56,
+            "key": "platforms"
+          }
+        },
+        "using_anchor": {
+          "line": 70,
+          "key": "using"
+        }
+      },
+      "claims": {
+        "capability": "VERIFIED",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "source_pin": {
+        "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+        "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+        "path": "action.yml"
+      },
+      "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+      "provenance": {
+        "id": "C03",
+        "alias": "elgohr/Publish-Docker-Github-Action",
+        "path": "action.yml",
+        "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+        "expected_repo_id": 172209713,
+        "status": "BOUND",
+        "decision": "REVIEW_SOURCE_ONLY",
+        "claims": {
+          "capability": "UNKNOWN",
+          "licence": "UNKNOWN",
+          "security": "UNKNOWN",
+          "integration": "UNKNOWN"
+        },
+        "adoption": "BLOCKED",
+        "repo_id": 172209713,
+        "full_name": "elgohr/Publish-Docker-Github-Action",
+        "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+        "size": 3420,
+        "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+      },
+      "reason": "DECLARED_INTERFACE_VERIFIED"
+    }
+  ],
+  "selected": 172209713,
+  "selected_dossier": {
+    "repo": "elgohr/Publish-Docker-Github-Action",
+    "repo_id": 172209713,
+    "canonical_repo": "elgohr/Publish-Docker-Github-Action",
+    "identity_anchor": "SEARCH_STABLE_ID",
+    "declared_license": "MIT",
+    "required": [
+      {
+        "key": "registry",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 17,
+          "key": "registry"
+        }
+      },
+      {
+        "key": "username",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 11,
+          "key": "username"
+        }
+      },
+      {
+        "key": "password",
+        "status": "PRESENT",
+        "anchor": {
+          "line": 14,
+          "key": "password"
+        }
+      }
+    ],
+    "manifest": {
+      "status": "DECLARED",
+      "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+      "size": 3420,
+      "inputs": [
+        "name",
+        "username",
+        "password",
+        "registry",
+        "snapshot",
+        "default_branch",
+        "dockerfile",
+        "workdir",
+        "context",
+        "buildargs",
+        "buildoptions",
+        "cache",
+        "tags",
+        "tag_names",
+        "tag_semver",
+        "no_push",
+        "platforms"
+      ],
+      "using": "composite",
+      "input_anchors": {
+        "name": {
+          "line": 8,
+          "key": "name"
+        },
+        "username": {
+          "line": 11,
+          "key": "username"
+        },
+        "password": {
+          "line": 14,
+          "key": "password"
+        },
+        "registry": {
+          "line": 17,
+          "key": "registry"
+        },
+        "snapshot": {
+          "line": 20,
+          "key": "snapshot"
+        },
+        "default_branch": {
+          "line": 23,
+          "key": "default_branch"
+        },
+        "dockerfile": {
+          "line": 26,
+          "key": "dockerfile"
+        },
+        "workdir": {
+          "line": 29,
+          "key": "workdir"
+        },
+        "context": {
+          "line": 32,
+          "key": "context"
+        },
+        "buildargs": {
+          "line": 35,
+          "key": "buildargs"
+        },
+        "buildoptions": {
+          "line": 38,
+          "key": "buildoptions"
+        },
+        "cache": {
+          "line": 41,
+          "key": "cache"
+        },
+        "tags": {
+          "line": 44,
+          "key": "tags"
+        },
+        "tag_names": {
+          "line": 47,
+          "key": "tag_names"
+        },
+        "tag_semver": {
+          "line": 50,
+          "key": "tag_semver"
+        },
+        "no_push": {
+          "line": 53,
+          "key": "no_push"
+        },
+        "platforms": {
+          "line": 56,
+          "key": "platforms"
+        }
+      },
+      "using_anchor": {
+        "line": 70,
+        "key": "using"
+      }
+    },
+    "claims": {
+      "capability": "VERIFIED",
+      "licence": "UNKNOWN",
+      "security": "UNKNOWN",
+      "integration": "UNKNOWN"
+    },
+    "adoption": "BLOCKED",
+    "decision": "REVIEW_SOURCE_ONLY",
+    "source_pin": {
+      "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+      "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+      "path": "action.yml"
+    },
+    "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+    "provenance": {
+      "id": "C03",
+      "alias": "elgohr/Publish-Docker-Github-Action",
+      "path": "action.yml",
+      "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+      "expected_repo_id": 172209713,
+      "status": "BOUND",
+      "decision": "REVIEW_SOURCE_ONLY",
+      "claims": {
+        "capability": "UNKNOWN",
+        "licence": "UNKNOWN",
+        "security": "UNKNOWN",
+        "integration": "UNKNOWN"
+      },
+      "adoption": "BLOCKED",
+      "repo_id": 172209713,
+      "full_name": "elgohr/Publish-Docker-Github-Action",
+      "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+      "size": 3420,
+      "reason": "PINNED_PUBLIC_SOURCE_BYTES_VERIFIED"
+    },
+    "reason": "DECLARED_INTERFACE_VERIFIED"
+  },
+  "trace": [
+    {
+      "ordinal": 1,
+      "kind": "search_repo",
+      "args": {
+        "query": "docker registry authentication action in:name,description",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:48.126Z",
+      "elapsed_ms": 1141,
+      "search": {
+        "channel": "repo",
+        "variant": 0,
+        "ordinal": 1,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "gamegine/github-actions-docker-push",
+            "rank": 1,
+            "search_id": 1239891655,
+            "url": "https://github.com/gamegine/github-actions-docker-push",
+            "source_pin": null
+          },
+          {
+            "repo": "withoneai/google-artifact-registry-action",
+            "rank": 2,
+            "search_id": 679316029,
+            "url": "https://github.com/withoneai/google-artifact-registry-action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 2,
+      "kind": "search_code",
+      "args": {
+        "query": "filename:action.yml \"registry\" \"username\" \"password\"",
+        "per_page": 8
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:49.267Z",
+      "elapsed_ms": 2296,
+      "search": {
+        "channel": "code",
+        "variant": 0,
+        "ordinal": 2,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 3,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "elgohr/Publish-Docker-Github-Action",
+            "rank": 4,
+            "search_id": 172209713,
+            "url": "https://github.com/elgohr/Publish-Docker-Github-Action/blob/7cfd73b31d25f55a6350e9389bee785cbc6cbd92/action.yml",
+            "source_pin": {
+              "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92",
+              "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+              "path": "action.yml"
+            }
+          },
+          {
+            "repo": "anchore/sbom-action",
+            "rank": 5,
+            "search_id": 399925381,
+            "url": "https://github.com/anchore/sbom-action/blob/d7dec03ec83c2f8d006fc6d215bb790e6ed7cadf/action.yml",
+            "source_pin": {
+              "commit": "d7dec03ec83c2f8d006fc6d215bb790e6ed7cadf",
+              "blob_sha": "78d49619904fc1e02a194202740d214bb589c2d7",
+              "path": "action.yml"
+            }
+          }
+        ],
+        "total_count": 4400,
+        "incomplete": false
+      }
+    },
+    {
+      "ordinal": 3,
+      "kind": "search_repo",
+      "args": {
+        "query": "registry action in:name,description,readme",
+        "per_page": 8,
+        "page": 1
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:51.564Z",
+      "elapsed_ms": 960,
+      "search": {
+        "channel": "repo",
+        "variant": 1,
+        "ordinal": 3,
+        "status": "FETCHED",
+        "returned": 8,
+        "valid": 8,
+        "within_duplicates": 0,
+        "short": [
+          {
+            "repo": "modelcontextprotocol/registry",
+            "rank": 1,
+            "search_id": 927890076,
+            "url": "https://github.com/modelcontextprotocol/registry",
+            "source_pin": null
+          },
+          {
+            "repo": "volta-cli/action",
+            "rank": 2,
+            "search_id": 215644717,
+            "url": "https://github.com/volta-cli/action",
+            "source_pin": null
+          }
+        ],
+        "total_count": null,
+        "incomplete": null
+      }
+    },
+    {
+      "ordinal": 4,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "gamegine/github-actions-docker-push"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:52.525Z",
+      "elapsed_ms": 704,
+      "metadata": {
+        "id": 1239891655,
+        "name": "gamegine/github-actions-docker-push",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 5,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "elgohr/Publish-Docker-Github-Action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:53.229Z",
+      "elapsed_ms": 736,
+      "metadata": {
+        "id": 172209713,
+        "name": "elgohr/Publish-Docker-Github-Action",
+        "branch": "main",
+        "archived": false,
+        "stars": 799,
+        "forks": 202,
+        "subscribers": 12,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "MIT"
+      }
+    },
+    {
+      "ordinal": 6,
+      "kind": "metadata_by_name",
+      "args": {
+        "repo": "withoneai/google-artifact-registry-action"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:53.966Z",
+      "elapsed_ms": 759,
+      "metadata": {
+        "id": 679316029,
+        "name": "withoneai/google-artifact-registry-action",
+        "branch": "main",
+        "archived": false,
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 2,
+        "maintained": null,
+        "adoption": null,
+        "declared_license": "GPL-3.0"
+      }
+    },
+    {
+      "ordinal": 7,
+      "kind": "branch",
+      "args": {
+        "repo": "gamegine/github-actions-docker-push",
+        "branch": "main"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:54.726Z",
+      "elapsed_ms": 943,
+      "commit": "a6f548b1bff74109616fbd4dd48d7c16bf0afb73"
+    },
+    {
+      "ordinal": 8,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "gamegine/github-actions-docker-push",
+        "path": "action.yml",
+        "commit": "a6f548b1bff74109616fbd4dd48d7c16bf0afb73"
+      },
+      "status": "UNKNOWN",
+      "timestamp": "2026-12-12T17:39:55.671Z",
+      "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "elapsed_ms": 743,
+      "manifest": {
+        "status": "UNKNOWN",
+        "reason": "source unavailable"
+      }
+    },
+    {
+      "ordinal": 9,
+      "kind": "pinned_file",
+      "args": {
+        "repo": "elgohr/Publish-Docker-Github-Action",
+        "path": "action.yml",
+        "commit": "7cfd73b31d25f55a6350e9389bee785cbc6cbd92"
+      },
+      "status": "FETCHED",
+      "timestamp": "2026-12-12T17:39:56.415Z",
+      "elapsed_ms": 524,
+      "manifest": {
+        "status": "DECLARED",
+        "blob_sha": "6d3427021ce3c8767a4839e2180c9e6cdc391d55",
+        "size": 3420,
+        "inputs": [
+          "name",
+          "username",
+          "password",
+          "registry",
+          "snapshot",
+          "default_branch",
+          "dockerfile",
+          "workdir",
+          "context",
+          "buildargs",
+          "buildoptions",
+          "cache",
+          "tags",
+          "tag_names",
+          "tag_semver",
+          "no_push",
+          "platforms"
+        ],
+        "using": "composite"
+      }
+    }
+  ],
+  "attempts": 9,
+  "limit": 12,
+  "claims": {
+    "capability": "VERIFIED",
+    "licence": "UNKNOWN",
+    "security": "UNKNOWN",
+    "integration": "UNKNOWN"
+  },
+  "adoption": "BLOCKED",
+  "human_approval": "NOT_GIVEN",
+  "scope": "declared CI action interface; no runtime capability or adoption proof",
+  "executed_source_match": true,
+  "module_blob": "a16a696d3b8c757bc895a4f4f4839402b1ab525c",
+  "provenance_blob": "29d85f354915fb997e3ad546f0bb68f02b459e51",
+  "policy_commit": "d7b81881f630df518c5f8907cd42616a89e0aa91"
+}
