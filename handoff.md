@@ -1,6 +1,6 @@
 # SIEVE — live agent handoff
 
-Last verified parent: a006c287300a20e9603f57c19651fd402f0d8871. R10 actual T06 baseline checkpoint.
+Last verified parent: c60c6e07f1f00379afbe1a5e6133fd107d1586ae. R10 actual T06 candidate checkpoint.
 
 ## Goal and invariants
 [Goal](experiments/goal-m1-m4-001.json): M1/M2/M3/M4 all substantively VERIFIED on the same accepted complete executable version. [Snowball](SNOWBALL.md) · [SEP](EVALUATION.md) · [absolute gate](PREPRODUCTION.md). Original global Champion DESF 0.3.1-preprod, tree 6c4bc2300c2815852d8f3075ec1e806c7aca5eb7. M0 historical native VERIFIED; M1 PARTIAL (live multi-surface credit and allocation exercised, no validated superiority/generalization); M2 PARTIAL_E2_ONLY (real pinned declaration evidence, incomplete task-purpose/runtime/licence/security/integration proof); M3 BLOCKED (R09 complete scoped comparison ran but failed); M4 PARTIAL (scoped correction and partial recurrence, no accepted global complete correction). M5 NOT_GIVEN; absolute NOT_DEMONSTRATED. No inferred upstream execution/adoption. Preserve historical evidence and >=70% strict wins.
@@ -65,3 +65,6 @@ Freeze R10 complete version competition on **new** independent task acceptance a
 
 ## R10 T06 baseline
 {"id":"T06","policy":"baseline","attempts":7,"third":"repo","selected":"erlef/setup-beam","stop":null,"reviewed":[{"repo":"erlef/setup-beam","reason":"DECLARED_INTERFACE_VERIFIED","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"valid":8,"short":["erlef/setup-beam","step-security/setup-beam"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":4,"short":["erlef/setup-beam","Oeditus/yoke"]},{"channel":"repo","variant":1,"status":"FETCHED","returned":8,"valid":8,"short":["sasa1977/elixir-in-action","taylor/kiex"]}],"errors":[]}. Next exact action: T06 candidate. Same frozen contract, no reference labels in policy, no promotion before judge.
+
+## R10 T06 candidate
+{"id":"T06","policy":"candidate","attempts":7,"third":"code","selected":"erlef/setup-beam","stop":"UNIQUE_DECLARED_MATCH","reviewed":[{"repo":"erlef/setup-beam","reason":"DECLARED_INTERFACE_AND_PURPOSE_MATCH","purpose":[true,true]},{"repo":"actions/setup-elixir","reason":"archive status unknown/ineligible","purpose":null}],"searches":[{"channel":"repo","variant":0,"status":"FETCHED","returned":8,"valid":8,"short":["actions/setup-elixir","erlef/setup-beam","HashNuke/ansible-elixir-stack","dwyl/elixir-auth-google","elixir-lang/elixir-windows-setup","laracasts/Laravel-Elixir-Vueify-Setup","lau/vagrant_elixir","gasparch/vim-ide-elixir"]},{"channel":"code","variant":0,"status":"FETCHED","returned":8,"valid":1,"short":["erlef/setup-beam"]},{"channel":"code","variant":1,"status":"FETCHED","returned":8,"valid":0,"short":[]}],"errors":[]}. Next exact action: T07 baseline. Same frozen contract, no reference labels in policy, no promotion before judge.
